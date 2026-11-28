@@ -1,5 +1,391 @@
 [
  {
+  "id": "613c28eded20",
+  "titre": "Kédougou : Marie Khone Faye mise sur la sensibilisation pour protéger la santé des jeunes",
+  "lien": "https://www.leral.net/Kedougou-Marie-Khone-Faye-mise-sur-la-sensibilisation-pour-proteger-la-sante-des-jeunes_a412349.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-28T23:02:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La Première dame, Marie Khone Faye, a présidé à Kédougou la clôture d’une session de formation consacrée à la santé reproductiv...",
+  "categories": [
+   "Santé"
+  ]
+ },
+ {
+  "id": "5ead4e7f980e",
+  "titre": "Natt Bi – Saison 1 – Episode 2",
+  "lien": "https://senego.com/natt-bi-saison-1-episode-2_2029223.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-28T23:00:50+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "NATT BI – Saison 1 – Episode 2",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "f47ff8992ad6",
+  "titre": "Thiès- remise de prix Miss Maths- Miss sciences: 51% des élèves orientés dans les filières scientifiques dans la région de Thiès( IA)",
+  "lien": "https://www.dakaractu.com/Thies-remise-de-prix-Miss-Maths-Miss-sciences-51-des-eleves-orientes-dans-les-filieres-scientifiques-dans-la-region-de_a278690.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-28T22:59:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La cérémonie régionale de remise de prix aux lauréats du concours d'excellence Miss Maths- Miss sciences a été paraphée ce samedi à Thiès. Ainsi, cette organisation a mobilisé 307 élèves répartis dans 124 CEM et collèges. \" Sur ces 307 élèves, nous avons 190 qui viennent des classes de 4ème et le…",
+  "categories": [
+   "Télévision"
+  ]
+ },
+ {
+  "id": "d7c548d60afe",
+  "titre": "Youssou Ndour rendra hommage aux sportifs le 2 janvier à Dakar Arena",
+  "lien": "https://senego.com/youssou-ndour-rendra-hommage-aux-sportifs-le-2-janvier-a-dakar-arena_2029222.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-28T22:56:12+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Grand Bal 2027 de Youssou Ndour aura lieu le 2 janvier à Dakar Arena. Les sportifs sénégalais seront mis à l’honneur, dont les Lions et les médaillés des JOJ.",
+  "categories": [
+   "Culture",
+   "People",
+   "Sénégal",
+   "Dakar Arena",
+   "Grand Bal"
+  ]
+ },
+ {
+  "id": "e61c221feed1",
+  "titre": "Retard sur les travaux de réhabilitation du poste de santé de Darou Salam : Un citoyen de Thiès-Est interpelle le maire Ousmane Diagne",
+  "lien": "https://www.seneweb.com/fr/news/Sante/retard-sur-les-travaux-de-rehabilitation-du-poste-de-sante-de-darou-salam-un-citoyen-de-thies-est-interpelle-le-maire-ousmane-diagne_n_999004967.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-28T22:53:52+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le retard constaté sur l’état d’avancement des travaux de réhabilitation du poste de santé de Darou Salam, dans la commune Thiès-Est, ainsi que le défaut de communication de certains documents adminis…"
+ },
+ {
+  "id": "1a6992153844",
+  "titre": "Ziguinchor : les étudiants de l’UASZ lancent un ultimatum de 15 jours aux autorités",
+  "lien": "https://www.leral.net/Ziguinchor-les-etudiants-de-l-UASZ-lancent-un-ultimatum-de-15-jours-aux-autorites_a412347.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-28T22:52:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Face à la dégradation de leurs conditions de vie et d’études, les étudiants de l’Université Assane Seck de Ziguinchor (UASZ...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "8471c83881f2",
+  "titre": "El Hadji Oumar Diouf, nouveau SG du Synacom: «L’administration du commerce fait face à une érosion de ses compétences»",
+  "lien": "https://www.seneweb.com/fr/news/Politique/el-hadji-oumar-diouf-nouveau-sg-du-synacom-ladministration-du-commerce-fait-face-a-une-erosion-de-ses-competences_n_999004966.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-28T22:50:44+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "El Hadji Oumar Diouf est le nouveau secrétaire général du Syndicat national des agents de l’administration du commerce (Synacom)."
+ },
+ {
+  "id": "b0d3c53f1d1a",
+  "titre": "Forum MEDays : Mankeur Ndiaye plaide pour une migration légale et une meilleure coopération internationale",
+  "lien": "https://www.xibaaru.sn/forum-medays-mankeur-ndiaye-plaide-pour-une-migration-legale-et-une-meilleure-cooperation-internationale/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-11-28T22:50:02+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "En marge de la 18ᵉ édition du Forum MEDays, qui se tient à Tanger, au Maroc, Mankeur Ndiaye a pris part, ce 28 novembre, à un panel consacré à la migration. L’ancien…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "62994b5bf9e4",
+  "titre": "CAN Beach Soccer 2026 : les Lions écrasent la concurrence et prennent les commandes du groupe A",
+  "lien": "https://www.leral.net/CAN-Beach-Soccer-2026-les-Lions-ecrasent-la-concurrence-et-prennent-les-commandes-du-groupe-A_a412346.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-28T22:49:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Sénégal a réussi une belle opération à la CAN Beach Soccer 2026, qui se déroule à Saly. Les Lions de la plage ont battu l...",
+  "categories": [
+   "Sport"
+  ]
+ },
+ {
+  "id": "41992176e85f",
+  "titre": "Arrestation du moniteur sportif Mouhamed Thiam : Les clarifications formelles du lutteur Alboury",
+  "lien": "https://www.seneweb.com/fr/news/Societe/arrestation-du-moniteur-sportif-mouhamed-thiam-les-clarifications-formelles-du-lutteur-alboury_n_999004965.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-28T22:47:31+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’interpellation du moniteur sportif Mouhamed Thiam, dans une affaire d’actes contre nature, continue de susciter des réactions."
+ },
+ {
+  "id": "783353b58e3b",
+  "titre": "Religion : Thiès célèbre la 36e édition du Magal dédié à Serigne Moustapha Mbacké, 1er Khalife de Cheikhoul Khadim",
+  "lien": "https://www.dakaractu.com/Religion-Thies-celebre-la-36e-edition-du-Magal-dedie-a-Serigne-Moustapha-Mbacke-1er-Khalife-de-Cheikhoul-Khadim_a278689.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-28T22:45:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La 36ᵉ édition du Magal dédié à Cheikh Moustapha Mbacké, premier Khalife de Cheikhoul Khadim bat son plein ce samedi 28 novembre 2026 au quartier Randoulène Nord à Thiès. En effet, l'événement est célèbré chaque année par son petit-fils Cheikh Mouhamadoul Amine Ibn Serigne Mbacké Madina. Et pour…",
+  "categories": [
+   "Télévision"
+  ]
+ },
+ {
+  "id": "d79e1421ca49",
+  "titre": "Gambie : 88 migrants interceptés lors d’une opération, dont 13 ressortissants sénégalais",
+  "lien": "https://www.leral.net/Gambie-88-migrants-interceptes-lors-d-une-operation-dont-13-ressortissants-senegalais_a412345.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-28T22:45:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les autorités gambiennes ont intercepté 88 candidats à l’émigration irrégulière ce samedi 28 novembre 2026, dans plusieur...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "ad61b2abd4b2",
+  "titre": "🔴🔴 Live- Plateau Spécial: Veille de combat: Balla Gaye 2 VS Ada Fass",
+  "lien": "https://www.igfm.sn/live-plateau-special-veille-de-combat-balla-gaye-2-vs-ada-fass",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-11-28T22:42:11+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "8e86bb430182",
+  "titre": "CAN Beach Soccer : le Mozambique démarre par une victoire serrée contre l’Ouganda",
+  "lien": "https://www.leral.net/CAN-Beach-Soccer-le-Mozambique-demarre-par-une-victoire-serree-contre-l-Ouganda_a412343.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-28T22:40:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Mozambique a réussi son entrée en matière à la 13ᵉ édition de la Coupe d’Afrique des Nations de Beach Soccer, disputée...",
+  "categories": [
+   "Sport"
+  ]
+ },
+ {
+  "id": "ead46d1802e1",
+  "titre": "Violences faites aux femmes : Moussa Sarr annonce un tour de vis judiciaire contre les auteurs",
+  "lien": "https://www.leral.net/Violences-faites-aux-femmes-Moussa-Sarr-annonce-un-tour-de-vis-judiciaire-contre-les-auteurs_a412342.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-28T22:37:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l’occasion du lancement des 16 jours d’activisme contre les violences faites aux femmes et aux filles, le garde des Sceaux...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "ae729d423286",
+  "titre": "\"Être nigérian, avoir ce sang-là...\" : Bam Adebayo revendique fièrement ses origines",
+  "lien": "https://www.seneweb.com/fr/news/Sport/etre-nigerian-avoir-ce-sang-la-bam-adebayo-revendique-fierement-ses-origines_n_999004964.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-28T22:33:25+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Né dans le New Jersey d’un père nigérian et d’une mère afro-américaine, Bam Adebayo a toujours eu une histoire particulière avec ses origines."
+ },
+ {
+  "id": "560bf2ac97cd",
+  "titre": "Abdallah Sima après son quintuplé : « Je suis content d’avoir fait partie de l’histoire »",
+  "lien": "https://wiwsport.com/2026/11/28/abdallah-sima-apres-son-quintuple-je-suis-content-davoir-fait-partie-de-lhistoire/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-11-28T22:27:41+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Avec son quintuplé sous les couleurs du RC Lens, Abdallah Sima est entré dans l’histoire de la Ligue 1. Une performance dont l’attaquant sénégalais mesure la portée, même s’il a d’abord tenu à souligner l’importance de ses coéquipiers. Après cette soirée particulière, il a également…",
+  "categories": [
+   "Gaindés Football"
+  ]
+ },
+ {
+  "id": "4fbc62a8c459",
+  "titre": "Tournée économique : les militants d’Alpha Thiam fortement mobilisés pour accueillir Diomaye Faye",
+  "lien": "https://www.leral.net/Tournee-economique-les-militants-d-Alpha-Thiam-fortement-mobilises-pour-accueillir-Diomaye-Faye_a412341.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-28T22:27:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l’occasion de la tournée économique du président Bassirou Diomaye Faye, les militants et sympathisants d’Alpha Thiam se son...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "577fbc4c77ce",
+  "titre": "Ziguinchor : le PGS réclame le retour de Doudou Ka et envisage un rapprochement des forces politiques",
+  "lien": "https://emedia.sn/ziguinchor-le-pgs-reclame-le-retour-de-doudou-ka-et-envisage-un-rapprochement-des-forces-politiques/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-11-28T22:24:33+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Parti de la génération du concret (PGS), formation politique dirigée par l’ancien ministre Doudou Ka, a mobilisé ses militants à la place de Gao, à Ziguinchor. Ce rassemblement a été l’occasion pour les responsables et sympathisants du parti de réaffirmer leur soutien à leur leader, tout en…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Doudou Ka",
+   "PGS"
+  ]
+ },
+ {
+  "id": "c1fbf6007675",
+  "titre": "Ndioum : La Convention des jeunes reporters mobilise les journalistes autour de l’agroécologie et de la loi agro-sylvo-pastorale",
+  "lien": "https://www.seneweb.com/fr/news/M%C3%A9dias/ndioum-la-convention-des-jeunes-reporters-mobilise-les-journalistes-autour-de-lagroecologie-et-de-la-loi-agro-sylvo-pastorale_n_999004963.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-28T22:17:23+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Convention des jeunes reporters du Sénégal (CJRS) organise à Ndioum une résidence journalistique ce 28 et 29 novembre,réunissant des jeunes reporters de la zone Nord et de Dakar."
+ },
+ {
+  "id": "78d4b96c76c4",
+  "titre": "Municipales en Afrique du Sud : le Democratic Alliance grand perdant des alliances",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261128-municipales-en-afrique-du-sud-le-democratic-alliance-grand-perdant-des-alliances",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-11-28T22:16:23+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Afrique du Sud où l’ANC a gardé la main sur les grandes villes grâces à des coalitions malgré son revers historique aux municipales. 3 semaines après les élections, on connaît désormais le nom de tous les maires. Dans un paysage politique fracturé, la plupart des villes sud-africaines sont…",
+  "categories": [
+   "Journal de l'Afrique"
+  ]
+ },
+ {
+  "id": "39a2a97ce73d",
+  "titre": "Le Costa Rica s’aligne sur les Etats-Unis en refoulant la rapporteuse sur la Palestine Francesca Albanese",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/28/le-costa-rica-s-aligne-sur-les-etats-unis-en-refoulant-la-rapporteuse-sur-la-palestine-francesca-albanese_6816149_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-28T22:15:12+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Attendue au Mexique samedi 28 novembre, la rapporteuse spéciale de l’ONU s’est vue interdire jeudi l’entrée dans ce pays d’Amérique centrale. Les Autorités mentionnent une « alerte » pour des liens avec « des actes terroristes ». Le pays est pourtant connu pour sa défense des droits humains et son…"
+ },
+ {
+  "id": "0447096bebc2",
+  "titre": "​Immigration irrégulière : : 115 jeunes Sénégalais bloqués dans des conditions précaires à Dakhla",
+  "lien": "https://www.pressafrik.com/​Immigration-irreguliere-115-jeunes-Senegalais-bloques-dans-des-conditions-precaires-a-Dakhla_a315237.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-28T22:13:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au total 115 jeunes candidats à l'émigration irrégulière ver... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "325ae33b8060",
+  "titre": "Crise du diamant : pourquoi le Botswana et l’Angola convoitent-ils De Beers ?",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261128-crise-du-diamant-pourquoi-le-botswana-et-l-angola-convoitent-ils-de-beers",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-11-28T22:12:05+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Concurrencée par les diamants de synthèse et fragilisée par le ralentissement de la demande mondiale, l'industrie du diamant naturel traverse une profonde crise. Pourtant, le Botswana et l'Angola ambitionnent de renforcer leur poids dans cette industrie à travers la vente du géant De Beers. Au-delà…"
+ },
+ {
+  "id": "bbc2999a1aaf",
+  "titre": "Emploi et formation professionnelle : Le Premier ministre reçoit une délégation d’officiels de l’UEMOA",
+  "lien": "https://senego.com/emploi-et-formation-professionnelle-le-premier-ministre-recoit-une-delegation-dofficiels-de-luemoa_2029215.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-28T22:11:47+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Premier ministre Ahmadou Alhaminou Mouhamed Lô a reçu, vendredi 27 novembre 2026, une importante délégation d’officiels ayant participé à la 17ᵉ Conférence du Cadre de concertation des ministres de l’UEMOA en charge de l’Emploi et de la Formation professionnelle. Accompagnés du ministre Idrissa…",
+  "categories": [
+   "Actualités",
+   "Al Amin Lô",
+   "uemoa"
+  ]
+ },
+ {
   "id": "e72ba3c692f2",
   "titre": "Qui sommes-nous",
   "lien": "http://www.ndarinfo.com/Qui-sommes-nous_a47362.html",
@@ -13,6 +399,42 @@
   "extrait": "Ndarinfo, la vitrine de Saint-Louis Ndarinfo.com est un journal en ligne d'information général...",
   "categories": [
    "NdarInfo"
+  ]
+ },
+ {
+  "id": "1a3346a30170",
+  "titre": "Mauritanie : libéré, Kodda Sall présente ses excuses après sa vidéo polémique",
+  "lien": "https://www.leral.net/Mauritanie-libere-Kodda-Sall-presente-ses-excuses-apres-sa-video-polemique_a412340.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-28T22:08:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Interpellé vendredi à la suite d’une vidéo consacrée à la fête de l’indépendance de la Mauritanie, dont la date coïncide avec l...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "42c31246dc1f",
+  "titre": "TAS : Révélations sur les dessous du verdict autour des « 14 minutes » du Sénégal",
+  "lien": "https://www.senenews.com/actualites/tas-revelations-sur-les-dessous-du-verdict-autour-des-14-minutes-du-senegal_607981.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-28T22:04:54+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pendant des mois, le temps passé par les Lions hors du terrain en finale a nourri le débat. Pour la juriste Sarah Zahraoui-Sekour, interrogée par Foot Africa, la durée n'a pourtant jamais compté pour le Tribunal arbitral du sport (TAS), qui a rendu son titre au Sénégal le 24 novembre. Aux yeux des…",
+  "categories": [
+   "Afrique - Actualité",
+   "Football",
+   "Sénégal - Actualités",
+   "SeneNews Sport",
+   "TAS"
   ]
  },
  {
@@ -76202,205 +76624,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Une caméra embarquée a filmé le moment où un projectile russe a frappé un immeuble juste devant une voiture à Lviv, obligeant le conducteur à faire marche arrière. L'attaque a tué deux personnes et en a blessé au moins 10 autres."
- },
- {
-  "id": "90c0a2507f3b",
-  "titre": "Bande Annonce, Bete Bete – Saison 4 – Episode 19",
-  "lien": "https://senego.com/bande-annonce-bete-bete-saison-4-episode-19_2026595.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-21T23:02:40+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "BÉTÉ BÉTÉ – Saison 4 – Episode 19 : Bande Annonce",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "e55a612854c3",
-  "titre": "Avec «My Rock Stars», Hassan Hajjaj fait entrer les icônes dans son cadre",
-  "lien": "https://www.rfi.fr/fr/podcasts/reportage-culture/20261121-avec-my-rock-stars-hassan-hajjaj-fait-entrer-les-ic%C3%B4nes-dans-son-cadre",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-21T23:02:23+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Souvent présenté comme l’Andy Warhol marocain, Hassan Hajjaj est une figure majeure du pop art d’Afrique du Nord. Photographe et artiste contemporain, il détourne les codes des marques de luxe occidentales et recycle les objets du quotidien pour construire un univers visuel aux couleurs vives, où…",
-  "categories": [
-   "Reportage culture"
-  ]
- },
- {
-  "id": "e37118b3e62f",
-  "titre": "Tour aérien du Sénégal 2026 : La mission préparatoire poursuit ses visites dans le Sud-Est",
-  "lien": "https://senego.com/tour-aerien-du-senegal-2026-la-mission-preparatoire-poursuit-ses-visites-dans-le-sud-est_2026591.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-21T22:53:21+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Dans le cadre des préparatifs de la deuxième édition du Tour aérien du Sénégal, prévue du 7 au 15 décembre 2026, l’équipe de la mission préparatoire a effectué, le 20 novembre, une visite de terrain dans les régions de Kédougou, Sédhiou et Ziguinchor. Selon l’Anacim, a bord d’un aéronef de l’Armée…",
-  "categories": [
-   "Actualités",
-   "Politique",
-   "Sénégal",
-   "Aéronef",
-   "Anacim"
-  ]
- },
- {
-  "id": "cd7fae5e33ff",
-  "titre": "Ziguinchor : Mgr Jean Baptiste Valter Manga lance un appel pressant pour la paix, le déminage et l’avenir de la jeunesse",
-  "lien": "https://kewoulo.info/ziguinchor-mgr-jean-baptiste-valter-manga-lance-un-appel-pressant-pour-la-paix-le-deminage-et-lavenir-de-la-jeunesse/",
-  "source": "Kewoulo",
-  "site_source": "https://www.kewoulo.info",
-  "date": "2026-11-21T22:42:36+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Ziguinchor : Mgr Jean Baptiste Valter Manga lance un appel pressant pour la paix, le déminage et l’avenir de la jeunesse",
-  "categories": [
-   "A LA UNE",
-   "Société",
-   "Casamance",
-   "jeunesse",
-   "Mgr Jean Baptiste Valter Manga"
-  ]
- },
- {
-  "id": "35ab824d65e0",
-  "titre": "Agenda Sénégal 2050 : les commissaires aux enquêtes économiques veulent peser dans la transformation du pays",
-  "lien": "https://www.seneweb.com/fr/news/Economie/agenda-senegal-2050-les-commissaires-aux-enquetes-economiques-veulent-peser-dans-la-transformation-du-pays_n_999004309.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-21T22:42:05+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les commissaires aux enquêtes économiques veulent être au cœur de la transformation économique du Sénégal, en mettant leurs compétences au service de l’Agenda Sénégal 2050."
- },
- {
-  "id": "cabc94b696a7",
-  "titre": "Conférence des ministres en charge de l’Emploi et de la Formation professionnelle de l’espace UEMOA: le ministre Idrissa Samb à l’assaut pour un avenir professionnel plus inclusif et durable",
-  "lien": "https://www.rewmi.com/conference-des-ministres-en-charge-de-lemploi-et-de-la-formation-professionnelle-de-lespace-uemoa-le-ministre-idrissa-samb-a-lassaut-pour-un-avenir-professionnel-plus/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-11-21T22:41:40+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Placée sous le thème :<< De la formation à l’insertion durable: l’impact des compétences d’avenir et de la transformation des systèmes de formation professionnelle sur les jeunes et les femmes dans l’espace UEMOA >> la conférence des ministres en charge de l’Emploi et de la Formation…",
-  "categories": [
-   "Actualité",
-   "UNE"
-  ]
- },
- {
-  "id": "ca955e4cdb16",
-  "titre": "SENEGAL : EN TUANT LA PRESSE, L’ÉTAT CREUSE SA PROPRE TOMBE !",
-  "lien": "https://emedia.sn/senegal-en-tuant-la-presse-letat-creuse-sa-propre-tombe/",
-  "source": "Emedia",
-  "site_source": "https://emedia.sn",
-  "date": "2026-11-21T22:41:15+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La presse sénégalaise vit l’une des périodes les plus sombres de son histoire. Les rédactions se vident, les journalistes perdent leur emploi, les correspondants régionaux disparaissent. Pourtant, l’État semble ignorer qu’en laissant mourir la presse, il est en train de scier la branche sur…",
-  "categories": [
-   "A L'INSTANT",
-   "ACTUALITÉS",
-   "UNE",
-   "Presse"
-  ]
- },
- {
-  "id": "f2bc5e60ef90",
-  "titre": "Liga espagnole : Carlos Espí délivre le Real Madrid face au Celta",
-  "lien": "https://www.seneweb.com/fr/news/Sport/liga-espagnole-carlos-espi-delivre-le-real-madrid-face-au-celta_n_999004308.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-21T22:36:25+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Real Madrid a évité une mauvaise surprise ce samedi en s’imposant dans la douleur face au Celta Vigo (2-1), à l’occasion de la 13e journée de Liga."
- },
- {
-  "id": "3938bc6fe387",
-  "titre": "Blessure au genou : le PSG craint le pire pour Désiré Doué",
-  "lien": "https://www.seneweb.com/fr/news/Sport/blessure-au-genou-le-psg-craint-le-pire-pour-desire-doue_n_999004307.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-21T22:25:29+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Paris Saint-Germain retient son souffle. Désiré Doué s’est blessé au genou ce samedi, lors de la rencontre face à l’OGC Nice comptant pour la 11e journée de Ligue 1."
- },
- {
-  "id": "fd79993cf170",
-  "titre": "Espagne : le Real Madrid, grâce au revenant Vinicius, se sort du piège contre Vigo",
-  "lien": "https://www.seneweb.com/fr/news/Sport/espagne-le-real-madrid-grace-au-revenant-vinicius-se-sort-du-piege-contre-vigo_n_999004306.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-21T22:20:34+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Indigne de son rang en première période et mené 1-0, le Real Madrid est parvenu à renverser le Celta Vigo (2-1), grâce à une accélération et à une passe décisive du \"revenant\" Vinicius Jr, samedi lors…"
- },
- {
-  "id": "a665474656b1",
-  "titre": "Face à Abass Fall, l’ONAS dénonce des accusations répétées et infondées",
-  "lien": "https://senego.com/face-a-abass-fall-lonas-denonce-des-accusations-repetees-et-infondees_2026588.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-21T22:11:25+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après la conférence du maire de Dakar le 20 novembre, l’ONAS conteste ses critiques et affirme que des travaux de voirie ont obstrué des regards d’assainissement.",
-  "categories": [
-   "Communiqués",
-   "Dakar",
-   "Sénégal",
-   "Société",
-   "Abass Fall"
-  ]
- },
- {
-  "id": "3014343095d1",
-  "titre": "Kaolack : Ndèye Fatou Lô affirme que le boulanger l’a frappée durant leur dispute",
-  "lien": "https://senego.com/kaolack-ndeye-fatou-lo-affirme-que-le-boulanger-la-frappee-durant-leur-dispute_2026586.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-21T22:08:31+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après la mort d’un boulanger à Kaolack, Ndèye Fatou Lô reconnaît l’avoir blessé, mais affirme que celui-ci lui a porté un coup pendant leur altercation.",
-  "categories": [
-   "Faits Divers",
-   "Justice",
-   "Sénégal",
-   "Boulanger",
-   "dispute familiale"
-  ]
  }
 ]
