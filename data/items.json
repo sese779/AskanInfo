@@ -1,5 +1,323 @@
 [
  {
+  "id": "e72ba3c692f2",
+  "titre": "Qui sommes-nous",
+  "lien": "http://www.ndarinfo.com/Qui-sommes-nous_a47362.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-11-28T22:11:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ndarinfo, la vitrine de Saint-Louis Ndarinfo.com est un journal en ligne d'information général...",
+  "categories": [
+   "NdarInfo"
+  ]
+ },
+ {
+  "id": "0e84defba8d3",
+  "titre": "Coupe de la Confédération: l’AS FAR Rabat dispose de Durban City, le Raja Club Athletic et Asko Kara se quittent sur un match nul",
+  "lien": "https://www.rfi.fr/fr/afrique-foot/20261128-coupe-de-la-conf%C3%A9d%C3%A9ration-l-as-far-rabat-dispose-de-durban-city-le-raja-club-athletic-et-asko-kara-se-quittent-sur-un-match-nul",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-28T21:57:18+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le cadre de la première journée de la Coupe de la Confédération, l’AS FAR Rabat a tranquillement battu (3-1) le club sud-africain de Durban City au Stade Prince Moulay Abdellah ce samedi 28 novembre. Dans l’autre match de la soirée, les Marocains du Raja Club Athletic de Casablanca ont été…",
+  "categories": [
+   "Afrique foot"
+  ]
+ },
+ {
+  "id": "ae21ac3afd8a",
+  "titre": "Serigne Mbaye Diakhaté, la voix du wolofal",
+  "lien": "https://senego.com/serigne-mbaye-diakhate-la-voix-du-wolofal_2029206.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-28T21:52:06+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Figure majeure du mouridisme et pionnier de la littérature wolofal, Serigne Mbaye Diakhaté a mis sa plume au service de la diffusion de l’islam et des enseignements de Cheikh Ahmadou Bamba, dont il fut l’un des plus proches disciples. Né vers 1875 à Aynumaan et décédé en 1948 ou en 1954 à Khourou…",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "b6453da4587c",
+  "titre": "Nice bat Troyes 4-1 malgré le but de Mouhamed Diop, l’ESTAC premier relégable",
+  "lien": "https://senego.com/nice-bat-troyes-4-1-malgre-le-but-de-mouhamed-diop-lestac-premier-relegable_2029212.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-28T21:47:15+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Mouhamed Diop a égalisé pour Troyes, mais Nice s’est imposé 4-1 grâce notamment au triplé d’Elye Wahi. L’ESTAC est premier relégable.",
+  "categories": [
+   "Football",
+   "Sports",
+   "Elye Wahi",
+   "Ligue 1",
+   "Mouhamed Diop"
+  ]
+ },
+ {
+  "id": "930d047c646b",
+  "titre": "Ligue 1 : Mouhamed Diop buteur, Troyes s’incline contre l’OGC Nice",
+  "lien": "https://wiwsport.com/2026/11/28/ligue-1-mouhamed-diop-buteur-troyes-sincline-contre-logc-nice/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-11-28T21:43:58+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Le milieu de terrain sénégalais a inscrit son deuxième but en championnat ce samedi à l’Allianz Riviera lors de la défaite de Troyes face à l’OGC Nice. Malheureusement son but n’aura pas suffit pour empêcher le naufrage de Troyes sur la pelouse de Nice. Les choses se sont très vites…",
+  "categories": [
+   "Gaindés Football"
+  ]
+ },
+ {
+  "id": "2316cba1d441",
+  "titre": "Los Angeles secouée par un séisme de magnitude 5 ; aucune victime recensée",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/28/los-angeles-secouee-par-un-seisme-de-magnitude-5-aucune-victime-recensee_6816146_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-28T21:43:49+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les pompiers de Los Angeles ont confirmé que le tremblement de terre n’avait pas fait de dégâts significatifs, ajoutant que leur procédure d’urgence en cas de séisme était désormais terminée."
+ },
+ {
+  "id": "cff6e7d95532",
+  "titre": "Moussa Bocar Thiam annonce son retour au Sénégal le 22 décembre malgré un mandat d’arrêt international",
+  "lien": "https://senego.com/moussa-bocar-thiam-annonce-son-retour-au-senegal-le-22-decembre-malgre-un-mandat-darret-international_2029210.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-28T21:40:46+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Moussa Bocar Thiam annonce sa présence au Sénégal le 22 décembre 2026 et appelle à une union contre Pastef. Il est visé par un mandat d’arrêt international.",
+  "categories": [
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "Mandat d'arrêt international",
+   "Moussa Bocar Thiam"
+  ]
+ },
+ {
+  "id": "d0e192414711",
+  "titre": "​« Union des forces contre Pastef » : le maire de Ourossogui Moussa Bocar Thiam annonce son retour au Sénégal le 22 décembre",
+  "lien": "https://www.pressafrik.com/​-Union-des-forces-contre-Pastef-le-maire-de-Ourossogui-Moussa-Bocar-Thiam-annonce-son-retour-au-Senegal-le-22_a315236.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-28T21:32:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien ministre de la Communication et maire d’Ourossogui... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "8fc82633aacd",
+  "titre": "Koussanar : Diomaye Faye lance un projet d’urgence pour améliorer l’approvisionnement en eau potable",
+  "lien": "https://senego.com/2029198_2029198.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-28T21:30:13+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "De Koumpentoum à Koussanar, le Président Bassirou Diomaye Faye, a consacré sa matinée à l’eau potable. Le chef de l’État, Bassirou Diomaye Faye a procédé à Koussanar au lancement officiel du Projet d’urgence de renforcement des systèmes de distribution d’eau potable (PURSDEP), que l’État du Sénégal…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "Vedette",
+   "diomaye faye"
+  ]
+ },
+ {
+  "id": "47b7b5b9a741",
+  "titre": "GFM : Les choses ne s’arrangent toujours pas chez Youssou Ndour",
+  "lien": "https://www.senenews.com/actualites/gfm-les-choses-ne-sarrangent-toujours-pas-chez-youssou-ndour_607979.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-28T21:30:07+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cinq mois d'arriérés de salaires, un sit-in et un geste jugé insuffisant du Conseil d'administration : au Groupe Futurs Médias (GFM), la section du Synpics franchit un cap. Elle déposera lundi un préavis de grève à l'inspection du travail et organise un grand rassemblement mercredi 2 décembre. Le…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "GFM"
+  ]
+ },
+ {
+  "id": "f17be251669d",
+  "titre": "Lac Rose : une heure d’arrêt touristique et le ralliement d’anciens soutiens",
+  "lien": "https://senego.com/lac-rose-une-heure-darret-touristique-et-le-ralliement-danciens-soutiens_2029202.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-28T21:23:55+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au Lac Rose, une journée sans activité a interrompu le tourisme pendant une heure. Assane Ndiaye Kane et Mbaye Guèye, anciens soutiens de Ville Verte, ont rejoint la contestation.",
+  "categories": [
+   "Environnement",
+   "Sénégal",
+   "Société",
+   "Casa Orascom",
+   "filaos"
+  ]
+ },
+ {
+  "id": "17dfa9f7d2b3",
+  "titre": "Représailles interethniques au Nigeria : 14 morts dans une nouvelle attaque",
+  "lien": "https://www.seneweb.com/fr/news/Afrique/represailles-interethniques-au-nigeria-14-morts-dans-une-nouvelle-attaque_n_999004962.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-28T21:22:52+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les violences ethniques se poursuivent dans l'ouest du Nigeria, des bandes armées ayant tué quatorze personnes dans un village une semaine après que des affrontements dans cette zone ont fait des diza…"
+ },
+ {
+  "id": "2ba9a6179e5c",
+  "titre": "Violences faites aux femmes et aux filles : Le garde des Sceaux, Me Moussa Sarr, prône une réponse pénale ferme",
+  "lien": "https://www.seneweb.com/fr/news/Justice/violences-faites-aux-femmes-et-aux-filles-le-garde-des-sceaux-me-moussa-sarr-prone-une-reponse-penale-ferme_n_999004961.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-28T21:19:47+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« La prochaine circulaire générale de politique pénale, actuellement en cours de finalisation, donnera des instructions aux parquets pour traiter les violences faites aux femmes comme une priorité dès le premier signalement."
+ },
+ {
+  "id": "ed0c40462865",
+  "titre": "Gambie : les 88 personnes interceptées transférées au centre de Tanji",
+  "lien": "https://senego.com/gambie-les-88-personnes-interceptees-transferees-au-centre-de-tanji_2029200.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-28T21:17:27+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Interceptées dans trois localités gambiennes, 88 personnes, dont 13 Sénégalais et 7 mineurs, ont été transférées à Tanji et prises en charge par la Croix-Rouge.",
+  "categories": [
+   "Actualités",
+   "Afrique",
+   "Société",
+   "Croix-Rouge gambienne",
+   "émigration irrégulière"
+  ]
+ },
+ {
+  "id": "ac8015b58af7",
+  "titre": "Ligue des champions CAF: l’Espérance de Tunis en patron, le Pyramids FC et Zamalek assurent",
+  "lien": "https://www.rfi.fr/fr/afrique-foot/20261128-ligue-des-champions-caf-l-esp%C3%A9rance-de-tunis-en-patron-le-pyramids-fc-et-zamalek-assurent",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-28T21:14:04+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour la première journée de phase de groupe de la Ligue des champions CAF ce samedi 28 novembre, les clubs favoris à la victoire finale ont assumé leur rang. L’Espérance de Tunis n’a fait qu’une bouchée (3-0) du Wiliete SC tandis que le Pyramids FC a disposé (2-0) du Maghreb Fes au Caire et Zamalek…",
+  "categories": [
+   "Afrique foot"
+  ]
+ },
+ {
+  "id": "81e9bc69d3e8",
+  "titre": "Bassirou Diomaye Faye équipe 19 communes de Tambacounda en ambulances médicalisées",
+  "lien": "https://senego.com/bassirou-diomaye-faye-equipe-19-communes-de-tambacounda-en-ambulances-medicalisees_2029196.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-28T21:10:39+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Bassirou Diomaye Faye a remis des ambulances médicalisées destinées aux structures sanitaires de Tambacounda, pour renforcer les urgences et faciliter les évacuations dans 19 communes.",
+  "categories": [
+   "Santé",
+   "Sénégal",
+   "Société",
+   "ambulances médicalisées",
+   "Bassirou diomaye Faye"
+  ]
+ },
+ {
+  "id": "817d23b56841",
+  "titre": "Mauritanie : Kodda Sall libre, son message d’excuses",
+  "lien": "https://www.seneweb.com/fr/news/Reactions/mauritanie-kodda-sall-libre-son-message-dexcuses_n_999004960.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-28T21:10:36+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Kodda Sall est libre. Le tiktokeur, qui avait été interpellé vendredi à la suite de sa sortie sur la fête de l’indépendance de la Mauritanie, dont la date coïncide avec celle du massacre d’Inal, a été remis en liberté."
+ },
+ {
+  "id": "dcc42bf8cf5d",
+  "titre": "​Lac Rose : journée sans activité réussie, d'anciens soutiens se retournent contre Ville Verte",
+  "lien": "https://www.leral.net/​Lac-Rose-journee-sans-activite-reussie-d-anciens-soutiens-se-retournent-contre-Ville-Verte_a412338.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-28T21:06:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La mobilisation a été largement suivie ce samedi 28 novembre 2026 au Lac Rose. La journée sans activité initiée par le...",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "6c6bc5c25f74",
+  "titre": "​CAN beach soccer : les Lions rugissent d'entrée face au Ghana 4-2",
+  "lien": "https://www.pressafrik.com/​CAN-beach-soccer-les-Lions-rugissent-d-entree-face-au-Ghana-4-2_a315235.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-28T21:04:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal a réussi son entrée en lice à la CAN de beach soccer... www.pressafrik.com",
+  "categories": [
+   "Sport"
+  ]
+ },
+ {
   "id": "7d9a83d6c09a",
   "titre": "CAN Beach Soccer : le Mozambique s’impose face à l’Ouganda",
   "lien": "https://www.seneweb.com/fr/news/Sport/can-beach-soccer-le-mozambique-simpose-face-a-louganda_n_999004959.html",
@@ -82,6 +400,22 @@
    "Politique",
    "maroc",
    "sahara"
+  ]
+ },
+ {
+  "id": "727ee6751cac",
+  "titre": "​Tambacounda : le Président Diomaye remet 19 ambulances médicalisées pour les urgences",
+  "lien": "https://www.pressafrik.com/​Tambacounda-le-President-Diomaye-remet-19-ambulances-medicalisees-pour-les-urgences_a315234.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-28T20:49:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a remi... www.pressafrik.com",
+  "categories": [
+   "Société"
   ]
  },
  {
@@ -305,6 +639,22 @@
   "extrait": "Le commerce de marchandises de l'Afrique affiche une nett... www.pressafrik.com",
   "categories": [
    "Economie"
+  ]
+ },
+ {
+  "id": "df769049d96f",
+  "titre": "Appel à un front de l’opposition : Madana Kane appelle à dépasser les alliances de circonstance au profit d'un programme",
+  "lien": "https://www.dakaractu.com/Appel-a-un-front-de-l-opposition-Madana-Kane-appelle-a-depasser-les-alliances-de-circonstance-au-profit-d-un-programme_a278688.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-28T20:08:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Intervenant ce samedi lors de la deuxième édition de la série de conférences politiques « Waxtaan Jariñ », Mouhamadou Madana Kane s'est également exprimé sur la manière dont l'opposition doit se structurer. Selon lui, les coalitions politiques de l'opposition ne doivent pas se résumer à un…",
+  "categories": [
+   "Télévision"
   ]
  },
  {
@@ -76051,380 +76401,6 @@
    "Sénégal",
    "Boulanger",
    "dispute familiale"
-  ]
- },
- {
-  "id": "62de0a56210b",
-  "titre": "Conflit au Tigré: 700.000 déplacés suite aux affrontements en régions Somali et Oromia",
-  "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261121-conflit-au-tigr%C3%A9-700-000-d%C3%A9plac%C3%A9s-suite-aux-affrontements-en-r%C3%A9gions-somali-et-oromia",
-  "source": "France 24 Afrique",
-  "site_source": "https://www.france24.com/fr/afrique/",
-  "date": "2026-11-21T22:04:01+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En Ethiopie près de 700.000 personnes ont été déplacées par des affrontements entre forces armées des régions Somali et de l'Oromia qui font rage depuis près d'un mois dans le sud de l'Éthiopie, a annoncé jeudi l'ONG britannique Islamic Relief. Mais alors que les combats font rage au Tigré, 5000…",
-  "categories": [
-   "Journal de l'Afrique"
-  ]
- },
- {
-  "id": "c23da0d7cd6f",
-  "titre": "Alioune Ndao sur la LFR 2026 : « Surtout pas de recours devant la Cour suprême »",
-  "lien": "https://www.xibaaru.sn/alioune-ndao-sur-la-lfr-2026-surtout-pas-de-recours-devant-la-cour-supreme/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-11-21T22:00:24+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La controverse autour de la mise en vigueur de la Loi de finances rectificative (LFR) 2026 se poursuit. Le député Alioune Ndao a vivement réagi au décret pris par le président de…",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "fed23db67c86",
-  "titre": "« Nous ne voulons pas mourir » : sous la pluie, des manifestants interpellent le créateur de l’IA Claude qui entre en Bourse",
-  "lien": "https://lesoleil.sn/actualites/technologie/nous-ne-voulons-pas-mourir-sous-la-pluie-des-manifestants-interpellent-le-createur-de-lia-claude-qui-entre-en-bourse/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-21T22:00:01+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "« N’investissez pas dans l’extinction » : le jour de l’entrée en Bourse du créateur de Claude, une centaine de manifestants ont bravé les orages jeudi devant le siège d’Anthropic à San Francisco pour dénoncer sa course à une IA toujours plus puissante. Cinq jours après une marche pour réclamer un…",
-  "categories": [
-   "Technologie"
-  ]
- },
- {
-  "id": "af646171c2e6",
-  "titre": "« C’est infondé » : L’ONAS recadre sévèrement le maire de Dakar, Abass Fall",
-  "lien": "https://www.senenews.com/actualites/cest-infonde-lonas-recadre-severement-le-maire-de-dakar-abass-fall_607209.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-11-21T21:59:22+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'Office national de l'assainissement du Sénégal (ONAS) sort de sa réserve. Dans un communiqué intitulé « Haro sur les sorties intempestives du Maire de Dakar contre l'ONAS », l'institution dénonce les prises de parole répétées du maire de la capitale, Abass Fall, qui chercherait selon elle à lui…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "onas"
-  ]
- },
- {
-  "id": "fc3a5390d251",
-  "titre": "​Débordements d’eaux usées et chantiers à Dakar : l’ONAS riposte aux « accusations répétées et infondées » d’Abass Fall",
-  "lien": "https://www.pressafrik.com/​Debordements-d-eaux-usees-et-chantiers-a-Dakar-l-ONAS-riposte-aux-accusations-repetees-et-infondees-d-Abass-Fall_a314930.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-21T21:59:00+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’Office national de l’assainissement du Sénégal (ONAS) dénonc... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "da6438057d94",
-  "titre": "Mbacké : Waly Diouf Bodiang dénonce une « dérive autoritaire » du chef de l'État après le décret sur la LFR",
-  "lien": "https://www.seneweb.com/fr/news/Politique/mbacke-waly-diouf-bodiang-denonce-une-derive-autoritaire-du-chef-de-letat-apres-le-decret-sur-la-lfr_n_999004305.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-21T21:50:26+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À l'occasion de la conférence politique des « 48H de la JPS départementale de Mbacké », Waly Diouf Bodiang, membre du cabinet du président de Pastef, Ousmane Sonko, a vivement critiqué la mise en vigu…"
- },
- {
-  "id": "454815c575ee",
-  "titre": "Finale de la CAN : Mendy explique comment il a fait trembler Brahim Diaz",
-  "lien": "https://senego.com/finale-de-la-can-mendy-explique-comment-il-a-fait-trembler-brahim-diaz_2026580.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-21T21:50:10+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Héros de la finale de la CAN 2025, Édouard Mendy a levé le voile sur la stratégie employée pour faire douter Brahim Diaz avant son penalty manqué, un tournant qui a pesé lourd dans le sacre du Sénégal face au Maroc. Invité sur le plateau de Canal+ Afrique, le gardien des Lions de la Teranga […]",
-  "categories": [
-   "Actualités",
-   "sport",
-   "Can",
-   "mendy",
-   "Penalty"
-  ]
- },
- {
-  "id": "cb963c1d26ed",
-  "titre": "Leadership féminin : le Centre Ellen Johnson Sirleaf invite les médias sénégalais à briser les barrières",
-  "lien": "https://www.dakaractu.com/Leadership-feminin-le-Centre-Ellen-Johnson-Sirleaf-invite-les-medias-senegalais-a-briser-les-barrieres_a278464.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-21T21:47:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Donner davantage la parole aux femmes, promouvoir leurs compétences et encourager leur accession aux postes de décision, y compris à la magistrature suprême. C’est l’ambition portée par le Centre présidentiel Ellen Johnson Sirleaf (EJS Center), qui a réuni, les 18 et 19 novembre, des professionnels…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "2f8b2e5ebdf4",
-  "titre": "TOUBA- OMAN / Le mouridisme et le sultanat d'Oman posent les bases d'une coopération spirituelle",
-  "lien": "https://www.dakaractu.com/TOUBA-OMAN-Le-mouridisme-et-le-sultanat-d-Oman-posent-les-bases-d-une-cooperation-spirituelle_a278463.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-21T21:42:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Une rencontre entre une délégation mouride et l'ambassade du Sultanat d'Oman à Dakar a ouvert la voie à un rapprochement entre deux grandes autorités religieuses du monde musulman, à l'occasion des célébrations de la fête nationale omanaise. Mandaté par le Khalife général des Mourides, Cheikh…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "6756781681b0",
-  "titre": "Kaolack : Parrain de la cérémonie de graduation de la P5 de l’ISPM, Samba Ndiaye promet d’accompagner les récipiendaires...",
-  "lien": "https://www.dakaractu.com/Kaolack-Parrain-de-la-ceremonie-de-graduation-de-la-P5-de-l-ISPM-Samba-Ndiaye-promet-d-accompagner-les-recipiendaires_a278462.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-21T21:37:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président du mouvement Kaolack Convention Citoyenne Neneen (K2CN), Serigne Samba Ndiaye, a été choisi parmi les parrains de la 3ème édition de la cérémonie de graduation des Promotions 3, 4 et 5 des étudiants délégués médicaux et vendeurs en pharmacie de l’Institut Supérieur Polytechnique…",
-  "categories": [
-   "Télévision"
-  ]
- },
- {
-  "id": "5329f1dbd43b",
-  "titre": "Loi de finances 2027 : Ismaila Diallo distingue le rejet budgétaire d’un désaveu de l’armée",
-  "lien": "https://senego.com/2026574_2026574.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-21T21:35:59+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le parlementaire, Dr Ismaila Diallo rappelle également que, le 18 novembre, l’Assemblée nationale a rejeté la première partie du projet de loi de finances 2027. Celle-ci détermine les grands équilibres financiers de l’État, notamment « les recettes, les plafonds de dépenses, le déficit, le…",
-  "categories": [
-   "Actualités",
-   "budget",
-   "Ismaila Diallo",
-   "Vote"
-  ]
- },
- {
-  "id": "648241df421f",
-  "titre": "Thiènaba- Le khalife aux autorités étatiques: \" Rewmi foumou toleu nii daa neukh...\"( Baye Serigne Assane Seck).",
-  "lien": "https://www.dakaractu.com/Thienaba-Le-khalife-aux-autorites-etatiques-Rewmi-foumou-toleu-nii-daa-neukh-Baye-Serigne-Assane-Seck_a278461.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-21T21:34:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le khalife général de Thiènaba, Baye Serigne Assane Seck, recevant le premier ministre et sa délégation dont le ministre de l'intérieur, le ministre de l'industrie et du commerce, le ministre en charge de l'élevage etc, s'est prononcé sur la situation du pays en exhortant l'ensemble des forces…",
-  "categories": [
-   "Actu"
-  ]
- },
- {
-  "id": "ba71f87a6da7",
-  "titre": "JOJ Dakar 2026 : un Conseil présidentiel annoncé pour tirer les enseignements des Jeux",
-  "lien": "https://www.leral.net/JOJ-Dakar-2026-un-Conseil-presidentiel-annonce-pour-tirer-les-enseignements-des-Jeux_a411631.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-11-21T21:34:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Réuni en conseil des ministres ce mercredi 18 novembre 2026, le chef de l'État a annoncé la tenue d'un Conseil présidentie...",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "c99a08cd61a1",
-  "titre": "Bahreïn accuse l’Iran d’avoir frappé l’un de ses sites industriels",
-  "lien": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/11/21/bahrein-accuse-l-iran-d-avoir-frappe-l-un-de-ses-sites-industriels_6814069_6325529.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-21T21:31:51+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Plus tôt samedi, l’Iran avait affirmé avoir intercepté un drone américain visant l’île de Qeshm, dans le détroit d’Ormuz. Les gardiens de la révolution ont dit avoir visé à plusieurs reprises cette semaine des installations américaines à Bahreïn."
- },
- {
-  "id": "5dfc443588a0",
-  "titre": "LIVE – Lamb : Suivez en direct le dernier Face To Face Balla Gaye 2 v Ada Fass !",
-  "lien": "https://wiwsport.com/2026/11/21/live-lamb-suivez-en-direct-le-dernier-face-to-face-balla-gaye-2-v-ada-fass/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-11-21T21:29:14+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - À une semaine de leur combat prévu le 29 novembre prochain, Balla Gaye 2 et Ada Fass effectuent leur dernier face à face. Le lutteur de Fass Benno et celui de l’école de lutte Balla Gaye ne seront pas les seuls à livrer une dernière bataille verbale puisque Diène Kaïré et Pokola…",
-  "categories": [
-   "Lamb"
-  ]
- },
- {
-  "id": "30ee7cb6c71a",
-  "titre": "LFR 2026 : Seydina Oumar Touré défend le décret après le rejet parlementaire",
-  "lien": "https://senego.com/lfr-2026-seydina-oumar-toure-defend-le-decret-apres-le-rejet-parlementaire_2026573.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-21T21:20:51+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après le rejet de la LFR 2026 par l’Assemblée nationale, un décret présidentiel l’a mise en vigueur. Seydina Oumar Touré défend ce choix au regard de la Constitution.",
-  "categories": [
-   "Assemblée nationale",
-   "Économie",
-   "Politique",
-   "Sénégal",
-   "Constitution"
-  ]
- },
- {
-  "id": "bced416ed8b6",
-  "titre": "Impasse budgétaire : le gouvernement élargi pose la question du mandat de 2024",
-  "lien": "https://senego.com/impasse-budgetaire-le-gouvernement-elargi-pose-la-question-du-mandat-de-2024_2026571.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-21T21:20:46+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Alors que l’exécutif et l’Assemblée nationale divergent sur le budget, l’idée d’un gouvernement élargi relance le débat sur la légitimité issue du scrutin de 2024.",
-  "categories": [
-   "Assemblée nationale",
-   "Politique",
-   "Sénégal",
-   "Bassirou diomaye Faye",
-   "budget"
-  ]
- },
- {
-  "id": "a1556ab05f98",
-  "titre": "Sanoussi Diakité : « Il faut étendre la culture du fonio à toutes les régions du Sénégal » (5/5)",
-  "lien": "https://lesoleil.sn/actualites/economie/sanoussi-diakite-il-faut-etendre-la-culture-du-fonio-a-toutes-les-regions-du-senegal-5-5/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-21T21:15:10+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Longtemps cantonné à ses zones traditionnelles de production, le fonio pourrait conquérir de nouveaux terroirs au Sénégal. Résistant aux conditions climatiques difficiles et capable de pousser sur des sols pauvres, il constitue, selon Sanoussi Diakité, inventeur de la machine à décortiquer le…",
-  "categories": [
-   "Économie"
-  ]
- },
- {
-  "id": "4ecdeb237f73",
-  "titre": "Macky Sall fixe cinq axes, de la production locale au financement de la santé",
-  "lien": "https://senego.com/macky-sall-fixe-cinq-axes-de-la-production-locale-au-financement-de-la-sante_2026569.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-21T21:13:34+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Dakhla, Macky Sall a présenté cinq priorités pour la santé en Afrique, dont la production locale de vaccins, le financement durable et la coopération panafricaine.",
-  "categories": [
-   "Afrique",
-   "Santé",
-   "Sénégal",
-   "Dakhla",
-   "Diamniadio"
-  ]
- },
- {
-  "id": "4a82a5418a88",
-  "titre": "CEDEAO-AES : Alassane Ouattara accompagne les démarches de rapprochement",
-  "lien": "https://senego.com/cedeao-aes-alassane-ouattara-accompagne-les-demarches-de-rapprochement_2026567.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-21T21:13:28+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Abidjan, Alassane Ouattara et le Général Birame Diop ont évoqué les finances de la CEDEAO, ses prélèvements communautaires et les relations avec l’AES.",
-  "categories": [
-   "Afrique",
-   "Diplomatie",
-   "Économie",
-   "AES",
-   "Alassane Ouattara"
-  ]
- },
- {
-  "id": "95af34d4dcee",
-  "titre": "Un autre gouvernement pour sortir de l’impasse, le nouveau schéma pour Bassirou Diomaye Faye",
-  "lien": "https://www.senenews.com/actualites/un-autre-gouvernement-pour-sortir-de-limpasse-le-nouveau-schema-pour-bassirou-diomaye-faye_607208.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-11-21T21:11:16+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Tandis que l'exécutif et l'Assemblée nationale restent en désaccord sur le budget, une idée refait surface dans le débat public : celle d'un gouvernement élargi, capable de rassembler au-delà de la majorité actuelle. Pour le président Bassirou Diomaye Faye, ce serait une manière de rouvrir le…",
-  "categories": [
-   "A-La-Une",
-   "Politique",
-   "Sénégal - Actualités",
-   "Bassirou Diomaye Faye"
-  ]
- },
- {
-  "id": "65879ed47be5",
-  "titre": "Biennale de Dakar : le chef de l’État présidera l’ouverture de la 16e édition",
-  "lien": "https://www.leral.net/Biennale-de-Dakar-le-chef-de-l-Etat-presidera-l-ouverture-de-la-16e-edition_a411630.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-11-21T21:09:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le gouvernement a confirmé, ce mercredi 18 novembre 2026 en Conseil des ministres, que le chef de l’État présider...",
-  "categories": [
-   "Culture"
   ]
  }
 ]
