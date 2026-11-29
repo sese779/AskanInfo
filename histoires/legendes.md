@@ -91,3 +91,91 @@ Voix de synthèse.
 
 #Thiaroye #Thiaroye44 #TirailleursSénégalais #Sénégal #Mémoire #AskanHistoires #AskanInfo
 ```
+
+---
+
+## Omar Blondin Diop (1/3) : l'étudiant de Mai 68
+
+**Titre YouTube :** Omar Blondin Diop, de Godard à Mai 68 (1/3) | Askan Histoires
+
+```
+Né à Niamey en 1946, normalien, acteur chez Godard, militant de Mai 68 à Nanterre : la jeunesse d'Omar Blondin Diop. Partie 1/3
+
+Sources : Wikipédia, SenePlus, Afrik.com, La Libre Belgique, Florian Bobin (Africa is a Country, ROAPE).
+Photos : FloGalsen (CC BY-SA 4.0, Wikimedia Commons).
+Voix de synthèse.
+
+#OmarBlondinDiop #Sénégal #Histoire #Mai68 #AskanHistoires #AskanInfo
+```
+
+## Omar Blondin Diop (2/3) : de Dakar à Bamako
+
+**Titre YouTube :** Omar Blondin Diop : l'arrestation et la prison de Gorée (2/3) | Askan Histoires
+
+```
+1971 : l'incendie du Centre culturel français à Dakar, l'arrestation de ses frères, puis la sienne à Bamako. Condamné à trois ans, il est enfermé à Gorée. Partie 2/3
+
+Sources : Wikipédia, SenePlus, Florian Bobin (Africa is a Country, ROAPE), Jacobin.
+Photos (Wikimedia Commons) : FloGalsen (CC BY-SA 4.0) ; HaguardDuNord (CC BY-SA 3.0) ; Présence Congolaise (domaine public).
+Voix de synthèse.
+
+#OmarBlondinDiop #Sénégal #Histoire #Gorée #AskanHistoires #AskanInfo
+```
+
+## Omar Blondin Diop (3/3) : Gorée, 11 mai 1973
+
+**Titre YouTube :** Omar Blondin Diop : suicide ou crime ? (3/3) | Askan Histoires
+
+```
+11 mai 1973 : Omar Blondin Diop meurt en détention à Gorée, à 26 ans. Version officielle : un suicide. Sa famille la conteste. Plus de cinquante ans après, la justice n'a jamais tranché. Partie 3/3
+
+Sources : Wikipédia, SenePlus, Seneweb, Dakaractu, Al Jazeera, Survie, RFI.
+Photos (Wikimedia Commons) : FloGalsen (CC BY-SA 4.0) ; HaguardDuNord (CC BY-SA 3.0).
+Voix de synthèse.
+
+#OmarBlondinDiop #Sénégal #Histoire #Justice #AskanHistoires #AskanInfo
+```
+
+---
+
+## Senghor (1/3) : l'enfant de Joal devenu poète
+
+**Titre YouTube :** Léopold Sédar Senghor, de Joal à la négritude (1/3) | Askan Histoires
+
+```
+Né à Joal en 1906, ami de Pompidou, compagnon de Césaire, premier Africain agrégé de grammaire, prisonnier en 1940 : la jeunesse de Léopold Sédar Senghor. Partie 1/3 🇸🇳
+
+Sources : Wikipédia, Encyclopædia Britannica, Larousse, Vie publique Sénégal, Poetry Foundation.
+Photo : Présence Congolaise (domaine public, Wikimedia Commons).
+Voix de synthèse.
+
+#Senghor #Sénégal #Histoire #Négritude #Poésie #AskanHistoires #AskanInfo
+```
+
+## Senghor (2/3) : vingt ans à la tête du Sénégal
+
+**Titre YouTube :** Senghor président : 1960-1980 (2/3) | Askan Histoires
+
+```
+Député en 1945, président en 1960, la crise avec Mamadou Dia, Mai 68 à Dakar, le multipartisme limité… et une démission volontaire le 31 décembre 1980. Partie 2/3 🇸🇳
+
+Sources : Wikipédia, Encyclopædia Britannica, Larousse, SenePlus, South African History Online.
+Photos (Wikimedia Commons) : Roger Pic (domaine public) ; Maarten van Dis (CC BY-SA 4.0) ; Bert Verhoeff, Anefo (CC0).
+Voix de synthèse.
+
+#Senghor #Sénégal #Histoire #MamadouDia #AbdouDiouf #AskanHistoires #AskanInfo
+```
+
+## Senghor (3/3) : l'académicien et son héritage
+
+**Titre YouTube :** Senghor, premier Africain à l'Académie française (3/3) | Askan Histoires
+
+```
+Père de la francophonie, élu à l'Académie française en 1983, mort en Normandie en 2001 : la fin de vie et l'héritage de Léopold Sédar Senghor, entre admiration et critiques. Partie 3/3 🇸🇳
+
+Sources : Wikipédia, Senego, Encyclopædia Britannica, AllAfrica, The Irish Times, News24.
+Photos (Wikimedia Commons) : domaine public ; Bert Verhoeff, Anefo (CC0) ; Roger Pic (domaine public) ; MM (CC BY-SA 3.0) ; Présence Congolaise (domaine public).
+Voix de synthèse.
+
+#Senghor #Sénégal #Histoire #Francophonie #AcadémieFrançaise #AskanHistoires #AskanInfo
+```
