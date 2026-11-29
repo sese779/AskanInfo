@@ -22,7 +22,7 @@ sources:
     titre: Moussa Bocar Thiam annonce son retour au Sénégal le 22 décembre malgré un
       mandat d’arrêt international
     url: https://senego.com/moussa-bocar-thiam-annonce-son-retour-au-senegal-le-22-decembre-malgre-un-mandat-darret-international_2029210.html
-photo: /static/images/IMG_6095.jpeg
+photo: /static/images/IMG_6095-1.jpeg
 credit_photo: "Photo : sw"
 ---
 Moussa Bocar Thiam, qui a dirigé le ministère de la Communication et reste maire d'Ourossogui, assure qu'il sera de retour au Sénégal le 22 décembre 2026, rapportent Senenews, PressAfrik et Ndarinfo. Selon Senenews, l'annonce figure dans un message destiné notamment aux habitants de sa commune.
