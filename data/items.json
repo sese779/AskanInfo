@@ -1,5 +1,503 @@
 [
  {
+  "id": "b3d559b99997",
+  "titre": "Élections locales: Le chef de l’État engage le processus de concertation",
+  "lien": "https://lesoleil.sn/actualites/elections-locales-le-chef-de-letat-engage-le-processus-de-concertation/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-29T23:00:53+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a évoqué, ce dimanche, la préparation des élections municipales prévues en 2027. Lors d’une interview accordée à la RTS et à ITV, il a annoncé avoir instruit le ministre de l’Intérieur d’engager des concertations avec l’ensemble des forces vives…",
+  "categories": [
+   "Actualités",
+   "Politique"
+  ]
+ },
+ {
+  "id": "26d71b89f783",
+  "titre": "Friedrich Engels, une pensée de l’histoire fondée sur l’action humaine",
+  "lien": "https://www.seneplus.com/article/friedrich-engels-une-pensee-de-lhistoire-fondee-sur-laction-humaine",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-29T22:55:35+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Friedrich Engels, une pensée de l’histoire fondée sur l’action humaine Paap Seen Sun, 11/29/2026 - 22:55"
+ },
+ {
+  "id": "c8dc4cccfc41",
+  "titre": "Ouverture à Macky Sall, Khalifa Sall et Idrissa Seck : Bassirou Diomaye Faye revendique le dialogue sans tabou",
+  "lien": "https://www.seneweb.com/fr/news/Politique/ouverture-a-macky-sall-khalifa-sall-et-idrissa-seck-bassirou-diomaye-faye-revendique-le-dialogue-sans-tabou_n_999005045.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-29T22:54:48+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République entend briser tout tabou autour des concertations politiques."
+ },
+ {
+  "id": "6464ba41caa7",
+  "titre": "Diomaye Faye inaugure Kidira-Bakel et salue la coopération avec le Koweït",
+  "lien": "https://senego.com/diomaye-faye-inaugure-kidira-bakel-et-salue-la-cooperation-avec-le-koweit_2029512.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T22:54:30+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Bassirou Diomaye Faye a inauguré la route Kidira-Bakel, financée par le Koweït. Le président a aussi invité les habitants à s’approprier l’Agenda Sénégal 2050.",
+  "categories": [
+   "Diplomatie",
+   "Économie",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "infrastructures routières"
+  ]
+ },
+ {
+  "id": "b74ea23a4598",
+  "titre": "À Dakar, des centaines interpellent Diomaye Faye et la justice sur l’affaire Badji-Sambou",
+  "lien": "https://senego.com/a-dakar-des-centaines-interpellent-diomaye-faye-et-la-justice-sur-laffaire-badji-sambou_2029511.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T22:54:25+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Dakar, plusieurs centaines de personnes ont marché pour demander au président Bassirou Diomaye Faye et aux autorités judiciaires des avancées dans l’affaire.",
+  "categories": [
+   "Dakar",
+   "Justice",
+   "Sénégal",
+   "Société",
+   "Bassirou diomaye Faye"
+  ]
+ },
+ {
+  "id": "62ec3e227750",
+  "titre": "Jeux de hasard au marché de la Patte d’Oie : six individus interpellés par la police",
+  "lien": "https://www.seneweb.com/fr/news/Societe/jeux-de-hasard-au-marche-de-la-patte-doie-six-individus-interpelles-par-la-police_n_999005044.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-29T22:52:16+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Six individus, âgés de 25 à 54 ans, ont été interpellés le dimanche 29 novembre 2026 au marché de la Patte d'Oie par la Brigade de recherches du commissariat d'arrondissement de Grand-Yoff."
+ },
+ {
+  "id": "480bbcd6747e",
+  "titre": "Secteur minier : le Président Diomaye Faye mise sur la formation des compétences locales",
+  "lien": "https://lesoleil.sn/actualites/education/secteur-minier-le-president-diomaye-faye-mise-sur-la-formation-des-competences-locales/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-29T22:52:10+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En tournée économique dans les régions de Kédougou et de Tambacounda, le président de la République, Bassirou Diomaye Diakhar Faye, a réaffirmé, dans un entretien accordé à la RTS, l’ambition de l’État de renforcer la formation professionnelle et technique pour répondre aux besoins du marché de…",
+  "categories": [
+   "Éducation"
+  ]
+ },
+ {
+  "id": "44c20334411f",
+  "titre": "Dissolution de l’Assemblée nationale : Bassirou Diomaye Faye ne considère pas cette option comme une priorité",
+  "lien": "https://kewoulo.info/dissolution-de-lassemblee-nationale-bassirou-diomaye-faye-ne-considere-pas-cette-option-comme-une-priorite/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-11-29T22:46:10+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dissolution de l’Assemblée nationale : Bassirou Diomaye Faye ne considère pas cette option comme une priorité",
+  "categories": [
+   "A LA UNE",
+   "Société",
+   "assemblée nationale",
+   "Bassirou Diomaye Faye"
+  ]
+ },
+ {
+  "id": "9fc3cdcb7e8e",
+  "titre": "Gouvernement d’union nationale : Diomaye Faye écarte cette option …",
+  "lien": "https://senego.com/gouvernement-dunion-nationale-diomaye-faye-ecarte-cette-option_2029505.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T22:42:49+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a écarté l’hypothèse d’un gouvernement d’union nationale. Il s’est exprimé sur cette éventualité dimanche soir, lors d’un entretien diffusé conjointement sur la RTS 1 et ITV, dans un contexte de tensions institutionnelles entre l’Exécutif et…",
+  "categories": [
+   "Actualités",
+   "Société",
+   "diomaye faye",
+   "gouvernement d’union nationale"
+  ]
+ },
+ {
+  "id": "0abef36dc7ff",
+  "titre": "Deuxième journée consécutive d'affrontements entre police et manifestants en Albanie",
+  "lien": "https://www.france24.com/fr/europe/20261129-deuxieme-journee-consecutive-affrontements-entre-police-et-manifestants-albanie-edi-rama-arrestations-lacrymogenes",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-29T22:42:39+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des milliers de personnes, menées par les étudiants, ont défilé dimanche à Tirana pour réclamer la démission du Premier ministre albanais, Edi Rama. Ces manifestations ont été marquées, pour la deuxième journée consécutive, par des affrontements avec les policiers. Selon les forces de l'ordre, 20…",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "a37b4b74c7e8",
+  "titre": "Ligue 1 - Lamine Camara et Sadibou Sané font tomber Lyon de Niakhaté, Monaco brise enfin la malédiction !",
+  "lien": "https://www.seneplus.com/article/ligue-1-lamine-camara-et-sadibou-sane-font-tomber-lyon-de-niakhate-monaco-brise-enfin-la",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-29T22:39:12+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ligue 1 - Lamine Camara et Sadibou Sané font tomber Lyon de Niakhaté, Monaco brise enfin la malédiction ! Daouda Toumbou Sun, 11/29/2026 - 22:39"
+ },
+ {
+  "id": "dfd5e536efa0",
+  "titre": "Président Diomaye Faye : « La fonction de chef de l’État dépasse les clivages politiques»",
+  "lien": "https://lesoleil.sn/actualites/president-diomaye-faye-la-fonction-de-chef-de-letat-depasse-les-clivages-politiques/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-29T22:36:51+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a évoqué, ce dimanche, lors d’une interview accordée à la RTS et à ITV, ses relations avec les acteurs politiques. Le chef de l’État affirme ne s’interdire aucun échange avec un compatriote, quelle que soit son appartenance politique. «En tant…",
+  "categories": [
+   "Actualités",
+   "Politique"
+  ]
+ },
+ {
+  "id": "48accd4cd421",
+  "titre": "Décès du maire d’Oulampane : son épouse voit son dossier se corser",
+  "lien": "https://www.seneweb.com/fr/news/Societe/deces-du-maire-doulampane-son-epouse-voit-son-dossier-se-corser_n_999005043.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-29T22:34:57+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que son évacuation à Dakar était programmée, le maire d’Oulampane, Sagar Coly, a finalement succombé à ses blessures."
+ },
+ {
+  "id": "32870c498500",
+  "titre": "Immigration clandestine : Bassirou Diomaye Faye prend la parole et annonce sa position (Vidéo)",
+  "lien": "https://senego.com/immigration-clandestine-bassirou-diomaye-faye-prend-la-parole-et-annonce-sa-position-video_2029499.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T22:33:46+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Vidéos"
+  ]
+ },
+ {
+  "id": "f300e58cf111",
+  "titre": "CAN Beach Soccer 2026, Moussa Baghayoko recadre ses joueurs après la défaite contre l’Angola",
+  "lien": "https://www.seneplus.com/article/can-beach-soccer-2026-moussa-baghayoko-recadre-ses-joueurs-apres-la-defaite-contre-langola",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-29T22:32:55+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "CAN Beach Soccer 2026, Moussa Baghayoko recadre ses joueurs après la défaite contre l’Angola Daouda Toumbou Sun, 11/29/2026 - 22:32"
+ },
+ {
+  "id": "3aaadd386d97",
+  "titre": "Driss Ghannam, attaquant du Maroc : « Détrôner le Sénégal à domicile ? On sait que c’est dur de jouer en Afrique mais on espère gagner le trophée »",
+  "lien": "https://wiwsport.com/2026/11/29/driss-ghannam-attaquant-du-maroc-detroner-le-senegal-a-domicile-on-sait-que-cest-dur-de-jouer-en-afrique-mais-on-espere-gagner-le-trophee/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-11-29T22:27:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Un des buteurs marocains de la victoire 5-3 contre le Malawi, l’attaquant des Lions de l’Atlas évoqué l’ambition du Maroc d’aller titiller le Sénégal lors ce cette CAN de Beach Soccer. Driss Ghannam, attaquant du Maroc, après la victoire face au Malawi (5-3) : « On très heureux de…",
+  "categories": [
+   "Beach soccer",
+   "CAN",
+   "Equipe nationale Football"
+  ]
+ },
+ {
+  "id": "aee00124f19c",
+  "titre": "Exclusion de Pastef : Bassirou Diomaye Faye assume sa rupture politique avec Ousmane Sonko",
+  "lien": "https://www.seneweb.com/fr/news/Politique/exclusion-de-pastef-bassirou-diomaye-faye-assume-sa-rupture-politique-avec-ousmane-sonko_n_999005042.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-29T22:26:28+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, est revenu sur la note de Pastef constatant la radiation de plusieurs dizaines d’anciens membres du parti, dont lui-même."
+ },
+ {
+  "id": "31f112e6b561",
+  "titre": "Bassirou Diomaye Faye : « La vérité sur ma relation actuelle avec Ousmane Sonko »",
+  "lien": "https://www.senenews.com/actualites/bassirou-diomaye-faye-la-verite-sur-ma-relation-actuelle-avec-ousmane-sonko_608072.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-29T22:25:58+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, s'est confié ce dimanche soir sur l'état de sa relation avec Ousmane Sonko. Lors de son entretien télévisé, le chef de l'État a reconnu la rupture entre les deux hommes, tout en refusant qu'elle ne se transforme en hostilité. Interrogé sur ce…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Bassirou Diomaye Faye"
+  ]
+ },
+ {
+  "id": "7044ee255ff9",
+  "titre": "Dissolution : Bassirou Diomaye Faye entretient le suspense",
+  "lien": "https://www.seneweb.com/fr/news/Politique/dissolution-bassirou-diomaye-faye-entretient-le-suspense_n_999005041.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-29T22:24:33+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que l’hypothèse d’une dissolution de l’Assemblée nationale dès le 2 décembre alimente toutes les spéculations, le président de la République entretient le flou."
+ },
+ {
+  "id": "d3a956ad0dff",
+  "titre": "«Inconcevable que le vote de 130 personnes puisse bloquer le pays...» : Le discours ferme du Président Diomaye sur la LFR",
+  "lien": "https://www.seneweb.com/fr/news/Politique/inconcevable-que-le-vote-de-130-personnes-puisse-bloquer-le-pays-le-discours-ferme-du-president-diomaye-sur-la-lfr_n_999005040.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-29T22:21:19+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Face au rejet de la Loi de finances rectificative (LFR) 2026 par l’Assemblée nationale, le président Bassirou Diomaye Faye avait décidé de la mettre en vigueur par décret."
+ },
+ {
+  "id": "7790e9fb59ee",
+  "titre": "Diomaye Faye brise le silence sur ses relations avec Sonko : « Bimako dakhe batey, man ak moom waxou nou… » (Vidéo)",
+  "lien": "https://senego.com/diomaye-faye-brise-le-silence-sur-ses-relations-avec-sonko-bimako-dakhe-batey-man-ak-moom-waxou-nou-video_2029494.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T22:21:10+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Vidéos"
+  ]
+ },
+ {
+  "id": "a0754a0f8e5e",
+  "titre": "Les vérités de Bassirou Diomaye Faye sur les rumeurs de discussions avec Ousmane Sonko",
+  "lien": "https://www.senenews.com/actualites/les-verites-de-bassirou-diomaye-faye-sur-les-rumeurs-de-discussions-avec-ousmane-sonko_608071.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-29T22:21:09+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a démenti ce dimanche soir toute discussion récente avec Ousmane Sonko, président de l'Assemblée nationale. Lors de son entretien télévisé, le chef de l'État a précisé les rares échanges qu'ils ont eus et affirmé que la porte du dialogue restait…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Bassirou Diomaye Faye"
+  ]
+ },
+ {
+  "id": "82f911221225",
+  "titre": "Décret sur la LFR : Diomaye Faye balaie la résolution de l’Assemblée nationale",
+  "lien": "https://www.seneweb.com/fr/news/Politique/decret-sur-la-lfr-diomaye-faye-balaie-la-resolution-de-lassemblee-nationale_n_999005039.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-29T22:18:08+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a défendu le décret portant mise en œuvre de la loi de finances rectificative (Lfr), après le rejet du texte par l’Assemblée nationale.Face à une…"
+ },
+ {
+  "id": "bde4aeb1e392",
+  "titre": "Dissolution de l’Assemblée nationale : Bassirou Diomaye Faye dit vouloir privilégier l’intérêt des Sénégalais…",
+  "lien": "https://senego.com/dissolution-de-lassemblee-nationale-bassirou-diomaye-faye-dit-vouloir-privilegier-linteret-des-senegalais_2029481.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T22:17:17+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La question de la dissolution de l’Assemblée nationale a été abordée lors de la grande interview du président de la République, Bassirou Diomaye Faye. Interrogé sur cette éventualité, le chef de l’État a indiqué que sa décision ne devait pas être guidée par la colère, mais par l’intérêt général. «…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Sénégal",
+   "diomaye faye",
+   "dissolution de l’Assemblée nationale"
+  ]
+ },
+ {
+  "id": "5da132099ddc",
+  "titre": "La Cédéao \"préoccupée\" par le report des élections en Guinée-Bissau",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261129-la-c%C3%A9d%C3%A9ao-pr%C3%A9occup%C3%A9e-par-le-report-des-%C3%A9lections-en-guin%C3%A9e-bissau",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-11-29T22:16:44+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Guinée-Bissau, la CEDEAO demande aux autorités militaires de revoir leur calendrier de transition. Après le report des élections présidentielle et législatives à novembre 2028, l'organisation sous-régionale appelle à un retour plus rapide à l'ordre constitutionnel. Une annonce qui suscite pas…",
+  "categories": [
+   "Journal de l'Afrique"
+  ]
+ },
+ {
+  "id": "8d6e5517e154",
+  "titre": "Le président Bassirou Diomaye Faye répond à sa radiation du Pastef",
+  "lien": "https://www.senenews.com/actualites/le-president-bassirou-diomaye-faye-repond-a-sa-radiation-du-pastef_608070.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-29T22:14:53+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, s'est exprimé ce dimanche soir sur la décision du Pastef de le retirer de la liste de ses membres. Lors de son entretien télévisé, le chef de l'État a contesté la lecture purement administrative de cette mesure et renvoyé le parti à ses propres…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Bassirou Diomaye Faye"
+  ]
+ },
+ {
+  "id": "097b7c09fd00",
+  "titre": "Dissolution de l’Assemblée nationale: Le Président Diomaye Faye affirme qu’il décidera «en âme et conscience»",
+  "lien": "https://lesoleil.sn/actualites/dissolution-de-lassemblee-nationale-le-president-diomaye-faye-affirme-quil-decidera-en-ame-et-conscience/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-29T22:14:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, s’est prononcé ce dimanche sur une éventuelle dissolution de l’Assemblée nationale, lors d’une interview accordée à la RTS et à ITV. Il affirme que cette décision relève de sa seule prérogative et qu’elle sera guidée par l’intérêt du Sénégal.…",
+  "categories": [
+   "Actualités",
+   "Politique"
+  ]
+ },
+ {
+  "id": "0228eb50f928",
+  "titre": "Dissolution de l’Assemblée nationale :Diomaye Faye répond à Ousmane Sonko :«Rewmi manou nouko bloqué Nonou (Vidéo)",
+  "lien": "https://senego.com/dissolution-de-lassemblee-nationale-diomaye-faye-repond-a-ousmane-sonko-rewmi-manou-nouko-bloque-nonou-video_2029491.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T22:09:05+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Vidéos"
+  ]
+ },
+ {
+  "id": "bd926295240c",
+  "titre": "Dissolution de l’Assemblée : Le président Bassirou Diomaye Faye révèle ce qu’il compte faire",
+  "lien": "https://www.senenews.com/actualites/dissolution-de-lassemblee-le-president-bassirou-diomaye-faye-revele-ce-quil-compte-faire_608069.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-29T22:07:50+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, s'est exprimé ce dimanche soir sur la possibilité de dissoudre l'Assemblée nationale. Lors de son entretien télévisé, le chef de l'État a écarté toute décision dictée par l'humeur et indiqué qu'il apprécierait l'opportunité de cette mesure le…",
+  "categories": [
+   "A-La-Une",
+   "Politique",
+   "Sénégal - Actualités",
+   "dissolution"
+  ]
+ },
+ {
+  "id": "d319b9fc9157",
+  "titre": "CAN Beach Soccer 2026 : le Maroc renverse le Malawi et démarre en force",
+  "lien": "https://www.seneplus.com/article/can-beach-soccer-2026-le-maroc-renverse-le-malawi-et-demarre-en-force",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-29T22:06:33+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "CAN Beach Soccer 2026 : le Maroc renverse le Malawi et démarre en force Daouda Toumbou Sun, 11/29/2026 - 22:06"
+ },
+ {
+  "id": "a03b6a795b62",
+  "titre": "Manifeste pour refonder la Francophonie et reconstruire un avenir commun",
+  "lien": "https://www.seneplus.com/article/manifeste-pour-refonder-la-francophonie-et-reconstruire-un-avenir-commun",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-29T22:04:41+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Manifeste pour refonder la Francophonie et reconstruire un avenir commun Farid Akele Sun, 11/29/2026 - 22:04"
+ },
+ {
   "id": "57b323dab830",
   "titre": "Camp Leclerc : un automobiliste en fuite percute le mur de clôture après une poursuite",
   "lien": "https://senego.com/camp-leclerc-un-automobiliste-en-fuite-percute-le-mur-de-cloture-apres-une-poursuite_2029488.html",
@@ -19,6 +517,19 @@
   ]
  },
  {
+  "id": "ff3679b52104",
+  "titre": "Rentrée politique à Paris : Kiiraay Diaspora mobilise ses coordinations en présence d'Aminata Touré et d'Amy Mara Dièye",
+  "lien": "https://www.seneweb.com/fr/news/Politique/rentree-politique-a-paris-kiiraay-diaspora-mobilise-ses-coordinations-en-presence-daminata-toure-et-damy-mara-dieye_n_999005038.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-29T22:03:33+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Kiiraay Diaspora a marqué sa rentrée politique par un rassemblement organisé ce samedi 28 novembre 2026 à l’hôtel Novotel de Paris."
+ },
+ {
   "id": "93cd8c01865f",
   "titre": "LFI : Le Président Bassirou Diomaye Faye défend le recours au décret",
   "lien": "https://lesoleil.sn/actualites/lfi-le-president-bassirou-diomaye-faye-defend-le-recours-au-decret/",
@@ -33,6 +544,35 @@
   "categories": [
    "Actualités",
    "Politique"
+  ]
+ },
+ {
+  "id": "6ec2bd7d6a78",
+  "titre": "Excision, quand l'interdit légal reste un devoir social",
+  "lien": "https://www.seneplus.com/article/excision-quand-linterdit-legal-reste-un-devoir-social",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-29T22:00:44+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Excision, quand l'interdit légal reste un devoir social Farid Akele Sun, 11/29/2026 - 22:00"
+ },
+ {
+  "id": "1a1a9cf1dc92",
+  "titre": "Prix de la viande, carburant : ce que le président Faye répond aux ménages",
+  "lien": "http://www.ndarinfo.com/Prix-de-la-viande-carburant-ce-que-le-president-Faye-repond-aux-menages_a47374.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-11-29T21:59:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Interrogé sur la flambée du prix de la viande et la vie chère, le président Bassirou Diomaye Faye a écarté toute « solution miracle...",
+  "categories": [
+   "Actualité nationale"
   ]
  },
  {
@@ -169,22 +709,6 @@
   "extrait": "Quatre individus, dont deux âgés de 19 ans, ont été interpellés le 27 novembre 2026 lors d'une descente à Mbeubeuss des éléments de la brigade de recherches du commissariat d'arrondissement de Malika, pour offre et cession de chanvre indien."
  },
  {
-  "id": "007ffdd724b4",
-  "titre": "Secteur minier : le Président Diomaye Faye mise sur la formation des compétences locales",
-  "lien": "https://lesoleil.sn/actualites/education/118637/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-29T21:52:36+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En tournée économique dans les régions de Kédougou et de Tambacounda, le président de la République, Bassirou Diomaye Diakhar Faye, a réaffirmé, dans un entretien accordé à la RTS, l’ambition de l’État de renforcer la formation professionnelle et technique pour répondre aux besoins du marché de…",
-  "categories": [
-   "Éducation"
-  ]
- },
- {
   "id": "8f9c463825bf",
   "titre": "Sénégal oriental : Bassirou Diomaye Faye tire le bilan de sa tournée",
   "lien": "https://www.seneweb.com/fr/news/Politique/senegal-oriental-bassirou-diomaye-faye-tire-le-bilan-de-sa-tournee_n_999005035.html",
@@ -305,6 +829,19 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "La défaite face à Ada Fass, ce dimanche 29 novembre 2026, relance les interrogations sur l’avenir de Balla Gaye 2 dans l’arène."
+ },
+ {
+  "id": "5d45c389415e",
+  "titre": "Albanie : les manifestants accentuent la pression sur le Premier ministre",
+  "lien": "http://fr.africanews.com/2026/11/29/albanie-affrontements-entre-police-et-manifestants-20-personnes-interpellees/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-29T21:31:37+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour la deuxième journée consécutive, des affrontements ont opposé policiers et manifestants dans la capitale albanaise. Les protestataires réclament la démission du Premier ministre Edi Rama."
  },
  {
   "id": "6add8ebcecf8",
@@ -77129,254 +77666,6 @@
   "extrait": "Un jeune homme de 23 ans a été interpellé ce dimanche 22 novembre 2026 à Bountoung pour s’être fait passer pour un gendarme. Vêtu d’une tenue militaire, il avait improvisé un faux poste de contrôle en pleine brousse, où il rançonnait les usagers. Il est en garde à vue pour usurpation de fonction,…",
   "categories": [
    "Actualités"
-  ]
- },
- {
-  "id": "21fe14726cd8",
-  "titre": "La Mauritanie compte sur sa diaspora pour des investissements structurants",
-  "lien": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261122-la-mauritanie-compte-sur-sa-diaspora-pour-des-investissements-structurants",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-22T23:03:24+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'économie de la Mauritanie est principalement portée par l'industrie extractive et le secteur de la pêche. Avec une croissance estimée à 4,4 % cette année, Nouakchott profite également d'une diaspora dynamique. Si cette dernière a transféré près de 95 millions de dollars l’année dernière selon un…",
-  "categories": [
-   "Afrique économie"
-  ]
- },
- {
-  "id": "74a518bffaa8",
-  "titre": "RDC: aucune réparation collective depuis les dégâts des eaux acides de la société minière CDM à Lubumbashi",
-  "lien": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261122-rdc-aucune-r%C3%A9paration-collective-depuis-les-d%C3%A9g%C3%A2ts-des-eaux-acides-de-la-soci%C3%A9t%C3%A9-mini%C3%A8re-cdm-%C3%A0-lubumbashi",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-22T23:02:23+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À Lubumbashi, au sud de la RDC, cela fait un an depuis le déversement des effluents industriels provenant de la société minière CDM, filiale du géant chinois Zhejiang Huayou Cobalt. Trois quartiers étaient particulièrement touchés par cette pollution. Le ministère des Mines avait condamné la…",
-  "categories": [
-   "Reportage Afrique"
-  ]
- },
- {
-  "id": "c92c15e1f862",
-  "titre": "Les blocages budgétaires, une confrontation politique anodine (Par Nioxor Tine)",
-  "lien": "https://www.xibaaru.sn/les-blocages-budgetaires-une-confrontation-politique-anodine-par-nioxor-tine/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-11-22T23:00:42+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Nul ne peut nier que notre pays traverse une crise socio-économique gravissime, qui frappe de plein fouet les masses populaires de notre pays et dont l’émigration clandestine, les tensions sociopolitiques et la…",
-  "categories": [
-   "Contribution"
-  ]
- },
- {
-  "id": "40dd080d469b",
-  "titre": "EN DIRECT, guerre en Ukraine : deux navires, dont un russe, ciblés par des attaques de drones à Benghazi, en Libye, selon les autorités locales",
-  "lien": "https://www.lemonde.fr/international/live/2026/11/22/en-direct-guerre-en-ukraine-deux-navires-dont-un-russe-cibles-par-des-attaques-de-drones-a-benghazi-en-libye-selon-les-autorites-locales_6814183_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-22T22:57:04+00:00",
-  "rubrique": "Afrique",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les autorités de l’est de la Libye ont annoncé dimanche qu’un deuxième navire avait subi une attaque de drone au large de Benghazi, quelques heures après qu’un bateau russe a été pris pour cible dans le port de cette ville."
- },
- {
-  "id": "12c3709926ee",
-  "titre": "Match amical Beach Soccer : le Sénégal domine Malawi",
-  "lien": "https://www.seneweb.com/fr/news/Sport/match-amical-beach-soccer-le-senegal-domine-malawi_n_999004371.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-22T22:56:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les Lions du Beach Soccer ont bouclé leur préparation à la Coupe d’Afrique des nations (CAN) par une deuxième victoire consécutive face au Malawi."
- },
- {
-  "id": "a72db437a06a",
-  "titre": "Air Sénégal, l’addition et le silence",
-  "lien": "https://www.seneplus.com/article/air-senegal-laddition-et-le-silence",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-22T22:55:24+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Air Sénégal, l’addition et le silence Farid Akele Sun, 11/22/2026 - 22:55"
- },
- {
-  "id": "faf11b089437",
-  "titre": "Présidentielle 2027 : \"La dynamique de vote utile s'exprime de manière très anticipée\"",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261122-pr%C3%A9sidentielle-2027-la-dynamique-de-vote-utile-s-exprime-de-mani%C3%A8re-tr%C3%A8s-anticip%C3%A9e",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-22T22:54:49+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au menu de Présidentielle 2027 : Jean-Luc Mélenchon continue de rallier à gauche, Dominique de Villepin et David Lisnard bousculent le jeu à droite, et le RN fragilisé par les affaires. Avec Frédéric Micheau, Directeur général adjoint de l'institut de sondages OpinionWay, et Richard Werly,…"
- },
- {
-  "id": "f339956b4be2",
-  "titre": "Décret Diomaye, Relation Avec Sonko: Cheikh Bara Ndiaye, Sans Détour",
-  "lien": "https://www.seneweb.com/fr/news/EN%20DIRECT/decret-diomaye-relation-avec-sonko-cheikh-bara-ndiaye-sans-detour_n_999004370.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-22T22:50:37+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Décret Diomaye, Relation Avec Sonko: Cheikh Bara Ndiaye, Sans Détour"
- },
- {
-  "id": "3bcf05fd6e03",
-  "titre": "Week-end des Sénégalais de l’étranger : Boulaye Dia enchaîne, Pape Guèye tombe face au Barça",
-  "lien": "https://www.seneweb.com/fr/news/Sport/week-end-des-senegalais-de-letranger-boulaye-dia-enchaine-pape-gueye-tombe-face-au-barca_n_999004369.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-22T22:47:52+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les internationaux sénégalais ont retrouvé leurs clubs respectifs après la trêve consacrée aux qualifications pour la CAN 2027."
- },
- {
-  "id": "1aa41094d969",
-  "titre": "La notion de « loi votée » au regard de la jurisprudence française et sénégalaise",
-  "lien": "https://www.seneplus.com/article/la-notion-de-loi-votee-au-regard-de-la-jurisprudence-francaise-et-senegalaise",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-22T22:43:46+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La notion de « loi votée » au regard de la jurisprudence française et sénégalaise Alioune Diatta Sun, 11/22/2026 - 22:43"
- },
- {
-  "id": "72065144ef80",
-  "titre": "Insolite à Bountoung : radié d'une société de gardiennage, il se déguise en gendarme et érige un barrage en brousse",
-  "lien": "https://www.seneweb.com/fr/news/Insolites/insolite-a-bountoung-radie-dune-societe-de-gardiennage-il-se-deguise-en-gendarme-et-erige-un-barrage-en-brousse_n_999004368.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-22T22:36:07+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Scène pour le moins insolite au village de Bountoung, où un jeune homme de 23 ans a été interpellé alors qu’il se faisait passer pour un gendarme."
- },
- {
-  "id": "d97741cc62f8",
-  "titre": "Au Maroc, un parc de sculptures surréalistes fait basculer le monde",
-  "lien": "http://fr.africanews.com/2026/11/22/au-maroc-un-parc-de-sculptures-surrealistes-fait-basculer-le-monde/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-11-22T22:35:56+00:00",
-  "rubrique": "Culture",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Une maison à l'envers, des meubles géants et des figures à tête de légumes attendent les visiteurs à Ramakech, parc de sculptures de 11 hectares près de Marrakech, où l'artiste français Jean-François Fourtou transforme ses souvenirs d'enfance en installations monumentales."
- },
- {
-  "id": "fa06e788cb28",
-  "titre": "Nigeria: des dizaines de Peuls tués dans des représailles après une attaque de «bandits»",
-  "lien": "https://www.rfi.fr/fr/afrique/20261122-nigeria-des-dizaines-de-peuls-tu%C3%A9s-dans-des-repr%C3%A9sailles-apr%C3%A8s-une-attaque-de-bandits",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-22T22:16:04+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au moins 35 Peuls ont été tués dans des attaques de représailles dans le centre-ouest du Nigeria, après un raid mené samedi par des « bandits » présumés qui avait fait 11 morts, selon un rapport de sécurité et des sources locales citées par l'AFP. Le bilan définitif devrait plus que doubler et des…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "50b93c39fc8e",
-  "titre": "La baisse des subventions énergétiques pourrait affecter plus de 60 % des ménages, selon Mamadou Yauck",
-  "lien": "https://www.seneplus.com/article/la-baisse-des-subventions-energetiques-pourrait-affecter-plus-de-60-des-menages-selon",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-22T22:12:36+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La baisse des subventions énergétiques pourrait affecter plus de 60 % des ménages, selon Mamadou Yauck Alioune Diatta Sun, 11/22/2026 - 22:12"
- },
- {
-  "id": "29cecceb5a41",
-  "titre": "OFF Biennale : Papissa Diouf expose son « Royaume d’enfance » et interpelle sur la pollution industrielle à Bargny",
-  "lien": "https://www.dakaractu.com/OFF-Biennale-Papissa-Diouf-expose-son-Royaume-d-enfance-et-interpelle-sur-la-pollution-industrielle-a-Bargny_a278481.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-22T22:10:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La médiathèque de Bargny a accueilli, ce samedi 21 novembre 2026, le vernissage de l’exposition « Royaume d’enfance », présentée par l’artiste Papissa Diouf, en collaboration avec l’artiste portugaise Teresa Rodrigues. L’événement a mobilisé amis, parents, autorités locales et religieuses, ainsi…",
-  "categories": [
-   "People & Sports"
-  ]
- },
- {
-  "id": "7152232931a7",
-  "titre": "À Ross-Béthio, les habitants descendent dans la rue et interpellent le président sur l’eau",
-  "lien": "https://senego.com/a-ross-bethio-les-habitants-descendent-dans-la-rue-et-interpellent-le-president-sur-leau_2026854.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-22T22:09:30+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Ross-Béthio, des habitants ont manifesté contre le manque d’eau potable. Ils réclament le départ de l’OFOR et de la SEOH et menacent de ne plus payer leurs factures.",
-  "categories": [
-   "Actualités",
-   "Sénégal",
-   "Société",
-   "ofor",
-   "Pénurie d'eau"
-  ]
- },
- {
-  "id": "0ab782cb05f2",
-  "titre": "Police nationale : décès de l’agent Noël Sadio, nouvellement affecté à Rufisque-Est",
-  "lien": "https://senego.com/police-nationale-deces-de-lagent-noel-sadio-nouvellement-affecte-a-rufisque-est_2026849.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-22T22:07:44+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La Police nationale est endeuillée par le décès de l’agent de police Noël Sadio, issu de la 44e promotion de la Direction de la formation. L’institution a annoncé la nouvelle dans un communiqué rendu public. Nouvellement affecté au Commissariat d’arrondissement de Rufisque-Est, le policier faisait…",
-  "categories": [
-   "Actualités",
-   "décès",
-   "Police"
   ]
  }
 ]
