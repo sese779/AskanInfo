@@ -48,7 +48,7 @@ sources:
     titre: Comme Abdallah Sima avec Lens, ces buteurs africains ont inscrit un
       quintuplé
     url: https://www.afrik-foot.com/abdallah-sima-quintuple-joueur-africain-5-buts
-photo: /static/images/IMG_6100.webp
+photo: /static/images/IMG_6101.jpeg
 credit_photo: "Photo : eq"
 ---
 Samedi 28 novembre, lors de la 12e journée de Ligue 1, Lens a battu Angers 5-2 à l'extérieur grâce à un seul homme : l'international sénégalais Abdallah Sima, auteur de tous les buts lensois, rapporte Wiwsport. Le Soleil précise que ces cinq réalisations sont arrivées en l'espace de 38 minutes.
