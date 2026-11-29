@@ -1,5 +1,154 @@
 [
  {
+  "id": "0d0c2f284b2b",
+  "titre": "Le Groupe Castel, empire discret de la bière et du vin, secoué par une guerre de pouvoir",
+  "lien": "https://www.lemonde.fr/economie/article/2026/11/22/le-groupe-castel-empire-discret-de-la-biere-et-du-vin-secoue-par-une-guerre-de-pouvoir_6814179_3234.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-11-22T05:00:31+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un âpre conflit de gouvernance tourmente le géant des boissons, où l’on se dispute l’héritage, spirituel comme financier, de son charismatique fondateur, Pierre Castel. La 11ᵉ fortune française vient d’avoir 100 ans."
+ },
+ {
+  "id": "0cb85d689d51",
+  "titre": "« J’avais des pensées suicidaires, j’ai été délaissée par les médecins » : aux Etats-Unis, la mauvaise prise en charge du post-partum fait de nombreuses victimes chez les mères",
+  "lien": "https://www.lemonde.fr/sante/article/2026/11/22/j-avais-des-pensees-suicidaires-j-ai-ete-delaissee-par-les-medecins-aux-etats-unis-la-mauvaise-prise-en-charge-du-post-partum-fait-de-nombreuses-victimes-chez-les-meres_6814178_1651302.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-22T05:00:28+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Darons d’ailleurs. Deux fois par mois, un de nos journalistes à l’étranger explore la parentalité hors de nos frontières. Outre-Atlantique, le taux de mortalité maternelle est l’un des plus élevés des pays riches, avec des causes de décès largement évitables comme les troubles psychologiques après…"
+ },
+ {
+  "id": "4143483f9ae3",
+  "titre": "A Londres, une église éthiopienne orthodoxe devenue le refuge d’une communauté exilée par la guerre",
+  "lien": "https://www.lemonde.fr/le-monde-des-religions/article/2026/11/22/a-londres-une-eglise-ethiopienne-orthodoxe-devenue-le-refuge-d-une-communaute-exilee-par-la-guerre_6814174_6038514.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-11-22T05:00:11+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après dix-neuf ans de lieux d’accueil temporaires et d’incertitudes, la paroisse qui constitue un point d’ancrage pour les exilés de la guerre vient de trouver dans la capitale britannique un bâtiment permanent pour sa communauté."
+ },
+ {
+  "id": "aab3107d6c97",
+  "titre": "Sénégal: une excision clandestine sur une jeune fille tourne au drame",
+  "lien": "https://www.rfi.fr/fr/podcasts/l-accent-des-autres/20261122-s%C3%A9n%C3%A9gal-une-excision-clandestine-sur-une-jeune-fille-tourne-au-drame",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2026-11-22T04:54:04+00:00",
+  "rubrique": "Faits divers",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'actualité des médias francophones de ces derniers jours, c'est avec RFI, la Radio télévision suisse, Radio Canada, la RTBF et Ici en France. Sur la manchette, indignation au Sénégal avec le décès d'une jeune fille à la suite d'une excision clandestine, pourtant interdite. Bref entretien cette…",
+  "categories": [
+   "L'accent des autres"
+  ]
+ },
+ {
+  "id": "2e27bda117b9",
+  "titre": "Le Gabon augmente ses capacités de production d'électricité avec un nouveau barrage hydroélectrique",
+  "lien": "https://www.rfi.fr/fr/afrique/20261122-le-gabon-augmente-ses-capacit%C3%A9s-de-production-d-%C3%A9lectricit%C3%A9-avec-un-nouveau-barrage-hydro%C3%A9lectrique",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-22T04:50:33+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Gabon, plusieurs quartiers de Libreville seront plongés dans le noir pendant trois jours successifs du 27 au 29 novembre prochain, a prévenu le gouvernement. Il ne s’agira pas d’une panne mais des travaux de maintenance d’un pipeline qui achemine le gaz de Port-Gentil à Libreville. Bonne…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "110c5c7ac980",
+  "titre": "Sénégal : la coalition réclame une refonte et interroge les centres pour migrants secourus",
+  "lien": "https://senego.com/senegal-la-coalition-reclame-une-refonte-et-interroge-les-centres-pour-migrants-secourus_2026602.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-22T04:31:33+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Dakar, la Coalition pour la bonne gouvernance migratoire demande une refonte de la politique migratoire et s’interroge sur quatre centres prévus avec l’Union européenne.",
+  "categories": [
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "Société",
+   "ADHA"
+  ]
+ },
+ {
+  "id": "d1f958f110cb",
+  "titre": "Au sein du géant des boissons Castel, une crise de gouvernance amplifiée par une architecture complexe de holdings, de fonds et de trusts",
+  "lien": "https://www.lemonde.fr/economie/article/2026/11/22/au-sein-du-geant-des-boissons-castel-une-crise-de-gouvernance-amplifiee-par-une-architecture-complexe-de-holdings-de-fonds-et-de-trusts_6814144_3234.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-11-22T04:30:07+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La fille du fondateur de l’empire de la bière et du vin, Romy Castel, s’efforce d’évincer le directeur général opérationnel, protégé par une structure juridique et capitalistique complexe. Elle a remporté, en octobre, une importante victoire judiciaire."
+ },
+ {
+  "id": "9809e0e14263",
+  "titre": "Au Portugal, des manifestations contre les faibles salaires et l’explosion du prix des logements",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/22/au-portugal-des-manifestations-contre-les-faibles-salaires-et-l-explosion-du-prix-des-logements_6814143_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-22T04:15:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans un contexte de fort mécontentement économique, deux cortèges se sont succédé sous la pluie à Lisbonne, samedi 21 novembre, à trois jours du vote du budget 2027."
+ },
+ {
+  "id": "6f8aaf24938a",
+  "titre": "RDC-Kenya: les présidents Tshisekedi et Ruto attendus au Congo-Brazzaville pour tenter de renouer le dialogue",
+  "lien": "https://www.rfi.fr/fr/afrique/20261122-rdc-kenya-les-pr%C3%A9sidents-tshisekedi-et-ruto-attendus-au-congo-brazzaville-pour-tenter-de-renouer-le-dialogue",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-22T04:09:09+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les présidents de la RDC et du Kenya, Félix Tshisekedi et William Ruto, sont attendus ce dimanche 22 novembre à Oyo, dans le nord de la République du Congo. Le président du Congo-Brazzaville, Denis Sassou-Nguesso, doit les recevoir, avec le président du Conseil togolais et médiateur de l'Union…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "95db9b383db4",
+  "titre": "Après le Sahel, l'Algérie noue des partenariats énergétiques en Côte d'Ivoire et au Congo-Brazzaville",
+  "lien": "https://www.rfi.fr/fr/afrique/20261122-apr%C3%A8s-le-sahel-l-alg%C3%A9rie-noue-des-partenariats-%C3%A9nerg%C3%A9tiques-en-c%C3%B4te-d-ivoire-et-au-congo-brazzaville",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-22T04:08:56+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après le Sahel, notamment au Niger et au Tchad où elle est en train d'implanter plusieurs projets, l'Algérie poursuit la signature de nouveaux accords énergétiques avec des pays africains. Alger a précisé cette semaine les contours de nouveaux partenariats dans le domaine de l'énergie, notamment en…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
   "id": "1f5a5cfb66ef",
   "titre": "Édouard Cortès, Robinson funambule",
   "lien": "https://www.rfi.fr/fr/podcasts/si-loin-si-proche/20261122-%C3%A9douard-cort%C3%A8s-robinson-funambule",
