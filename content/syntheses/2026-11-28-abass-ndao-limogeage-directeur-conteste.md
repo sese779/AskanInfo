@@ -15,7 +15,7 @@ sources:
   - nom: Seneweb
     titre: MESURES INDIVIDUELLES DU CONSEIL DES MINISTRES DU MERCREDI 25 NOVEMBRE 2026
     url: https://www.seneweb.com/fr/news/Communique/mesures-individuelles-du-conseil-des-ministres-du-mercredi-25-novembre-2026_n_999004685.html
-photo: /static/images/IMG_6097.jpeg
+photo: /static/images/IMG_6102.jpeg
 credit_photo: "Photo : wiki"
 ---
 Le changement de direction au Centre hospitalier national Abass Ndao fait réagir. D'après la liste des nominations du Conseil des ministres tenu le 25 novembre, publiée par Seneweb, le médecin Mbacké Dia a été nommé à la tête de l'établissement, en remplacement du Pr Demba Diédhiou.
