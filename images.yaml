@@ -119,7 +119,6 @@ images:
     source: https://commons.wikimedia.org/wiki/File:Pirogues_sur_une_plage_au_S%C3%A9n%C3%A9gal_(Ifremer_00740-85240_-_42078).jpg
     actif: true
   - mots_cles:
-      - Pastef
       - ousmane sonko
     image: /static/images/Pastef_sonko.jpg
     type: photo
