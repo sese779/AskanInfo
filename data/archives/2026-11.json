@@ -1,5 +1,471 @@
 [
  {
+  "id": "c3a0b307c485",
+  "titre": "Voici comment annoncer cette nouvelle relation à ses enfants, selon deux expertes",
+  "lien": "https://www.bbc.com/afrique/articles/c6p3gzlg49pjo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-11-22T11:05:23+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une situation qui peut être très enthousiasmante et source de bonheur peut se transformer en problème si nous ne gérons pas les choses avec prudence et tendresse."
+ },
+ {
+  "id": "a1c8c2ce8d9e",
+  "titre": "Arrestations de l’ICE dans un aéroport : le gouverneur de Washington dénonce une police de l’immigration « hors de contrôle »",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/22/arrestations-de-l-ice-dans-un-aeroport-le-gouverneur-de-washington-denonce-une-police-de-l-immigration-hors-de-controle_6814205_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-22T11:05:12+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les images vidéo, largement diffusées, de l’interpellation de deux personnes par des agents masqués à l’aéroport de Seattle-Tacoma suscitent l’indignation et relancent le débat sur les méthodes de la police de l’immigration américaine."
+ },
+ {
+  "id": "4cd8f4c85903",
+  "titre": "Gambie : 94 candidats à l’émigration irrégulière interceptés, dont 37 sénégalais",
+  "lien": "https://senego.com/gambie-94-candidats-a-lemigration-irreguliere-interceptes-dont-37-senegalais_2026661.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-22T11:03:50+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une opération menée samedi 21 novembre 2026 en Gambie a permis d’intercepter 94 candidats à l’émigration irrégulière et d’arrêter deux personnes soupçonnées de trafic de migrants. L’intervention a été conduite par la Direction gambienne de l’immigration (GID), en collaboration avec d’autres forces…",
+  "categories": [
+   "Actualités",
+   "Faits Divers",
+   "Émigration",
+   "gambie",
+   "Pirogue"
+  ]
+ },
+ {
+  "id": "3f5cc4bfccae",
+  "titre": "Émigration clandestine : 94 candidats interceptés en Gambie, dont 37 Sénégalais",
+  "lien": "https://senego.com/emigration-clandestine-94-candidats-interceptes-en-gambie-dont-37-senegalais_2026659.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-22T11:01:48+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une opération menée samedi 21 novembre en Gambie a permis d’intercepter 94 candidats à l’émigration irrégulière, parmi lesquels 37 Sénégalais. Deux personnes soupçonnées de trafic de migrants ont également été arrêtées, renseigne Seneweb visité par Senego. La lutte contre l’émigration irrégulière…",
+  "categories": [
+   "Actualités",
+   "Faits Divers",
+   "International",
+   "Sécurité",
+   "Sénégal"
+  ]
+ },
+ {
+  "id": "404e8e19337f",
+  "titre": "FDR : Modou Diagne Fada appelle à la construction d’une nouvelle majorité politique pour 2027",
+  "lien": "https://www.xibaaru.sn/fdr-modou-diagne-fada-appelle-a-la-construction-dune-nouvelle-majorite-politique-pour-2027/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-11-22T11:00:51+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Front pour la Défense de la Démocratie et de la République (FDR) entend renforcer son implantation nationale et préparer une nouvelle dynamique politique en perspective des prochaines échéances électorales. Réuni en…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "8def45cb083a",
+  "titre": "Journalisme africain : Dakar au cœur du débat sur le financement des médias indépendants",
+  "lien": "https://lesoleil.sn/medias/journalisme-africain-dakar-au-coeur-du-debat-sur-le-financement-des-medias-independants/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-22T10:59:17+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La capitale sénégalaise accueille, les 23 et 24 novembre 2026, la Conférence des jeunes journalistes africains. Organisée par la Convention des jeunes reporters du Sénégal (CJRS), en partenariat avec la Fondation Konrad Adenauer, cette rencontre entend explorer les modèles économiques susceptibles…",
+  "categories": [
+   "Médias"
+  ]
+ },
+ {
+  "id": "5a951e3bb0c8",
+  "titre": "MLS : l’Inter Miami au bord de l’élimination après sa défaite face à Columbus",
+  "lien": "https://www.seneweb.com/fr/news/Sport/mls-linter-miami-au-bord-de-lelimination-apres-sa-defaite-face-a-columbus_n_999004326.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-22T10:58:06+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Inter Miami a lourdement chuté face à Columbus Crew (3-0), se retrouvant dans une situation délicate en playoffs de la MLS."
+ },
+ {
+  "id": "e3328134bf4e",
+  "titre": "Agropole Sud : 19,5 milliards FCFA pour lancer cinq unités agro-industrielles à Adéane",
+  "lien": "https://www.pressafrik.com/Agropole-Sud-195-milliards-FCFA-pour-lancer-cinq-unites-agro-industrielles-a-Adeane_a314938.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-22T10:58:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Casamance a franchi une nouvelle étape dans son processus d’industrialisation avec le lancemen... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "048bb2f62ba8",
+  "titre": "Après la polémique sur les licences, la ministre des Pêches tend la main à la filière",
+  "lien": "http://www.ndarinfo.com/Apres-la-polemique-sur-les-licences-la-ministre-des-Peches-tend-la-main-a-la-filiere_a47300.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-11-22T10:54:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La ministre des Pêches et de l'Économie maritime, Amy Mara Dièye, a appelé samedi à Kaolack les acteurs de la filière au dialogue e...",
+  "categories": [
+   "Pêche"
+  ]
+ },
+ {
+  "id": "d4ad31c353b2",
+  "titre": "Migration, Dakar plaide pour une coopération régionale renforcée",
+  "lien": "https://www.seneplus.com/article/migration-dakar-plaide-pour-une-cooperation-regionale-renforcee",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-22T10:53:16+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Migration, Dakar plaide pour une coopération régionale renforcée Paap Seen Sun, 11/22/2026 - 10:53"
+ },
+ {
+  "id": "7722982f4039",
+  "titre": "EN DIRECT, guerre en Ukraine : quatorze personnes portées disparues à la suite de l’attaque par un drone russe d’un immeuble d’habitation près de Kiev",
+  "lien": "https://www.lemonde.fr/international/live/2026/11/22/en-direct-guerre-en-ukraine-quatorze-personnes-portees-disparues-a-la-suite-de-l-attaque-d-un-drone-russe-sur-un-immeuble-d-habitation-pres-de-kiev_6814183_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-22T10:50:43+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une attaque de drone russe dans la nuit de samedi à dimanche dans le raïon de Vychhorod, non loin de Kiev, a endommagé un immeuble d’habitation de cinq étages, a rapporté le chef de l’administration militaire de l’oblast, précisant qu’un incendie s’est déclaré."
+ },
+ {
+  "id": "70473178813b",
+  "titre": "Astrologie : voici les 6 signes qui seront le plus chanceux en 2027",
+  "lien": "https://www.seneweb.com/fr/news/Societe/astrologie-voici-les-6-signes-qui-seront-le-plus-chanceux-en-2027_n_999004325.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-22T10:50:33+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Amour, travail, finances… Selon les prédictions du célèbre voyant et astrologue Claude Alexis, l’année 2027 sera de bon augure pour ces six signes du Zodiaque."
+ },
+ {
+  "id": "2dd707212f75",
+  "titre": "​Thiès : 75 femmes formées pour renforcer leur autonomie économique",
+  "lien": "https://www.pressafrik.com/​Thies-75-femmes-formees-pour-renforcer-leur-autonomie-economique_a314937.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-22T10:49:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Soixante-quinze femmes entrepreneures de Thiès et des régions du Centre bénéficieront d’u... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "e04428fbcdf7",
+  "titre": "Football : la CAF annonce la création d'une nouvelle compétition",
+  "lien": "https://www.seneweb.com/fr/news/Sport/football-la-caf-annonce-la-creation-dune-nouvelle-competition_n_999004324.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-22T10:43:03+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Confédération africaine de football (CAF) va étoffer son calendrier avec une nouvelle compétition réservée aux jeunes joueuses."
+ },
+ {
+  "id": "faf6c1cf0df6",
+  "titre": "Le président Bassirou Diomaye Faye préside la deuxième randonnée pédestre des « Jambaars »",
+  "lien": "https://lesoleil.sn/actualites/le-president-bassirou-diomaye-faye-preside-la-deuxieme-randonnee-pedestre-des-jambaars/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-22T10:40:37+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Trois jours après la célébration de la 25e édition de la Journée des Forces armées, le Président de la République, Bassirou Diomaye Diakhar Faye, retrouve les hommes et les femmes en uniforme, ce dimanche 22 novembre 2026, à la caserne Samba Diéry Diallo. Cette randonnée pédestre annuelle, dont la…",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "790de702e20d",
+  "titre": "Dymer, près de Kyiv : une frappe de drone russe détruit un immeuble, des habitants portés disparus",
+  "lien": "http://fr.africanews.com/2026/11/22/dymer-pres-de-kyiv-une-frappe-de-drone-russe-detruit-un-immeuble-des-habitants-portes-disp/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-22T10:39:56+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une frappe russe a partiellement détruit un immeuble résidentiel à Dymer, au nord de Kyiv, dimanche. Neuf personnes, dont un enfant, ont été évacuées, tandis que les secouristes fouillaient les décombres à la recherche de jusqu'à sept autres personnes piégées."
+ },
+ {
+  "id": "a2b6ab9ff401",
+  "titre": "Mauritanie: le gouvernement soutient un projet de loi pour valoriser le secteur de l'artisanat",
+  "lien": "https://www.rfi.fr/fr/afrique/20261122-mauritanie-le-gouvernement-soutient-un-projet-de-loi-pour-valoriser-le-secteur-de-l-artisanat",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-22T10:38:13+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Mauritanie, les autorités veulent franchir un nouveau cap pour le secteur de l'artisanat. Pour mieux valoriser ce secteur clé - largement informel et sans chiffres officiels sur son poids économique réel - un projet de loi abrogeant et remplaçant le code de l'artisanat de 2003 a été adopté en…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "ef66f4c43933",
+  "titre": "Football : l'Afrique affiche son soutien à Gianni Infantino",
+  "lien": "http://fr.africanews.com/2026/11/22/football-lafrique-affiche-son-soutien-a-gianni-infantino/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-22T10:36:27+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Samedi, lors de l'assemblée générale de la CAF au Nigeria, son président Patrice Motsepe a assuré que les 54 fédérations africaines"
+ },
+ {
+  "id": "ec2b7cd49f65",
+  "titre": "Galsen Urban Awards : Mia Guissé sacrée Vidéo de l’année, elle exprime sa gratitude",
+  "lien": "https://senego.com/galsen-urban-awards-mia-guisse-sacree-video-de-lannee-elle-exprime-sa-gratitude_2026658.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-22T10:34:24+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Mia Guissé a remporté le prix de la Vidéo de l’année aux Galsen Urban Awards. Dans une vidéo, la chanteuse a exprimé sa reconnaissance à ses fans et à ses soutiens.",
+  "categories": [
+   "Culture",
+   "People",
+   "Sénégal",
+   "Galsen Urban Awards",
+   "Mia Guisse"
+  ]
+ },
+ {
+  "id": "5b3927db3a7a",
+  "titre": "La parole se libère en public",
+  "lien": "https://lesoleil.sn/enquetes/reportages/la-parole-se-libere-en-public/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-22T10:34:12+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Bégaiement, trac, trou noir lors d’un discours : voilà quelques-unes des lacunes que les formateurs en prise de parole en public, en art oratoire ou en développement personnel essaient de corriger chez ceux qui en sentent le besoin. Ces derniers, au sortir de séances privées ou en groupe, reversent…",
+  "categories": [
+   "Reportages"
+  ]
+ },
+ {
+  "id": "dfe59a945376",
+  "titre": "Ligue 1 : Le Paris Saint-Germain enchaîne à Nice (3-2) mais perd Désiré Doué",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261122-ligue-1-le-paris-saint-germain-encha%C3%AEne-%C3%A0-nice-3-2-mais-perd-d%C3%A9sir%C3%A9-dou%C3%A9",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-22T10:33:01+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Victoire douce-amère pour le PSG à Nice samedi soir. Le club de la capitale, plus que jamais leader de Ligue 1, a perdu pour de longs mois Désiré Doué, gravement blessé à un genou.",
+  "categories": [
+   "Sports"
+  ]
+ },
+ {
+  "id": "be4baff1aa1e",
+  "titre": "« Le pays avait construit à l’avance » : Le succès des JOJ Dakar 2026 attribué à Macky Sall",
+  "lien": "https://www.senenews.com/actualites/le-pays-avait-construit-a-lavance-le-succes-des-joj-dakar-2026-attribue-a-macky-sall_607217.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-22T10:31:15+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Alliance pour la République (APR) revendique sa part dans la réussite des Jeux olympiques de la jeunesse (JOJ Dakar 2026). Dans une étude de sa Cellule analyses et prospective publiée en novembre, l'ancien parti au pouvoir défend l'idée de « Jeux réussis parce que le pays avait construit à…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "joj"
+  ]
+ },
+ {
+  "id": "2889acf0182e",
+  "titre": "Mali : ces femmes qui font l’économie",
+  "lien": "https://www.jeuneafrique.com/1861811/economie-entreprises/mali-ces-femmes-qui-font-leconomie/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-22T10:28:09+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Banque, mines, agro-industrie ou mobile money : au Mali, des femmes s’imposent à la tête d’entreprises et dans des secteurs stratégiques. Portraits."
+ },
+ {
+  "id": "553dc493a701",
+  "titre": "Quelle place pour la télévision en République tchèque au Cameroun et au Brésil?",
+  "lien": "https://www.rfi.fr/fr/podcasts/tour-du-monde-des-correspondants/20261122-quelle-place-pour-la-t%C3%A9l%C3%A9vision-en-r%C3%A9publique-tch%C3%A8que-au-cameroun-et-au-br%C3%A9sil",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2026-11-22T10:27:32+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Samedi 21 novembre 2026, c'était la Journée mondiale de la télévision. Quel rôle joue la télévision et quelle place occupe-t-elle encore dans les maisons de nos jours, avec le foisonnement du streaming, des sources d'informations, d'éducation et de divertissements diverses et variées ? C'est la…",
+  "categories": [
+   "Tour du monde des correspondants"
+  ]
+ },
+ {
+  "id": "a6119a8a1360",
+  "titre": "​Journée mondiale de la pêche : Amy Mara Dièye appelle les acteurs à privilégier le dialogue",
+  "lien": "https://www.pressafrik.com/​Journee-mondiale-de-la-peche-Amy-Mara-Dieye-appelle-les-acteurs-a-privilegier-le-dialogue_a314936.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-22T10:24:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La ministre des Pêches et de l’Économie maritime, Amy Mara Dièye, a appelé, hier samedi à Kaolack... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "24d65d5b8207",
+  "titre": "​Le Sénégal doit avancer ! (Professeur Mary Teuw Niane)",
+  "lien": "https://www.pressafrik.com/​Le-Senegal-doit-avancer--Professeur-Mary-Teuw-Niane_a314935.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-22T10:21:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Président de la République Bassirou Diomaye Diakhar Faye est déterminé à remettre le Sénégal su... www.pressafrik.com",
+  "categories": [
+   "Opinion"
+  ]
+ },
+ {
+  "id": "2de0869942ef",
+  "titre": "Cisjordanie : enquête ouverte par les autorités israéliennes après des attaques de colons ; Gadi Eisenkot dénonce un « terrorisme juif »",
+  "lien": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/11/22/cisjordanie-enquete-ouverte-par-les-autorites-israeliennes-apres-des-attaques-de-colons-gadi-eisenkot-denonce-un-terrorisme-juif_6814204_6325529.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-22T10:19:56+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans la nuit de samedi à dimanche, des véhicules et biens palestiniens ont été incendiés et vandalisés dans quatre villages de Cisjordanie, territoire palestinien occupé par Israël depuis 1967."
+ },
+ {
+  "id": "77c937651aeb",
+  "titre": "Loi de finances rectificative : les maires de Kiiraay font bloc derrière Diomaye",
+  "lien": "https://senego.com/loi-de-finances-rectificative-les-maires-de-kiiraay-font-bloc-derriere-diomaye_2026656.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-22T10:10:40+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Kaolack, des maires de six régions ont soutenu Bassirou Diomaye Faye après la mise en vigueur par décret de la LFR 2026 et salué le transfert de fonds aux collectivités.",
+  "categories": [
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "Collectivités territoriales"
+  ]
+ },
+ {
+  "id": "61b103b2e002",
+  "titre": "Guy Marius Sagna visé par une salve de critiques après son post sur le décret",
+  "lien": "https://senego.com/guy-marius-sagna-vise-par-une-salve-de-critiques-apres-son-post-sur-le-decret_2026654.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-22T10:10:36+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après son message sur le décret relatif à la loi de finances rectificative, Guy Marius Sagna a reçu de nombreuses critiques sur X, où son post a dépassé 45 000 vues.",
+  "categories": [
+   "Assemblée nationale",
+   "Buzz",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye"
+  ]
+ },
+ {
+  "id": "3128fb19c082",
+  "titre": "Ces maris qui redoutent de rentrer chez eux : récits d'une souffrance conjugale cachée",
+  "lien": "https://www.seneweb.com/fr/news/Dossier/ces-maris-qui-redoutent-de-rentrer-chez-eux-recits-dune-souffrance-conjugale-cachee_n_999004323.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-22T10:10:24+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Sénégal, derrière le vernis de la virilité et l'injonction sociale à toujours faire face, des hommes vivent le calvaire conjugal dans un silence pesant."
+ },
+ {
   "id": "2e8f1bbfec94",
   "titre": "Sénégal – INSEPS: 43 nouveaux managers sportifs diplômés du programme UCAD-FIFA-CIES",
   "lien": "https://senego.com/senegal-inseps-43-nouveaux-managers-sportifs-diplomes-du-programme-ucad-fifa-cies_2026646.html",
