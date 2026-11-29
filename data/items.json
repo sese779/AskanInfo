@@ -1,5 +1,338 @@
 [
  {
+  "id": "d921a5effb5e",
+  "titre": "Le Maghreb, nouvelle frontière des rivalités entre les monarchies du Golfe",
+  "lien": "https://www.jeuneafrique.com/1864008/politique/le-maghreb-nouvelle-frontiere-des-rivalites-entre-les-monarchies-du-golfe/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-29T17:04:16+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Si les pays du Golfe – Arabie saoudite et Émirats arabes unis en tête – s’intéressent de longue date à l’Afrique du Nord, leurs relations avec Rabat, Alger, Tunis et Tripoli sont très différentes. Un point commun, tout de même : le Maghreb doit choisir des partenaires qui lui procurent de réels…"
+ },
+ {
+  "id": "20cf078b14a7",
+  "titre": "Décès de Sagar Coly : Pastef rend hommage au maire d’Oulampane et appelle à la solidarité",
+  "lien": "https://senego.com/deces-de-sagar-coly-pastef-rend-hommage-au-maire-doulampane-et-appelle-a-la-solidarite_2029375.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T16:05:01+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Bureau politique de Pastef a réagi au décès de Sagar Coly, maire d’Oulampane, à travers un communiqué empreint d’émotion. Le parti a salué la mémoire d’un militant engagé et d’un homme de conviction, tout en appelant à un élan de solidarité envers sa famille, ses proches et les populations de la…",
+  "categories": [
+   "Actualités",
+   "Drame",
+   "Faits Divers",
+   "Sénégal",
+   "déc_s du maire d’Oulampane"
+  ]
+ },
+ {
+  "id": "ee37e7d62c56",
+  "titre": "Le knafeh, une douceur palestinienne croustillante et fondante",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261129-le-knafeh-une-douceur-palestinienne-croustillante-et-fondante",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-29T16:02:34+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le knafeh est un dessert emblématique de la pâtisserie orientale, à base de fromage. Il séduit par son mélange de textures croustillantes et fondantes et se déguste à toute heure de la journée."
+ },
+ {
+  "id": "699176909455",
+  "titre": "Élections en Espagne en direct : participation record, la droite espère un retour au pouvoir",
+  "lien": "https://www.france24.com/fr/europe/20261129-elections-legislatives-espagne-2026-direct-resultats",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-29T16:02:03+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Huit ans après son arrivée au pouvoir, le leader socialiste Pedro Sanchez a convoqué des élections législatives anticipées ce dimanche 29 novembre 2026. Crise du logement, grève générale, catastrophe ferroviaire d’Urda et affaires judiciaires visant son entourage ont marqué la campagne. Face à lui,…",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "0b031bc3a624",
+  "titre": "Royaume-Uni : la future reine, en rémission de cancer, expose ses fragilités comme rarement chez les « Royals »",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/29/royaume-uni-la-future-reine-en-remission-de-cancer-expose-ses-fragilites-comme-rarement-chez-les-royals_6816360_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-29T16:00:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Katherine, princesse de Galles, se livre sur son combat contre la maladie dans un documentaire, diffusé sur la BBC à partir de dimanche 29 novembre. Un rare exercice de franchise, pour une future reine très populaire auprès des Britanniques."
+ },
+ {
+  "id": "b47334a5985e",
+  "titre": "Espagne : \"Nous risquons de revenir plusieurs décennies en arrière\"",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261129-espagne-nous-risquons-de-revenir-plusieurs-d%C3%A9cennies-en-arri%C3%A8re",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-29T15:56:58+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Journée électorale en Espagne. Les élections législatives anticipées ont été convoquées par le Premier ministre Pedro Sanchez. Notre correspondante Maude Petit-Jové témoigne d'une forte participation à la mi-journée : 45,7 %, soit environ cinq points de plus qu'au même moment en 2023."
+ },
+ {
+  "id": "7b6121c25c28",
+  "titre": "Dissolution de l’Assemblée : Ce que le président Bassirou Diomaye Faye annoncera ce soir",
+  "lien": "https://www.senenews.com/actualites/dissolution-de-lassemblee-ce-que-le-president-bassirou-diomaye-faye-annoncera-ce-soir_608026.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-29T15:55:43+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, doit s'exprimer ce dimanche soir sur la RTS et iTV pour clarifier sa position sur la dissolution de l'Assemblée nationale. Selon nos informations, le chef de l'État entend dire sans détour que personne ne peut lui imposer une quelconque pression…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Bassirou Diomaye Faye"
+  ]
+ },
+ {
+  "id": "2acc8ac7a0ff",
+  "titre": "Gaza : \"Aucune preuve\" que les deux employés de MSF tués étaient membres du Hamas (MSF)",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261129-gaza-aucune-preuve-que-les-deux-employ%C3%A9s-de-msf-tu%C3%A9s-%C3%A9taient-membres-du-hamas-msf",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-29T15:54:31+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Notre invitée, Amande Bazerolle, responsable des opérations d'urgence en Palestine pour Médecins sans frontières (MSF), réagit à la mort de deux employés de l'ONG dans une frappe de l'armée israélienne, qui les a accusés d'être des \"terroristes\" du Hamas. \"Nous n'avons pas constaté de lien avec le…"
+ },
+ {
+  "id": "d518a26f972c",
+  "titre": "Visite présidentielle à Tambacounda : Diomaye Faye inaugure un centre horticole de 2,2 milliards CFA",
+  "lien": "https://www.seneweb.com/fr/news/Politique/visite-presidentielle-a-tambacounda-diomaye-faye-inaugure-un-centre-horticole-de-22-milliards-cfa_n_999005007.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-29T15:54:29+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a consacré ce dimanche 29 novembre la deuxième journée de sa visite dans la région de Tambacounda à l'agriculture, avec l'inauguration du Centre d…"
+ },
+ {
+  "id": "0abd269909ae",
+  "titre": "Le maire d’Oulampane Sagar Coly succombe à ses blessures après une violente agression",
+  "lien": "https://senego.com/le-maire-doulampane-sagar-coly-succombe-a-ses-blessures-apres-une-violente-agression_2029373.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T15:41:06+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’ancien maire d’Oulampane, Sagar Coly, est mort après avoir été grièvement brûlé lors d’une agression à son domicile familial. Il était soigné à Ziguinchor.",
+  "categories": [
+   "Bignona",
+   "Faits Divers",
+   "Sénégal",
+   "faits-divers",
+   "Oulampane"
+  ]
+ },
+ {
+  "id": "08f840204c66",
+  "titre": "​Oulampane : le maire Sagar Coly succombe à ses graves brûlures après une violente agression",
+  "lien": "https://www.pressafrik.com/​Oulampane-le-maire-Sagar-Coly-succombe-a-ses-graves-brulures-apres-une-violente-agression_a315259.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-29T15:36:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La commune d’Oulampane, dans le département de Bignona (sud), est plongée dans le deuil. L... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "741a90b3b6b8",
+  "titre": "Diomaye fera face aux équipes de la rts sur des questions d’actualité",
+  "lien": "https://www.rewmi.com/diomaye-fera-face-aux-equipes-de-la-rts-sur-des-questions-dactualite/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-11-29T15:34:09+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Président Diomaye va faire face aux équipes de la télévision nationale, pour une interview dans le sillage de sa tournée économique au Sénégal Oriental. L’annonce est faite par la Présidence de la République sur Facebook et reprise par de nombreux médias ainsi que sur les réseaux sociaux, sans…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "b5fc3e78fc4a",
+  "titre": "Grèce : plus d'un millier de migrants secourus au large de la Crète",
+  "lien": "https://www.france24.com/fr/europe/20261129-gr%C3%A8ce-plus-de-1-000-migrants-sauvetage-large-de-la-cr%C3%AAte-m%C3%A9diterrann%C3%A9e",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-29T15:33:01+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plus d'un millier de migrants ont été secourus ce week-end lors d'opérations de sauvetage menées au large de la Crète, et deux personnes ont été retrouvées mortes. La plus grande île de Grèce est devenue un point d'arrivée de nouvelles voies migratoires en provenance de Libye. Le ministre grec des…",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "f42ca5405747",
+  "titre": "Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/29/israel-la-justice-va-demander-la-peine-de-mort-contre-le-meurtrier-palestinien-presume-d-un-colon-une-premiere_6816356_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-29T15:30:55+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Il s’agit du premier acte d’accusation déposé en Israël depuis l’entrée en vigueur d’une loi, décriée, en mai, sous l’impulsion du ministre sortant de la sécurité intérieure, Itamar Ben Gvir, figure de l’extrême droite."
+ },
+ {
+  "id": "c1396fc288e7",
+  "titre": "A Taïwan, les élections locales confirment la progression du DPP, opposé à Pekin",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/29/a-taiwan-les-elections-locales-confirment-la-progression-du-dpp-oppose-a-pekin_6816355_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-29T15:30:03+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Parti démocrate progressiste, au gouvernement depuis 2016, a progressé sans cependant parvenir, lors du scrutin du 28 novembre, à remporter les mairies emblématiques de Taipei et de New Taipei City, restées sous contrôle du Kouomintang."
+ },
+ {
+  "id": "78b5fc2340b6",
+  "titre": "ANACIM : de faibles pluies possibles de Kaffrine à Dakar en fin de soirée",
+  "lien": "https://senego.com/anacim-de-faibles-pluies-possibles-de-kaffrine-a-dakar-en-fin-de-soiree_2029371.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T15:28:40+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le bulletin météo prévoit un ciel nuageux sur la majeure partie du Sénégal et de faibles pluies possibles en soirée, de Kaffrine à Dakar.",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Anacim",
+   "Dakar",
+   "Kaffrine"
+  ]
+ },
+ {
+  "id": "d75916afb7ae",
+  "titre": "​Frontière Sénégal-Guinée-Bissau : des patrouilles conjointes pour affirmer la souveraineté des deux pays",
+  "lien": "https://www.pressafrik.com/​Frontiere-Senegal-Guinee-Bissau-des-patrouilles-conjointes-pour-affirmer-la-souverainete-des-deux-pays_a315258.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-29T15:28:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le commandement de la Zone militaire n°5 de Ziguinchor et celui de la région de Cacheu ont achev... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "fed03daa9f81",
+  "titre": "URGENT : Enfermé et brûlé vif par sa femme, le maire Sagar Coly est finalement décédé",
+  "lien": "https://www.senenews.com/actualites/urgent-enferme-et-brule-vif-par-sa-femme-le-maire-sagar-coly-est-finalement-decede_608025.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-29T15:25:26+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'émotion est vive dans la commune d'Oulampane et bien au-delà. Le maire Sagar Coly, grièvement brûlé lors d'une agression survenue à son domicile, est décédé des suites de ses blessures. Il avait été pris en charge en réanimation après un premier transfert, et son évacuation vers Dakar, décidée…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Sagar Coly"
+  ]
+ },
+ {
+  "id": "88bc4c3cc910",
+  "titre": "ANACIM : De la pluie annoncée pour ce dimanche, voici les localités concernées",
+  "lien": "https://www.senenews.com/meteo/anacim-de-la-pluie-annoncee-pour-ce-dimanche-voici-les-localites-concernees_608024.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-29T15:18:59+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Selon le bulletin de l'ANACIM valable du dimanche 29 novembre à 12 h au lundi 30 novembre à 12 h, le ciel restera globalement nuageux sur la majeure partie du pays. Des pluies faibles pourraient encore se produire en fin de soirée, de Kaffrine à Dakar. Le temps reste instable au Sénégal. Pour les…",
+  "categories": [
+   "Meteo",
+   "Sénégal - Actualités",
+   "Société",
+   "Pluie"
+  ]
+ },
+ {
+  "id": "12725f07f678",
+  "titre": "Trafic présumé d’iPhones volés : « Rassoul » arrêté pour usurpation d’identité de policiers et gendarmes",
+  "lien": "https://senego.com/trafic-presume-diphones-voles-rassoul-arrete-pour-usurpation-didentite-de-policiers-et-gendarmes_2029367.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T15:13:19+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La Section de recherches (SR) de Dakar a procédé, le 26 novembre 2026, à l’interpellation de Mouhamadou Moustapha Biaye, alias « Rassoul », soupçonné d’usurper l’identité de policiers et de gendarmes pour soutirer des informations confidentielles à des victimes de vols de téléphones. Cette…",
+  "categories": [
+   "Actualités",
+   "Faits Divers",
+   "Iphone",
+   "Policier",
+   "Trafic"
+  ]
+ },
+ {
+  "id": "c54bc23eab40",
+  "titre": "Oulampane : le maire Sagar Coly a finalement succombé à ses blessures",
+  "lien": "https://www.seneweb.com/fr/news/Societe/oulampane-le-maire-sagar-coly-a-finalement-succombe-a-ses-blessures_n_999005006.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-29T15:07:08+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le maire de la commune d’Oulampane, Sagar Coly, est décédé des suites de ses blessures après avoir été grièvement brûlé lors d’une violente agression à son domicile familial.Admis en réanimation à l’h…"
+ },
+ {
   "id": "7691618b60cb",
   "titre": "Une interview du Président Bassirou Diomaye Faye annoncée aujourd’hui à 21 heures",
   "lien": "https://lesoleil.sn/actualites/une-interview-du-president-bassirou-diomaye-faye-annoncee-aujourdhui-a-21-heures/",
@@ -15,6 +348,19 @@
    "Actualités",
    "Politique"
   ]
+ },
+ {
+  "id": "a793de902c32",
+  "titre": "CPI : Human Rights Watch appelle les pays africains à soutenir la Cour",
+  "lien": "http://fr.africanews.com/2026/11/29/cpi-human-rights-watch-appelle-les-pays-africains-a-soutenir-la-cour/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-29T15:03:46+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Human Rights Watch (HRW) appelle les pays africains membres de la Cour pénale internationale (CPI) à réaffirmer leur soutien à l'institution. Dans un communiqué publié le 26 novembre, l'organisation de défense des droits humains les exhorte à protéger l'indépendance de la Cour."
  },
  {
   "id": "f9a54854190b",
@@ -53,6 +399,19 @@
   "site_source": "https://www.seneweb.com",
   "date": "2026-11-29T14:52:57+00:00",
   "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Nous tenons à apporter des précisions importantes concernant la situation de la jeunesse de Kiiraay-Les patriotes républicains et des alliés dans le département de Thiès."
+ },
+ {
+  "id": "27d094fc9eae",
+  "titre": ".",
+  "lien": "https://www.seneweb.com/fr/news/Actualites/-32_n_999005004.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-29T14:52:57+00:00",
+  "rubrique": "Actualité",
   "zone": null,
   "diaspora": false,
   "secondaire": false,
@@ -1096,19 +1455,6 @@
   "id": "900b56a844c2",
   "titre": "Déplacement de Bassirou Diomaye Faye à Nettéboulou : couac organisationnel et colère des correspondants régionaux",
   "lien": "https://www.seneweb.com/fr/news/Politique/deplacement-de-bassirou-diomaye-faye-a-netteboulou-couac-organisationnel-et-colere-des-correspondants-regionaux_n_999004994.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-29T12:23:51+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En déplacement économique dans la région de Tambacounda depuis samedi, le président de la République, Bassirou Diomaye Faye, s’est rendu ce dimanche 29 novembre 2026 à Nettéboulou pour inaugurer un centre de formation en horticulture."
- },
- {
-  "id": "be81989de236",
-  "titre": ".",
-  "lien": "https://www.seneweb.com/fr/news/Actualites/-31_n_999004994.html",
   "source": "Seneweb",
   "site_source": "https://www.seneweb.com",
   "date": "2026-11-29T12:23:51+00:00",
@@ -76086,457 +76432,5 @@
   "categories": [
    "Télévision"
   ]
- },
- {
-  "id": "7e250bd40706",
-  "titre": "Soudan : l’Ethiopie mise en cause dans des frappes de drones sur des zones résidentielles et un bâtiment de l’ONU à Khartoum",
-  "lien": "https://www.lemonde.fr/afrique/article/2026/11/22/soudan-l-ethiopie-mise-en-cause-dans-des-frappes-de-drones-sur-des-zones-residentielles-et-un-batiment-de-l-onu-a-khartoum_6814229_3212.html",
-  "source": "Le Monde Afrique",
-  "site_source": "https://www.lemonde.fr/afrique/",
-  "date": "2026-11-22T16:03:40+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au début de novembre, le Soudan avait annoncé avoir saisi le Conseil de sécurité de l’ONU et l’Union africaine, accusant le pays voisin de soutenir les paramilitaires des Forces de soutien rapide (FSR), qui s’opposent à l’armée soudanaise depuis 2023 dans une guerre meurtrière."
- },
- {
-  "id": "f29449b8d4e5",
-  "titre": "Macky Sall, le nom qui revient pour la tête de la Francophonie",
-  "lien": "https://www.seneplus.com/article/macky-sall-le-nom-qui-revient-pour-la-tete-de-la-francophonie",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-22T16:03:24+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Macky Sall, le nom qui revient pour la tête de la Francophonie Farid Akele Sun, 11/22/2026 - 16:03"
- },
- {
-  "id": "4b7b7731a366",
-  "titre": "\"Mon fils a été violé à l'école et forcé de jurer de cacher ce qui s'était passé\"",
-  "lien": "https://www.bbc.com/afrique/articles/cm4g137kz7vwo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Afrique",
-  "site_source": "https://www.bbc.com/afrique",
-  "date": "2026-11-22T16:03:15+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les abus sexuels commis sur des enfants dans des écoles religieuses au Bangladesh ont mis en lumière les souffrances endurées par les victimes et leurs familles. Un père, Khairul Bashar, a exprimé sa douleur et sa colère face aux sévices subis par son fils : \"je ne peux supporter ce qui est arrivé…"
- },
- {
-  "id": "828123bb93ca",
-  "titre": "La revue « Hérodote » cartographie la géopolitique des infrastructures numériques",
-  "lien": "https://www.lemonde.fr/idees/article/2026/11/22/la-revue-herodote-cartographie-la-geopolitique-des-infrastructures-numeriques_6814227_3232.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-22T16:00:18+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Malgré son apparente immatérialité, le cyberespace repose sur des infrastructures physiques (câbles, serveurs) ancrées dans des territoires et soumises à leurs lois. Le trimestriel consacre un numéro à ces réseaux méconnus pour en dévoiler les enjeux de pouvoir."
- },
- {
-  "id": "82d08491b15e",
-  "titre": "Forces armées : Diomaye participe à la randonnée pédestre annuelle des militaires",
-  "lien": "https://www.xibaaru.sn/forces-armees-diomaye-participe-a-la-randonnee-pedestre-annuelle-des-militaires/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-11-22T16:00:10+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le président de la République, Bassirou Diomaye Faye, a pris part, ce dimanche 22 novembre 2026, à la randonnée pédestre annuelle des Forces armées. Cette participation intervient quelques jours après la célébration…",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "f50d0d64bfcd",
-  "titre": "Aux Etats-Unis, Melat Kiros, 29 ans, démocrate, socialiste et première femme de la génération Z à entrer au Congrès",
-  "lien": "https://www.lemonde.fr/international/article/2026/11/22/aux-etats-unis-melat-kiros-29-ans-democrate-socialiste-et-premiere-femme-de-la-generation-z-a-entrer-au-congres_6814225_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-22T16:00:04+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Née en Ethiopie et élue à la Chambre des représentants lors des midterms dans le Colorado, cette ex-avocate incarne une jeune génération de parlementaires qui renouvellent aussi bien la forme que le fond de leurs messages."
- },
- {
-  "id": "f9258ce2f1c7",
-  "titre": "Sahara occidental : derrière le vote à l’ONU, le bras de fer entre Washington et Moscou",
-  "lien": "https://www.jeuneafrique.com/1862684/politique/sahara-occidental-derriere-le-vote-a-lonu-le-bras-de-fer-entre-washington-et-moscou/",
-  "source": "Jeune Afrique",
-  "site_source": "https://www.jeuneafrique.com",
-  "date": "2026-11-22T16:00:00+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En visite à Rabat après le veto russe au renouvellement de la Minurso, l’émissaire américain Mike Waltz entend garder la main sur le dossier. Washington s’efforce d’imposer son agenda diplomatique face aux ambitions de Moscou."
- },
- {
-  "id": "744aec4b4a6f",
-  "titre": "Cisjordanie : quatre villages palestiniens visés par des incendies attribués à des colons israéliens",
-  "lien": "http://fr.africanews.com/2026/11/22/cisjordanie-quatre-villages-palestiniens-vises-par-des-attaques-presumees-de-colons/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-11-22T15:57:39+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En Cisjordanie occupée, des voitures calcinées, des camions incendiés et des inscriptions anti-Arabes ont été découverts dimanche 22 novembre 2026 dans plusieurs villages palestiniens, après des attaques nocturnes attribuées par des militants locaux à des colons israéliens."
- },
- {
-  "id": "e3a693a8b407",
-  "titre": "Budget : Macron envisage d'inscrire une \"règle d'or\" dans la Constitution",
-  "lien": "https://www.france24.com/fr/info-en-continu/20261122-macron-pourrait-faire-inscrire-sur-une-r%C3%A8gle-d-or-dans-la-constitution",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-22T15:54:26+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Emmanuel Macron va-t-il graver dans la Constitution une \"règle d'or\" budgétaire ? Le projet, évoqué dimanche dans la presse, lui permettrait de quitter l'Elysée sur une mesure emblématique, rassurante pour les marchés, mais il est aussi raillé pour son arrivée tardive face à une dette publique sans…"
- },
- {
-  "id": "54a14cd1f6bc",
-  "titre": "Moussa Bala Fofana annonce un projet de rénovation urbaine à Touba, avec des fonds étrangers envisagés",
-  "lien": "https://senego.com/moussa-bala-fofana-annonce-un-projet-de-renovation-urbaine-a-touba-avec-des-fonds-etrangers-envisages_2026738.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-22T15:53:49+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Touba, Moussa Bala Fofana indique qu’un projet de rénovation urbaine, encore en préparation, pourrait s’accompagner d’investissements directs étrangers structurés.",
-  "categories": [
-   "Diourbel",
-   "Éducation",
-   "Religion",
-   "Sénégal",
-   "école Nouroul Makhidi"
-  ]
- },
- {
-  "id": "521157f5853c",
-  "titre": "El Hierro : trois pirogues parties du Sénégal débarquent 179 migrants à La Restinga",
-  "lien": "http://www.ndarinfo.com/El-Hierro-trois-pirogues-parties-du-Senegal-debarquent-179-migrants-a-La-Restinga_a47306.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-11-22T15:53:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Trois pirogues parties de Saint-Louis, de la région de Thiès et de Mboro ont débarqué dimanche 179 personnes, dont 18 mineurs, a...",
-  "categories": [
-   "+ D'ACTU"
-  ]
- },
- {
-  "id": "c1957f866e64",
-  "titre": "Saraya : quatre orpailleurs arrêtés après la destruction de câbles de fibre optique de la Sonatel",
-  "lien": "https://www.seneweb.com/fr/news/Societe/saraya-quatre-orpailleurs-arretes-apres-la-destruction-de-cables-de-fibre-optique-de-la-sonatel_n_999004345.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-22T15:52:50+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La brigade de recherches de la compagnie de gendarmerie de Saraya a arrêté quatre orpailleurs , L."
- },
- {
-  "id": "ae69848d551a",
-  "titre": "De la pêche aux réseaux de passeurs : comment la crise halieutique alimente l'émigration clandestine",
-  "lien": "https://www.seneweb.com/fr/news/Societe/de-la-peche-aux-reseaux-de-passeurs-comment-la-crise-halieutique-alimente-lemigration-clandestine_n_999004344.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-22T15:50:35+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dans un mémorandum rendu public à Kaolack ce samedi 21 novembre 2026, l’Union nationale des acteurs de la pêche artisanale du Sénégal (UNAPAS) tire la sonnette d’alarme face à l’asphyxie du secteur."
- },
- {
-  "id": "23c198f958f6",
-  "titre": "EN DIRECT, guerre en Ukraine : les secours « poursuivent leur intervention » après l’attaque d’un immeuble d’habitation par un drone russe, près de Kiev",
-  "lien": "https://www.lemonde.fr/international/live/2026/11/22/en-direct-guerre-en-ukraine-les-secours-poursuivent-leurs-interventions-apres-l-attaque-d-un-immeuble-d-habitation-par-un-drone-russe-pres-de-kiev_6814183_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-22T15:44:58+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’attaque d’un immeuble de cinq étages par un drone russe à Dymer – au nord de Kiev – a tué deux personnes, et onze autres sont portées disparues."
- },
- {
-  "id": "6113e3335036",
-  "titre": "Cisjordanie occupée : Eisenkot condamne des attaques de colons et dénonce un \"terrorisme juif\"",
-  "lien": "https://www.france24.com/fr/moyen-orient/20261122-cisjordanie-occup%C3%A9e-eisenkot-condamne-des-attaques-de-colons-et-d%C3%A9nonce-un-terrorisme-juif",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-22T15:42:24+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Une enquête a été ouverte dimanche par les autorités israéliennes après des incendies de véhicules palestiniens et des graffitis sur les murs dans quatre villages de Cisjordanie occupée. Gadi Eisenkot, chargé de former le prochain gouvernement israélien, a dénoncé un \"terrorisme juif\".",
-  "categories": [
-   "Moyen-Orient"
-  ]
- },
- {
-  "id": "1697fc17a706",
-  "titre": "​ ONU : deux puissances dotées du veto rejettent la candidature de Rebeca Grynspan",
-  "lien": "https://www.pressafrik.com/​-ONU-deux-puissances-dotees-du-veto-rejettent-la-candidature-de-Rebeca-Grynspan_a314946.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-22T15:35:00+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La candidature de la Costaricienne Rebeca Grynspan au poste de secrétaire générale d... www.pressafrik.com",
-  "categories": [
-   "Monde"
-  ]
- },
- {
-  "id": "ff95c401c7fa",
-  "titre": "LaLiga : Pape Gueye et Villarreal renversés par le FC Barcelone (3-2)",
-  "lien": "https://wiwsport.com/2026/11/22/laliga-pape-gueye-et-villarreal-renverses-par-le-fc-barcelone-3-2/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-11-22T15:32:19+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Malgré un très bon début de match, Villareal a perdu ce dimanche au Camp Nou face au FC Barcelone. Le sous-marin jaune a ainsi concédé sa sixième défaite en treize journées de Liga. Peu d’équipes en Liga auraient réussi à rattraper un retard de deux buts. Complètement déconnectés en…",
-  "categories": [
-   "Gaindés Football"
-  ]
- },
- {
-  "id": "2ae320b27d8b",
-  "titre": "La langue des barbares de Fara Njaay, un récit entre romanesque, réflexion philosophique et poétique du réel",
-  "lien": "https://www.seneplus.com/article/la-langue-des-barbares-de-fara-njaay-un-recit-entre-romanesque-reflexion-philosophique-et",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-22T15:31:43+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La langue des barbares de Fara Njaay, un récit entre romanesque, réflexion philosophique et poétique du réel Farid Akele Sun, 11/22/2026 - 15:31"
- },
- {
-  "id": "ea4a7f0519aa",
-  "titre": "​Touba : l’État prépare un vaste projet de rénovation et de restructuration urbaine",
-  "lien": "https://www.pressafrik.com/​Touba-l-Etat-prepare-un-vaste-projet-de-renovation-et-de-restructuration-urbaine_a314945.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-22T15:31:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le ministre de l’Urbanisme, des Collectivités territoriales et de l’Aménagement des territoires... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "f3f6a60c7d8d",
-  "titre": "Génocide des Rohingyas : La CIJ condamne le Myanmar, à l’initiative de la Gambie",
-  "lien": "https://lesoleil.sn/actualites/genocide-des-rohingyas-la-cij-condamne-le-myanmar-a-linitiative-de-la-gambie/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-22T15:27:11+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Cour internationale de Justice (CIJ) a reconnu, le 19 novembre 2026, que le Myanmar avait commis un génocide contre les Rohingyas dans l’État de Rakhine, lors des opérations militaires de 2017. Une décision historique obtenue à la suite de la plainte déposée par la Gambie, le 11 novembre 2019,…",
-  "categories": [
-   "Actualités",
-   "International"
-  ]
- },
- {
-  "id": "12a40011f1ab",
-  "titre": "Le plan de Balla Gaye 2 pour affronter Ada Fass",
-  "lien": "https://www.seneplus.com/article/le-plan-de-balla-gaye-2-pour-affronter-ada-fass",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-22T15:26:09+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le plan de Balla Gaye 2 pour affronter Ada Fass Farid Akele Sun, 11/22/2026 - 15:26"
- },
- {
-  "id": "8983e895e17b",
-  "titre": "Liga espagnole : le Barça réussit une belle remontada et conserve son avance",
-  "lien": "https://www.seneweb.com/fr/news/Sport/liga-espagnole-le-barca-reussit-une-belle-remontada-et-conserve-son-avance_n_999004343.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-22T15:23:12+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après la victoire arrachée par le Real Madrid face au Celta Vigo (2-1), le FC Barcelone se devait de réagir à domicile contre Villarreal de Pape Gueye."
- },
- {
-  "id": "6aa579e9979d",
-  "titre": "Richard Toll : une carabine et 32 cartouches saisies, trois malfaiteurs arrêtés par la police après la résistance de l'un d'eux",
-  "lien": "https://www.seneweb.com/fr/news/Societe/richard-toll-une-carabine-et-32-cartouches-saisies-trois-malfaiteurs-arretes-par-la-police-apres-la-resistance-de-lun-deux_n_999004342.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-22T15:21:38+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les éléments de la brigade de recherches du commissariat urbain de Richard Toll ont arrêté trois individus à la suite d'une course-poursuite nocturne."
- },
- {
-  "id": "9ab4445dd686",
-  "titre": "RDC: le cardinal Ambongo contraint de délocaliser la célébration de la Journée diocésaine de la jeunesse",
-  "lien": "https://www.rfi.fr/fr/afrique/20261122-rdc-le-cardinal-ambongo-contraint-de-d%C3%A9localiser-la-c%C3%A9l%C3%A9bration-de-la-journ%C3%A9e-dioc%C3%A9saine-de-la-jeunesse",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-22T15:14:25+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En République démocratique du Congo (RDC), la tension monte d’un cran entre le pouvoir et l’Église catholique. Ce dimanche 22 novembre, les autorités ont empêché la célébration d’une messe du cardinal Fridolin Ambongo qui devait s’adresser aux jeunes de son archidiocèse au stade Tata Raphaël, à…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "ec7c1c04ae98",
-  "titre": "Maurice : la chaleur et la sécheresse menacent la production agricole",
-  "lien": "http://fr.africanews.com/2026/11/22/maurice-la-chaleur-et-la-secheresse-menacent-la-production-agricole/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-11-22T15:13:56+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À la périphérie de Port-Louis, les températures élevées freinent la croissance des légumes. Une entreprise agricole locale évalue ses pertes à environ 40 %"
- },
- {
-  "id": "0d52a2c094ee",
-  "titre": "Richard-Toll : Trois individus arrêtés avec une carabine, 32 munitions et un arsenal d’armes blanches (Photos)",
-  "lien": "https://senego.com/richard-toll-trois-individus-arretes-avec-une-carabine-32-munitions-et-un-arsenal-darmes-blanches-photos_2026724.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-22T15:13:38+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Une intervention nocturne du Commissariat urbain de Richard-Toll a permis l’interpellation de trois individus, la saisie d’une carabine, de 32 munitions de calibre 12, de machettes et de plusieurs outils pouvant servir à des actes criminels. Deux autres suspects sont toujours en fuite. Le…",
-  "categories": [
-   "Actualités",
-   "Défense",
-   "Faits Divers",
-   "Sécurité",
-   "Sénégal"
-  ]
- },
- {
-  "id": "f2e67a6279b8",
-  "titre": "LFR 2026 : Cheikh Bamba Dièye défend la nécessité de permettre à Diomaye Faye d’exercer son mandat",
-  "lien": "https://senego.com/lfr-2026-cheikh-bamba-dieye-defend-la-necessite-de-permettre-a-diomaye-faye-dexercer-son-mandat_2026723.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-22T15:11:50+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Cheikh Bamba Dièye a défendu la décision du président Bassirou Diomaye Faye de mettre en vigueur, par décret, la loi de finances rectificative (LFR) 2026, rejetée par l’Assemblée nationale. Invité du « Grand Jury » ce dimanche 22 novembre, le directeur général de l’AIBD estime que les divergences…",
-  "categories": [
-   "Actualités",
-   "Politique",
-   "Cheikh Bamba Dièye",
-   "décret",
-   "LFR 2026"
-  ]
- },
- {
-  "id": "81df7946d40e",
-  "titre": "Diplomatie culturelle : Maliwata dévoile « Renaissance, l'époque bleue » à la chancellerie ivoirienne",
-  "lien": "https://www.seneweb.com/fr/news/Culture/diplomatie-culturelle-maliwata-devoile-renaissance-lepoque-bleue-a-la-chancellerie-ivoirienne_n_999004341.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-22T15:09:20+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En marge de la 16e Biennale de l’Art africain contemporain de Dakar, la chancellerie de Côte d’Ivoire au Sénégal a accueilli, ce vendredi 20 novembre 2026, le vernissage de l’exposition « Renaissance,…"
- },
- {
-  "id": "7d477af9185f",
-  "titre": "Le wolof gagne du terrain, le français recule au Sénégal",
-  "lien": "https://www.seneplus.com/article/le-wolof-gagne-du-terrain-le-francais-recule-au-senegal",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-22T15:08:39+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le wolof gagne du terrain, le français recule au Sénégal Farid Akele Sun, 11/22/2026 - 15:08"
- },
- {
-  "id": "d6fc3e9fbd23",
-  "titre": "Hadizatou Issiaka Yacouba: De banquière à artiste plasticienne",
-  "lien": "https://lesoleil.sn/actualites/hadizatou-issiaka-yacouba-de-banquiere-a-artiste-plasticienne/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-22T15:07:24+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La biennale de l’art africain contemporain est toujours un espace de rencontre, d’échanges, d’expression artistique et de découverte.Pour cette 16ème édition, dans le programme OFF,parmi les artistes invités figure Hadizatou Issiaka Yacouba, une artiste nigérienne de 40 ans, autodidacte, mariée et…",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "66b968e01222",
-  "titre": "Migration irrégulière : le paradoxe des jeunes Sénégalais devenus ouvriers agricoles en Espagne",
-  "lien": "https://www.seneweb.com/fr/news/Immigration/migration-irreguliere-le-paradoxe-des-jeunes-senegalais-devenus-ouvriers-agricoles-en-espagne_n_999004340.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-22T15:07:02+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Invité du Jury du dimanche (JDD) sur iRadio, l’ingénieur polytechnicien Abdoul Aziz Guèye a pointé du doigt une contradiction majeure : voir des jeunes Sénégalais risquer leur vie en mer pour finaleme…"
  }
 ]
