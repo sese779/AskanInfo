@@ -1,5 +1,25 @@
 [
  {
+  "id": "960c0a057a20",
+  "titre": "Coalition de l’opposition : Cheikhna Keïta conteste le mandat de Barthélémy Dias",
+  "lien": "https://senego.com/coalition-de-lopposition-cheikhna-keita-conteste-le-mandat-de-barthelemy-dias_2029459.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T20:30:20+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Cheikhna Keïta estime que Barthélémy Dias n’a pas reçu mandat pour annoncer une coalition avec Macky Sall et Idrissa Seck. Il pose comme condition une alternative crédible.",
+  "categories": [
+   "Politique",
+   "Sénégal",
+   "Barthélemy Dias",
+   "Cheikhna Këita",
+   "Idrissa Seck"
+  ]
+ },
+ {
   "id": "4dbb9abc5dc0",
   "titre": "INP : Les techniciens et travailleurs de l’agriculture menacent de paralyser les activités après le limogeage d’un délégué du personnel",
   "lien": "https://www.seneweb.com/fr/news/Societe/inp-les-techniciens-et-travailleurs-de-lagriculture-menacent-de-paralyser-les-activites-apres-le-limogeage-dun-delegue-du-personnel_n_999005026.html",
@@ -425,6 +445,22 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Les bureaux de vote pour les élections législatives viennent de fermer en Espagne. Nous en parlons avec notre envoyée spéciale Pauline Godart."
+ },
+ {
+  "id": "a1aa25d7ad33",
+  "titre": "Canaries : la justice alerte sur les mineurs migrants partis sans tuteur légal",
+  "lien": "http://www.ndarinfo.com/Canaries-la-justice-alerte-sur-les-mineurs-migrants-partis-sans-tuteur-legal_a47373.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-11-29T19:30:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La procureure chargée des étrangers de Las Palmas, Teseida García, alerte sur le sort de dizaines d'enfants sénégalais, gambiens o...",
+  "categories": [
+   "Actualité nationale"
+  ]
  },
  {
   "id": "711078643c27",
@@ -77035,21 +77071,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Le derby du Sine entre les Guelwaars de Fatick, leaders du championnat avant la 6e journée, et le Jamono Fatick, leur dauphin, constituait l’affiche phare du week-end en Ligue 2."
- },
- {
-  "id": "7a731650f190",
-  "titre": "Caroline Toby : \"sans vidéosurveillance, Michel Zecler aurait été victime d'une erreur judiciaire\"",
-  "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261122-caroline-toby-sans-vid%C3%A9osurveillance-michel-zecler-aurait-%C3%A9t%C3%A9-victime-d-une-erreur-judiciaire",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-22T20:30:18+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le producteur Michel Zecler avait été passé à tabac en 2020 par trois policiers dans l'entrée de son studio d'enregistrement à Paris. Les policiers avaient établi un faux procès-verbal l'accusant de violences; or les images de vidéosurveillance avaient invalidé leur version. Les policiers viennent…",
-  "categories": [
-   "Au cœur de l’info, l’invité"
-  ]
  }
 ]
