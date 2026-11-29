@@ -1,5 +1,101 @@
 [
  {
+  "id": "2a6e3d2bf53d",
+  "titre": "Soudan : reportage à El-Obeid, où l’armée veut reprendre l’offensive",
+  "lien": "https://www.jeuneafrique.com/1865158/politique/soudan-reportage-a-el-obeid-ou-larmee-veut-reprendre-loffensive/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-29T07:59:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après près de trois ans de combats et de tentatives d’encerclement par les Forces de soutien rapide (FSR), cette ville du Kordofan retrouve progressivement une activité normale. Mais la proximité du front continue de peser, tandis que l’armée soudanaise veut s’appuyer sur la ville pour poursuivre…"
+ },
+ {
+  "id": "6e716a3f39f3",
+  "titre": "Quand les mots augmentent les maux",
+  "lien": "https://lesoleil.sn/societe/quand-les-mots-augmentent-les-maux/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-29T07:00:04+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Du 25 novembre au 10 décembre, les 16 jours d’activisme contre les violences faites aux femmes et aux filles rappellent l’urgence de lutter contre toutes les formes de violences faites aux femmes et aux filles. Parmi elles, la violence morale ou psychologique, trop souvent invisible, laisse…",
+  "categories": [
+   "Société",
+   "16 jours d'activisme contre les violence",
+   "Violences psychologiques"
+  ]
+ },
+ {
+  "id": "627b6d5a148d",
+  "titre": "Suisse : un référendum décisif sur l’assouplissement des exportations d’armes",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/29/suisse-un-referendum-decisif-sur-l-assouplissement-des-exportations-d-armes_6816319_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-29T06:44:02+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cet assouplissement doit, selon ses partisans, préserver la compétitivité de l’industrie suisse de défense. Même en cas de victoire du oui, les livraisons directes à l’Ukraine resteraient interdites et les transferts par des pays tiers soumis à des restrictions."
+ },
+ {
+  "id": "2b55b09cb4e2",
+  "titre": "Mike Love, cofondateur des Beach Boys, est mort à 85 ans",
+  "lien": "https://www.france24.com/fr/culture/20261129-mike-love-cofondateur-des-beach-boys-est-mort-%C3%A0-85-ans",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-29T06:29:06+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Il a popularisé la musique surf : le chanteur et cofondateur des Beach Boys, Mike Love, est mort à l'âge de 85 ans, a annoncé son attachée de presse samedi.",
+  "categories": [
+   "Culture"
+  ]
+ },
+ {
+  "id": "4c74c7e5b25b",
+  "titre": "« Il était dans un tel état de grâce... » : la soirée « exceptionnelle » d'Abdallah Sima, auteur d'un quintuplé insensé contre Angers",
+  "lien": "https://www.lequipe.fr/Football/Article/Le-jour-de-gloire-d-abdallah-sima-auteur-d-un-quintuple-historique-qui-relance-lens/1747078#at_medium=RSS_feeds",
+  "source": "L'Équipe",
+  "site_source": "https://www.lequipe.fr",
+  "date": "2026-11-29T06:27:32+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégalais Abdallah Sima a marqué un quintuplé avec Lens à Angers, samedi. Il entre dans l'histoire de la Ligue 1 et compte parmi les joueurs les plus prolifiques du XXIe siècle sur un match. Mais il a surtout permis à son équipe de sortir enfin du trou.",
+  "categories": [
+   "Foot, Ligue 1, Lens"
+  ]
+ },
+ {
+  "id": "f6662a5c7de0",
+  "titre": "Ousmane Sonko mobilise Pastef autour d’un million de cartes de membre",
+  "lien": "https://senego.com/ousmane-sonko-mobilise-pastef-autour-dun-million-de-cartes-de-membre_2029259.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-29T06:14:54+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Ousmane Sonko remobilise Pastef autour d’un objectif d’un million d’adhérents, d’un meeting à Thiès le 6 décembre 2026 et d’un score supérieur à 60 % en 2029.",
+  "categories": [
+   "Élections",
+   "Politique",
+   "Sénégal",
+   "cartes de membre",
+   "élections"
+  ]
+ },
+ {
   "id": "10ac7289ba4a",
   "titre": "La Matinale Senego : Moussa Bocar Thiam annonce son retour, Diomaye lance l’accès à l’eau",
   "lien": "https://senego.com/la-matinale-senego-moussa-bocar-thiam-annonce-son-retour-diomaye-lance-lacces-a-leau_2029256.html",
@@ -639,6 +735,22 @@
    "Société",
    "lutte sénégalaise",
    "Police nationale"
+  ]
+ },
+ {
+  "id": "465a83c0d505",
+  "titre": "Espagne : Pedro Sanchez face aux urnes pour des législatives cruciales",
+  "lien": "https://www.france24.com/fr/europe/20261128-espagne-les-%C3%A9lecteurs-appel%C3%A9s-aux-urnes-ce-dimanche-pour-des-l%C3%A9gislatives-d%C3%A9cisives",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-28T23:43:29+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après huit ans au pouvoir, Pedro Sanchez, l’un des derniers leaders de gauche européens, a convoqué des élections générales anticipées organisées dimanche. Un pari, pour le Premier ministre, alors que les sondages donnent la droite et l’extrême droite, favorites.",
+  "categories": [
+   "Europe"
   ]
  },
  {
@@ -76606,178 +76718,6 @@
    "Bassirou diomaye Faye",
    "Hannibal Djim",
    "Kiiraay"
-  ]
- },
- {
-  "id": "fa3a95027262",
-  "titre": "Kenya: les effondrements d'immeubles rappellent l’urgence d’une réforme du secteur du bâtiment",
-  "lien": "https://www.rfi.fr/fr/afrique/20261122-kenya-les-effondrements-d-immeubles-rappellent-l-urgence-d-une-r%C3%A9forme-du-secteur-du-b%C3%A2timent",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-22T06:57:09+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Kenya, ces trois dernières années, a vu s’effondrer 72 bâtiments. Ce chiffre a été donné en fin de semaine par la NCA, l’Autorité nationale de construction, lors d’une commission parlementaire sur le logement. Elle a lancé une enquête, après l’effondrement de trois immeubles, lors de trois…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "75a81f53447a",
-  "titre": "CAN de beach soccer à Saly : deux places au Mondial 2027 en jeu",
-  "lien": "https://senego.com/can-de-beach-soccer-a-saly-deux-places-au-mondial-2027-en-jeu_2026612.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-22T06:54:53+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Du 28 novembre au 6 décembre 2026, Saly accueille la CAN de beach soccer. Les deux finalistes décrocheront leur qualification pour la Coupe du monde 2027.",
-  "categories": [
-   "Autres sports",
-   "Sénégal",
-   "Sports",
-   "Beach Soccer",
-   "CAN 2026"
-  ]
- },
- {
-  "id": "23a532dfdcbe",
-  "titre": "Cap-Vert : José Maria Pereira Neves réélu avec 63 % des voix, sur fond de stabilité démocratique",
-  "lien": "https://senego.com/cap-vert-jose-maria-pereira-neves-reelu-avec-63-des-voix-sur-fond-de-stabilite-democratique_2026611.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-22T06:32:13+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "José Maria Pereira Neves a remporté la présidentielle capverdienne du 15 novembre avec 63 % des suffrages dès le premier tour. La Cedeao a salué le déroulement du scrutin.",
-  "categories": [
-   "Afrique",
-   "Élections",
-   "Politique",
-   "Cap Vert",
-   "CEDEAO"
-  ]
- },
- {
-  "id": "9a4d64162a63",
-  "titre": "La mission BepiColombo dans l’orbite de Mercure",
-  "lien": "https://www.rfi.fr/fr/podcasts/jusqu-o%C3%B9-va-la-science/20261122-la-mission-bepicolombo-dans-l-orbite-de-mercure",
-  "source": "RFI Monde",
-  "site_source": "https://www.rfi.fr/fr/monde/",
-  "date": "2026-11-22T06:24:13+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après huit ans de voyage dans le système solaire et près de 9 milliards de km parcourus, la mission BepiColombo vient de rentrer dans l’orbite de Mercure. C’est la première fois que deux sondes spatiales, l’une européenne et l’autre japonaise, vont être déployées en même temps autour d’une planète,…",
-  "categories": [
-   "Jusqu’où va la science ?"
-  ]
- },
- {
-  "id": "783e291387ca",
-  "titre": "Lompoul : Marie-Louise Ndiaye et Adama Mbengue critiquent la réponse sécuritaire",
-  "lien": "https://senego.com/lompoul-marie-louise-ndiaye-et-adama-mbengue-critiquent-la-reponse-securitaire_2026609.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-22T06:20:20+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après le naufrage de Lompoul, Marie-Louise Ndiaye et Adama Mbengue estiment que les contrôles ne suffisent pas et plaident pour des mesures en faveur des jeunes.",
-  "categories": [
-   "Drame",
-   "Sénégal",
-   "Société",
-   "adama mbengue",
-   "ADHA"
-  ]
- },
- {
-  "id": "ee7d4ed31f7b",
-  "titre": "Climat : accord incertain à la COP31, des pays dénoncent l'absence de sortie des énergies fossiles",
-  "lien": "https://www.france24.com/fr/asie-pacifique/20261122-climat-accord-incertain-%C3%A0-la-cop31-des-pays-d%C3%A9noncent-l-absence-de-sortie-des-%C3%A9nergies-fossiles",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-22T06:17:57+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Alors que la COP 31 sur le climat en Turquie entre dans sa phase finale dimanche, la signature d'un accord demeure incertaine. Des pays dénoncent l'absence de mention de la sortie des énergies fossiles dans la nouvelle proposition de compromis diffusée durant la nuit.",
-  "categories": [
-   "Asie-Pacifique"
-  ]
- },
- {
-  "id": "bca249260d5a",
-  "titre": "Un engagement au service de l’évangélisation et du social",
-  "lien": "https://lesoleil.sn/enquetes/trait-pour-trait/un-engagement-au-service-de-levangelisation-et-du-social/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-22T06:15:07+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Plus connue sous le nom de Marie Joe sur les réseaux sociaux, Denise Marie Joe Ndiaye appartient à la catégorie de ceux et celles qu’on appelle missionnaires et qui ont pour devoir d’annoncer la Bonne Nouvelle à toutes les nations. Mais cela ne s’arrête pas là : elle fait partie de ceux et celles…",
-  "categories": [
-   "Trait pour trait"
-  ]
- },
- {
-  "id": "017e9aeed39b",
-  "titre": "Marie-Louise Ndiaye et Adama Mbengue appellent à revoir les politiques migratoires",
-  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/marie-louise-ndiaye-et-adama-mbengue-appellent-a-revoir-les-politiques-migratoires/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-22T06:10:28+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le naufrage survenu au large de Lompoul ravive le débat sur l’efficacité des stratégies de lutte contre l’émigration irrégulière. Pour Marie-Louise Ndiaye, journaliste spécialiste des questions migratoires, et Adama Mbengue, président de l’Action pour les droits humains et l’amitié (Adha), la…",
-  "categories": [
-   "Société / Fait divers"
-  ]
- },
- {
-  "id": "01889ec81696",
-  "titre": "À la Médina, les lavandières tiennent bon",
-  "lien": "https://lesoleil.sn/actualites/economie/a-la-medina-les-lavandieres-tiennent-bon/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-22T06:10:15+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Sur le trottoir de la rue 31 angle 20, elles travaillent à la force des poignets. Les gestes sont rudes et les journées pèsent lourd. Pourtant, l’activité fait vivre des familles entières. Face aux pressings et aux machines à laver, la proximité reste un atout. Beaucoup de clients continuent de…",
-  "categories": [
-   "Économie"
-  ]
- },
- {
-  "id": "a8e6df7d8e8b",
-  "titre": "COUD : 113 consultations générale et 24 en spécialités par jour, la santé étudiante au cœur des priorités",
-  "lien": "https://lesoleil.sn/actualites/sante/coud-113-consultations-generale-et-24-en-specialites-par-jour-la-sante-etudiante-au-coeur-des-priorites/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-22T06:10:05+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Avec une moyenne de 137 consultations par jour, le Département de la santé et de l’action sociale (DSAS) du Centre des œuvres universitaires de Dakar (COUD) joue un rôle essentiel dans la prise en charge sanitaire de la communauté universitaire. Consultations générales, spécialités médicales,…",
-  "categories": [
-   "Santé"
   ]
  }
 ]
