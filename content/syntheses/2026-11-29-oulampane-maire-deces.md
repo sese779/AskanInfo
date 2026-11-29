@@ -49,6 +49,7 @@ sources:
     titre: Le maire de Oulampane évacué à Dakar pour des soins médicaux
     url: https://www.rewmi.com/le-maire-de-oulampane-evacue-a-dakar-pour-des-soins-medicaux/
 photo: /static/images/IMG_6096.png
+credit_photo: "Photo : wm"
 ---
 Le maire d'Oulampane, commune du département de Bignona, est mort dimanche 29 novembre 2026, annoncent Dakaractu, Seneweb, Ndarinfo, Emedia, PressAfrik, Senenews et L'Observateur. Il n'a pas survécu aux brûlures subies jeudi chez lui, à Diacounda, pendant son sommeil ; son épouse, interpellée après les faits, est soupçonnée d'en être l'auteure et reste présumée innocente.
 
