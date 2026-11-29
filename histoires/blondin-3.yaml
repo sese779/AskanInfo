@@ -1,0 +1,30 @@
+titre: "Omar Blondin Diop (3/3) : Gorée, 11 mai 1973"
+serie: "Omar Blondin Diop"
+partie: 3
+sources:
+  - "Wikipédia, « Omar Blondin Diop »"
+  - "SenePlus, « Quand Omar Blondin Diop mourait en détention » et « La famille Diop exige la réouverture du dossier Omar Blondin »"
+  - "Seneweb, « Affaire Blondin Diop : la famille réclame toujours la réouverture du dossier »"
+  - "Dakaractu, « Omar Blondin Diop, une tragédie sénégalaise »"
+  - "Al Jazeera (tribune, 2021), Survie (novembre 2023), RFI"
+plans:
+  - grand: "11 mai 1973. Omar Blondin Diop meurt dans sa cellule."
+    haut: "Omar Blondin Diop · partie 3 sur 3"
+    voix: "Onze mai 1973. Omar Blondin Diop meurt dans la prison de Gorée. Il a vingt-six ans. Voici la dernière partie de son histoire."
+    photo: goree-fort
+    sans_sous_titres: true
+  - date: "Version officielle"
+    voix: "L'administration pénitentiaire annonce un suicide par pendaison."
+  - voix: "Sa famille conteste cette version. Son père, médecin, assiste à l'autopsie. Le 6 juin 1973, il porte plainte contre X."
+    photo: blondin-id
+  - date: "Le juge"
+    voix: "Le juge d'instruction Moustapha Touré relève des irrégularités dans le registre de la prison, et inculpe des gardiens. Puis il est dessaisi du dossier. L'affaire n'aboutira jamais à un procès."
+  - voix: "Sa mort provoque la colère d'une partie de la jeunesse sénégalaise."
+    photo: blondin-sorbonne
+  - date: "2013 · 2023"
+    voix: "En 2013, pour les quarante ans de sa mort, sa famille demande la réouverture du dossier. En 2023, une cinquantaine de personnalités la réclament à nouveau."
+  - voix: "Films, livres, expositions : Omar Blondin Diop est devenu une figure de la jeunesse militante."
+    photo: blondin-lecture
+  - grand: "Suicide ou crime ? La justice n'a jamais tranché."
+    voix: "Suicide, ou crime ? Plus de cinquante ans après, la justice n'a jamais tranché. C'était Askan Histoires. Abonnez-vous pour ne pas manquer la prochaine histoire."
+    sans_sous_titres: true

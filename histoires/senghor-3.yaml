@@ -1,0 +1,32 @@
+titre: "Senghor (3/3) : l'académicien et son héritage"
+serie: "Léopold Sédar Senghor"
+partie: 3
+sources:
+  - "Wikipédia, « Léopold Sédar Senghor »"
+  - "Senego, « Le 2 juin 1983, Léopold Sédar Senghor entre à l'Académie française »"
+  - "Encyclopædia Britannica, « Léopold Senghor »"
+  - "AllAfrica, « Léopold Sédar Senghor est décédé » (21 décembre 2001)"
+  - "The Irish Times et News24 (décembre 2001)"
+plans:
+  - grand: "Le premier Africain à l'Académie française."
+    haut: "Léopold Sédar Senghor · partie 3 sur 3"
+    voix: "Il est le premier Africain à entrer à l'Académie française. Voici la dernière partie de l'histoire de Léopold Sédar Senghor."
+    photo: senghor-1980
+    sans_sous_titres: true
+  - voix: "Senghor est l'un des pères fondateurs de la francophonie : l'idée d'une communauté des pays qui partagent la langue française."
+    photo: senghor-1974
+  - date: "2 juin 1983"
+    voix: "Le 2 juin 1983, il est élu à l'Académie française. C'est la première fois qu'un Africain y entre."
+  - voix: "Il passe ses dernières années en Normandie, auprès de son épouse, Colette."
+    photo: senghor-1975
+  - date: "20 déc. 2001"
+    voix: "Il meurt le 20 décembre 2001, à Verson, en Normandie, à quatre-vingt-quinze ans. Il est enterré à Dakar, au cimetière de Bel-Air."
+  - voix: "Ni le président français Jacques Chirac, ni son Premier ministre Lionel Jospin ne viennent à ses obsèques. Leur absence fait polémique en France."
+  - haut: "Paris, la passerelle Léopold-Sédar-Senghor"
+    voix: "Aujourd'hui, une passerelle sur la Seine, à Paris, porte son nom."
+    photo: passerelle-senghor
+  - voix: "Pour ses admirateurs, il reste le bâtisseur de la nation et un immense poète. Pour ses critiques, il a longtemps limité l'opposition, et est resté très proche de la France."
+    photo: senghor-1958
+  - grand: "Abonnez-vous pour la prochaine histoire"
+    voix: "C'était Askan Histoires. Abonnez-vous pour ne pas manquer la prochaine histoire."
+    sans_sous_titres: true

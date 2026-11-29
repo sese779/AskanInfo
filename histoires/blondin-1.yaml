@@ -1,0 +1,29 @@
+titre: "Omar Blondin Diop (1/3) : l'étudiant de Mai 68"
+serie: "Omar Blondin Diop"
+partie: 1
+sources:
+  - "Wikipédia, « Omar Blondin Diop »"
+  - "SenePlus, « Omar Blondin Diop : en quête de révolution au Sénégal »"
+  - "Afrik.com, « Omar Blondin Diop, révolutionnaire et dandy »"
+  - "La Libre Belgique, « Juste un mouvement : Godard, La Chinoise et le Sénégalais »"
+  - "Africa is a Country et ROAPE, articles de Florian Bobin"
+plans:
+  - grand: "Mort en prison à 26 ans. Sa mort n'a jamais été élucidée."
+    haut: "Omar Blondin Diop · partie 1 sur 3"
+    voix: "Il est mort en prison, à vingt-six ans. Plus de cinquante ans après, sa mort n'a jamais été élucidée. Voici l'histoire d'Omar Blondin Diop."
+    photo: blondin-id
+    sans_sous_titres: true
+  - date: "18 sept. 1946"
+    voix: "Omar Blondin Diop naît le 18 septembre 1946 à Niamey, au Niger, où son père, médecin, a été affecté."
+  - voix: "Brillant élève, il fait ses études en France : le lycée Louis-le-Grand à Paris, puis l'École normale supérieure de Saint-Cloud, où il étudie la philosophie."
+    photo: blondin-lecture
+  - date: "1967"
+    voix: "En 1967, il joue dans La Chinoise, un film de Jean-Luc Godard. Il y tient le rôle d'un étudiant africain qui donne une conférence maoïste."
+  - haut: "Sorbonne, mai 1968"
+    voix: "Au printemps 1968, il est à Nanterre, proche du Mouvement du 22-Mars, l'un des groupes étudiants à l'origine de Mai 68."
+    photo: blondin-sorbonne
+  - date: "1969"
+    voix: "En 1969, la France l'expulse pour ses activités politiques. Il rentre au Sénégal."
+  - grand: "À Dakar, il entre dans un combat qui va lui coûter la liberté."
+    voix: "À Dakar, il s'engage dans un combat qui va lui coûter la liberté. La suite dans la deuxième partie. Abonnez-vous pour ne pas la manquer."
+    sans_sous_titres: true
