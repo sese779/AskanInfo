@@ -1,5 +1,126 @@
 [
  {
+  "id": "ad058806e563",
+  "titre": "Risque d'affrontements entre deux communautés à Thiès : comment la police a désamorcé la bombe",
+  "lien": "https://www.seneweb.com/fr/news/Societe/risque-daffrontements-entre-deux-communautes-a-thies-comment-la-police-a-desamorce-la-bombe_n_999004374.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-23T00:01:53+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "ne intervention rapide de la police a permis d'empêcher un affrontement entre bergers et cultivateurs à Diassap, le samedi 21 novembre 2026."
+ },
+ {
+  "id": "bc10222fc523",
+  "titre": "Un projet peut en cacher un autre",
+  "lien": "https://www.seneplus.com/article/un-projet-peut-en-cacher-un-autre-0",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-22T23:59:53+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un projet peut en cacher un autre Farid Akele Sun, 11/22/2026 - 23:59"
+ },
+ {
+  "id": "40c5f55aaa3f",
+  "titre": "Les passeurs nouveaux seraient des smartphones offerts par les familles des migrants",
+  "lien": "https://www.seneplus.com/article/les-passeurs-nouveaux-seraient-des-smartphones-offerts-par-les-familles-des-migrants",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-22T23:52:55+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les passeurs nouveaux seraient des smartphones offerts par les familles des migrants Farid Akele Sun, 11/22/2026 - 23:52"
+ },
+ {
+  "id": "02040e9c9395",
+  "titre": "À Kaolack, Amy Mara Dièye appelle à la transparence et au dialogue dans la pêche",
+  "lien": "https://senego.com/a-kaolack-amy-mara-dieye-appelle-a-la-transparence-et-au-dialogue-dans-la-peche_2026862.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-22T23:51:44+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Kaolack, Amy Mara Dièye a appelé les acteurs de la pêche à privilégier le dialogue et la responsabilité collective face aux difficultés du secteur.",
+  "categories": [
+   "Économie",
+   "Environnement",
+   "Sénégal",
+   "Amy Mara Dieye",
+   "CONAPED"
+  ]
+ },
+ {
+  "id": "472fcf78653a",
+  "titre": "Guédiawaye-Jaraaf : le public des Crabes a pris le dessus dans les tribunes",
+  "lien": "https://senego.com/guediawaye-jaraaf-le-public-des-crabes-a-pris-le-dessus-dans-les-tribunes_2026860.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-22T23:39:49+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Barry Parc, les supporters de Guédiawaye ont rempli les gradins et animé la rencontre face au Jaraaf, remportée 1-0 par les Crabes.",
+  "categories": [
+   "Football",
+   "Sénégal",
+   "Sports",
+   "Barry Parc",
+   "guédiawaye fc"
+  ]
+ },
+ {
+  "id": "73baadb02fee",
+  "titre": "Drame à Yeumbeul : un mort et un blessé lors d'une course poursuite entre camions de ramassage des ordures, les chauffeurs arrêtés",
+  "lien": "https://www.seneweb.com/fr/news/Societe/drame-a-yeumbeul-un-mort-et-un-blesse-lors-dune-course-poursuite-entre-camions-de-ramassage-des-ordures-les-chauffeurs-arretes_n_999004373.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-22T23:39:28+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un accident de la circulation a coûté la vie à un adolescent de 13 ans environ et fait un blessé à Yeumbeul, dans la nuit du samedi 21 au dimanche 22 novembre 2026."
+ },
+ {
+  "id": "168a265208f1",
+  "titre": "Drame aux Parcelles Assainies : un conducteur de moto-taxi retrouvé pendu",
+  "lien": "https://www.seneweb.com/fr/news/Societe/drame-aux-parcelles-assainies-un-conducteur-de-moto-taxi-retrouve-pendu_n_999004372.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-22T23:27:27+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le corps sans vie d'un conducteur de moto-taxi a été découvert, ce dimanche 22 novembre 2026, sur la terrasse d'un domicile de l'Unité 26 des Parcelles Assainies."
+ },
+ {
+  "id": "9803ce6219ec",
+  "titre": "Bountoung : un faux gendarme interpellé après avoir installé un poste de contrôle en pleine brousse",
+  "lien": "https://senego.com/bountoung-un-faux-gendarme-interpelle-apres-avoir-installe-un-poste-de-controle-en-pleine-brousse_2026855.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-22T23:10:09+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un jeune homme de 23 ans a été interpellé ce dimanche 22 novembre 2026 à Bountoung pour s’être fait passer pour un gendarme. Vêtu d’une tenue militaire, il avait improvisé un faux poste de contrôle en pleine brousse, où il rançonnait les usagers. Il est en garde à vue pour usurpation de fonction,…",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
   "id": "21fe14726cd8",
   "titre": "La Mauritanie compte sur sa diaspora pour des investissements structurants",
   "lien": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261122-la-mauritanie-compte-sur-sa-diaspora-pour-des-investissements-structurants",
