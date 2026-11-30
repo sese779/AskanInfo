@@ -1,5 +1,103 @@
 [
  {
+  "id": "525a40d1e4b0",
+  "titre": "Sénégal : René Capain Bassène, une autre histoire du conflit casamançais",
+  "lien": "https://www.jeuneafrique.com/1866034/politique/senegal-rene-capain-bassene-une-autre-histoire-du-conflit-casamancais/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-30T07:58:41+00:00",
+  "rubrique": "Faits divers",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Condamné à la perpétuité dans l’affaire de la tuerie de Boffa-Bayote, le journaliste a été gracié en mai. De retour en Casamance, il continue de clamer son innocence, et dénonce les trafics qui déstabilisent la région."
+ },
+ {
+  "id": "a24c7a7fb1f5",
+  "titre": "René Capain Bassène revient en Casamance et dénonce les trafics qui la déstabilisent",
+  "lien": "https://senego.com/rene-capain-bassene-revient-en-casamance-et-denonce-les-trafics-qui-la-destabilisent_2029634.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T07:04:30+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "De retour en Casamance, René Capain Bassène continue de clamer son innocence et dénonce les trafics qui déstabilisent la région.",
+  "categories": [
+   "Justice",
+   "Sénégal",
+   "Société",
+   "Boffa-Bayote",
+   "Casamance"
+  ]
+ },
+ {
+  "id": "d7567f8abdcc",
+  "titre": "Bargny : révélations sur l’homme qui coupait le sexe aux enfants depuis 20 ans",
+  "lien": "https://www.seneweb.com/fr/news/Societe/bargny-revelations-sur-lhomme-qui-coupait-le-sexe-aux-enfants-depuis-20-ans_n_999005055.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T07:01:15+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une circoncision qui tourne au drame, un enfant mutilé et un homme de 49 ans interpellé."
+ },
+ {
+  "id": "8bad3dc8fa74",
+  "titre": "Bourses familiales: Les paiements effectifs depuis le 1er octobre",
+  "lien": "https://lesoleil.sn/societe/bourses-familiales-les-paiements-effectifs-depuis-le-1er-octobre/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-30T07:00:49+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La ministre de la Famille, de l’Action sociale et des Solidarités a profité de la clôture, samedi à Guinguinéo, de sa tournée pour annoncer la reprise du paiement des bourses de sécurité familiale. Une opération engagée depuis le 1er octobre 2026 sur l’ensemble du territoire national. « Je voulais…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "8c9ea01519c9",
+  "titre": "Secrets de vie : L’histoire jamais racontée de Sagar Coly, le maire brûlé vif par sa femme",
+  "lien": "https://www.senenews.com/premium/secrets-de-vie-lhistoire-jamais-racontee-de-sagar-coly-le-maire-brule-vif-par-sa-femme_608073.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-30T07:00:22+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le décès dramatique de Sagar Coly, maire d'Oulampane, survenu le 29 novembre 2026 après une attaque à son domicile, plonge la commune du Sindian dans l'émoi, laissant un vide immense chez ceux qui l'ont connu et apprécié pour son engagement politique. Article SeneNews Premium — contenu intégral…",
+  "categories": [
+   "Articles Premium",
+   "A-La-Une",
+   "Sénégal - Actualités",
+   "Société",
+   "Sagar Coly"
+  ]
+ },
+ {
+  "id": "c49e4983310c",
+  "titre": "Revue de presse du Sénégal : révélations, tensions politiques et victoire d’Ada Fass",
+  "lien": "https://www.senenews.com/actualites/revue-de-presse-actualites/revue-de-presse-senegal-lundi-30-novembre-2026_608074.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-30T07:00:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'essentiel de la revue de presse du jour Libération indique que les révélations d'une enquête bouleversante occupent le devant de la scène. Le Quotidien indique que les tensions politico-institutionnelles occupent le devant de la scène avec Diomaye qui reste ferme dans ses positions. La Voix +…",
+  "categories": [
+   "Revue de presse"
+  ]
+ },
+ {
   "id": "7c6769a10e93",
   "titre": "« Je veux qu’on me ramène mon fils » : au Cameroun, le désarroi des familles de soldats enrôlés par Moscou",
   "lien": "https://www.jeuneafrique.com/1852085/politique/je-veux-quon-me-ramene-mon-fils-au-cameroun-le-desarroi-des-familles-de-soldats-enroles-par-moscou/",
@@ -11,6 +109,119 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Partis en Russie pour y vivre ou pour y travailler, de nombreux Camerounais ont été enrôlés dans l’armée russe. Certains sont morts, d’autres ont disparu. Leurs proches se heurtent au silence des autorités russes et camerounaises. Et ce ne sont pas des cas isolés."
+ },
+ {
+  "id": "ab767f5e895d",
+  "titre": "Détention de Moussa Kaka au Niger: «Que les autorités permettent à sa famille et à son avocat d'accéder à lui»",
+  "lien": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261130-d%C3%A9tention-de-moussa-kaka-au-niger-que-les-autorit%C3%A9s-permettent-%C3%A0-sa-famille-et-%C3%A0-son-avocat-d-acc%C3%A9der-%C3%A0-lui",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-30T06:43:24+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Trois mois de détention au secret pour notre confrère Moussa Kaka au Niger. Le journaliste, que vous avez entendu raconter l'actualité nigérienne pendant des années sur notre antenne, n'est plus rentré chez lui depuis qu'il a quitté les locaux de son média, la radio télévision Saraounia à Niamey,…",
+  "categories": [
+   "Le grand invité Afrique"
+  ]
+ },
+ {
+  "id": "77856908c875",
+  "titre": "Rugby : le XV de France remporte le premier Championnat des nations de l'histoire",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261130-rugby-le-xv-de-france-remporte-le-premier-championnat-des-nations-de-l-histoire",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T06:36:36+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La France a battu l'Afrique du Sud en finale du Championnat des nations (40-34) dans un scénario rocambolesque. À 13 contre 14, ils ont inscrit l’essai victorieux sur la dernière action du match, à la 84e minute de jeu.",
+  "categories": [
+   "Sports"
+  ]
+ },
+ {
+  "id": "a32a31ac8e4d",
+  "titre": "Victoire de la droite et de l'extrême-droite en Espagne: \"Alternance ou recul?\"",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261130-victoire-de-la-droite-et-de-l-extr%C3%AAme-droite-en-espagne-alternance-ou-recul",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T06:32:52+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "A la une de la presse, ce lundi 26 novembre, la victoire de la droite aux législatives en Espagne, où l’extrême-droite fait une percée considérable. La défaite de Pedro Sanchez, bête noire du gouvernement Nétanyahou, est saluée notamment en Israël, où de nouvelles révélations émergent sur…",
+  "categories": [
+   "Dans la presse"
+  ]
+ },
+ {
+  "id": "618695aa21cf",
+  "titre": "Abus de confiance : il profite du grand âge de sa patronne pour lui soutirer plus de 7 millions FCFA",
+  "lien": "https://www.seneweb.com/fr/news/Societe/abus-de-confiance-il-profite-du-grand-age-de-sa-patronne-pour-lui-soutirer-plus-de-7-millions-fcfa_n_999005054.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T06:24:28+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "D’après Libération, le chauffeur L. F. Diallo, âgé de 35 ans, a été arrêté par la Division des investigations criminelles (DIC) pour avoir détourné 7 136 135 FCFA au préjudice de sa patronne, N.G., âgée de 82 ans."
+ },
+ {
+  "id": "8ace1d24db72",
+  "titre": "Il voulait sacrifier son ami pour sauver son mariage : le flair du commandant et l’aveu choc qui a retourné le procès",
+  "lien": "https://www.seneweb.com/fr/news/Societe/il-voulait-sacrifier-son-ami-pour-sauver-son-mariage-le-flair-du-commandant-et-laveu-choc-qui-a-retourne-le-proces_n_999005053.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T06:20:51+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« C’est mon petit-ami qui est le père de l'enfant que je porte depuis six mois. C'est lui qui m'a poussée à aller coucher avec son ami A."
+ },
+ {
+  "id": "4bf197447c70",
+  "titre": "L’homme qui coupait les sexes depuis 20 ans, sale affaire de corruption de la jeunesse, rétropédalage fiscal, … : 5 infos (et 2 bonus) à ne pas manquer sur Seneweb ce matin",
+  "lien": "https://www.seneweb.com/fr/news/Lupourvous/lhomme-qui-coupait-les-sexes-depuis-20-ans-sale-affaire-de-corruption-de-la-jeunesse-retropedalage-fiscal-5-infos-et-2-bonus-a-ne-pas-manquer-sur-seneweb-ce-matin_n_999005052.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T06:13:31+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Découvrez l’essentiel de l’actualité traitée par les quotidiens d’information ce lundi 30 novembre.1."
+ },
+ {
+  "id": "89388a26617d",
+  "titre": "EN DIRECT, guerre en Ukraine : l’Estonie ferme officiellement sa frontière avec la Russie",
+  "lien": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-l-estonie-ferme-officiellement-sa-frontiere-avec-la-russie_6816226_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-30T06:08:09+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Estonie laisse passer lundi les derniers voyageurs vers la Russie avant la fermeture de sa frontière orientale ; celle-ci a été décidée après qu’a été déjouée, début novembre, une tentative présumée de sabotage contre une usine de drones près de Tallinn, imputée à Moscou."
+ },
+ {
+  "id": "4c9f8bc348c8",
+  "titre": "EN DIRECT, élections en Espagne : après la victoire de la droite aux législatives, les dernières informations et réactions",
+  "lien": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-victoire-de-la-droite-aux-legislatives-les-dernieres-informations-et-reactions_6816331_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-30T06:07:20+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Parti populaire pourrait compter sur 132 députés et l’extrême droite de Vox sur 52, dépassant ainsi les 176 sièges nécessaires pour atteindre la majorité absolue. Le Parti socialiste ouvrier espagnol obtiendrait quant à lui 116 sièges."
  },
  {
   "id": "ea591353be62",
@@ -47,6 +258,19 @@
   "categories": [
    "8 milliards de voisins"
   ]
+ },
+ {
+  "id": "a3d7cf2ef2ef",
+  "titre": "Tunisie : plusieurs centaines de manifestants à Sfax contre la vie chère",
+  "lien": "http://fr.africanews.com/2026/11/30/tunisie-plusieurs-centaines-de-manifestants-a-sfax-contre-la-vie-chere/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-30T05:57:56+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une mobilisation organisée à l’approche de l’anniversaire de la révolution tunisienne de 2011."
  },
  {
   "id": "a312ebf7dab5",
@@ -1255,6 +1479,22 @@
   "extrait": ""
  },
  {
+  "id": "cea69b0ace5e",
+  "titre": "L'Estonie s'apprête à fermer sa frontière avec la Russie sur fond de tensions régionales",
+  "lien": "https://www.france24.com/fr/europe/20261129-l-estonie-s-appr%C3%AAte-%C3%A0-fermer-sa-fronti%C3%A8re-avec-la-russie",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-29T23:31:25+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Estonie autorise les derniers voyageurs à passer en Russie avant de fermer sa frontière suite à une tentative de sabotage qui aurait été orchestrée par Moscou. Les postes-frontières fermeront lundi à 19h (17h GMT) pour une durée d'au moins six mois.",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
   "id": "85124634d3ae",
   "titre": "Relation personnel avec Sonko : « Moi, j’ai un pays à diriger, et j’ai des amitiés à préserver », Diomaye",
   "lien": "https://www.pressafrik.com/Relation-personnel-avec-Sonko-Moi-j-ai-un-pays-a-diriger-et-j-ai-des-amities-a-preserver--Diomaye_a315287.html",
@@ -1340,6 +1580,22 @@
   "extrait": "Le président de la République, Bassirou Diomaye Faye, n’a pas levé le doute sur une éventuelle dissolution de l’Assemblée nationale le 2 décembre. Interrogé par la presse lors de sa tournée dans…",
   "categories": [
    "Politique"
+  ]
+ },
+ {
+  "id": "db42c475f5c1",
+  "titre": "Procès de Rima Hassan pour apologie du terrorisme : décision attendue ce lundi",
+  "lien": "https://www.france24.com/fr/france/20261129-proc%C3%A8s-de-rima-hassan-pour-apologie-du-terrorisme-d%C3%A9cision-attendue-ce-lundi",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-29T23:25:26+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La décision judiciaire du procès de Rima Hassan pour apologie du terrorisme va être rendue lundi. L'eurodéputée de La France insoumise (LFI) avait été jugée en octobre pour un tweet, supprimé depuis, où elle citait l'un des auteurs de l'attentat meurtrier à l'aéroport de Tel-Aviv en 1972.",
+  "categories": [
+   "France"
   ]
  },
  {
@@ -78320,322 +78576,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Les écoles d'Odessa, grande ville portuaire du sud de l'Ukraine, passeront à l'enseignement à distance après des frappes russes ayant gravement endommagé le réseau énergétique ces derniers jours, ont annoncé les autorités dimanche."
- },
- {
-  "id": "6cc9a8f2ca25",
-  "titre": "À Saint-Louis, Babacar Abba Mbaye remobilise Kiiraay derrière Diomaye Faye",
-  "lien": "https://senego.com/a-saint-louis-babacar-abba-mbaye-remobilise-kiiraay-derriere-diomaye-faye_2026933.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-23T07:05:26+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Saint-Louis, Babacar Abba Mbaye a réuni des militants de Kiiraay et réaffirmé son soutien à Bassirou Diomaye Faye, dans un contexte de rupture avec Pastef.",
-  "categories": [
-   "Politique",
-   "Sénégal",
-   "babacar abba mbaye",
-   "Bassirou diomaye Faye",
-   "Kiiraay"
-  ]
- },
- {
-  "id": "adf3eded61dc",
-  "titre": "Week-end politique de l’opposition – L’Apr sonne la remobilisation à Fatick : Le Fdr occupe le terrain à Saint-Louis",
-  "lien": "https://lequotidien.sn/week-end-politique-de-lopposition-lapr-sonne-la-remobilisation-a-fatick-le-fdr-occupe-le-terrain-a-saint-louis/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-11-23T07:05:05+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Réunis en Assemblée générale le samedi 21 novembre 2026 au quartier Peulgha, devant le domicile de l’ancien chef de l’Etat Macky Sall, les responsables...",
-  "categories": [
-   "A la une"
-  ]
- },
- {
-  "id": "c903cb062be2",
-  "titre": "Remous internes au Pastef : Les vérités de El Malick Ndiaye aux membres du parti",
-  "lien": "https://www.senenews.com/actualites/remous-internes-au-pastef-les-verites-de-el-malick-ndiaye-aux-membres-du-parti_607259.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-11-23T07:00:18+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le responsable de Pastef et vice-président à l'Assemblée nationale a consacré son week-end à une séquence d'activités politiques dans le Baol et le Djolof. Après avoir présidé, samedi 21 novembre, une grande conférence organisée à Mbacké dans le cadre des 48 heures de la Jeunesse patriotique du…",
-  "categories": [
-   "Politique",
-   "Sénégal - Actualités",
-   "el malick ndiaye"
-  ]
- },
- {
-  "id": "f696ff042d0c",
-  "titre": "CAN 2025 : pourquoi le Sénégal peut croire à une décision favorable du TAS",
-  "lien": "https://lesoleil.sn/actualites/sports/can-2025-pourquoi-le-senegal-peut-croire-a-une-decision-favorable-du-tas/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-23T07:00:01+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Près de onze mois après son sacre à Rabat, le Sénégal retient son souffle. Le Tribunal arbitral du sport (TAS) doit rendre sa décision dans le litige qui oppose la Fédération sénégalaise de football (FSF) à la CAF et à la Fédération royale marocaine de football (FRMF). Annoncée au plus tard le 30…",
-  "categories": [
-   "Sports"
-  ]
- },
- {
-  "id": "7ffd15010732",
-  "titre": "El Malick Ndiaye appelle à l’unité de Pastef et condamne les menaces contre Sonko",
-  "lien": "https://senego.com/el-malick-ndiaye-appelle-a-lunite-de-pastef-et-condamne-les-menaces-contre-sonko_2026930.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-23T06:59:09+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Mbacké, El Malick Ndiaye a appelé les militants de Pastef à préserver la cohésion du parti et condamné les menaces visant Ousmane Sonko. Il s’est ensuite rendu à Dahra.",
-  "categories": [
-   "Assemblée nationale",
-   "Politique",
-   "Sénégal",
-   "Dahra",
-   "el malick ndiaye"
-  ]
- },
- {
-  "id": "90eb40c59e59",
-  "titre": "La Une des journaux Rfm du lundi 23 novembre 2026 en (Wolof)",
-  "lien": "https://senego.com/la-une-des-journaux-rfm-du-lundi-23-novembre-2026-en-wolof_2026927.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-23T06:59:09+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Toute l’actualité nationale et internationale à travers les Unes des journaux sénégalais. Suivez votre revue de presse en wolof sur la RFM !",
-  "categories": [
-   "Actualités",
-   "Revue de presse"
-  ]
- },
- {
-  "id": "ed973429bdba",
-  "titre": "Au tapis",
-  "lien": "https://lequotidien.sn/au-tapis/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-11-23T06:58:52+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Arrivent les hôtesses avec leurs deux chariots et la phrase rituelle : «Chicken or beef ?» Les uns choisissent le bœuf parce que c’est...",
-  "categories": [
-   "Le Regard de Warkha"
-  ]
- },
- {
-  "id": "3ca3690bb8d1",
-  "titre": "La Dame de $otchi : enquête sur Nathalie Yamb",
-  "lien": "https://www.jeuneafrique.com/1861236/politique/la-dame-de-otchi-enquete-sur-nathalie-yamb/",
-  "source": "Jeune Afrique",
-  "site_source": "https://www.jeuneafrique.com",
-  "date": "2026-11-23T06:58:00+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Suissesse d’origine camerounaise s’est imposée comme l’une des voix du souverainisme africain. Conseillère des putschistes, ennemie déclarée de l’ancien colon mais aussi femme d’affaires, elle est aussi connectée que redoutée."
- },
- {
-  "id": "06ef11cb5f34",
-  "titre": "« DE LA FORMATION D’AL AMINE LO » Au-delà de la stupeur, je m’indigne ! (Mamadou Bamba Tall )",
-  "lien": "https://www.dakaractu.com/ DE-LA-FORMATION-D-AL-AMINE-LO -Au-dela-de-la-stupeur-je-m-indigne -Mamadou-Bamba-Tall_a278486.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-23T06:58:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "« L’actuel Premier ministre du Sénégal, Al Amine Lo, est un nullard. Il ne connaît rien. Ses diplômes sont du toc… » On croirait entendre un bateleur de marché ou un braillard de gargote. C’est un député qui parle. Un énergumène qui siège à l’Assemblée nationale du Sénégal. Il a suffi d’une vidéo…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "27e7ab9e468b",
-  "titre": "Randonnée pédestre des Fds : L’Armée autour de Diomaye",
-  "lien": "https://lequotidien.sn/randonnee-pedestre-des-fds-larmee-autour-de-diomaye/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-11-23T06:56:07+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président de la République, Bassirou Diomaye Faye, a participé, ce dimanche 22 novembre 2026, à la traditionnelle randonnée pédestre annuelle des Forces armées....",
-  "categories": [
-   "A la une"
-  ]
- },
- {
-  "id": "2d2c31424d66",
-  "titre": "Interpol frappe aux Maristes : une voiture volée en Espagne localisée grâce à son GPS",
-  "lien": "https://www.seneweb.com/fr/news/Societe/interpol-frappe-aux-maristes-une-voiture-volee-en-espagne-localisee-grace-a-son-gps_n_999004380.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-23T06:49:01+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Selon Libération, le Bureau central national (BCN) d’Interpol a retrouvé ce week-end, aux Maristes, à Dakar, un véhicule de marque Sport Equip CK2."
- },
- {
-  "id": "83742dde5b72",
-  "titre": "Soudan : la capitale ciblée par une attaque de drones, l'Éthiopie mise en cause",
-  "lien": "http://fr.africanews.com/2026/11/23/soudan-la-capitale-ciblee-par-une-attaque-de-drones-lethiopie-mise-en-cause/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-11-23T06:39:58+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "'' L'attaque de drones à l'aube ce matin s'inscrit dans la continuité de l'agression éthiopienne contre le territoire soudanais'', source proche de l'armée."
- },
- {
-  "id": "fdb494a891cd",
-  "titre": "Administration pénitentiaire : 480 postes ouverts, dépôt des dossiers jusqu’au 4 janvier 2027",
-  "lien": "https://senego.com/administration-penitentiaire-480-postes-ouverts-depot-des-dossiers-jusquau-4-janvier-2027_2026924.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-23T06:36:15+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "L’administration pénitentiaire ouvre 480 postes aux concours directs et professionnels. Les candidatures se déposent en ligne jusqu’au 4 janvier 2027.",
-  "categories": [
-   "Administration",
-   "Justice",
-   "Sénégal",
-   "Administration pénitentiaire",
-   "Concours"
-  ]
- },
- {
-  "id": "b17cb8134fb3",
-  "titre": "Guinaw Rail Nord : Le collectif des habitants demande le retrait de Valdiodio Ndiaye du Grand Prix des 25 meilleurs maires",
-  "lien": "https://www.dakaractu.com/Guinaw-Rail-Nord-Le-collectif-des-habitants-demande-le-retrait-de-Valdiodio-Ndiaye-du-Grand-Prix-des-25-meilleurs-maires_a278485.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-23T06:25:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le collectif citoyen des habitants de Guinaw Rail Nord conteste la nomination du maire Valdiodio Ndiaye au Grand Prix des 25 meilleurs maires du Sénégal, édition 2026. Lors d’une conférence de presse, son coordonnateur, Imam Assane Lo, a estimé que cette distinction ne reflète pas les réalités…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "f8121a096151",
-  "titre": "Élimane Lam : cinq choses à savoir sur l’ancien pompiste devenu homme d'affaires influent",
-  "lien": "https://www.seneweb.com/fr/news/Actualites/elimane-lam-cinq-choses-a-savoir-sur-lancien-pompiste-devenu-homme-daffaires-influent_n_999004379.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-23T06:24:11+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "PDG de JP Holding et dirigeant influent du football sénégalais, cet homme d’affaires, né le 3 octobre 1981 à Dakar, s’est forgé une place dans les milieux économiques et sportifs grâce à ses investissements et à son parcours entrepreneurial."
- },
- {
-  "id": "abd56ea6beeb",
-  "titre": "Administration pénitentiaire : 480 postes ouverts aux concours directs et professionnels de l’ENAP",
-  "lien": "https://www.dakaractu.com/Administration-penitentiaire-480-postes-ouverts-aux-concours-directs-et-professionnels-de-l-ENAP_a278484.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-23T06:23:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le ministère de la Justice annonce l’ouverture de concours directs et professionnels pour le recrutement de 480 agents au sein de l’administration pénitentiaire, au titre de l’année 2026. Selon un communiqué de la Direction générale de l’administration pénitentiaire (DGAP), ces recrutements…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "3f8e6b59820f",
-  "titre": "Après s’être faite passer pour une policière : « Madame Dramé » extraite de prison dans une nouvelle affaire d’escroquerie",
-  "lien": "https://www.seneweb.com/fr/news/Societe/apres-setre-faite-passer-pour-une-policiere-madame-drame-extraite-de-prison-dans-une-nouvelle-affaire-descroquerie_n_999004378.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-23T06:18:01+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "S. Dramé, alias « Madame Dramé », a été arrêtée par le commissariat des Parcelles assainies pour escroquerie et usurpation de fonction."
- },
- {
-  "id": "de036b05f330",
-  "titre": "Massification du parti Kiiray à Thiès-Ouest : les femmes de Lazaret réaffirment leur détermination à accompagner le PR Diomaye Faye",
-  "lien": "https://www.dakaractu.com/Massification-du-parti-Kiiray-a-Thies-Ouest-les-femmes-de-Lazaret-reaffirment-leur-determination-a-accompagner-le-PR_a278482.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-23T06:18:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'heure est à la massification au sein du Parti Kiiraay-Les Patriotes républicains à Thiès-centre et dans le département. Ce dimanche 22 novembre, une forte délégation, conduite par le Conseiller technique Lamine Sène, s’est rendue au quartier Lazaret (commune de Thiès-Ouest). Cette visite de…",
-  "categories": [
-   "Télévision"
-  ]
- },
- {
-  "id": "50cd240c8e5c",
-  "titre": "Macky Sall, Atepa et les 19 000 milliards F CFA, un Sénégalais d’Inde s’évade, … : 5 infos à ne pas manquer sur Seneweb ce matin",
-  "lien": "https://www.seneweb.com/fr/news/Lupourvous/macky-sall-atepa-et-les-19-000-milliards-f-cfa-un-senegalais-dinde-sevade-5-infos-a-ne-pas-manquer-sur-seneweb-ce-matin_n_999004377.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-23T06:12:23+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Découvrez l’essentiel de l’actualité traitée par les quotidiens d’information ce lundi 23 novembre.1."
- },
- {
-  "id": "705ce44cc9d7",
-  "titre": "Angola: des brigades mobiles pour inciter les habitants à s’inscrire sur les listes électorales",
-  "lien": "https://www.rfi.fr/fr/afrique/20261123-angola-des-brigades-mobiles-pour-inciter-les-habitants-%C3%A0-s-inscrire-sur-les-listes-%C3%A9lectorales",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-23T06:11:34+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les élections générales en Angola sont prévues en août 2027. Mais déjà des brigades mobiles s’activent dans les rues de la capitale, pour inciter les habitants à s’inscrire sur les listes électorales. Le but est de lutter contre l'abstention qui s’élevait à 54 % en 2022. Alors en 2027 les autorités…",
-  "categories": [
-   "Afrique"
-  ]
  }
 ]
