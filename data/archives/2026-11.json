@@ -1,5 +1,475 @@
 [
  {
+  "id": "14d5fd8d2420",
+  "titre": "Sénégal, le gouvernement écarte une hausse du prix de la baguette à 210 FCFA",
+  "lien": "https://www.seneplus.com/article/senegal-le-gouvernement-ecarte-une-hausse-du-prix-de-la-baguette-210-fcfa",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-23T19:03:30+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sénégal, le gouvernement écarte une hausse du prix de la baguette à 210 FCFA Paap Seen Mon, 11/23/2026 - 19:03"
+ },
+ {
+  "id": "2b179ac4a738",
+  "titre": "Le gouvernement écarte une hausse du prix de la baguette à 210 FCFA",
+  "lien": "https://www.seneplus.com/article/le-gouvernement-ecarte-une-hausse-du-prix-de-la-baguette-210-fcfa",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-23T19:03:30+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le gouvernement écarte une hausse du prix de la baguette à 210 FCFA Paap Seen Mon, 11/23/2026 - 19:03"
+ },
+ {
+  "id": "fbf5b311cd09",
+  "titre": "Coalition Kiiraay-APR : la révélation de Macky Sall",
+  "lien": "https://www.seneweb.com/fr/news/Politique/coalition-kiiraay-apr-la-revelation-de-macky-sall_n_999004443.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-23T19:03:19+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien président de la République, Macky Sall, a mis fin aux spéculations autour d’un éventuel rapprochement entre son parti, l’Alliance pour la République (APR), et Kiiraay-Les Patriotes républicains"
+ },
+ {
+  "id": "77df68afb909",
+  "titre": "Émigration irrégulière : 102 migrants secourus après quatre jours de dérive",
+  "lien": "https://www.xibaaru.sn/emigration-irreguliere-102-migrants-secourus-apres-quatre-jours-de-derive/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-11-23T19:00:38+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une embarcation transportant 102 candidats à l’émigration irrégulière a été interceptée au large de Dionewar, dans les îles du Saloum, après quatre jours de dérive en mer. À bord se trouvaient notamment…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "2de8f9645897",
+  "titre": "LFR 2026 : Motion de censure ou mise en accusation, quelle riposte prépare l’Assemblée nationale ?",
+  "lien": "https://senego.com/lfr-2026-motion-de-censure-ou-mise-en-accusation-quelle-riposte-prepare-lassemblee-nationale_2027146.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T19:00:10+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après la mise en vigueur de la LFR 2026 par décret présidentiel, malgré son rejet par l’Assemblée nationale, les députés préparent leur riposte. Une proposition de résolution visant le décret et les responsabilités liées à son exécution sera examinée ce mardi 24 novembre. Motion de censure ou mise…",
+  "categories": [
+   "Politique",
+   "Vedette"
+  ]
+ },
+ {
+  "id": "cd06dcc0246a",
+  "titre": "Sur la piste de Robert Surcouf et de l’« Aurore », navire esclavagiste du XVIIIᵉ siècle, à bord duquel plus de 300 Africains ont été livrés à la mort",
+  "lien": "https://www.lemonde.fr/histoire/article/2026/11/23/sur-la-piste-de-robert-surcouf-et-de-l-aurore-navire-esclavagiste-du-xviii-siecle-a-bord-duquel-plus-de-300-africains-ont-ete-livres-a-la-mort_6814443_4655323.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-11-23T19:00:04+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« L’esclavage en héritage » (1/3). Descendante de celui qui est présenté comme un illustre corsaire, notre journaliste se plonge dans les archives pour retracer le parcours du navire qui a sombré au large du Mozambique. L’enquête éclaire les circonstances de la mort de plusieurs centaines…"
+ },
+ {
+  "id": "bc49b843d995",
+  "titre": "Dahra Djolof : un octogénaire tué par un taureau fraîchement acheté au foirail",
+  "lien": "https://www.leral.net/Dahra-Djolof-un-octogenaire-tue-par-un-taureau-fraichement-achete-au-foirail_a412087.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-23T18:58:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un tragique accident a coûté la vie à un homme âgé d'environ 80 ans à Dahra Djolof, dans la nuit du dimanche 22 au lundi 2...",
+  "categories": [
+   "Fait divers"
+  ]
+ },
+ {
+  "id": "10aefec56b97",
+  "titre": "Macky Sall : ses échanges avec Diomaye Faye, l’ONU et les rumeurs sur l’OIF",
+  "lien": "https://www.seneweb.com/fr/news/Politique/macky-sall-ses-echanges-avec-diomaye-faye-lonu-et-les-rumeurs-sur-loif_n_999004442.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-23T18:57:07+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien président de la République, Macky Sall, est revenu sur ses relations avec son successeur, Bassirou Diomaye Faye, ainsi que sur ses ambitions internationales"
+ },
+ {
+  "id": "18b322148259",
+  "titre": "Allocations familiales en Italie : un travailleur sénégalais obtient gain de cause pour ses onze enfants, dont neuf au Sénégal",
+  "lien": "https://www.pressafrik.com/Allocations-familiales-en-Italie-un-travailleur-senegalais-obtient-gain-de-cause-pour-ses-onze-enfants-dont-neuf-au_a314998.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-23T18:57:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le tribunal du travail de Prato, en Italie, a donné raison à u... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "98b61f700d41",
+  "titre": "RDC : ce que la justice reproche à l’influenceuse Denise Dusauchoy",
+  "lien": "https://www.jeuneafrique.com/1864181/politique/rdc-ce-que-la-justice-reproche-a-linfluenceuse-denise-dusauchoy/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-23T18:56:02+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que la tiktokeuse congolaise, virulente critique du régime de Félix Tshisekedi, doit prochainement être jugée à Kinshasa, Jeune Afrique s’est procuré le détail des accusations retenues contre elle."
+ },
+ {
+  "id": "14d458e40642",
+  "titre": "La BCEAO lance un appel d'offres pour des travaux à son Agence Principale de Bamako",
+  "lien": "https://www.leral.net/La-BCEAO-lance-un-appel-d-offres-pour-des-travaux-a-son-Agence-Principale-de-Bamako_a412088.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-23T18:56:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La BCEAO a annoncé, le 23 novembre 2026, le lancement d'un appel d'offres visant à sélectionner une entreprise pour réaliser de...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "33bf0a535354",
+  "titre": "Zambie : le chef de l'opposition inculpé pour trahison",
+  "lien": "http://fr.africanews.com/2026/11/23/zambie-le-chef-de-lopposition-inculpe-pour-trahison/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-23T18:55:10+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Lundi, le parquet zambien a officiellement inculpé le principal chef de file de l'opposition pour trahison, dans le cadre d'un prétendu complot visant à renverser le gouvernement."
+ },
+ {
+  "id": "56a0ce3c77bb",
+  "titre": "BCEAO : report de la date limite de dépôt des offres pour l'appel d'offres sur des serveurs informatiques",
+  "lien": "https://www.leral.net/BCEAO-report-de-la-date-limite-de-depot-des-offres-pour-l-appel-d-offres-sur-des-serveurs-informatiques_a412089.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-23T18:51:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La Banque Centrale des Etats de l'Afrique de l'Ouest (BCEAO) a publié un avis de report concernant l'appel d'offre...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "583450e9eef2",
+  "titre": "ANACIM prévoit des pluies hors saison au Sénégal du 26 au 28 novembre",
+  "lien": "https://senego.com/anacim-prevoit-des-pluies-hors-saison-au-senegal-du-26-au-28-novembre_2027158.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T18:49:34+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Des pluies fines à faibles sont attendues dans plusieurs régions du Sénégal du 26 au 28 novembre. L’ANACIM recommande de protéger les récoltes en cours de séchage et le fourrage coupé.",
+  "categories": [
+   "Actualités",
+   "Agriculture",
+   "Sénégal",
+   "Anacim",
+   "Météo"
+  ]
+ },
+ {
+  "id": "c2be13e068e3",
+  "titre": "Département de Thiès: des kits scolaires offerts aux enfants à Touba Peycouck",
+  "lien": "https://www.dakaractu.com/Departement-de-Thies-des-kits-scolaires-offerts-aux-enfants-a-Touba-Peycouck_a278515.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-23T18:47:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après une première phase de distribution de 4000 kits scolaires dans les cinq 5 départements de la région de Dakar, l'Ong Karama Solidarity a procédé ce lundi 23 novembre 2026 au lancement de la seconde phase en faveur de l’éducation des enfants scolarisés issus de ménages démunis. Ainsi, le…",
+  "categories": [
+   "Télévision"
+  ]
+ },
+ {
+  "id": "55074ae612e9",
+  "titre": "RDC: la police disperse une marche de l'Église catholique à Lubumbashi",
+  "lien": "https://www.leral.net/RDC-la-police-disperse-une-marche-de-l-Eglise-catholique-a-Lubumbashi_a412090.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-23T18:47:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Ce lundi 23 novembre 2026, les forces de sécurité congolaises sont intervenues pour disperser une marche organisée par l'Églis...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "76f251fb9c81",
+  "titre": "Biennale de Dakar : Abdoulaye Niang invite à relire les causes des migrations",
+  "lien": "https://senego.com/biennale-de-dakar-abdoulaye-niang-invite-a-relire-les-causes-des-migrations_2027155.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T18:43:08+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les rencontres scientifiques de la Biennale de Dakar s’organisent autour de trois axes : création, transmission du patrimoine et relecture des causes profondes des migrations.",
+  "categories": [
+   "Afrique",
+   "Culture",
+   "Sénégal",
+   "Abdoulaye Niang",
+   "Biennale de Dakar"
+  ]
+ },
+ {
+  "id": "300ef9341b18",
+  "titre": "ANACIM : Des pluies hors saison jusqu’au samedi, Dakar placé en alerte, voici les 10 régions concernées",
+  "lien": "https://www.senenews.com/meteo/anacim-des-pluies-hors-saison-jusquau-samedi-dakar-place-en-alerte-voici-les-10-regions-concernees_607411.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-23T18:42:46+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal va connaître un épisode inhabituel pour la période. L'Agence nationale de l'aviation civile et de la météorologie (ANACIM) annonce, dans son avis météorologique n° 006 émis ce lundi 23 novembre 2026 à 17 h UTC, des pluies faibles hors saison, valables du jeudi 26 au samedi 28 Novembre.…",
+  "categories": [
+   "Meteo",
+   "Sénégal - Actualités",
+   "Société",
+   "Pluie"
+  ]
+ },
+ {
+  "id": "e93491d6fb19",
+  "titre": "Guerre en Ukraine : la Russie promet une riposte après des frappes ukrainiennes contre ses navires au large de la Libye",
+  "lien": "https://www.leral.net/Guerre-en-Ukraine-la-Russie-promet-une-riposte-apres-des-frappes-ukrainiennes-contre-ses-navires-au-large-de-la-Libye_a412091.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-23T18:42:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dans la nuit du dimanche 22 au lundi 23 novembre 2026, des frappes russes ont visé la région de Kiev, faisant au moins 15 mort...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "bad42ffcfebb",
+  "titre": "\"Notre avenir plutôt que leurs guerres\" : en Europe, la jeunesse se mobilise contre le réarmement",
+  "lien": "https://www.france24.com/fr/europe/20261123-notre-avenir-plut%C3%B4t-guerres-europe-jeunesse-mobilise-contre-r%C3%A9armement",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-23T18:35:22+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Berlin, Paris, Madrid, Milan, Vienne... Depuis vendredi, partout en Europe, des centaines de milliers de jeunes manifestent autour de deux mots d'ordre : pour l'avenir de la jeunesse, contre la vie chère. Ils dénoncent notamment la hausse des budgets militaires qui, selon eux, se fait au détriment…",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "f1ff34fa2cac",
+  "titre": "Attaques ukrainiennes contre des navires russes à Benghazi : la stratégie africaine de Moscou fragilisée",
+  "lien": "https://www.leral.net/Attaques-ukrainiennes-contre-des-navires-russes-a-Benghazi-la-strategie-africaine-de-Moscou-fragilisee_a412092.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-23T18:34:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président ukrainien Volodymyr Zelensky a annoncé, le 23 novembre 2026, que des drones maritimes ukrainiens avaient frapp...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "cf92fcce84ff",
+  "titre": "Sénégal : le pétrole tient-il ses promesses depuis le premier baril en 2024 ?",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261123-s%C3%A9n%C3%A9gal-le-p%C3%A9trole-tient-il-ses-promesses-depuis-le-premier-baril-en-2024",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-11-23T18:33:17+00:00",
+  "rubrique": "Économie",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "🇸🇳 Deux ans après le premier baril de pétrole de Sangomar, le Sénégal peine encore à transformer ses ressources énergétiques en bénéfices pour sa population. Entre cherté du gaz domestique et une année marquée par des coupures d'électricité pendant l'été, le ministre de l'Energie et du pétrole…"
+ },
+ {
+  "id": "614ce6228351",
+  "titre": "Automobile : l’électrique et l’hybride commencent à gagner du terrain au Sénégal",
+  "lien": "https://senego.com/automobile-lelectrique-et-lhybride-commencent-a-gagner-du-terrain-au-senegal_2027150.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T18:33:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La voiture électrique et l’hybride rechargeable commencent à trouver leur place sur le marché automobile sénégalais. L’arrivée de nouveaux modèles BYD, présentés récemment par CFAO Mobility Sénégal lors du BYD Experience Day au King Fahd Palace, en est une nouvelle illustration. Avec le TITANIUM 7,…",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "b0ac94d7f534",
+  "titre": "Au Soudan, tensions internationales accrues après une frappe de drone contre un bâtiment de l’ONU",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/11/23/au-soudan-tensions-internationales-accrues-apres-une-frappe-de-drone-contre-un-batiment-de-l-onu_6814440_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-11-23T18:31:12+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’armée de Khartoum accuse les paramilitaires des Forces de soutien rapide d’avoir lancé leur offensive aérienne à partir du territoire éthiopien."
+ },
+ {
+  "id": "c324a2291dc1",
+  "titre": "« Après le jugement de la Cour internationale de justice sur le Myanmar, la qualification de génocide à Gaza peut désormais s’appuyer sur sa jurisprudence »",
+  "lien": "https://www.lemonde.fr/idees/article/2026/11/23/apres-le-jugement-de-la-cour-internationale-de-justice-sur-le-myanmar-la-qualification-de-genocide-a-gaza-peut-desormais-s-appuyer-sur-sa-jurisprudence_6814439_3232.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-23T18:30:12+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La plus haute juridiction des Nations unies, la Cour internationale de justice, a jugé le 19 novembre que la Birmanie a commis un génocide à l’encontre de la minorité rohingya en 2017. Pour les professeurs de droit Olivier Corten et Farah Safi, cette décision affaiblit considérablement Israël,…"
+ },
+ {
+  "id": "ab98b0e9cd15",
+  "titre": "Gabon : ce que contient le projet de scission la SEEG",
+  "lien": "https://www.jeuneafrique.com/1863593/economie-entreprises/gabon-ce-que-contient-le-projet-de-scission-la-seeg/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-23T18:26:09+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Libreville prépare la scission de la Société d’énergie et d’eau du Gabon (SEEG) en deux sociétés distinctes. La réforme prévoit également le traitement d’une dette de 149 milliards de F CFA et l’ouverture au privé. Coulisses."
+ },
+ {
+  "id": "b30d8261dce7",
+  "titre": "Le décret de la LFR 2026 à l'étude chez les députés mardi",
+  "lien": "https://www.seneplus.com/article/le-decret-de-la-lfr-2026-letude-chez-les-deputes-mardi",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-23T18:25:21+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le décret de la LFR 2026 à l'étude chez les députés mardi Farid Akele Mon, 11/23/2026 - 18:25"
+ },
+ {
+  "id": "fddb9fb37c97",
+  "titre": "Coupe du monde U17 : Le Mali enchaîne, la Côte d’Ivoire tombe, le Maroc résiste",
+  "lien": "https://www.seneweb.com/fr/news/Sport/coupe-du-monde-u17-le-mali-enchaine-la-cote-divoire-tombe-le-maroc-resiste_n_999004441.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-23T18:24:10+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La 2e journée de la Coupe du monde U17 se poursuit avec les deux représentants du continent africain"
+ },
+ {
+  "id": "66651a830692",
+  "titre": "LFR 2026 : Mamadou Ibra Kane envisage l’hypothèse d’une motion de censure",
+  "lien": "https://senego.com/lfr-2026-mamadou-ibra-kane-envisage-lhypothese-dune-motion-de-censure_2027148.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T18:23:55+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Mamadou Ibra Kane réagit à la convocation de l’Intercommission le 24 novembre pour examiner une résolution liée au décret présidentiel sur la LFR 2026.",
+  "categories": [
+   "Assemblée nationale",
+   "Politique",
+   "Sénégal",
+   "Intercommission",
+   "LFR 2026"
+  ]
+ },
+ {
+  "id": "217378ccdbef",
+  "titre": "Que disent les images d'un avion Cessna militaire accidenté en RDC?",
+  "lien": "https://www.rfi.fr/fr/afrique/20261123-que-disent-les-images-d-un-avion-cessna-militaire-accident%C3%A9-en-rdc",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-23T18:13:19+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En RDC, l'armée a reconnu hier soir dans un communiqué la perte d'un avion-cargo. L'état-major impute la disparition de l'appareil aux mauvaises conditions météos. L'avion volait entre Béni au Nord-Kivu et Kalemie dans la province du Tanganyika. L'armée affirme qu'elle est en train de chercher…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "b2d05b115786",
+  "titre": "LIGUE 1 - 6e JOURNÉE : US Gorée reste leader, HLM nouveau dauphin",
+  "lien": "https://www.enqueteplus.com/content/ligue-1-6e-journ%C3%A9e-us-gor%C3%A9e-reste-leader-hlm-nouveau-dauphin",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-11-23T18:12:03+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "LIGUE 1 - 6e JOURNÉE US Gorée reste leader, HLM nouveau dauphin Accrochée à Thiès par WallyDaan (0-0), l'US Gorée conserve la tête du championnat. Derrière, le Jaraaf perd sa place de dauphin après sa défaite à Guédiawaye (1-0), au profit de l'ASC HLM, vainqueur à Ouakam (0-1), tandis qu'Essamaye…"
+ },
+ {
   "id": "56f7b2539c9c",
   "titre": "Mise en accusation pour Haute trahison, une arme constitutionnelle sans munition",
   "lien": "https://www.seneplus.com/article/mise-en-accusation-pour-haute-trahison-une-arme-constitutionnelle-sans-munition",
