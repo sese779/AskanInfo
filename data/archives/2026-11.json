@@ -1,5 +1,957 @@
 [
  {
+  "id": "62a75957b755",
+  "titre": "France : Macron envisage de réunir le Congès pour une règle d'or budgétaire",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261123-france-macron-envisage-de-r%C3%A9unir-le-cong%C3%A8s-pour-une-r%C3%A8gle-d-or-budg%C3%A9taire",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-23T12:05:36+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Emmanuel ⁠Macron confirm envisager ​l'adoption d'une règle d'or budgétaire dans la Constitution avant la fin de ​son deuxième quinquennat début mai, avec une convocation en janvier d'un Congrès, rapporte lundi Le Figaro sur son site internet."
+ },
+ {
+  "id": "8a637a737b7f",
+  "titre": "Ukraine - Russie : Kiev revendique l’attaque de deux navires russes en Libye",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261123-ukraine-russie-kiev-revendique-l-attaque-de-deux-navires-russes-en-libye",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-23T12:04:05+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Ukraine a annoncé, lundi 23 novembre, être à l'origine d'attaques contre deux navires russes survenues dimanche près des côtes libyennes, marquant une expansion de la guerre entre Kiev et Moscou."
+ },
+ {
+  "id": "11c83f7888a8",
+  "titre": "Football : le Ghana sacré champion du monde de football pour amputés 2026",
+  "lien": "https://www.seneweb.com/fr/news/Sport/football-le-ghana-sacre-champion-du-monde-de-football-pour-amputes-2026_n_999004406.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-23T12:04:01+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Ghana a remporté la Coupe du monde de football pour amputés 2026 en s’imposant 1-0 face au Maroc en finale, dimanche, au Mexique."
+ },
+ {
+  "id": "d54ffd83ee66",
+  "titre": "Macky Sall : entre ambitions internationales et repositionnement politique au Sénégal",
+  "lien": "https://www.leral.net/Macky-Sall-entre-ambitions-internationales-et-repositionnement-politique-au-Senegal_a412063.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-23T12:04:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Alors que des responsables de l’Alliance pour la République (APR) appellent à son retour pour reprendre la direction du parti...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "f6b6ea2810de",
+  "titre": "Afrique du Sud : des salles sensorielles au service du bien-être mental",
+  "lien": "http://fr.africanews.com/2026/11/23/afrique-du-sud-des-salles-sensorielles-au-service-du-bien-etre-mental/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-23T12:03:39+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les salles sensorielles offrent un accompagnement en complément des séances de thérapie."
+ },
+ {
+  "id": "207be60afaf3",
+  "titre": "Affaire Tabaski Ngom : l’ancienne comptable de la CRSE renvoyée devant le tribunal correctionnel",
+  "lien": "https://www.xibaaru.sn/affaire-tabaski-ngom-lancienne-comptable-de-la-crse-renvoyee-devant-le-tribunal-correctionnel/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-11-23T12:00:34+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le dossier de Tabaski Ngom devrait prochainement être enrôlé devant la juridiction correctionnelle par le Pool judiciaire financier (PJF), selon une source proche de l’affaire citée par Les Échos. Cette perspective fait…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "72831c80e66d",
+  "titre": "Délégation guinéenne au Sénégal : une mission d’échanges riche en enseignements",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/delegation-guineenne-au-senegal-une-mission-dechanges-riche-en-enseignements/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-23T11:59:43+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Du 16 au 21 novembre 2026, une délégation gouvernementale guinéenne conduite par l’Ambassadeur Kabélé Soumah, Secrétaire général du ministère du Plan et de la Coopération internationale, et comprenant M. Alassane Ba, Représentant résident adjoint du PNUD en Guinée, a séjourné au Sénégal avec…",
+  "categories": [
+   "Société / Fait divers",
+   "Guinée",
+   "Pudc"
+  ]
+ },
+ {
+  "id": "a41bb5f54b3c",
+  "titre": "La Chine appelle à une coopération avec la Corne de l'Afrique pour préserver la paix",
+  "lien": "http://fr.africanews.com/2026/11/23/la-chine-appelle-a-une-cooperation-avec-la-corne-de-lafrique-pour-preserver-la-paix/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-23T11:58:45+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que les tensions au Moyen-Orient menacent la paix et la stabilité dans la Corne de l’Afrique, des émissaires chinois se sont rendus en Éthiopie, à Djibouti, en Égypte et en Érythrée, appelant à une coopération plus étroite pour préserver la paix et favoriser le développement."
+ },
+ {
+  "id": "76661893ad90",
+  "titre": "Dette : Le Sénégal réussit à honorer le coupon de ses obligations 2033",
+  "lien": "https://www.senenews.com/actualites/economie/dette-le-senegal-reussit-a-honorer-le-coupon-de-ses-obligations-2033_607323.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-23T11:58:04+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal a effectué le paiement prévu sur ses obligations en dollars arrivant à échéance en 2033, alors que l'impasse budgétaire entre l'Exécutif et l'Assemblée nationale menace de retarder le programme de 2,2 milliards de dollars négocié avec le Fonds monétaire international (FMI). Le Trésor…",
+  "categories": [
+   "Economie",
+   "Sénégal - Actualités",
+   "dette"
+  ]
+ },
+ {
+  "id": "c4598d630694",
+  "titre": "Boxe : Tyson Fury se confie sur ses années de souffrance psychologique",
+  "lien": "https://www.seneweb.com/fr/news/Sport/boxe-tyson-fury-se-confie-sur-ses-annees-de-souffrance-psychologique_n_999004405.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-23T11:57:43+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l’approche de son duel très attendu contre Anthony Joshua, prévu le 11 décembre à Cardiff, Tyson Fury revient sur l’une des périodes les plus sombres de sa vie."
+ },
+ {
+  "id": "cae08a90809f",
+  "titre": "Yenne, Hann, Foire, Keur Massar : la gendarmerie frappe fort et arrête 51 personnes en 24 heures",
+  "lien": "https://www.seneweb.com/fr/news/S%C3%A9curit%C3%A9/yenne-hann-foire-keur-massar-la-gendarmerie-frappe-fort-et-arrete-51-personnes-en-24-heures_n_999004404.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-23T11:54:31+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le cadre de la lutte contre l'émigration irrégulière et le trafic de stupéfiants, les unités de la Légion de Gendarmerie de Dakar ont mené, le 21 novembre 2026, plusieurs opérations."
+ },
+ {
+  "id": "f970fed3514a",
+  "titre": "La gendarmerie interpelle 51 personnes à Dakar entre départs irréguliers et drogue",
+  "lien": "https://senego.com/la-gendarmerie-interpelle-51-personnes-a-dakar-entre-departs-irreguliers-et-drogue_2027031.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T11:54:29+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les opérations de la gendarmerie à Dakar ont conduit à 51 interpellations en 24 heures, entre candidats à l’émigration, organisateurs présumés et possession de kush.",
+  "categories": [
+   "Dakar",
+   "Faits Divers",
+   "Sénégal",
+   "émigration irrégulière",
+   "gendarmerie"
+  ]
+ },
+ {
+  "id": "a4c12c37ffa2",
+  "titre": "À Malèm Hodar, le collectif interpelle Diomaye Faye sur le départ de Flex’Eau",
+  "lien": "https://senego.com/a-malem-hodar-le-collectif-interpelle-diomaye-faye-sur-le-depart-de-flexeau_2027029.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T11:54:24+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Malèm Hodar, le Collectif Kadduk Askanu Kaolack ak Kaffrine demande le départ de Flex’Eau et annonce une pétition contre la société de distribution d’eau.",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "accès à l'eau",
+   "Flex’Eau"
+  ]
+ },
+ {
+  "id": "e9dd5e896ff9",
+  "titre": "À Addis-Abeba, la souveraineté sanitaire africaine au cœur de la CPHIA 2026",
+  "lien": "https://www.seneplus.com/article/addis-abeba-la-souverainete-sanitaire-africaine-au-coeur-de-la-cphia-2026",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-23T11:54:17+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À Addis-Abeba, la souveraineté sanitaire africaine au cœur de la CPHIA 2026 Alioune Diatta Mon, 11/23/2026 - 11:54"
+ },
+ {
+  "id": "5846a76a9316",
+  "titre": "CONTRIBUTION – KÉDOUGOU : DE LA RICHESSE MINIÈRE À LA PROSPÉRITÉ PARTAGÉE",
+  "lien": "https://lesoleil.sn/opinions/contribution-kedougou-de-la-richesse-miniere-a-la-prosperite-partagee/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-23T11:54:06+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Comment expliquer qu’une région disposant d’importantes ressources minières, agricoles et environnementales continue d’afficher un taux de pauvreté estimé à 67 % ? Ce paradoxe dépasse la seule question de la redistribution des revenus miniers. Il révèle les limites de la gouvernance économique, de…",
+  "categories": [
+   "Opinions",
+   "Contribution"
+  ]
+ },
+ {
+  "id": "fcceca1a3d0c",
+  "titre": "Lutte contre l’émigration irrégulière et le trafic de stupéfiants : 51 personnes interpellées à Dakar en 24 heures",
+  "lien": "https://actusen.sn/lutte-contre-lemigration-irreguliere-et-le-trafic-de-stupefiants-51-personnes-interpellees-a-dakar-en-24-heures/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-11-23T11:52:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le cadre de la lutte contre l’émigration irrégulière et le trafic de stupéfiants, les unités de la Légion de Gendarmerie de Dakar ont mené, le 21 novembre 2026, plusieurs opérations ayant permis l’interpellation de cinquante et une (51) personnes. À Yenne, indique la gendarmerie, la brigade…",
+  "categories": [
+   "A LA UNE",
+   "News",
+   "Société"
+  ]
+ },
+ {
+  "id": "331f35c2ef91",
+  "titre": "Dionewar : 102 candidats à la migration irrégulière interceptés après quatre jours de dérive en mer",
+  "lien": "https://kewoulo.info/dionewar-102-candidats-a-la-migration-irreguliere-interceptes-apres-quatre-jours-de-derive-en-mer/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-11-23T11:50:28+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dionewar : 102 candidats à la migration irrégulière interceptés après quatre jours de dérive en mer",
+  "categories": [
+   "A LA UNE",
+   "Société",
+   "102 candidats",
+   "Dionewar",
+   "Migration irrégulière"
+  ]
+ },
+ {
+  "id": "4c44284d1849",
+  "titre": "Affaire Sénégal - Maroc : L'intelligence artificielle donne son verdict",
+  "lien": "https://www.seneweb.com/fr/news/Sport/affaire-senegal-maroc-lintelligence-artificielle-donne-son-verdict_n_999004403.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-23T11:50:10+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ce mardi 24 novembre, dans l'après-midi, le Tribunal arbitral du sport rendra son verdict sur la finale de la CAN 2025 remportée par les Lions de la Téranga sur le terrain, mais attribuée aux Marocains sur tapis vert."
+ },
+ {
+  "id": "986816235e3e",
+  "titre": "Rema Diop rend hommage à Baba Maal en reprenant plusieurs de ses morceaux",
+  "lien": "https://senego.com/rema-diop-rend-hommage-a-baba-maal-en-reprenant-plusieurs-de-ses-morceaux_2027027.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T11:47:30+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dans une vidéo, Rema Diop rend hommage à Baba Maal en reprenant plusieurs morceaux emblématiques du chanteur dans un medley. Sa prestation touche la communauté Hal Pulaar.",
+  "categories": [
+   "Culture",
+   "People",
+   "Sénégal",
+   "Baba Maal",
+   "Hal Pulaar"
+  ]
+ },
+ {
+  "id": "e11a1842185a",
+  "titre": "En Allemagne et au Danemark, des alertes à la bombe dans des établissements scolaires sans menace concrète ou jugées infondées par les autorités",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/23/en-allemagne-et-au-danemark-des-alertes-a-la-bombe-dans-des-etablissements-scolaires-sans-menace-concrete-ou-jugees-infondees-par-les-autorites_6814378_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-23T11:47:12+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Allemagne, plus de 450 écoles ont été concernées. Au Danemark, des alertes ont été adressées à des établissements scolaires « partout dans le pays »."
+ },
+ {
+  "id": "6565e75cd9c1",
+  "titre": "​Parcelles Assainies : un conducteur de « Thiak-Thiak » âgé de 32 ans se donne la mort par pendaison",
+  "lien": "https://www.pressafrik.com/​Parcelles-Assainies-un-conducteur-de-Thiak-Thiak-age-de-32-ans-se-donne-la-mort-par-pendaison_a314982.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-23T11:47:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le nommé L.A. Bassène, âgé de 32 ans, exerçant la profession de conducteur de moto-taxi (... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "d42981ff3e5f",
+  "titre": "CAN 2025 : Le TAS rendra sa décision ce mardi dans l'appel de la FSF contre la CAF et la FRMF",
+  "lien": "https://www.igfm.sn/can-2025-le-tas-rendra-sa-decision-ce-mardi-dans-l-appel-de-la-fsf-contre-la-caf-et-la-frmf",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-11-23T11:46:21+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "c0a0ada940ed",
+  "titre": "LFR 2026 : Tidiane Sall prédit un dangereux héritage du décret de Diomaye",
+  "lien": "https://senego.com/lfr-2026-tidiane-sall-predit-un-dangereux-heritage-du-decret-de-diomaye_2027021.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T11:46:02+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le 3 novembre, 126 députés ont rejeté le budget rectificatif sans même l’examiner. Le 19, Bassirou Diomaye Faye l’a mis en vigueur par décret. Sa guerre avec Ousmane Sonko finira un jour. Ce décret, lui, restera. Et le prochain président saura s’en servir.Chacun doit répondre de ses actes. En…",
+  "categories": [
+   "Actualités",
+   "Opinion",
+   "Politique",
+   "Sénégal",
+   "Decret"
+  ]
+ },
+ {
+  "id": "0a35c3aee706",
+  "titre": "États-Unis : arrestation choc dans un aéroport, l’ICE \"hors de contrôle\"",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261123-%C3%A9tats-unis-arrestation-choc-dans-un-a%C3%A9roport-l-ice-hors-de-contr%C3%B4le",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-23T11:44:04+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La police de l'immigration américaine est \"complètement et totalement hors de contrôle\", a estimé samedi le gouverneur démocrate de l'État de Washington, après l'arrestation de deux personnes dans l'aéroport international de Seattle. Des images vidéo abondamment diffusées sur les réseaux sociaux…"
+ },
+ {
+  "id": "82d21bf39ede",
+  "titre": "Amedspor : Mbaye Diagne dénonce cinq mois sans salaire et règle ses comptes avec le club",
+  "lien": "https://wiwsport.com/2026/11/23/amedspor-mbaye-diagne-denonce-cinq-mois-sans-salaire-et-regle-ses-comptes-avec-le-club/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-11-23T11:43:50+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Mbaye Diagne est sorti de son silence. Dans une longue publication sur ses réseaux sociaux, l’attaquant sénégalais a vivement réagi à la situation qui l’oppose à Amedspor. Il affirme notamment avoir passé cinq mois sans percevoir de salaire et dénonce des manœuvres visant, selon lui,…",
+  "categories": [
+   "Equipe nationale Football",
+   "Football",
+   "Gaindés Football"
+  ]
+ },
+ {
+  "id": "15f85a3bf0be",
+  "titre": "Drame à Dahra : un homme de 85 ans tué par un taureau qu’il venait d’acheter",
+  "lien": "https://www.senenews.com/actualites/drame-a-dahra-un-homme-de-85-ans-tue-par-un-taureau-quil-venait-dacheter_607321.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-23T11:43:34+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un drame bouleversant s’est produit dimanche 22 novembre 2026, aux environs de 19 heures, au quartier Ndiambor, dans la commune de Dahra. Un homme âgé d’environ 85 ans, identifié sous le nom de Séllé Dia, a perdu la vie après avoir été violemment encorné par un taureau qu’il avait acheté quelques…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Dahra"
+  ]
+ },
+ {
+  "id": "fd17ec6ae749",
+  "titre": "Turquie, une dictature silencieuse ?",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261123-turquie-une-dictature-silencieuse",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-23T11:42:59+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Est-il encore possible d'exprimer une pensée critique en Turquie ? Le pays est-il devenu une dictature silencieuse ? Alors que le président Recep Tayyip Erdogan est omniprésent, quel champ d'action est-il possible pour l'opposition ? Turquie, une dictature silencieuse ?",
+  "categories": [
+   "Parlons-en, les invités"
+  ]
+ },
+ {
+  "id": "257a0c867b4f",
+  "titre": "Richard-Toll : interpellation de trois individus pour association de malfaiteurs et détention illégale d’arme à feu",
+  "lien": "https://actusen.sn/richard-toll-interpellation-de-trois-individus-pour-association-de-malfaiteurs-et-detention-illegale-darme-a-feu/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-11-23T11:42:26+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Commissariat urbain de Richard-Toll a procédé, le 21 novembre 2026, à l’interpellation de trois individus pour association de malfaiteurs et détention illégale d’arme à feu, avec saisie d’une carabine accompagnée de trente-deux (32) munitions de calibre 12, de deux (02) armes blanches…",
+  "categories": [
+   "A LA UNE",
+   "News",
+   "Société"
+  ]
+ },
+ {
+  "id": "4ce47b61c58a",
+  "titre": "Inondations au Népal : l’Inde offre à son voisin et allié un « plan de coopération » et une aide à la reconstruction de 1,6 milliard de dollars",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/23/inondations-au-nepal-l-inde-offre-a-son-voisin-et-allie-un-plan-de-cooperation-et-une-aide-a-la-reconstruction-de-1-6-milliard-de-dollars_6814377_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-23T11:41:50+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Selon le dernier bilan côté népalais, ce « tsunami des montagnes », dont l’ampleur a été attribuée au réchauffement climatique, a fait au moins 1 400 morts, plus de 5 000 disparus et d’importants dégâts."
+ },
+ {
+  "id": "9d935841db33",
+  "titre": "​Émigration irrégulière : Sept pirogues interceptées, 946 migrants sauvés au large du Sénégal",
+  "lien": "https://www.pressafrik.com/​Emigration-irreguliere-Sept-pirogues-interceptees-946-migrants-sauves-au-large-du-Senegal_a314981.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-23T11:38:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Marine nationale a secouru 1007 migrants dans les eaux sénégalaises entre le 19 et le 2... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "74bad8d870ad",
+  "titre": "Lutte contre l’émigration irrégulière : 101 candidats interpellés à Fimela",
+  "lien": "https://actusen.sn/lutte-contre-lemigration-irreguliere-101-candidats-interpelles-a-fimela/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-11-23T11:37:47+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le cadre de la lutte contre l’émigration irrégulière, la brigade de Fimela, le renfort de la section environnement et l’Escadron de surveillance et d’intervention de Fatick ont mené une opération le 21 novembre 2026. Selon la gendarmerie, celle-ci a permis d’intercepter, au niveau des balongs…",
+  "categories": [
+   "Actualité",
+   "News"
+  ]
+ },
+ {
+  "id": "829ec9ac7a20",
+  "titre": "Malèm Hodar- coupures d'eau répétées, une distribution jugée défaillante: le Collectif Kadduk Askanu Kaolack ak Kaffrine rue dans les brancards",
+  "lien": "https://www.dakaractu.com/Malem-Hodar-coupures-d-eau-repetees-une-distribution-jugee-defaillante-le-Collectif-Kadduk-Askanu-Kaolack-ak-Kaffrine_a278505.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-23T11:37:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des membres du Collectif Kadduk Askanu Kaolack ak Kaffrine ont fait face à la presse, à Malèm Hodar, pour réclamer le départ de Flex’Eau. Selon ces derniers, les populations du monde rural notamment celles des régions de Kaolack et Kaffrine souffrent. Ils dénoncent les coupures d'eau répétées, une…",
+  "categories": [
+   "Télévision"
+  ]
+ },
+ {
+  "id": "e79d37ae9df5",
+  "titre": "Affaire Yango : les données GPS contredisent l’itinéraire avancé dans l’accusation de viol…",
+  "lien": "https://senego.com/affaire-yango-les-donnees-gps-contredisent-litineraire-avance-dans-laccusation-de-viol_2027015.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T11:35:06+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une affaire d’accusation de viol impliquant un véhicule de transport de la plateforme Yango connaît un nouveau rebondissement. Alors qu’une jeune femme avait affirmé sur les réseaux sociaux avoir été victime d’une agression sexuelle lors d’un trajet entre les Almadies et Rufisque, les premières…",
+  "categories": [
+   "Faits Divers",
+   "données GPS",
+   "yango"
+  ]
+ },
+ {
+  "id": "fc1135588e17",
+  "titre": "Ukrainien : attaques de deux navires russes revendiquées par Kiev en Méditerranée",
+  "lien": "https://www.senenews.com/actualites/politique/attaque-contre-deux-bateaux-pres-de-la-libye-revendiquee-par-kiev-ce-que-lon-sait_607319.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-23T11:34:41+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Ukraine a revendiqué lundi des attaques contre deux navires russes menées la veille au large de la Libye , dans ce qui apparaît comme une nouvelle extension de la guerre entre Kiev et Moscou. Voici ce que l'on sait sur cette opération, revendiquée par le président Volodymyr Zelensky peu après que…",
+  "categories": [
+   "International",
+   "Politique",
+   "libye"
+  ]
+ },
+ {
+  "id": "58959431731f",
+  "titre": "Grève générale : les boulangers paralysent la production du pain du 23 au 25 novembre",
+  "lien": "https://actusen.sn/greve-generale-les-boulangers-paralysent-la-production-du-pain-du-23-au-25-novembre/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-11-23T11:33:36+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Face à la réponse du ministère de la Santé et de l’Hygiène publique, jugée insuffisante, l’Intersyndicale de la boulangerie du Sénégal appelle les boulangers à se mobiliser. Elle annonce un arrêt de production les 23, 24 et 25 novembre (Aujourd’hui, demain et après-demain), en attendant une réponse…",
+  "categories": [
+   "Actualité",
+   "News"
+  ]
+ },
+ {
+  "id": "5b32132356ef",
+  "titre": "Prérogatives du président, limites de l'Assemblée / Daouda Mine justifie le décret sur les lois de finances: « Le président peut bel et bien le faire »",
+  "lien": "https://www.dakaractu.com/Prerogatives-du-president-limites-de-l-Assemblee-Daouda-Mine-justifie-le-decret-sur-les-lois-de-finances-Le-president_a278504.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-23T11:33:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Invité ce lundi matin de l'émission « Infos Matin » sur la TFM, Daouda Mine a défendu la mise en œuvre de la loi de finances rectificative (LFR) par décret présidentiel et estimé que le chef de l'État peut recourir à la même prérogative pour la loi de finances initiale (LFI) 2027. À ses yeux, la…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "ba9c2e730dea",
+  "titre": "Migration irrégulière: «La traite des personnes suppose une entraide judiciaire efficace entre nos États» (Me Moussa Sarr)",
+  "lien": "https://www.pressafrik.com/Migration-irreguliere-La-traite-des-personnes-suppose-une-entraide-judiciaire-efficace-entre-nos-Etats-Me-Moussa-Sarr_a314979.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-23T11:33:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les pays d'Afrique de l'Ouest ont franchi une étape importante dans la gestion des flu... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "0d380237ef1a",
+  "titre": "Grève des boulangers: à Dakar, le pain toujours disponible malgré l’arrêt annoncé",
+  "lien": "https://www.pressafrik.com/Greve-des-boulangers-a-Dakar-le-pain-toujours-disponible-malgre-l-arret-annonce_a314980.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-23T11:32:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'arrêt de la production de pain annoncé par l'Intersyndicale de la Boulangerie du Sénégal pour le... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "83f92fd59ccd",
+  "titre": "La paix ne passera pas par les armes selon Mgr Jean-Baptiste Valter Manga, « évêque de Ziguinchor",
+  "lien": "https://www.seneplus.com/article/la-paix-ne-passera-pas-par-les-armes-selon-mgr-jean-baptiste-valter-manga-eveque-de",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-23T11:30:24+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La paix ne passera pas par les armes selon Mgr Jean-Baptiste Valter Manga, « évêque de Ziguinchor Daouda Toumbou Mon, 11/23/2026 - 11:30"
+ },
+ {
+  "id": "9b879c399d42",
+  "titre": "“Nous voulons la liberté de la presse”: la colère monte à Istanbul face à la censure des médias",
+  "lien": "https://www.dakaractu.com/Nous-voulons-la-liberte-de-la-presse-la-colere-monte-a-Istanbul-face-a-la-censure-des-medias_a278503.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-23T11:29:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plusieurs milliers de personnes ont manifesté dimanche à Istanbul pour dénoncer la répression croissante contre les médias d’opposition et indépendants en Turquie, a constaté un correspondant de l’AFP. La manifestation était organisée à l’appel du principal parti d’opposition, le Nouveau Parti,…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "b46ab4d6e9f4",
+  "titre": "Sénégal ou Maroc ? Le TAS rend sa décision ce « mardi » 24 novembre sur la finale de la CAN 2025",
+  "lien": "https://www.rfi.fr/fr/afrique-foot/20261123-s%C3%A9n%C3%A9gal-ou-maroc-le-tas-rend-sa-d%C3%A9cision-ce-mardi-24-novembre-sur-la-finale-de-la-can-2025",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-23T11:28:42+00:00",
+  "rubrique": "Sport",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Tribunal arbitral du sport (TAS) a annoncé lundi qu'il rendrait « mardi 24 novembre 2026 dans le courant de l'après-midi » sa décision concernant le recours du Sénégal contre la victoire du Maroc sur tapis vert en finale de la CAN 2025.",
+  "categories": [
+   "Afrique foot"
+  ]
+ },
+ {
+  "id": "77725e6569d7",
+  "titre": "Revue Presse : La LFR 2026 refuse de quitter les Unes",
+  "lien": "https://senego.com/revue-presse-la-lfr-2026-refuse-de-quitter-les-unes_2027016.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T11:22:52+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les quotidiens parvenus lundi à l’APS reviennent notamment sur le décret de mise en œuvre de la loi de finances rectificative (LFR) 2026, se faisant largement l’écho du débat se rapportant à ce sujet. Le président de la République, Bassirou Diomaye Faye, a décidé de l’entrée en vigueur, par décret,…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Revue de presse",
+   "Sénégal",
+   "LFR 2026"
+  ]
+ },
+ {
+  "id": "5f732dc8f37b",
+  "titre": "États-Unis : l'ICE à nouveau critiquée après une arrestation musclée dans un aéroport",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261123-%C3%A9tats-unis-l-ice-%C3%A0-nouveau-critiqu%C3%A9e-apr%C3%A8s-une-arrestation-muscl%C3%A9e-dans-un-a%C3%A9roport",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-23T11:21:42+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La police de l'immigration américaine (ICE) est \"complètement et totalement hors de contrôle\", a estimé samedi le gouverneur démocrate de l'État de Washington (ouest), après l'arrestation de deux personnes dans un aéroport de cet État, près de Seattle. \"Comme beaucoup d'Américains, je suis outré de…"
+ },
+ {
+  "id": "6f520d8af9d3",
+  "titre": "Climat : l’échec de la COP31 suscite une vague d’indignation et des appels aux réformes",
+  "lien": "https://www.jeuneafrique.com/1864025/societe/climat-lechec-de-la-cop31-suscite-une-vague-dindignation-et-des-appels-aux-reformes/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-23T11:21:15+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président turc de la COP31, Murat Kurum, a été contraint de reconnaître son échec à faire adopter la proposition de déclaration politique, au terme d’une édition marquée par le blocage des mesures sur les énergies fossiles par les pays pétroliers."
+ },
+ {
+  "id": "16c88127a068",
+  "titre": "Le Sénégal paie une échéance de près de 19 milliards FCFA sur sa dette extérieure",
+  "lien": "https://senego.com/le-senegal-paie-une-echeance-de-pres-de-19-milliards-fcfa-sur-sa-dette-exterieure_2027014.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T11:21:12+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Sénégal poursuit le remboursement de sa dette extérieure, malgré un contexte budgétaire tendu et les incertitudes entourant la conclusion d’un nouveau programme de financement avec le Fonds monétaire international (FMI). Selon Bloomberg, l’État a réglé un coupon de 31,25 millions de dollars,…",
+  "categories": [
+   "Actualités",
+   "Économie",
+   "International",
+   "Sénégal",
+   "dette extérieure du sénégal"
+  ]
+ },
+ {
+  "id": "e6682f77acc7",
+  "titre": "\"Pirogue fantôme\" : près de 5 millions de FCFA détournés, un recruteur arrêté",
+  "lien": "https://www.pressafrik.com/Pirogue-fantome-pres-de-5-millions-de-FCFA-detournes-un-recruteur-arrete_a314978.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-23T11:21:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Selon le quotidien Libération, Ismaïla D., 40 ans, a été arrêté le 20 novembre par le commissaria... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "613fc2d869eb",
+  "titre": "Enquête de l’UE sur Coca-Cola Europacific Partners pour pratiques anticoncurrentielles",
+  "lien": "https://www.senenews.com/actualites/societe/concurrence-le-principal-producteur-europeen-de-coca-cola-dans-le-collimateur-de-lue_607317.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-23T11:17:55+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Union européenne a annoncé lundi l'ouverture d'une enquête approfondie sur le principal producteur et embouteilleur de Coca-Cola en Europe, Coca-Cola Europacific Partners (CCEP), qu'elle soupçonne de mener des pratiques anticoncurrentielles. CCEP, dont le géant américain des sodas Coca-Cola…",
+  "categories": [
+   "International",
+   "Société",
+   "Coca Cola"
+  ]
+ },
+ {
+  "id": "33fcb1b797df",
+  "titre": "Nvidia : la maîtresse chinoise de Jensen Huang était en contact avec Pékin, selon le New York Times",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261123-nvidia-la-ma%C3%AEtresse-chinoise-de-jensen-huang-%C3%A9tait-en-contact-avec-p%C3%A9kin-selon-le-new-york-times",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-23T11:16:52+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alice Huang, la maîtresse chinoise du patron déchu de Nvidia, Jensen Huang, est restée en contact pendant plus d'un an durant cette liaison avec un responsable du principal service de renseignement de Pékin, rapporte le New York Times.",
+  "categories": [
+   "Amériques"
+  ]
+ },
+ {
+  "id": "8759a000cc12",
+  "titre": "Transformation de produits locaux : une unité industrielle de 37 milliards de FCFA lancée en Casamance",
+  "lien": "https://www.pressafrik.com/Transformation-de-produits-locaux-une-unite-industrielle-de-37-milliards-de-FCFA-lancee-en-Casamance_a314977.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-23T11:13:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Casamance veut désormais transformer ses richesses en emplois. À Adéane, dans le département d... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "3cb7b3ef4d2d",
+  "titre": "OIF : le nom de Macky Sall circule de nouveau, sans candidature déclarée",
+  "lien": "https://senego.com/oif-le-nom-de-macky-sall-circule-de-nouveau-sans-candidature-declaree_2027013.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T11:12:35+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après le report de l’élection à novembre 2027, le nom de Macky Sall circule de nouveau pour la tête de l’OIF, sans qu’aucune candidature soit déclarée.",
+  "categories": [
+   "Afrique",
+   "Diplomatie",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye"
+  ]
+ },
+ {
+  "id": "eec4a77b2207",
+  "titre": "La DSME rectifie les rumeurs sur la fertilité, le poids et les implants contraceptifs",
+  "lien": "https://senego.com/la-dsme-rectifie-les-rumeurs-sur-la-fertilite-le-poids-et-les-implants-contraceptifs_2027011.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T11:12:31+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La DSME rappelle que les méthodes contraceptives réversibles n’entraînent généralement pas de stérilité permanente et que les implants restent habituellement dans le bras.",
+  "categories": [
+   "Femme",
+   "Santé",
+   "Sénégal",
+   "Société",
+   "bajenu gox"
+  ]
+ },
+ {
+  "id": "3b1684a31e21",
+  "titre": "Mariage de sa fille : Aziz Ndiaye lui offre un terrain d’une valeur de 160 millions de FCFA",
+  "lien": "https://www.senenews.com/senenews-people/mariage-de-sa-fille-aziz-ndiaye-lui-offre-un-terrain-dune-valeur-de-160-millions-de-fcfa_607315.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-23T11:11:08+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l'occasion du mariage de sa fille, le célèbre promoteur sénégalais Aziz Ndiaye a marqué les esprits avec un cadeau de grande valeur. Il lui a offert un terrain estimé à 160 millions de FCFA, un geste qui témoigne de l'affection et de la reconnaissance qu'il lui porte. Mais au-delà de ce présent…",
+  "categories": [
+   "SeneNews People",
+   "Sénégal - Actualités",
+   "aziz ndiaye"
+  ]
+ },
+ {
+  "id": "1d55d0a728da",
+  "titre": "15/20 au BFEM, orienté en Seconde S, puis poussé vers la sortie : l'injustice vécue par un élève malentendant à Rufisque",
+  "lien": "https://www.seneweb.com/fr/news/Reportage/1520-au-bfem-oriente-en-seconde-s-puis-pousse-vers-la-sortie-linjustice-vecue-par-un-eleve-malentendant-a-rufisque_n_999004402.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-23T11:11:06+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Brillant élève malentendant admis en seconde scientifique au lycée Abdoulaye Sadji de Rufisque avec 15/20 de moyenne au BFEM, Mouhamed Ndiaye a dû interrompre sa scolarité au bout d’un mois, faute d’a…"
+ },
+ {
+  "id": "1bfd2bb40512",
+  "titre": "En déplacement à Bamako : le ministre Idrissa Samb bat campagne pour le président Diomaye",
+  "lien": "https://actusen.sn/en-deplacement-a-bamako-le-ministre-idrissa-samb-bat-campagne-pour-le-president-diomaye/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-11-23T11:10:49+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En marge de son déplacement à Bamako, le ministre Idrissa Samb a accordé une audience à une importante délégation de KIIRAAY Mali, conduite par son Coordonnateur, Saliou Dione. La rencontre a réuni les doyens, les délégués des six communes de la capitale malienne, ainsi que les représentants des…",
+  "categories": [
+   "News",
+   "Politique",
+   "UNE"
+  ]
+ },
+ {
+  "id": "8c1d7377d4df",
+  "titre": "Cinq pirogues parties du Sénégal : 294 migrants secourus aux Canaries",
+  "lien": "https://senego.com/cinq-pirogues-parties-du-senegal-294-migrants-secourus-aux-canaries_2027008.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T11:08:19+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au large d’El Hierro, les secours espagnols ont pris en charge 294 migrants issus de cinq pirogues parties du Sénégal après cinq à sept jours en mer.",
+  "categories": [
+   "Actualités",
+   "Afrique",
+   "Sénégal",
+   "Société",
+   "canaries"
+  ]
+ },
+ {
+  "id": "3d069ca22f52",
+  "titre": "COP31 : après l’impasse sur les énergies fossiles, Aliou Gori Diouf appelle à une diplomatie africaine d’initiative",
+  "lien": "https://senego.com/cop31-apres-limpasse-sur-les-energies-fossiles-aliou-gori-diouf-appelle-a-une-diplomatie-africaine-dinitiative_2027006.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-23T11:08:13+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La COP31 s’est achevée en Turquie sans décision finale sur les énergies fossiles. Le ministre sénégalais Aliou Gori Diouf appelle à une diplomatie africaine d’initiative.",
+  "categories": [
+   "Afrique",
+   "Diplomatie",
+   "Environnement",
+   "Sénégal",
+   "Aliou Gori Diouf"
+  ]
+ },
+ {
+  "id": "43b7581e3709",
+  "titre": "Mondial U17 : Voici comment suivre gratuitement le match Sénégal vs Cuba à 13h 30",
+  "lien": "https://www.senenews.com/actualites/mondial-u17-voici-comment-suivre-gratuitement-le-match-senegal-vs-cuba-a-13h-30_607312.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-23T11:07:31+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les Lionceaux du Sénégal remettent ça ce lundi 23 novembre à Doha, pour la deuxième journée du groupe F de la Coupe du monde des moins de 17 ans. Face à Cuba, les champions d'Afrique veulent décrocher leur première victoire du tournoi, après le nul concédé contre la Croatie (1-1). Pour ceux qui ne…",
+  "categories": [
+   "Football",
+   "Sénégal - Actualités",
+   "SeneNews Sport",
+   "Senegal",
+   "U17"
+  ]
+ },
+ {
+  "id": "ae3c0f98c076",
+  "titre": "Ligue des champions : Lens à Leipzig pour laver l’humiliation de Côme",
+  "lien": "https://www.senenews.com/actualites/international/ligue-des-champions-lens-a-leipzig-pour-laver-lhumiliation-de-come_607311.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-23T11:07:08+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Trois semaines après la déroute historique subie face à Côme, Lens se déplace à Leipzig mardi, lors de la cinquième journée de Ligue des champions , avec aux commandes Didier Digard, un nouvel entraîneur venu apaiser une équipe sous pression. Après avoir fait les gros titres de la presse sportive…",
+  "categories": [
+   "Football",
+   "International",
+   "ligue des champions"
+  ]
+ },
+ {
   "id": "5be7a2cde821",
   "titre": "Menaces sur les terres de l’Isra à Camberène, l’Intersyndicale exige un audit foncier",
   "lien": "https://www.seneplus.com/article/menaces-sur-les-terres-de-lisra-camberene-lintersyndicale-exige-un-audit-foncier",
