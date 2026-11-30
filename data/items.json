@@ -1,5 +1,136 @@
 [
  {
+  "id": "fdedf17a0f25",
+  "titre": "Dmitri Mouratov, une des dernières voix libres de la Russie anti-Poutine",
+  "lien": "https://www.lemonde.fr/podcasts/article/2026/11/30/dmitri-mouratov-une-des-dernieres-voix-libres-de-la-russie-anti-poutine_6816585_5463015.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-30T04:00:18+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Novaïa Gazeta », le média indépendant russe créé après la chute de l’URSS, a été contraint à la fermeture le 9 novembre. Dans ce podcast, son fondateur Dmitri Mouratov revient sur son combat pour la paix et la libération des prisonniers politiques russes, tandis que Benjamin Quénelle, journaliste…"
+ },
+ {
+  "id": "762b3da87b3d",
+  "titre": "Diomaye défend la légalité du décret sur la LFR et renvoie ses contestataires en justice",
+  "lien": "https://senego.com/diomaye-defend-la-legalite-du-decret-sur-la-lfr-et-renvoie-ses-contestataires-en-justice_2029577.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T03:48:31+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après le rejet de la LFR par les députés, Bassirou Diomaye Faye défend la validité de son décret et invite ses contestataires à saisir la justice.",
+  "categories": [
+   "Assemblée nationale",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "Decret"
+  ]
+ },
+ {
+  "id": "6e7995b49772",
+  "titre": "Samba Sy réclame une présentation sans filtre des réalités du Sénégal oriental",
+  "lien": "https://senego.com/samba-sy-reclame-une-presentation-sans-filtre-des-realites-du-senegal-oriental_2029575.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T03:48:27+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Samba Sy plaide pour que le président découvre les difficultés du Sénégal oriental sans filtre. Il alerte aussi sur la pauvreté, les tensions minières et l’accès des jeunes à l’éducation.",
+  "categories": [
+   "Économie",
+   "Éducation",
+   "Politique",
+   "Sénégal",
+   "éducation"
+  ]
+ },
+ {
+  "id": "593d7cdf18cc",
+  "titre": "EN DIRECT, guerre en Ukraine : l’Estonie ferme sa frontière avec la Russie",
+  "lien": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-l-estonie-ferme-sa-frontiere-avec-la-russie_6816226_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-30T03:34:47+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les postes-frontières routiers et piétonniers fermeront lundi à 19 heures (18 heures à Paris) pour au moins six mois."
+ },
+ {
+  "id": "9ac5e0b19908",
+  "titre": "Niger: trois mois après sa disparition, Moussa Kaka toujours détenu au secret",
+  "lien": "https://www.rfi.fr/fr/afrique/20261130-niger-trois-mois-apr%C3%A8s-sa-disparition-moussa-kaka-toujours-d%C3%A9tenu-au-secret",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-30T03:17:30+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Niger, trois mois de détention au secret pour notre confrère Moussa Kaka. Le journaliste, que vous avez entendu raconter l’actualité nigérienne pendant des années sur notre antenne, n’a plus été vu ni entendu depuis le lundi 31 août. Depuis, des voix du continent et des organisations…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "12e70d8f852f",
+  "titre": "Ebola en République démocratique du Congo : l’épidémie fait plus de 6 000 morts",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-11-30T03:14:50+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les essais de deux vaccins expérimentaux doivent commencer lundi dans l’est du pays, dans un climat de défiance vis-à-vis des hôpitaux et d’insécurité persistante causée par des groupes armés."
+ },
+ {
+  "id": "539b534bfbaf",
+  "titre": "Arachide au Sénégal : la SONACOS vise 250 000 tonnes face aux exportateurs",
+  "lien": "https://senego.com/arachide-au-senegal-la-sonacos-vise-250-000-tonnes-face-aux-exportateurs_2029569.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T03:13:59+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La SONACOS vise 250 000 tonnes d’arachides en 2026/2027, alors que la récolte attendue recule de 14,2 % et que les exportateurs reviennent sur le marché.",
+  "categories": [
+   "Agriculture",
+   "Économie",
+   "Sénégal",
+   "Arachide",
+   "collecte"
+  ]
+ },
+ {
+  "id": "08e6fa83b126",
+  "titre": "Moyen-Orient en direct : les forces saoudiennes et les Houthis échangent des frappes",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261130-moyen-orient-en-direct-forces-saoudiennes-houthis-echangent-frappes-yemen-israel-liban-iran",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T02:58:19+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les forces saoudiennes ont affirmé, dimanche, avoir frappé le port yéménite de Ras Isa, sur la mer Rouge, puis intercepté des tirs des Houthis du Yémen visant notamment le port saoudien de Jeddah. De son côté, l'armée américaine a annoncé avoir détruit un drone naval des Gardiens de la Révolution…",
+  "categories": [
+   "Moyen-Orient"
+  ]
+ },
+ {
   "id": "7daf9cea374f",
   "titre": "Élections en Espagne : la droite (PP) obtient la majorité absolue avec l'extrême droite de Vox",
   "lien": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal",
@@ -33,6 +164,22 @@
    "Bassirou diomaye Faye",
    "Démission",
    "parti politique"
+  ]
+ },
+ {
+  "id": "db812db7fdbf",
+  "titre": "Le dirigeant nord-coréen Kim Jong-un devrait effectuer une visite d'État en Chine lundi",
+  "lien": "https://www.france24.com/fr/asie-pacifique/20261130-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-devrait-effectuer-prochainement-une-visite-d-%C3%A9tat-en-chine",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T02:35:24+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le dirigeant nord-coréen Kim Jong-un se rendra bientôt en Chine à l'invitation du président chinois Xi Jinping, a rapporté lundi l'agence de presse nord-coréenne KCNA. Cette visite aurait lieu, plus précisément, lundi, selon le renseignement sud-coréen. Ce sera la deuxième rencontre des chefs…",
+  "categories": [
+   "Asie-Pacifique"
   ]
  },
  {
@@ -78589,37 +78736,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Le quotidien économique et financier britannique, et notamment son chef de bureau, Henry Foy, sont une référence pour les responsables politiques comme pour les journalistes européens. Le Brexit n’a pas remis en cause cette position, au contraire."
- },
- {
-  "id": "6e19fb64c645",
-  "titre": "Mali : Amnesty va lancer une campagne pour exiger la libération de l'influenceuse Rokiatou Doumbia",
-  "lien": "https://www.france24.com/fr/afrique/20261123-amnesty-international-lance-campagne-liberation-influenceuse-rokiatou-doumbia-mali-junte-prison-association-malfaiteurs",
-  "source": "France 24 Afrique",
-  "site_source": "https://www.france24.com/fr/afrique/",
-  "date": "2026-11-23T04:05:23+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Amnesty se mobilise pour l'influenceuse Rokiatou Doumbia, alias \"Rose, la vie chère\", en lançant la campagne Écrire pour les droits pour réclamer sa libération dès le 10 décembre. Voix critique de la junte, elle a été condamnée en août dernier à 10 ans de prison, dont trois avec sursis, pour…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "d77072f5367c",
-  "titre": "RDC-Kenya: Tshisekedi et Ruto s’engagent à poursuivre le dialogue après le sommet d’Oyo",
-  "lien": "https://www.rfi.fr/fr/afrique/20261123-rdc-kenya-tshisekedi-et-ruto-s-engagent-%C3%A0-poursuivre-le-dialogue-apr%C3%A8s-le-sommet-d-oyo",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-23T03:57:48+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La ville d’Oyo, à 400 kilomètres au nord de Brazzaville, a abrité dimanche 22 novembre un mini-sommet qui a regroupé les présidents Denis Sassou Nguesso du Congo Brazaville, Faure Gnassingbé du Togo, Félix Tshisekedi de la RDC et William Ruto du Kenya. Objectif : réconcilier ces deux derniers dont…",
-  "categories": [
-   "Afrique"
-  ]
  }
 ]
