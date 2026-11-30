@@ -1,5 +1,148 @@
 [
  {
+  "id": "31f8ef1be5cf",
+  "titre": "A New Delhi, « capitale la plus polluée au monde », le coût exorbitant de l’inaction",
+  "lien": "https://www.lemonde.fr/planete/article/2026/11/30/a-new-delhi-capitale-la-plus-polluee-au-monde-le-cout-exorbitant-de-l-inaction_6816594_3244.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-30T05:00:07+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Chaque hiver, les 30 millions d’habitants de la capitale indienne sont plongés dans une intense pollution atmosphérique aux conséquences sanitaires et économiques faramineuses."
+ },
+ {
+  "id": "c4c5f63c3abb",
+  "titre": "Algérie: la justice requiert deux ans de prison ferme à l'encontre de la journaliste Hadda Hazem",
+  "lien": "https://www.rfi.fr/fr/afrique/20261130-alg%C3%A9rie-la-justice-requiert-deux-ans-de-prison-ferme-%C3%A0-l-encontre-de-la-journaliste-hadda-hazem",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-30T04:57:59+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Algérie, le parquet a requis ce dimanche deux ans de prison ferme à l’encontre de la journaliste Hadda Hazem. Mi-novembre, la directrice du journal arabophone El Fadjr a critiqué sur les réseaux sociaux l’initiative religieuse « les hommes de l’aube », une campagne qui incite les mineurs à…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "f65df9a613a0",
+  "titre": "Clayton Diandy inscrit les deux buts d’Al Diriyah face à Al Faisaly",
+  "lien": "https://senego.com/clayton-diandy-inscrit-les-deux-buts-dal-diriyah-face-a-al-faisaly_2029623.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T04:51:10+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Clayton Diandy a inscrit les deux buts d’Al Diriyah lors du nul contre Al Faisaly. Sadio Mané, Kalidou Koulibaly et Édouard Mendy ont aussi gagné avec leurs clubs.",
+  "categories": [
+   "Football",
+   "Sports",
+   "Clayton Diandy",
+   "Edouard Mendy",
+   "football sénégalais"
+  ]
+ },
+ {
+  "id": "b251f50f86fa",
+  "titre": "En Espagne, la victoire des conservateurs aux législatives ouvre les portes du pouvoir au parti d’extrême droite Vox",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-30T04:30:26+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après avoir gouverné pendant huit ans, le premier ministre socialiste, Pedro Sanchez, a reconnu sa défaite aux élections anticipées du 29 novembre. Le Parti populaire d’Alberto Nuñez Feijoo dispose, avec l’extrême droite, d’une confortable majorité absolue au Parlement."
+ },
+ {
+  "id": "3e844ca62335",
+  "titre": "Cour pénale internationale : les 125 pays signataires se réunissent pour tenter de sauver l’institution",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/30/cour-penale-internationale-les-125-pays-signataires-se-reunissent-pour-tenter-de-sauver-l-institution_6816586_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-30T04:15:10+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans quatre mois, les Etats-Unis pourraient activer les sanctions prises contre la CPI en octobre. Réunis cette semaine à La Haye pour leur assemblée annuelle, les 125 Etats membres de l’institution internationale doivent décider de la réponse face à Washington. Donald Trump veut la « démanteler »."
+ },
+ {
+  "id": "e2324f3dbb78",
+  "titre": "Éthiopie: l'armée fédérale se rapproche toujours plus de la frontière avec l'Érythrée",
+  "lien": "https://www.rfi.fr/fr/afrique/20261130-%C3%A9thiopie-l-arm%C3%A9e-f%C3%A9d%C3%A9rale-se-rapproche-toujours-plus-de-la-fronti%C3%A8re-avec-l-%C3%A9rythr%C3%A9e",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-30T04:13:37+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les affrontements entre l’armée fédérale éthiopienne et les rebelles des Forces de défense du Tigré (TDF) se sont intensifiées samedi 28 et dimanche 29 novembre 2026. Les combats se concentrent au nord du Tigré, à la frontière de l’Érythrée, pays qui soutient les TDF. Ces derniers jours, l’armée…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "a079552b6e70",
+  "titre": "Ouganda: le chef de l’armée et fils du président Museveni désapprouve les efforts d’apaisement avec la RDC",
+  "lien": "https://www.rfi.fr/fr/afrique/20261130-ouganda-le-chef-de-l-arm%C3%A9e-et-fils-du-pr%C3%A9sident-museveni-d%C3%A9sapprouve-les-efforts-d-apaisement-avec-la-rdc",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-30T04:11:40+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Muhoozi Kainerugaba, fils du président Yoweri Museveni, potentiel successeur de son père et chef de l'armée, a publiquement désavoué son ministre des Affaires étrangères, après une tentative d’apaisement avec Kinshasa. À l’origine de cette nouvelle passe d’armes : les déclarations provocatrices du…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "e0ef9a92680f",
+  "titre": "Madagascar: à peine élu président de l’Assemblée nationale, Marco Tsaradia déjà contesté",
+  "lien": "https://www.rfi.fr/fr/afrique/20261130-madagascar-%C3%A0-peine-%C3%A9lu-pr%C3%A9sident-de-l-assembl%C3%A9e-nationale-marco-tsaradia-d%C3%A9j%C3%A0-contest%C3%A9",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-30T04:08:15+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À peine élu mercredi 25 novembre, le nouveau président de l’Assemblée nationale malgache, Marco Tsaradia, est déjà contesté par certains collectifs de la Gen Z, d’une part, qui lui reprochent son ancienne proximité avec le camp Rajoelina. Et par son prédécesseur, Siteny Randrianasoloniaiko, qui a…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "4a659f74ce3b",
+  "titre": "Découvrez les Unes des journaux sénégalais du lundi 30 novembre 2026",
+  "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-lundi-30-novembre-2026_2029572.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T04:06:29+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Découvrez les Unes des journaux sénégalais du lundi 30 novembre 2026",
+  "categories": [
+   "Actualités",
+   "Revue de presse",
+   "Sénégal",
+   "lundi 30 novembre 2026",
+   "revue de presse sénégalaise"
+  ]
+ },
+ {
   "id": "fdedf17a0f25",
   "titre": "Dmitri Mouratov, une des dernières voix libres de la Russie anti-Poutine",
   "lien": "https://www.lemonde.fr/podcasts/article/2026/11/30/dmitri-mouratov-une-des-dernieres-voix-libres-de-la-russie-anti-poutine_6816585_5463015.html",
@@ -50,6 +193,22 @@
    "Politique",
    "Sénégal",
    "éducation"
+  ]
+ },
+ {
+  "id": "0f80544b0cc7",
+  "titre": "Angola: l’opposition en ordre dispersée à l’approche des élections de 2027",
+  "lien": "https://www.rfi.fr/fr/afrique/20261130-angola-l-opposition-en-ordre-dispers%C3%A9e-%C3%A0-l-approche-des-%C3%A9lections-de-2027",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-30T03:39:55+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Angola, l’Unita et le FNLA, deux forces historiques de l’opposition, ont réalisé en fin de semaine des congrès pour aborder leur plan d’action pour 2027. En août se déroulera un double scrutin, présidentiel et législatif : l’opposition réussira-t-elle à détrôner l’historique MPLA, détenteur du…",
+  "categories": [
+   "Afrique"
   ]
  },
  {
@@ -78584,157 +78743,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Selon un bilan encore provisoire, onze personnes ont été tuées dans une frappe russe ayant touché un immeuble résidentiel à Dymer, à une quarantaine de kilomètres au nord de la capitale ukrainienne. Les secours sont parvenus à extraire vivants des décombres un enfant et une femme de 79 ans, ont…"
- },
- {
-  "id": "a48e2d803c92",
-  "titre": "Des criminels et des Russes sous sanction ont pu agir en Europe, grâce à des papiers d’identité roumains frauduleux",
-  "lien": "https://www.lemonde.fr/international/article/2026/11/23/des-criminels-et-des-russes-sous-sanction-ont-pu-agir-en-europe-grace-a-des-papiers-d-identite-roumains-frauduleux_6814344_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-23T05:00:19+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La justice roumaine enquête sur plusieurs centaines de cas d’individus qui ont obtenu, de manière frauduleuse, la citoyenneté roumaine. « Le Monde » et cinq médias ont identifié, à partir des dossiers judiciaires, une cinquantaine de Russes, mais aussi des Ukrainiens accusés de trahison par Kiev,…"
- },
- {
-  "id": "92cd20a43746",
-  "titre": "L’ Afrique du Sud endeuillée par la mort de Phumzile Mlambo-Ngcuka, la première femme vice-présidente du pays",
-  "lien": "https://www.rfi.fr/fr/afrique/20261123-l-afrique-du-sud-endeuill%C3%A9e-par-la-mort-de-phumzile-mlambo-ngcuka-la-premi%C3%A8re-femme-vice-pr%C3%A9sidente-du-pays",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-23T04:53:12+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Phumzile Mlambo-Ngcuk fut la première femme vice-présidente d’Afrique du Sud, sous la présidence de Thabo Mbeki, de 2005 à 2008. Elle est reconnue dans le pays pour son rôle dans la lutte contre l’apartheid, puis au sein de l’ANC et du gouvernement, et pour son engagement pour les droits des…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "61284a57bfcf",
-  "titre": "Turquie : la COP31 se termine, sans accord",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261123-turquie-la-cop31-se-termine-sans-accord",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-23T04:48:32+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Malgré deux semaines de négociations, aucun consensus n'a pu être trouvé au terme de la COP31 à Antalya. L'UE a refusé un projet de décision finale omettant les énergies fossiles. \"Nous n'approuverons pas une décision (...) ne mentionnant même pas les combustibles fossiles, qui sont le principal…"
- },
- {
-  "id": "3d3e259607cf",
-  "titre": "Double attaque contre des bateaux au large de la Libye",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261123-double-attaque-contre-des-bateaux-au-large-de-la-libye",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-23T04:44:50+00:00",
-  "rubrique": "Afrique",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Sur des images publiées sur les réseaux sociaux, on peut apercevoir une corvette russe en feu. Plus tard, un navire marchand, dont le pavillon n'a pas été précisé, a été pris pour cible au large de la ville de Benghazi. Après ces deux attaques de navire, l'État major de la marine a voulu rassurer…"
- },
- {
-  "id": "3d693a8ed5fd",
-  "titre": "Yoff : le maire s’inquiète pour les 175 jeunes d’une pirogue disparue",
-  "lien": "https://senego.com/yoff-le-maire-sinquiete-pour-les-175-jeunes-dune-pirogue-disparue_2026919.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-23T04:44:48+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le maire de Yoff s’inquiète de la disparition d’une pirogue partie vers l’Espagne. Il déplore le manque de moyens des collectivités pour contrôler les départs.",
-  "categories": [
-   "Dakar",
-   "Défense",
-   "Sénégal",
-   "Société",
-   "départs de migrants"
-  ]
- },
- {
-  "id": "e71c0dd142ea",
-  "titre": "Côte d’Ivoire: face aux vols de bétail, les éleveurs espèrent un système national de traçabilité",
-  "lien": "https://www.rfi.fr/fr/afrique/20261123-c%C3%B4te-d-ivoire-l-espoir-des-%C3%A9leveurs-d-un-syst%C3%A8me-national-de-tra%C3%A7abilit%C3%A9-des-animaux-face-aux-vols",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-23T04:40:55+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le salon de l’élevage d’Abidjan en Côte d’Ivoire s'est clôturé ce dimanche 22 novembre 2026. Cette année, la question de l’identification et de la traçabilité des animaux d’élevage était au cœur des discussions. Le gouvernement a annoncé une initiative en la matière, et les éleveurs espèrent voir…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "06b268e43b43",
-  "titre": "Sierra Leone: vers un premier centre de radiothérapie pour combattre le cancer",
-  "lien": "https://www.rfi.fr/fr/afrique/20261123-sierra-leone-vers-un-premier-centre-de-radioth%C3%A9rapie-pour-combattre-le-cancer",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-23T04:18:12+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Se faire soigner d’un cancer sans quitter son pays : c’est l’espoir que suscite en Sierra Leone le projet d’un premier centre de radiothérapie, à Kerry Town, près de Freetown. Cette semaine, alors que le pays vient d’accueillir le sommet ouest-africain de l’investissement à Lungi, les discussions…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "4008c3e904ec",
-  "titre": "Sénégal: les forces de l’ordre affichent leur mobilisation face aux départs de migrants",
-  "lien": "https://www.rfi.fr/fr/afrique/20261123-s%C3%A9n%C3%A9gal-les-forces-de-l-ordre-affichent-leur-mobilisation-face-aux-d%C3%A9parts-de-migrants",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-23T04:17:54+00:00",
-  "rubrique": "Diaspora",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au Sénégal, les forces de défense et de sécurité affichent leur mobilisation alors que le pays vit une grave recrudescence des départs de pirogues vers l'Espagne. En deux semaines, des dizaines de candidats à l’émigration irrégulière sont morts dans deux naufrages de pirogues, l’un à Lompoul,…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "5dcd0fb782fb",
-  "titre": "Éthiopie: l’hôpital de Mekele soigne les civils blessés d’une guerre qui se poursuit au Tigré",
-  "lien": "https://www.rfi.fr/fr/afrique/20261123-%C3%A9thiopie-l-h%C3%B4pital-de-mekele-soigne-les-civils-bless%C3%A9s-d-une-guerre-qui-se-poursuit-au-tigr%C3%A9",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-23T04:13:23+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Plus d’un mois après la reprise de la ville par l’armée fédérale et ses alliés, la vie a repris doucement à Mekele : les écoles ont rouvert et l’activité économique redémarre. Mais les blessés qui arrivent quotidiennement à l’hôpital Ayder, deuxième plus grand établissement de santé du pays,…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "0ef3ac8e35ff",
-  "titre": "« Où est Henry ? » : à Bruxelles, la place stratégique du « Financial Times » dans le microcosme européen",
-  "lien": "https://www.lemonde.fr/international/article/2026/11/23/ou-est-henry-a-bruxelles-la-place-strategique-du-financial-times-dans-le-microcosme-europeen_6814308_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-23T04:10:05+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le quotidien économique et financier britannique, et notamment son chef de bureau, Henry Foy, sont une référence pour les responsables politiques comme pour les journalistes européens. Le Brexit n’a pas remis en cause cette position, au contraire."
  }
 ]
