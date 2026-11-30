@@ -1,5 +1,76 @@
 [
  {
+  "id": "b161b158c102",
+  "titre": "Financement libyen : la peine de prison de Sarkozy confirmée en appel",
+  "lien": "https://www.jeuneafrique.com/1866975/politique/financement-libyen-la-peine-de-prison-de-sarkozy-confirmee-en-appel/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-30T16:43:49+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Condamné en appel à cinq ans de prison dans le dossier des financements libyens de sa campagne de 2007, Nicolas Sarkozy échappe pour l’heure à l’incarcération. L’ex-président français s’apprête à se pourvoir devant la Cour de cassation."
+ },
+ {
+  "id": "7c2bc144a770",
+  "titre": "Tournée présidentielle à l’Est : Bassirou Diomaye Faye pose les jalons du développement à Tambacounda",
+  "lien": "https://lequotidien.sn/tournee-presidentielle-a-lest-bassirou-diomaye-faye-pose-les-jalons-du-developpement-a-tambacounda/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-11-30T16:05:10+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après deux jours passés à Kédougou, le chef de l’Etat a entamé l’étape de Tambacounda ce 28 novembre. Entre soutien massif à l’entrepreneuriat, renforcement...",
+  "categories": [
+   "Actualités",
+   "Bassirou Diomaye Faye",
+   "kedougou",
+   "Tambacounda",
+   "tournée économique"
+  ]
+ },
+ {
+  "id": "44587e80787a",
+  "titre": "Vernissage de Trois artistes, une passion : Chez BMW, Le Joola refait surface",
+  "lien": "https://lequotidien.sn/vernissage-de-trois-artistes-une-passion-chez-bmw-le-joola-refait-surface/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-11-30T16:04:57+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Trois artistes investissent un showroom. Un navire y gît dans un cercueil. Fait de rebuts, il réveille Le Joola. Autour, fer et toiles luttent...",
+  "categories": [
+   "Culture",
+   "bateau Le Joola",
+   "BMW",
+   "Le Joola"
+  ]
+ },
+ {
+  "id": "ad7c11d66557",
+  "titre": "Les Guinéens ne sont pas nos voisins. Ils sont nos frères",
+  "lien": "https://lequotidien.sn/les-guineens-ne-sont-pas-nos-voisins-ils-sont-nos-freres/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-11-30T16:03:23+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La xénophobie n’a pas sa place dans le pays de l’Afrique rassemblée. Au Sénégal, certains discours présentent aujourd’hui les Guinéens comme des étrangers dont...",
+  "categories": [
+   "Opinions & débats",
+   "Guinee Conakry",
+   "Senegal",
+   "xénophobie"
+  ]
+ },
+ {
   "id": "9083fc1a8c40",
   "titre": "Balla Gaye 2 demande pardon après sa défaite contre Ada Fass et promet de se relever",
   "lien": "https://senego.com/balla-gaye-2-demande-pardon-apres-sa-defaite-contre-ada-fass-et-promet-de-se-relever_2029849.html",
@@ -78081,44 +78152,5 @@
   "categories": [
    "Lamb"
   ]
- },
- {
-  "id": "460779b0e658",
-  "titre": "\"Il a voulu que Diomaye lui cède le pouvoire...\": Kiiraay fisille Sonko à Ndengler",
-  "lien": "https://www.seneweb.com/fr/news/Politique/il-a-voulu-que-diomaye-lui-cede-le-pouvoire-kiiraay-fisille-sonko-a-ndengler_n_999004427.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-23T16:04:23+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dans le département de Mbour, Kiiraay a poursuivi son offensive politique à Ndengler, dans la commune de Ndiaganiao"
- },
- {
-  "id": "2c5658c778d0",
-  "titre": "\"Il a voulu que Diomaye lui cède le pouvoir...\": Kiiraay fusille Sonko à Ndengler",
-  "lien": "https://www.seneweb.com/fr/news/Politique/il-a-voulu-que-diomaye-lui-cede-le-pouvoir-kiiraay-fusille-sonko-a-ndengler_n_999004427.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-23T16:04:23+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dans le département de Mbour, Kiiraay a poursuivi son offensive politique à Ndengler, dans la commune de Ndiaganiao"
- },
- {
-  "id": "c48de4c97362",
-  "titre": "\"Rose la vie chère\" : qui est l'activiste malienne condamnée le 17 août à Bamako, et pourquoi Amnesty lance une campagne pour elle",
-  "lien": "https://www.bbc.com/afrique/articles/c64gn28wpzx5o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Afrique",
-  "site_source": "https://www.bbc.com/afrique",
-  "date": "2026-11-23T16:04:22+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Sidibé Rokiatou Doumbia, plus connue sous le surnom de « Rose Vie Chère », a été condamnée le lundi 17 août 2026 par la chambre criminelle de la Cour d’appel de Bamako à dix ans de réclusion, dont trois ans avec sursis, ainsi qu’à une amende de 240 000 francs CFA. Amnesty International a depuis…"
  }
 ]
