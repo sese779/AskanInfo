@@ -1,5 +1,75 @@
 [
  {
+  "id": "97c30fe00506",
+  "titre": "Amadou Ba critique la situation économique et revendique son ancrage dans l’opposition",
+  "lien": "https://senego.com/amadou-ba-critique-la-situation-economique-et-revendique-son-ancrage-dans-lopposition_2030117.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T08:52:01+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après plusieurs mois de réserve, Amadou Ba critique la situation économique et financière du Sénégal, rejette des accusations et affirme son ancrage dans l’opposition.",
+  "categories": [
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "amadou Ba",
+   "Dette publique"
+  ]
+ },
+ {
+  "id": "ad6f091f9db2",
+  "titre": "Emigration irrégulière : 96 candidats interpellés à Toubacouta",
+  "lien": "https://actusen.sn/emigration-irreguliere-96-candidats-interpelles-a-toubacouta/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-01T08:51:29+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le dimanche 29 novembre 2026, les éléments de la Brigade territoriale (BT) de Sokone, appuyés par l’Escadron de Surveillance et d’Intervention (ESI) de Sokone, ont procédé, à l’interpellation de quatre-vingt-seize (96) candidats à la migration irrégulière dans la forêt de Ndiambang, située dans la…",
+  "categories": [
+   "Actualité",
+   "News"
+  ]
+ },
+ {
+  "id": "e6d692f68b0e",
+  "titre": "Gana Gueye sort le grand jeu : Les stars attendues pour un match de solidarité",
+  "lien": "https://senego.com/gana-gueye-sort-le-grand-jeu-les-stars-attendues-pour-un-match-de-solidarite_2030108.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T08:51:15+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le football sénégalais se mobilise pour une cause solidaire. Un match de gala opposant le Sénégal All Stars à la Team des Héros est prévu ce mardi 1er décembre, à partir de 15 heures, au stade Léopold Sédar Senghor de Dakar. Et, l’international sénégalais, Idrissa Gana Gueye .met les stars du…",
+  "categories": [
+   "Actualités",
+   "Football",
+   "Sénégal",
+   "Sports",
+   "ForHope"
+  ]
+ },
+ {
+  "id": "573f6dff2227",
+  "titre": "« Le durcissement des politiques d’accueil des personnes étrangères fait le lit de la transmission du VIH »",
+  "lien": "https://www.lemonde.fr/idees/article/2026/12/01/le-durcissement-des-politiques-d-accueil-des-personnes-etrangeres-fait-le-lit-de-la-transmission-du-vih_6817164_3232.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T08:49:56+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La dégradation des conditions d’accueil des primo-arrivants et les menaces visant l’aide médicale de l’Etat font peser un risque sanitaire sur l’ensemble de la population, alerte un collectif de médecins, de responsables associatifs et d’élus dans une tribune au « Monde »."
+ },
+ {
   "id": "4d8becbd25cf",
   "titre": "Le sort est scellé pour Fatou Sané, elle a brûlé vif son mari, le maire Sagar Coly",
   "lien": "https://www.senenews.com/actualites/le-sort-est-scelle-pour-fatou-sane-elle-a-brule-vif-son-mari-le-maire-sagar-coly_608244.html",
@@ -15,6 +85,22 @@
    "Sénégal - Actualités",
    "Société",
    "Fatou Sané"
+  ]
+ },
+ {
+  "id": "dd2692b93b34",
+  "titre": "ZIGUINCHOR : Un supposé voleur de sexes sauvé de justesse du lynchage`",
+  "lien": "https://www.dakaractu.com/ZIGUINCHOR-Un-suppose-voleur-de-sexes-sauve-de-justesse-du-lynchage_a278741.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-01T08:48:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une rumeur de « vol de sexe » a suffi pour qu’un homme soit encerclé et roué de coups sur le boulevard 54 Mètres. Des militaires de passage ont réussi à le soustraire à la foule. La police enquête sur les violences et sur l’origine de l’accusation. Lundi 30 novembre, en fin de matinée, une foule…",
+  "categories": [
+   "Texto"
   ]
  },
  {
@@ -77802,31 +77888,5 @@
   "categories": [
    "Actu"
   ]
- },
- {
-  "id": "a176747b2c80",
-  "titre": "PAC : Emmanuel Macron recevra les syndicats agricoles mercredi pour faire le point sur le prochain budget européen",
-  "lien": "https://www.lemonde.fr/politique/article/2026/11/24/pac-emmanuel-macron-recevra-les-syndicats-agricoles-mercredi-pour-faire-le-point-sur-le-prochain-budget-europeen_6814725_823448.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-24T08:52:32+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La dernière proposition budgétaire européenne pour la période 2028-2034 sera discutée jeudi et vendredi lors d’un sommet à Bruxelles. Cette proposition « est très décevante », a réagi samedi la présidence française où l’on estime que « le compte n’y est pas, en particulier sur la PAC »."
- },
- {
-  "id": "a2295f6c8a26",
-  "titre": "Guerre de leadership à Saint-Louis : le parti Kiiraay se déchire sur le terrain",
-  "lien": "https://www.igfm.sn/guerre-de-leadership-a-saint-louis-le-parti-kiiraay-se-dechire-sur-le-terrain",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-11-24T08:52:10+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
  }
 ]
