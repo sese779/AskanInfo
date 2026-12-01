@@ -1,5 +1,116 @@
 [
  {
+  "id": "6d743ff464b0",
+  "titre": "Sénégal : les ressorts du défi migratoire (Par Pr Ahmadou Aly Mbaye)",
+  "lien": "https://www.seneweb.com/fr/news/Contribution/senegal-les-ressorts-du-defi-migratoire-par-pr-ahmadou-aly-mbaye_n_999005226.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T18:03:04+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Sénégal, la crise migratoire constitue l’une des manifestations les plus préoccupantes des déséquilibres économiques et sociaux du pays"
+ },
+ {
+  "id": "a229b0064933",
+  "titre": "Malick Gakou répond à Amadou Ba et réclame la publication des rapports",
+  "lien": "https://senego.com/malick-gakou-repond-a-amadou-ba-et-reclame-la-publication-des-rapports_2030337.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T18:01:43+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après les propos d’Amadou Ba sur le budget, Malick Gakou dénonce une légèreté dans la gestion des intérêts des Sénégalais et réclame la publication des rapports.",
+  "categories": [
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "amadou Ba",
+   "dette cachée"
+  ]
+ },
+ {
+  "id": "a43e121cc42c",
+  "titre": "Djidiack Kital annonce une régulation des cliniques et pharmacies ouvertes sans qualification à Touba",
+  "lien": "https://senego.com/djidiack-kital-annonce-une-regulation-des-cliniques-et-pharmacies-ouvertes-sans-qualification-a-touba_2030335.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T18:01:39+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Touba, le sous-préfet de Ndame annonce des mesures pour encadrer l’ouverture des officines et des structures de soins privées par des non-professionnels.",
+  "categories": [
+   "Diourbel",
+   "Santé",
+   "Sénégal",
+   "diabete",
+   "Djidiack Kital"
+  ]
+ },
+ {
+  "id": "6a9bde3264fd",
+  "titre": "Louga : La Senelec sensibilise les professionnels des médias",
+  "lien": "https://lesoleil.sn/actualites/arts-et-culture/louga-la-senelec-sensibilise-les-professionnels-des-medias/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-01T18:00:58+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les acteurs de la presse locale de Louga, regroupant notamment les journalistes correspondants, les animateurs de radios communautaires et les créateurs de contenus, ont pris part, ce lundi, à un atelier de sensibilisation et de partage organisé par la Société nationale d’électricité du Sénégal…",
+  "categories": [
+   "Arts et culture"
+  ]
+ },
+ {
+  "id": "ed0c73da1b9c",
+  "titre": "Irene Montero, la cheffe de Podemos, grande perdante des élections en Espagne",
+  "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/01/irene-montero-la-cheffe-de-podemos-grande-perdante-des-elections-en-espagne_6817272_4500055.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T18:00:26+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Elle ou il s’est fait remarquer. » Coup de projecteur sur une femme ou un homme qui a marqué l’actualité. Cette semaine, la députée, secrétaire du parti de la gauche radicale, qui a obtenu moins de 1 % des voix et annoncé son retrait de la vie politique."
+ },
+ {
+  "id": "b390fb9d419c",
+  "titre": "Gaza, laboratoire d’un monde sans droit",
+  "lien": "https://www.lemonde.fr/idees/article/2026/12/01/gaza-laboratoire-d-un-monde-sans-droit_6817269_3232.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T18:00:07+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans son nouvel essai, « L’Etrange Aveuglement », l’historien Jean-Pierre Filiu explore comment le droit international est piétiné depuis le « déni d’humanité » qui a été imposé à l’étroite bande de terre palestinienne après le 7 octobre 2023."
+ },
+ {
+  "id": "b15ad208c3d2",
+  "titre": "Trafic de migrants à Yoff : deux organisateurs présumés présentés au procureur de Dakar",
+  "lien": "https://www.pressafrik.com/Trafic-de-migrants-a-Yoff-deux-organisateurs-presumes-presentes-au-procureur-de-Dakar_a315378.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-01T18:00:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les éléments de la brigade de gendarmerie de la Foire ont présenté au procureur de la République d... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
   "id": "ed05e59a7890",
   "titre": "Michael Caine, icône oscarisée du cinéma britannique, est mort à l'âge de 93 ans",
   "lien": "https://www.france24.com/fr/culture/20261201-michael-caine-ic%C3%B4ne-oscaris%C3%A9e-cin%C3%A9ma-britannique-est-mort-93-ans",
@@ -14,6 +125,19 @@
   "categories": [
    "Culture"
   ]
+ },
+ {
+  "id": "7b2bf238e21e",
+  "titre": "Le MOHEBS au Sénégal, entre ambition pédagogique et impréparation institutionnelle",
+  "lien": "https://www.seneplus.com/article/le-mohebs-au-senegal-entre-ambition-pedagogique-et-impreparation-institutionnelle",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-01T17:52:21+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le MOHEBS au Sénégal, entre ambition pédagogique et impréparation institutionnelle Paap Seen Tue, 12/01/2026 - 17:52"
  },
  {
   "id": "df82f67ad835",
@@ -76673,124 +76797,6 @@
   "categories": [
    "Equipe nationale Football",
    "Football"
-  ]
- },
- {
-  "id": "69d88026fd41",
-  "titre": "​Décision du TAS sur la CAN 2025 : la FRMF annonce vouloir contester par « toutes les voies de recours légales »",
-  "lien": "https://www.pressafrik.com/​Decision-du-TAS-sur-la-CAN-2025-la-FRMF-annonce-vouloir-contester-par-toutes-les-voies-de-recours-legales_a315042.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-24T18:06:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Selon un communiqué de la Fédération royale marocaine de footbal... www.pressafrik.com",
-  "categories": [
-   "Sport"
-  ]
- },
- {
-  "id": "9c85ec47610d",
-  "titre": "Et de deux !",
-  "lien": "https://lesoleil.sn/actualites/et-de-deux/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-24T18:03:53+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "«Ô temps, suspends ton vol, et vous, heures propices, suspendez votre cours !» Dans Le Lac, publié en 1820 dans ses Méditations poétiques, Alphonse de Lamartine exprime l’impuissance de l’homme face au temps qui emporte les instants heureux. Bouleversé par la disparition d’un bonheur qu’il voudrait…",
-  "categories": [
-   "Actualités",
-   "Sports"
-  ]
- },
- {
-  "id": "59eb7b1e46bd",
-  "titre": "« D’ici 2030, nous avons l’ambition d’aller vers 400 millions de flux vidéo annualisés en données agricoles »",
-  "lien": "https://lesoleil.sn/actualites/technologie/dici-2030-nous-avons-lambition-daller-vers-400-millions-de-flux-video-annualises-en-donnees-agricoles/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-24T18:03:01+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Aller vers 400 millions de flux vidéo annualisés en données agricoles et en données d’irrigation d’ici 2030, c’est ce que veulent les créateurs de Sotilma. Une startup sénégalaise qui propose des équipements digitalisés et une IA capable et accessible sur WhatsApp, en wolof et en français, qui…",
-  "categories": [
-   "Technologie",
-   "Adja Aminata Cissé Diop Sotilma",
-   "données agricoles",
-   "Le ministère des Télécommunications et d",
-   "programme d’incubation de la cohorte IA "
-  ]
- },
- {
-  "id": "bac602ab4829",
-  "titre": "Escroquerie au change : la BR de Dakar/Faidherbe saisit 1 300 dollars de faux billets et interpelle un suspect",
-  "lien": "https://www.seneweb.com/fr/news/Societe/escroquerie-au-change-la-br-de-dakarfaidherbe-saisit-1-300-dollars-de-faux-billets-et-interpelle-un-suspect_n_999004541.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-24T18:02:06+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Brigade de recherches (BR) de Dakar/Faidherbe a interpellé, le 22 novembre 2026 à 19 heures, un individu soupçonné d'avoir écoulé de faux billets de cent dollars américains"
- },
- {
-  "id": "44089302066b",
-  "titre": "Gazoduc Nigeria-Maroc : 26 ONG réclament une évaluation régionale indépendante des impacts",
-  "lien": "https://senego.com/gazoduc-nigeria-maroc-26-ong-reclament-une-evaluation-regionale-independante-des-impacts_2027568.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-24T18:01:59+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Vingt-six organisations ouest-africaines ont interpellé Bassirou Diomaye Faye sur le gazoduc Nigeria-Maroc et formulé cinq demandes, dont une évaluation indépendante.",
-  "categories": [
-   "Afrique",
-   "Diplomatie",
-   "Énergie",
-   "Environnement",
-   "Bassirou diomaye Faye"
-  ]
- },
- {
-  "id": "48e36f4c3760",
-  "titre": "CAN 2025 : la CAF prend acte de la décision du TAS et confirme le sacre du Sénégal",
-  "lien": "https://www.xibaaru.sn/can-2025-la-caf-prend-acte-de-la-decision-du-tas-et-confirme-le-sacre-du-senegal/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-11-24T18:00:59+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Tribunal arbitral du sport (TAS) a confirmé, ce mardi 24 novembre 2026, la victoire du Sénégal à la Coupe d’Afrique des nations (CAN) 2025. Quelques heures après le verdict, la Confédération…",
-  "categories": [
-   "Sports"
-  ]
- },
- {
-  "id": "9e1573738a65",
-  "titre": "Décision du TAS : le Sénégal célèbre, le Maroc enrage... Toutes les réactions",
-  "lien": "https://www.france24.com/fr/sports/20261124-decision-tas-senegal-heureux-maroc-enrage-reactions",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-24T17:59:08+00:00",
-  "rubrique": "Sport",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Tribunal arbitral du sport a finalement tranché : déboutant le jury d'appel de la CAF qui avait déchu le Sénégal du titre de la CAN 2025, l'instance suisse lui a rendu sa couronne. Du Maroc au siège de la confédération africaine, les réactions affluent à la suite de cette décision historique.",
-  "categories": [
-   "Sports"
   ]
  }
 ]
