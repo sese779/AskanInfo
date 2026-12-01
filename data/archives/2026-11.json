@@ -1,5 +1,470 @@
 [
  {
+  "id": "22c73d3b6f94",
+  "titre": "En Allemagne, Die Linke exclut une de ses élues pour diriger la mairie de Berlin",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/24/en-allemagne-die-linke-exclut-une-de-ses-elues-pour-diriger-la-mairie-de-berlin_6814844_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-24T19:05:53+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le parti de gauche radicale a voté, mardi, l’exclusion de Vanessa Emde, accusée d’antisémitisme. Son départ devrait faciliter la conclusion d’un accord avec le SPD et les Verts, attendu avant début 2027, pour gouverner la capitale allemande."
+ },
+ {
+  "id": "4ec8bec1efdc",
+  "titre": "Le TAS reconnaît le Sénégal vainqueur de la CAN 2025, Sadio Mané retrouve Al-Nassr",
+  "lien": "https://senego.com/le-tas-reconnait-le-senegal-vainqueur-de-la-can-2025-sadio-mane-retrouve-al-nassr_2027593.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T19:01:30+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après avoir manqué le match contre Al-Ahli pour la naissance de son enfant, Sadio Mané retrouve le onze d’Al-Nassr, après la décision du TAS sur la finale de la CAN 2025.",
+  "categories": [
+   "Football",
+   "Sénégal",
+   "Sports",
+   "al nassr",
+   "can 2025"
+  ]
+ },
+ {
+  "id": "a42ca8908f3f",
+  "titre": "Affaire du réfrigérateur : Amy Mara Dièye réclame 200 millions FCFA à Serigne Mboup",
+  "lien": "https://www.xibaaru.sn/affaire-du-refrigerateur-amy-mara-dieye-reclame-200-millions-fcfa-a-serigne-mboup/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-11-24T19:00:47+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une procédure judiciaire oppose la ministre de la Pêche et de l’Économie maritime, Amy Mara Dièye, au maire de Kaolack, Serigne Mboup. Selon des informations rapportées par Seneweb, la ministre a fait…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "10257affff72",
+  "titre": "CAN 2025: Jean-Jacques Ndala réhabilité par le TAS après la tempête de Rabat",
+  "lien": "https://lesoleil.sn/actualites/sports/can-2025-jean-jacques-ndala-rehabilite-par-le-tas-apres-la-tempete-de-rabat/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-24T19:00:07+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au cœur des controverses de la finale de la CAN 2025 entre le Sénégal et le Maroc, l’arbitre congolais Jean-Jacques Ngambo Ndala sort conforté par le verdict du Tribunal arbitral du sport (TAS). En rétablissant le résultat acquis sur le terrain (1-0), la juridiction de Lausanne a également validé…",
+  "categories": [
+   "Sports"
+  ]
+ },
+ {
+  "id": "d11bb60cb1cb",
+  "titre": "Relancer ou non la guerre : l’alliance israélo-américaine au défi du réarmement iranien",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/24/relancer-ou-non-la-guerre-l-alliance-israelo-americaine-au-defi-du-rearmement-iranien_6814843_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-24T19:00:03+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que le premier ministre sortant d’Israël, Benyamin Nétanyahou, plaide auprès de Donald Trump pour une reprise rapide des frappes sur l’Iran, le président américain, refroidi par la défaite historique de son camp aux élections de mi-mandat, s’est donné jusqu’à janvier pour trancher."
+ },
+ {
+  "id": "2ebbc0f4b9b8",
+  "titre": "DÉMARRAGE DES TRAVAUX RÉSIDENCE COSMOS : SABLUX S'ALLIE À CSCEC, PREMIER CONSTRUCTEUR MONDIAL, POUR FRANCHIR UN NOUVEAU CAP DANS LA QUALITÉ DE CONSTRUCTION",
+  "lien": "https://www.seneweb.com/fr/news/Societe/demarrage-des-travaux-residence-cosmos-sablux-sallie-a-cscec-premier-constructeur-mondial-pour-franchir-un-nouveau-cap-dans-la-qualite-de-construction_n_999004544.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-24T18:58:41+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Groupe Sablux franchit une nouvelle étape de son développement avec le lancement officiel des travaux de la résidence COSMOS, à Ocean Hill - Mamelles"
+ },
+ {
+  "id": "99ff1cdc9277",
+  "titre": "Sur la piste de Robert Surcouf et de l’« Aurore », l’épave d’un navire de traite à la « valeur patrimoniale inestimable » pour l’histoire de l’esclavage",
+  "lien": "https://www.lemonde.fr/histoire/article/2026/11/24/sur-la-piste-de-robert-surcouf-et-de-l-aurore-l-epave-d-un-navire-de-traite-a-la-valeur-patrimoniale-inestimable-pour-l-histoire-de-l-esclavage_6814841_4655323.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-11-24T18:57:22+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« L’esclavage en héritage » (2/3). Après avoir exploré les archives pour retracer le voyage du navire naufragé, notre journaliste – descendante du corsaire malouin qui se trouvait à bord et participait au commerce d’êtres humains – plonge dans l’océan Indien, au large du Mozambique, avec l’équipe…"
+ },
+ {
+  "id": "ee853b8616e7",
+  "titre": "Réforme du Code de la presse : le gouvernement lance les grandes manœuvres pour moderniser le secteur",
+  "lien": "https://www.pressafrik.com/Reforme-du-Code-de-la-presse-le-gouvernement-lance-les-grandes-manoeuvres-pour-moderniser-le-secteur_a315045.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-24T18:55:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministre de la Communication et des Relations avec les Institutions a ouvert officiellemen... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "a1fa44a1e441",
+  "titre": "Al-Nassr, Sadio Mané ne partira pas en janvier selon son agent",
+  "lien": "https://senego.com/al-nassr-sadio-mane-ne-partira-pas-en-janvier-selon-son-agent_2027589.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T18:54:23+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Babacar Cissé affirme que Sadio Mané ne quittera pas Al-Nassr en janvier. L’agent indique que le club ne l’a pas contacté pour une prolongation.",
+  "categories": [
+   "Football",
+   "Sénégal",
+   "Sports",
+   "al nassr",
+   "Arabie saoudite"
+  ]
+ },
+ {
+  "id": "794d01d6c4f1",
+  "titre": "Kouadio Krou Eugène défend le Sénégal et critique l’arbitrage de la CAF",
+  "lien": "https://senego.com/kouadio-krou-eugene-defend-le-senegal-et-critique-larbitrage-de-la-caf_2027585.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T18:54:16+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le créateur de contenu ivoirien défend le Sénégal après sa sortie temporaire du terrain en finale et critique l’arbitrage ainsi que les décisions de la CAF.",
+  "categories": [
+   "Afrique",
+   "CAN 2025",
+   "Football",
+   "Caf",
+   "can 2025"
+  ]
+ },
+ {
+  "id": "656bef76084b",
+  "titre": "Sacre du Sénégal : la Police nationale rend hommage à ses « soldats de l’ombre »",
+  "lien": "https://www.leral.net/Sacre-du-Senegal-la-Police-nationale-rend-hommage-a-ses-soldats-de-l-ombre_a412204.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-24T18:54:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À la suite de la décision rendue ce mardi par le Tribunal arbitral du sport (TAS), confirmant le sacre du Sénégal à la CAN 2025...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "15cf50b0830f",
+  "titre": "Comment préparer son téléphone avant Sénégal-Soudan",
+  "lien": "https://www.senenews.com/art-de-vivre/comment-preparer-son-telephone-avant-senegal-soudan_607531.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-24T18:50:46+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour Sénégal-Soudan, le téléphone servira avant même l'entrée au stade. La billetterie du match du 12 novembre a ouvert le 2 novembre et les places sont vendues exclusivement via l'application Max it d'Orange. La rencontre, comptant pour la troisième journée des éliminatoires de la CAN 2027, se…",
+  "categories": [
+   "Arts de Vivre",
+   "Actualité en continu",
+   "Senegal"
+  ]
+ },
+ {
+  "id": "068b7784796b",
+  "titre": "CAN 2025 : Après la décision du TAS, la CAF réagit et s’engage à appliquer la sentence",
+  "lien": "https://emedia.sn/can-2025-apres-la-decision-du-tas-la-caf-reagit-et-sengage-a-appliquer-la-sentence/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-11-24T18:47:56+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Confédération africaine de football (CAF) a officiellement réagi à la sentence définitive rendue par le Tribunal arbitral du sport (TAS) dans le litige opposant la Fédération sénégalaise de football (FSF) à la Fédération royale marocaine de football (FRMF), à la suite de la finale de la…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "CAF",
+   "Can"
+  ]
+ },
+ {
+  "id": "ea6690e21bdc",
+  "titre": "Une actrice de Pikini Production écrouée après son déferrement au parquet",
+  "lien": "https://senego.com/une-actrice-de-pikini-production-ecrouee-apres-son-deferrement-au-parquet_2027582.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T18:46:13+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une actrice de Pikini Production est placée sous mandat de dépôt dans une affaire présumée d’escroquerie de 11,5 millions de FCFA liée à des voyages en France.",
+  "categories": [
+   "Faits Divers",
+   "Justice",
+   "People",
+   "Sénégal",
+   "escroquerie présumée"
+  ]
+ },
+ {
+  "id": "6b13e878a899",
+  "titre": "La Commission européenne se montre indulgente sur la situation budgétaire française",
+  "lien": "https://www.lemonde.fr/economie/article/2026/11/24/la-commission-europeenne-se-montre-indulgente-sur-la-situation-budgetaire-francaise_6814840_3234.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-24T18:42:05+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le commissaire chargé de la planification, Valdis Dombrovskis, écoutant le ministre de l’économie Roland Lescure, table sur l’adoption du budget 2027 par le Parlement français. Avant les élections, la Commission marche sur des œufs et retient ses critiques."
+ },
+ {
+  "id": "6483275ca8aa",
+  "titre": "Conflit autour du budget rectificatif : les députés convoqués en plénière ce mercredi à Dakar",
+  "lien": "https://www.pressafrik.com/Conflit-autour-du-budget-rectificatif-les-deputes-convoques-en-pleniere-ce-mercredi-a-Dakar_a315044.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-24T18:41:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les députés de l'Assemblée nationale ont été convoqués en séance plénière pour le mercredi 2... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "8d13baf798ba",
+  "titre": "​Intelligence artificielle : Meta débloque 700 000 dollars pour les startups et développeurs de sept pays, dont le Nigéria",
+  "lien": "https://www.pressafrik.com/​Intelligence-artificielle-Meta-debloque-700-000-dollars-pour-les-startups-et-developpeurs-de-sept-pays-dont-le_a315043.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-24T18:37:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Meta a annoncé la création d’une subvention de 700 000 dollar... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "b0714acb6099",
+  "titre": "De Dakar à Abu Dhabi : Dans les coulisses du sommet mondial de l’ONU sur l’eau",
+  "lien": "https://kewoulo.info/de-dakar-a-abu-dhabi-dans-les-coulisses-du-sommet-mondial-de-lonu-sur-leau/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-11-24T18:36:36+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "De Dakar à Abu Dhabi : Dans les coulisses du sommet mondial de l’ONU sur l’eau",
+  "categories": [
+   "A LA UNE",
+   "Société",
+   "Abu Dhabi",
+   "Dakar",
+   "Onu"
+  ]
+ },
+ {
+  "id": "8774dc5e7623",
+  "titre": "Lutte contre la désinformation : vers la création d’un réseau africain de jeunes journalistes",
+  "lien": "https://lesoleil.sn/medias/lutte-contre-la-desinformation-vers-la-creation-dun-reseau-africain-de-jeunes-journalistes/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-24T18:31:19+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Mettre en place un Réseau africain des jeunes journalistes, ouvert aux jeunes professionnels des médias du continent, afin de renforcer la coopération, le partage d’expériences et les initiatives communes mais aussi, de lutter contre la désinformation et les discours de haine ; c’est l’ambition…",
+  "categories": [
+   "Médias",
+   "CJRS",
+   "Conférence africaine des jeunes journali",
+   "lutte contre la désinformation"
+  ]
+ },
+ {
+  "id": "b05eed3599c1",
+  "titre": "Sénégal : comment EDK est en train de changer de dimension malgré le poids de sa dette",
+  "lien": "https://www.jeuneafrique.com/1864230/economie-entreprises/senegal-comment-edk-est-en-train-de-changer-de-dimension-malgre-le-poids-de-sa-dette/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-24T18:27:02+00:00",
+  "rubrique": "Économie",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "De la grande distribution à l’agro-industrie, le sénégalais EDK veut porter son réseau à 174 points de vente d’ici à 2029. Un changement d’échelle majeur qui se heurte à de vrais défis opérationnels."
+ },
+ {
+  "id": "9e3ecb078f6c",
+  "titre": "La Cour européenne des droits de l’homme juge que les Etats peuvent refouler les migrants en cas d’instrumentalisation par un Etat tiers",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/24/la-cour-europeenne-des-droits-de-l-homme-juge-que-les-etats-peuvent-refouler-les-migrants-en-cas-d-instrumentalisation-par-un-etat-tiers_6814838_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-24T18:26:48+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans un triple jugement consacré aux refoulements de demandeurs d’asile aux frontières de l’Europe avec la Biélorussie, les magistrats ont limité, mardi, la protection desdits demandeurs aux seules personnes « vulnérables ». Ces arrêts laissent les juristes dubitatifs."
+ },
+ {
+  "id": "6be6634c5245",
+  "titre": "Verdict du TAS : le Sénégal échappe aux frais d’arbitrage, le Maroc et la CAF condamnés à payer",
+  "lien": "https://senego.com/verdict-du-tas-le-senegal-echappe-aux-frais-darbitrage-le-maroc-et-la-caf-condamnes-a-payer_2027574.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T18:24:29+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au-delà de la décision consacrant le Sénégal champion d’Afrique 2025, le Tribunal arbitral du sport (TAS) a également tranché la question des frais d’arbitrage liés au contentieux opposant la Fédération sénégalaise de football (FSF) à la Confédération africaine de football (CAF) et à la Fédération…",
+  "categories": [
+   "Football",
+   "sport",
+   "Sports"
+  ]
+ },
+ {
+  "id": "568203515353",
+  "titre": "Coupe du monde U17 : L’Algérie se relance, le Cameroun sombre face au Mexique",
+  "lien": "https://www.seneweb.com/fr/news/Sport/coupe-du-monde-u17-lalgerie-se-relance-le-cameroun-sombre-face-au-mexique_n_999004543.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-24T18:24:17+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La 2e journée de la Coupe du monde U17 se poursuit avec des fortunes diverses pour les équipes engagées"
+ },
+ {
+  "id": "3633558282bf",
+  "titre": "À Abidjan, la CEDEAO prépare l’introduction progressive de l’ECO avec l’Agenda 2027-2030",
+  "lien": "https://senego.com/a-abidjan-la-cedeao-prepare-lintroduction-progressive-de-leco-avec-lagenda-2027-2030_2027577.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T18:21:04+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Réunis à Abidjan, les ministres des Finances et les gouverneurs des banques centrales de la CEDEAO ont examiné l’Agenda 2027-2030 pour introduire progressivement l’ECO.",
+  "categories": [
+   "Afrique",
+   "Économie",
+   "Finance",
+   "Abidjan",
+   "Adama Coulibaly"
+  ]
+ },
+ {
+  "id": "539c9e1f9111",
+  "titre": "Soudan : Les forces de Tasis enchaînent les victoires sur le terrain dans le Nouveau-Foung et se rapprochent de Damazin",
+  "lien": "https://senego.com/soudan-les-forces-de-tasis-enchainent-les-victoires-sur-le-terrain-dans-le-nouveau-foung-et-se-rapprochent-de-damazin_2027573.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T18:20:24+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les forces de l’Alliance du Soudan fondateur, connue sous son acronyme « Tasis », ont réalisé une nouvelle avancée militaire dans la région du Nil Bleu (Nouveau-Foung), face aux forces de l’autorité de Port-Soudan, dans le cadre de la guerre qui se poursuit depuis la mi-avril 2023. Dans un…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "Arrestation",
+   "D"
+  ]
+ },
+ {
+  "id": "e9fae50e157b",
+  "titre": "Accusée d’avoir détourné un réfrigérateur : La ministre Amy Mara Dièye traîne le maire Serigne Mboup en justice et lui réclame 200 millions F CFA",
+  "lien": "https://www.seneweb.com/fr/news/Justice/accusee-davoir-detourne-un-refrigerateur-la-ministre-amy-mara-dieye-traine-le-maire-serigne-mboup-en-justice-et-lui-reclame-200-millions-f-cfa_n_999004542.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-24T18:18:26+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une procédure judiciaire oppose la ministre de la Pêche et de l’Économie maritime, Amy Mara Dièye, et le maire de Kaolack Serigne Mboup"
+ },
+ {
+  "id": "2828e5f25c5c",
+  "titre": "Ebola à Bunia : Reuters estime les décès excédentaires sept fois supérieurs au bilan officiel",
+  "lien": "https://senego.com/ebola-a-bunia-reuters-estime-les-deces-excedentaires-sept-fois-superieurs-au-bilan-officiel_2027572.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T18:14:36+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une enquête de Reuters estime qu’à la mi-2026, à Bunia, les décès excédentaires liés à Ebola étaient sept fois plus nombreux que les décès officiels.",
+  "categories": [
+   "Actualités",
+   "Afrique",
+   "Santé",
+   "Bunia",
+   "Ebola"
+  ]
+ },
+ {
+  "id": "6c2581d8b8b6",
+  "titre": "Souleymane Diawara après le verdict du TAS : « J’en pouvais plus de ce feuilleton qui a duré un an »",
+  "lien": "https://wiwsport.com/2026/11/24/souleymane-diawara-apres-le-verdict-du-tas-jen-pouvais-plus-de-ce-feuilleton-qui-a-dure-un-an/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-11-24T18:13:42+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Souleymane Diawara a poussé un ouf de soulagement après la décision du Tribunal arbitral du sport (TAS) de rétablir le Sénégal dans son titre de champion d’Afrique 2025. L’ancien international sénégalais, intervenant sur RMC, estime toutefois que cette affaire aurait dû être réglée…",
+  "categories": [
+   "Equipe nationale Football",
+   "Football"
+  ]
+ },
+ {
   "id": "69d88026fd41",
   "titre": "​Décision du TAS sur la CAN 2025 : la FRMF annonce vouloir contester par « toutes les voies de recours légales »",
   "lien": "https://www.pressafrik.com/​Decision-du-TAS-sur-la-CAN-2025-la-FRMF-annonce-vouloir-contester-par-toutes-les-voies-de-recours-legales_a315042.html",
