@@ -1,5 +1,21 @@
 [
  {
+  "id": "ed05e59a7890",
+  "titre": "Michael Caine, icône oscarisée du cinéma britannique, est mort à l'âge de 93 ans",
+  "lien": "https://www.france24.com/fr/culture/20261201-michael-caine-ic%C3%B4ne-oscaris%C3%A9e-cin%C3%A9ma-britannique-est-mort-93-ans",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T17:55:22+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'acteur britannique Michael Caine, doublement oscarisé pour ses rôles dans \"Hannah et ses sœurs\" et \"L'Œuvre de Dieu, la Part du diable\", est mort mardi à Londres à l'âge de 93 ans, a annoncé sa famille au média américain spécialisé Deadline.",
+  "categories": [
+   "Culture"
+  ]
+ },
+ {
   "id": "df82f67ad835",
   "titre": "Match amical : le Sénégal s’incline face à la Côte d’Ivoire …",
   "lien": "https://senego.com/match-amical-le-senegal-sincline-face-a-la-cote-divoire_2030328.html",
@@ -440,6 +456,19 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Face à l’évolution des réseaux de trafic de stupéfiants, les services douaniers renforcent leurs capacités opérationnelles"
+ },
+ {
+  "id": "f9510ab795ac",
+  "titre": "Référendum constitutionnel, réforme électorale et rationalisation",
+  "lien": "https://www.enqueteplus.com/content/r%C3%A9f%C3%A9rendum-constitutionnel-r%C3%A9forme-%C3%A9lectorale-et-rationalisation",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-01T17:05:09+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Référendum constitutionnel, réforme électorale et rationalisation Introduction Au-delà de la seule perspective d'une révision constitutionnelle, le référendum annoncé par le Gouvernement pourrait constituer une opportunité de repenser la séquence des prochaines échéances électorales, dans un souci…"
  },
  {
   "id": "a18d9908fa42",
@@ -76762,39 +76791,6 @@
   "extrait": "Le Tribunal arbitral du sport a finalement tranché : déboutant le jury d'appel de la CAF qui avait déchu le Sénégal du titre de la CAN 2025, l'instance suisse lui a rendu sa couronne. Du Maroc au siège de la confédération africaine, les réactions affluent à la suite de cette décision historique.",
   "categories": [
    "Sports"
-  ]
- },
- {
-  "id": "e1d0a6827357",
-  "titre": "Côte d’Ivoire-Russie : à Moscou, Ahoua Don Mello, l’intermédiaire des délégations africaines",
-  "lien": "https://www.jeuneafrique.com/1864516/politique/cote-divoire-russie-a-moscou-ahoua-don-mello-lintermediaire-des-delegations-africaines/",
-  "source": "Jeune Afrique",
-  "site_source": "https://www.jeuneafrique.com",
-  "date": "2026-11-24T17:56:23+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Lors du forum « Pour la liberté des nations ! », organisé par Russie unie, le parti de Vladimir Poutine, du 14 au 17 novembre, l’ancien vice-président du PPA-CI a joué les entremetteurs pour l’UDPS de Félix Tshisekedi et le président du Conseil national de transition malien. Coulisses."
- },
- {
-  "id": "ba10171cf1fe",
-  "titre": "Hassan Naciri plaide pour des projets d’investissement après les 17 accords Maroc-Sénégal",
-  "lien": "https://senego.com/hassan-naciri-plaide-pour-des-projets-dinvestissement-apres-les-17-accords-maroc-senegal_2027564.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-24T17:54:38+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Dakar, l’ambassadeur marocain Hassan Naciri appelle à concrétiser les 17 accords bilatéraux par des investissements croisés et des projets industriels.",
-  "categories": [
-   "Afrique",
-   "Diplomatie",
-   "Économie",
-   "Sénégal",
-   "cciad"
   ]
  }
 ]
