@@ -1,5 +1,628 @@
 [
  {
+  "id": "3028869787d6",
+  "titre": "En Colombie, prise d’otages lors du braquage d’un supermarché à Carthagène, au lendemain d’un attentat à la voiture piégée à Villavicencio",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/24/en-colombie-prise-d-otages-lors-du-braquage-d-un-supermarche-a-carthagene-au-lendemain-d-un-attentat-a-la-voiture-piegee-a-villavicencio_6814815_3211.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-24T17:53:30+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cette attaque intervient le jour du 10e anniversaire d’un accord de paix historique entre l’Etat colombien et la guérilla des Forces armées révolutionnaires de Colombie (FARC)."
+ },
+ {
+  "id": "a08936b8795c",
+  "titre": "L'ONU et la France condamnent l'Iran pour la flagellation de la chanteuse Parastoo Ahmadi",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261124-l-onu-et-la-france-condamnent-l-iran-pour-la-flagellation-de-la-chanteuse-parastoo-ahmadi",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-24T17:53:24+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La chanteuse Parastoo Ahmadi a reçu lundi 74 coups de fouet pour être apparue sans voile lors d'un concert visionné plus de trois millions de fois sur YouTube. Le Haut-Commissaire de l'ONU aux droits de l'homme a condamné mercredi un acte de \"torture\", \"cruel et inhumain\" selon la France.",
+  "categories": [
+   "Moyen-Orient"
+  ]
+ },
+ {
+  "id": "082fe982716b",
+  "titre": "Diffusion de fausses nouvelles et injures, un tailleur sous mandat de dépôt",
+  "lien": "https://senego.com/diffusion-de-fausses-nouvelles-et-injures-un-tailleur-sous-mandat-de-depot_2027559.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T17:52:17+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le tailleur C. B, 47 ans, a été placé sous mandat de dépôt par le parquet de Pikine-Guédiawaye pour diffusion de fausses nouvelles, injures et menaces de mort, après une vidéo TikTok visant le communicateur traditionnel Mbaye Pékh. Il sera jugé ce mercredi 25 novembre en flagrants délits. C.B est…",
+  "categories": [
+   "Actualités",
+   "Faits Divers",
+   "Société",
+   "Mbaye Pekh",
+   "Plainte"
+  ]
+ },
+ {
+  "id": "a547ffc553a1",
+  "titre": "Victoire confirmée du Sénégal : La réaction officielle de la CAF",
+  "lien": "https://www.seneweb.com/fr/news/Sport/victoire-confirmee-du-senegal-la-reaction-officielle-de-la-caf_n_999004539.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-24T17:49:53+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La messe est dite. Le Tribunal arbitral du sport (TAS) a confirmé, ce mardi, la victoire du Sénégal à la dernière Coupe d’Afrique des nations (CAN)"
+ },
+ {
+  "id": "ac53c80d0693",
+  "titre": "Cap Manuel : Le Littoral sous le joug des promoteurs immobiliers, l'Etat regarde-t-il ailleurs?",
+  "lien": "https://www.dakaractu.com/Cap-Manuel-Le-Littoral-sous-le-joug-des-promoteurs-immobiliers-l-Etat-regarde-t-il-ailleurs_a278549.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-24T17:46:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Entre bétonisation sauvage, atteintes présumées aux règles environnementales et nuisances insupportables, la bande côtière du Cap Manuel est-elle devenue une zone de non-droit ? se passe des choses particulièrement préoccupantes sur la bande côtière du Cap Manuel. Ce qui devrait constituer un…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "10e47a1abb3b",
+  "titre": "Escroquerie au visa : Une actrice et responsable d’agence de voyages écrouée pour 11,5 millions FCFA",
+  "lien": "https://www.seneweb.com/fr/news/Societe/escroquerie-au-visa-une-actrice-et-responsable-dagence-de-voyages-ecrouee-pour-115-millions-fcfa_n_999004538.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-24T17:45:17+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Magatte Gueye Mbaye, actrice à Pikini production, directrice de Salam Service International, une structure spécialisée dans le théâtre et le cinéma, et responsable de l’agence de voyages SIGA Voyage, établie à Petit Mbao, a été placée hier, sous mandat de dépôt"
+ },
+ {
+  "id": "4c05272d6a3d",
+  "titre": "​Route de l’Atlantique :888 migrants, partis de Dakar et Casamance, débarquent aux Canaries ce mardi",
+  "lien": "https://kewoulo.info/route-de-latlantique-888-migrants-partis-de-dakar-et-casamance-debarquent-aux-canaries-ce-mardi/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-11-24T17:44:24+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "​Route de l'Atlantique :888 migrants, partis de Dakar et Casamance, débarquent aux Canaries ce mardi",
+  "categories": [
+   "A LA UNE",
+   "POLITIQUE",
+   "Société",
+   "888 migrants",
+   "Atlantique"
+  ]
+ },
+ {
+  "id": "6f6daef251a9",
+  "titre": "Répression politique entre 2021 et 2024 : les familles des victimes exposent leurs doléances au Khalife des Mourides",
+  "lien": "https://senego.com/repression-politique-entre-2021-et-2024-les-familles-des-victimes-exposent-leurs-doleances-au-khalife-des-mourides_2027555.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T17:42:57+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Collectif des Familles des Martyrs de la répression politique du régime de Macky Sall (mars 2021 – février 2024) a été reçu à Touba le samedi 21 novembre 2026 par le Khalife Général des Mourides Sérigne Mountakha Mbacké. Le Collectif a également été reçu par Sérigne Ahmadou Badawiyou Mbacké ibn…",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "5fb120096a06",
+  "titre": "BIENNALE DE DAKAR – OFF : “Sutura”, quand les artistes rouvrent les archives",
+  "lien": "https://www.enqueteplus.com/content/biennale-de-dakar-%E2%80%93-%E2%80%9Csutura%E2%80%9D-quand-les-artistes-rouvrent-les-archives",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-11-24T17:42:51+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "BIENNALE DE DAKAR – OFF “Sutura”, quand les artistes rouvrent les archives L’ancien cinéma de l’avenue Malick Sy accueille « Renaissance » jusqu’au 18 décembre. Autour d’une exposition collective, d’un hommage au photographe Djibril Sy et d’une journée consacrée au Cap-Vert, le graphiste et…"
+ },
+ {
+  "id": "8cd3cdddc1df",
+  "titre": "​Guinée-Bissau : 30 millions de dollars de gains annuels espérés avec le corridor de 115 km vers le Sénégal",
+  "lien": "https://www.pressafrik.com/​Guinee-Bissau-30-millions-de-dollars-de-gains-annuels-esperes-avec-le-corridor-de-115-km-vers-le-Senegal_a315041.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-24T17:40:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Guinée-Bissau amorce un tournant dans le développemen... www.pressafrik.com",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "69d6843665b3",
+  "titre": "L’urgence nationale ! (Par ABC)",
+  "lien": "https://www.dakaractu.com/L-urgence-nationale--Par-ABC_a278548.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-24T17:39:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le groupe parlementaire Pastef les Patriotes a déposé une proposition de résolution à l'Assemblée nationale pour contester le décret n° 2026-2416, par lequel le président Bassirou Diomaye Faye a promulgué la loi de finances rectificative (LFR) après son rejet par les députés le 3 novembre 2026.…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "72ddecdf2521",
+  "titre": "Sénégal-Maroc : la réaction de la CAF après la décision du TAS sur la finale de la CAN 2025",
+  "lien": "https://www.afrik-foot.com/senegal-maroc-la-reaction-de-la-caf-apres-la-decision-du-tas-sur-la-finale-de-la-can-2025",
+  "source": "Afrik-Foot",
+  "site_source": "https://www.afrik-foot.com",
+  "date": "2026-11-24T17:37:12+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Confédération africaine de football (CAF) a rapidement réagi à la décision du Tribunal arbitral du sport (TAS) dans le litige opposant le Sénégal au Maroc. Quelques heures après la publication de la sentence, l’instance continentale a annoncé qu’elle respecterait le verdict de la juridiction…",
+  "categories": [
+   "News",
+   "Can",
+   "Confédération africaine de football",
+   "Maroc",
+   "Sénégal"
+  ]
+ },
+ {
+  "id": "ff7cf3d55a4c",
+  "titre": "CAN 2025 : déchu de son titre, le Maroc devra aussi régler une partie des frais du TAS",
+  "lien": "https://www.seneweb.com/fr/news/Sport/can-2025-dechu-de-son-titre-le-maroc-devra-aussi-regler-une-partie-des-frais-du-tas_n_999004537.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-24T17:36:39+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Fédération royale marocaine de football (FRMF) devra également assumer une partie des frais de la procédure devant le Tribunal arbitral du sport (TAS)..."
+ },
+ {
+  "id": "9b28a2a4ac98",
+  "titre": "RD Congo : l'Église catholique dans le collimateur du pouvoir après l'interdiction d'une marche et d'une messe",
+  "lien": "https://www.leral.net/RD-Congo-l-Eglise-catholique-dans-le-collimateur-du-pouvoir-apres-l-interdiction-d-une-marche-et-d-une-messe_a412203.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-24T17:35:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Des tensions se font jour entre l'Église catholique et les autorités congolaises. Ces derniers jours, une marche prévue...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "1dbd0722150b",
+  "titre": "Gabon : la saison des pluies s'accompagne d'une recrudescence des diarrhées chez les nourrissons",
+  "lien": "https://www.leral.net/Gabon-la-saison-des-pluies-s-accompagne-d-une-recrudescence-des-diarrhees-chez-les-nourrissons_a412202.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-24T17:35:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au Gabon, la saison des pluies favorise une recrudescence des diarrhées chez les nourrissons. À Libreville, des hôpitau...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "8ddeb5fa57bb",
+  "titre": "Comment l'IA infuse dans la société chinoise?",
+  "lien": "https://www.rfi.fr/fr/podcasts/grand-reportage/20261124-comment-l-ia-infuse-dans-la-soci%C3%A9t%C3%A9-chinoise",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2026-11-24T17:33:46+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans la course mondiale à l'intelligence artificielle, la Chine a bien l'intention de monter sur la première marche... Et pour y parvenir, il n'y a pas que les talents de ses chercheurs et les ressources de son industrie qui sont mis à contribution. Toute la société chinoise est aussi embarquée…",
+  "categories": [
+   "Grand reportage"
+  ]
+ },
+ {
+  "id": "9fa236f541c1",
+  "titre": "CAN 2025 : le TAS tranche en faveur du Sénégal, le Maroc annonce des recours",
+  "lien": "https://www.leral.net/CAN-2025-le-TAS-tranche-en-faveur-du-Senegal-le-Maroc-annonce-des-recours_a412200.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-24T17:32:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le feuilleton judiciaire autour de la finale de la CAN 2025 entre le Sénégal et le Maroc a connu un nouveau rebondissement c...",
+  "categories": [
+   "Au Tribunal ..."
+  ]
+ },
+ {
+  "id": "8ddba477a8b8",
+  "titre": "Relax Time : TAS confirme la victoire du Sénégal, un émigré raconte son voyage en Espagne",
+  "lien": "https://www.seneweb.com/fr/news/EN%20DIRECT/relax-time-tas-confirme-la-victoire-du-senegal-un-emigre-raconte-son-voyage-en-espagne_n_999004536.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-24T17:31:05+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Relax Time : TAS confirme la victoire du Sénégal, un émigré raconte son voyage en Espagne"
+ },
+ {
+  "id": "41cf506c89b9",
+  "titre": "EDK vise 174 points de vente d’ici à 2029 malgré le poids de sa dette",
+  "lien": "https://senego.com/edk-vise-174-points-de-vente-dici-a-2029-malgre-le-poids-de-sa-dette_2027557.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T17:30:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le groupe sénégalais EDK vise 174 points de vente d’ici à 2029. Son expansion dans la distribution, la restauration et les hydrocarbures s’accompagne de nouveaux besoins de financement.",
+  "categories": [
+   "Commerce",
+   "Économie",
+   "Sénégal",
+   "agro-industrie",
+   "Demba Ka"
+  ]
+ },
+ {
+  "id": "ff5108d8974c",
+  "titre": "Éthiopie : Amnesty réclame une enquête sur des crimes de guerre au Tigré",
+  "lien": "http://fr.africanews.com/2026/11/24/ethiopie-amnesty-reclame-une-enquete-sur-des-crimes-de-guerre-au-tigre/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-24T17:29:11+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Amnesty International accuse l'armée fédérale éthiopienne et ses alliés d'avoir mené des attaques aveugles contre la ville d'Alamata, fin septembre, qui auraient fait 14 morts parmi les civils, dont trois enfants. L'organisation demande l'ouverture d'une enquête indépendante."
+ },
+ {
+  "id": "fdd2328d51f0",
+  "titre": "CAN 2025 - Pourquoi le TAS a donné raison au Sénégal ? Les arguments juridiques derrière une décision historique",
+  "lien": "https://www.seneplus.com/article/can-2025-pourquoi-le-tas-donne-raison-au-senegal-les-arguments-juridiques-derriere-une",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-24T17:28:48+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "CAN 2025 - Pourquoi le TAS a donné raison au Sénégal ? Les arguments juridiques derrière une décision historique Daouda Toumbou Tue, 11/24/2026 - 17:28"
+ },
+ {
+  "id": "77ece3f2807f",
+  "titre": "Emploi des jeunes dans l'espace UEMOA : les ministres réunis à Diamniadio pour passer de la formation à l'insertion",
+  "lien": "https://www.seneweb.com/fr/news/Societe/emploi-des-jeunes-dans-lespace-uemoa-les-ministres-reunis-a-diamniadio-pour-passer-de-la-formation-a-linsertion_n_999004535.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-24T17:27:47+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La 17e Conférence du Cadre de concertation des ministres chargés de l’Emploi et de la Formation professionnelle de l’UEMOA s’est ouverte..."
+ },
+ {
+  "id": "49b7a4c1ec0c",
+  "titre": "Décision du TAS : La CAF dit respecter la décision et prendra toutes les mesures nécessaires pour la mise en œuvre !",
+  "lien": "https://wiwsport.com/2026/11/24/decision-du-tas-la-caf-dit-respecter-la-decision-et-prendra-toutes-les-mesures-necessaires-pour-la-mise-en-oeuvre/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-11-24T17:25:53+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - La Confédération Africaine de Football a reconnu et accepté la décision rendue par le Tribunal Arbitral du Sport (TAS) en désignant officiellement le Sénégal vainqueur de la Coupe d’Afrique des Nations 2025 devant le Maroc. En rendant ce mardi une décision favorable au Sénégal, le…",
+  "categories": [
+   "Equipe nationale Football",
+   "Football"
+  ]
+ },
+ {
+  "id": "682b81013b9c",
+  "titre": "Sénégal champion d’Afrique : la CAF réagit officiellement à la décision du TAS",
+  "lien": "https://senego.com/senegal-champion-dafrique-la-caf-reagit-officiellement-a-la-decision-du-tas_2027548.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T17:25:27+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La Confédération africaine de football (CAF) a officiellement réagi à la sentence du Tribunal arbitral du sport (TAS) dans le différend relatif à la finale de la CAN 2025 entre le Sénégal et le Maroc. Dans un communiqué de presse, l’instance continentale indique qu’elle prend acte de la décision et…",
+  "categories": [
+   "Football"
+  ]
+ },
+ {
+  "id": "6fa07e543c52",
+  "titre": "CEDEAO : la Task Force présidentielle appelée à trancher sur la banque centrale de l’ECO",
+  "lien": "https://senego.com/cedeao-la-task-force-presidentielle-appelee-a-trancher-sur-la-banque-centrale-de-leco_2027552.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T17:23:26+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La CEDEAO prépare l’examen des choix institutionnels de l’ECO par la Task Force présidentielle. Le siège et la gouvernance de la future banque centrale restent à fixer.",
+  "categories": [
+   "Afrique",
+   "Économie",
+   "Finance",
+   "Afrique de l'Ouest",
+   "BCAO"
+  ]
+ },
+ {
+  "id": "2d6e139cad30",
+  "titre": "Arrivée de 888 migrants aux Canaries : Clavijo critique les accords avec Dakar et Banjul",
+  "lien": "https://senego.com/arrivee-de-888-migrants-aux-canaries-clavijo-critique-les-accords-avec-dakar-et-banjul_2027550.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T17:23:20+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après l’arrivée de 888 personnes à El Hierro, Fernando Clavijo estime que les accords migratoires avec Dakar et Banjul ne donnent pas les résultats attendus.",
+  "categories": [
+   "Afrique",
+   "International",
+   "Sénégal",
+   "Société",
+   "canaries"
+  ]
+ },
+ {
+  "id": "d5965db88501",
+  "titre": "La plus haute tour de Riyad à nouveau frappée par les rebelles houthis",
+  "lien": "https://www.dakaractu.com/La-plus-haute-tour-de-Riyad-a-nouveau-frappee-par-les-rebelles-houthis_a278547.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-24T17:23:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les médiateurs qataris continuent de faciliter les contacts entre les États-Unis et l'Iran, mais ne divulgueront pas les détails des négociations tant qu'un accord définitif n'aura pas été conclu, a déclaré le porte-parole du ministère qatari des Affaires étrangères, Majid ben Mohammed Al Ansari,…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "5a7b36735749",
+  "titre": "Le Maroc va contester le verdict du TAS",
+  "lien": "https://www.seneplus.com/article/le-maroc-va-contester-le-verdict-du-tas",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-24T17:21:46+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Maroc va contester le verdict du TAS Farid Akele Tue, 11/24/2026 - 17:21"
+ },
+ {
+  "id": "be9177c70a92",
+  "titre": "IA : les femmes occupent majoritairement les emplois les plus menacés",
+  "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261124-intelligence-artificielle-femmes-occupent-majoritairement-emplois-menac%C3%A9s",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-24T17:20:30+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les emplois de bureau peu qualifiés sont \"en première ligne\" face à l'intelligence artificielle, ce qui pourrait affecter beaucoup plus les femmes, selon une note d'économistes publiée mardi.",
+  "categories": [
+   "Éco/Tech"
+  ]
+ },
+ {
+  "id": "f523db340c7a",
+  "titre": "Ukraine-libye : Kyiv invoque la légitime défense après la frappe contre des navires russes",
+  "lien": "http://fr.africanews.com/2026/11/24/ukraine-libye-kyiv-invoque-la-legitime-defense-apres-la-frappe-contre-des-navires-russes/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-24T17:18:11+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Ukraine assume ses frappes contre des navires russes au large de la Libye et rejette toute accusation de violation de la souveraineté libyenne. Kyiv affirme avoir agi dans le cadre de son droit à la légitime défense, conformément à la Charte des Nations unies."
+ },
+ {
+  "id": "23c877c137c1",
+  "titre": "Maroc : la FRMF va contester la décision du TAS qui rend la CAN 2025 au Sénégal",
+  "lien": "http://www.ndarinfo.com/Maroc-la-FRMF-va-contester-la-decision-du-TAS-qui-rend-la-CAN-2025-au-Senegal_a47324.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-11-24T17:18:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Fédération royale marocaine de football annonce qu'elle contestera la décision du Tribunal arbitral du sport, qui a rendu mardi a...",
+  "categories": [
+   "+ D'ACTU"
+  ]
+ },
+ {
+  "id": "7f1ea7585a52",
+  "titre": "Colombie : une prise d'otages est en cours dans la ville touristique de Carthagène",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261124-colombie-prise-otages-cours-ville-touristique-carthag%C3%A8ne",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-24T17:17:36+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plusieurs personnes ont été prises en otage mardi dans un supermarché de la ville touristique de Carthagène. Sur les réseaux sociaux, des vidéos montrent des personnes agenouillées à l'intérieur du bâtiment. Des dizaines de policiers et tireurs d'élite ont été déployés autour du supermarché.",
+  "categories": [
+   "Amériques"
+  ]
+ },
+ {
+  "id": "f19d2d8ca393",
+  "titre": "Lutte contre les faux médicaments : l’État parle, les trafiquants vendent (Par Elhadji Ibrahima THIAM)",
+  "lien": "https://lesoleil.sn/le-decodeur/chronique/lutte-contre-les-faux-medicaments-letat-parle-les-trafiquants-vendent-par-elhadji-ibrahima-thiam/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-24T17:11:20+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La première édition de la Semaine nationale de lutte contre les faux médicaments a été lancée hier. Une nouvelle ligne de plus dans l’agenda national des célébrations annuelles déclinées en Journées, Semaines, Mois… L’idée derrière toutes ces initiatives est certainement louable : aller à la…",
+  "categories": [
+   "Chronique"
+  ]
+ },
+ {
+  "id": "89888ff817df",
+  "titre": "Présidence de la Fifa : l’Afrique, ce faiseur de roi qui doit faire entendre sa voix (Par Cheikh Gora DIOP)",
+  "lien": "https://lesoleil.sn/le-decodeur/chronique/presidence-de-la-fifa-lafrique-ce-faiseur-de-roi-qui-doit-faire-entendre-sa-voix-par-cheikh-gora-diop/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-24T17:09:50+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À quatre mois de l’élection à la présidence de la Fifa, prévue le 18 mars 2027 à Rabat, la bataille pour le fauteuil de Gianni Infantino prend une dimension géopolitique. Entre le président sortant, soutenu notamment par la Caf, et Philippe Diallo, porté par l’Uefa, l’Afrique détient une bonne…",
+  "categories": [
+   "Chronique"
+  ]
+ },
+ {
+  "id": "31b4629adf1c",
+  "titre": "Décision du TAS – « Les chances du Maroc sont de 0 % » : l’avis de l’avocat en droit du sport Moustapha Kamara sur le recours annoncé !",
+  "lien": "https://wiwsport.com/2026/11/24/decision-du-tas-les-chances-du-maroc-sont-de-0-lavis-de-lavocat-en-droit-du-sport-moustapha-kamara-sur-le-recours-annonce/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-11-24T17:09:32+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Après la décision du Tribunal arbitral du sport (TAS) en faveur du Sénégal, la Fédération royale marocaine de football a annoncé son intention de saisir le Tribunal fédéral suisse. Une éventualité qui ne convainc pas l’avocat en droit du sport Moustapha Kamara. Fort de 25 années…",
+  "categories": [
+   "Football"
+  ]
+ },
+ {
+  "id": "0290e8991619",
+  "titre": "Morgan Stanley doute d'une restructuration cette année",
+  "lien": "https://www.seneplus.com/article/morgan-stanley-doute-dune-restructuration-cette-annee",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-24T17:09:25+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Morgan Stanley doute d'une restructuration cette année Farid Akele Tue, 11/24/2026 - 17:09"
+ },
+ {
+  "id": "7719b0cd2a9b",
+  "titre": "Décès de Phumzile Mlambo-Ngcuka : Macky Sall salue le parcours d’une grande militante de la cause féminine",
+  "lien": "https://www.seneweb.com/fr/news/Reactions/deces-de-phumzile-mlambo-ngcuka-macky-sall-salue-le-parcours-dune-grande-militante-de-la-cause-feminine_n_999004534.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-24T17:09:06+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le décès de Phumzile Mlambo-Ngcuka continue de susciter de nombreuses réactions à travers le monde"
+ },
+ {
+  "id": "8e719214d9f8",
+  "titre": "Sadio Mané remercie les Sénégalais après le titre de la CAN 2025 rendu par le TAS",
+  "lien": "http://www.ndarinfo.com/Sadio-Mane-remercie-les-Senegalais-apres-le-titre-de-la-CAN-2025-rendu-par-le-TAS_a47323.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-11-24T17:09:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sadio Mané a salué sur Instagram la décision du Tribunal arbitral du sport, qui a rétabli mardi le Sénégal dans son titre de champio...",
+  "categories": [
+   "Sports"
+  ]
+ },
+ {
+  "id": "fdcc0bb823d2",
+  "titre": "Mort de Nahel : la réaction de la famille après le pourvoi en cassation du policier mis en cause",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261124-mort-de-nahel-la-r%C3%A9action-de-la-famille-apr%C3%A8s-le-pourvoi-en-cassation-du-policier-mis-en-cause",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-24T17:07:43+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 27 juin 2023, Nahel Merzouk, 17 ans, est tué à Nanterre, dans les Hauts-de-Seine, d'une balle tirée à bout portant par le policier Florian M. lors d'un contrôle routier. La scène, filmée, devient virale sur les réseaux sociaux. Plusieurs nuits de violences secouent la France. Après deux ans…"
+ },
+ {
+  "id": "5248fa33905f",
+  "titre": "Madagascar : les classes intégrées, une passerelle scolaire pour les enfants handicapés",
+  "lien": "https://www.leral.net/Madagascar-les-classes-integrees-une-passerelle-scolaire-pour-les-enfants-handicapes_a411929.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-24T17:07:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Selon l'Unicef, plus de la moitié des enfants handicapés malgaches ne sont pas scolarisés. Pour remédier à cette situation...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
   "id": "fe63d5019e2f",
   "titre": "CAN 2025 : le « field of play », clé juridique du sacre sénégalais au TAS",
   "lien": "https://lesoleil.sn/actualites/sports/can-2025-le-field-of-play-cle-juridique-du-sacre-senegalais-au-tas/",
