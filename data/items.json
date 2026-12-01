@@ -1,5 +1,821 @@
 [
  {
+  "id": "a18d9908fa42",
+  "titre": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
+  "lien": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T17:02:28+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le fleuron européen des semi-conducteurs est confronté au risque d’un durcissement des restrictions américaines, qui l’empêcheraient de vendre des machines de fabrication de puces en Chine."
+ },
+ {
+  "id": "290b62e8ac27",
+  "titre": "Dans l’Est du Sénégal, une opération autour de Bembou a donné lieu à 699 interpellations",
+  "lien": "https://senego.com/dans-lest-du-senegal-une-operation-autour-de-bembou-a-donne-lieu-a-699-interpellations_2030318.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T17:01:12+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’arrivée d’orpailleurs maliens après la fermeture de sites dans leur pays accentue les enjeux de traçabilité. Le Sénégal recense les acteurs et prépare des zones autorisées.",
+  "categories": [
+   "Défense",
+   "Économie",
+   "Sénégal",
+   "Société",
+   "Falémé"
+  ]
+ },
+ {
+  "id": "912940dc4e15",
+  "titre": "Afrique du Sud : le pays menacé par une sécheresse",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-afrique-du-sud-le-pays-menac%C3%A9-par-une-s%C3%A9cheresse",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-01T17:01:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "🇿🇦 En Afrique du Sud, la sécheresse aggrave le manque d’eau. Face à la baisse inquiétante des réserves des barrages, des quotas ont été instaurés dans la province du Cap-Occidental pour encadrer les usages domestiques, agricoles et industriels."
+ },
+ {
+  "id": "f51d44082e05",
+  "titre": "Caf Awards : football circus ! (Par Oumar Boubacar NDONGO)",
+  "lien": "https://lesoleil.sn/actualites/sports/caf-awards-football-circus-par-oumar-boubacar-ndongo/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-01T17:00:24+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le football africain, les listes de finalistes font souvent plus de bruit que les cérémonies elles-mêmes. Celle des Caf Awards 2026, dévoilée le 25 novembre, n’y échappe pas. Pour le titre de Joueur africain de l’année, la Caf a retenu trois Marocains et deux Sénégalais. Néanmoins, un nom…",
+  "categories": [
+   "Chronique",
+   "Sports"
+  ]
+ },
+ {
+  "id": "2e63a5c83f0f",
+  "titre": "Robert Reich : « Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
+  "lien": "https://www.lemonde.fr/idees/article/2026/12/01/robert-reich-trump-a-fait-passer-la-bourse-et-sa-propre-fortune-avant-la-securite-nationale_6817257_3232.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T17:00:10+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour l’ancien secrétaire au travail de Bill Clinton, ce que la démission puis la réintégration au sein de Nvidia de son PDG, Jensen Huang, raconte, c’est qu’aujourd’hui, aux Etats-Unis, si vous êtes très riche, très bien introduit et essentiel au marché boursier, vous bénéficiez d’un passe-droit…"
+ },
+ {
+  "id": "9d81c9800ee3",
+  "titre": "DAK’ART 2026 : Le ministre Bacary Sarr au cœur des interrogations artistiques",
+  "lien": "https://lesoleil.sn/actualites/arts-et-culture/dakart-2026-le-ministre-bacary-sarr-au-coeur-des-interrogations-artistiques/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-01T17:00:06+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En visite, ce lundi 30 novembre à l’ancien Palais de justice de Dakar, l’un des principaux sites de la 16e édition de la Biennale de l’art africain contemporain, le ministre de la Communication et des Relations avec les Institutions, Bacary Sarr, a parcouru le pavillon Sénégal, la section design et…",
+  "categories": [
+   "Arts et culture"
+  ]
+ },
+ {
+  "id": "b4aeea8eab37",
+  "titre": "ELECTIONS LOCALES 2027 : UNE ÉCHÉANCE ÉLECTORALE CONNUE DEPUIS CINQ ANS NE DEVRAIT PAS DEVENIR UNE INCERTITUDE NATIONALE À UN MOIS DE SON EXPIRATION (Par El Hadji Malick DJITTÉ)",
+  "lien": "https://www.seneweb.com/fr/news/Contribution/elections-locales-2027-une-echeance-electorale-connue-depuis-cinq-ans-ne-devrait-pas-devenir-une-incertitude-nationale-a-un-mois-de-son-expiration-par-el-hadji-malick-djitte_n_999005216.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T16:59:32+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Président de la République, Bassirou Diomaye Faye, en annonçant, lors de son entretien du 29 novembre 2026, l'ouverture de concertations sur la date des prochaines élections municipales et,,,"
+ },
+ {
+  "id": "86713c10c037",
+  "titre": "GALSEN URBAN AWARDS 2026 : La culture urbaine entre consécration et hommage",
+  "lien": "https://www.enqueteplus.com/content/galsen-urban-awards-2026-la-culture-urbaine-entre-cons%C3%A9cration-et-hommage",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-01T16:59:32+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "GALSEN URBAN AWARDS 2026 La culture urbaine entre consécration et hommage Sous le signe de la reconnaissance et de la mémoire, la 12ᵉ édition des Galsen Urban Awards a célébré les talents de la musique, du cinéma et des séries, tout en honorant plusieurs figures emblématiques de la culture…"
+ },
+ {
+  "id": "7dc92769073a",
+  "titre": "Mbacké Kadior en deuil : le Khalife Serigne Mame Balla Mbacké Guélongal rappelé à Dieu",
+  "lien": "https://senego.com/mbacke-kadior-en-deuil-le-khalife-serigne-mame-balla-mbacke-guelongal-rappele-a-dieu_2030313.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T16:58:56+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La communauté mouride est endeuillée par le rappel à Dieu de Serigne Mame Balla Mbacké Guélongal, Khalife de Mbacké Kadior. Fils de Serigne Omar Mbacké Guélongal ibn Serigne Mbacké Kadior et de Sokhna Massata Gaye bint Serigne Meudou Gaye Diamoye, le défunt était également le petit-fils de Serigne…",
+  "categories": [
+   "Nécrologie",
+   "Religion"
+  ]
+ },
+ {
+  "id": "dd3da5e84d64",
+  "titre": "Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/01/aux-etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles_6817254_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T16:58:47+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Face à ces puissantes intempéries, divers grands sites touristiques de Los Angeles ont décidé de garder portes closes. De nombreuses écoles du sud de la Californie sont aussi fermées."
+ },
+ {
+  "id": "41c1273e41c0",
+  "titre": "Souffles orientaux d’une œuvre présidentielle (Par Dr Ass Abdourahmane DIOUF et Dr Serigne Momar SARR)",
+  "lien": "https://lesoleil.sn/actualites/politique/souffles-orientaux-dune-oeuvre-presidentielle-par-dr-ass-abdourahmane-diouf-et-dr-serigne-momar-sarr/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-01T16:56:58+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal a traversé une période difficile sur ses finances. Le Président a dit la vérité aux Sénégalais, puis il a consolidé la confiance des partenaires. Aujourd’hui, les investisseurs sont là. Un pays que l’on dit bloqué n’inaugure pas une mine, ne lance pas des hôpitaux et n’enrôle pas 35.000…",
+  "categories": [
+   "Opinions",
+   "Politique",
+   "Contribution"
+  ]
+ },
+ {
+  "id": "99ae982be3e6",
+  "titre": "Liban : l'ONU dénonce de probables \"crimes contre l'humanité\" commis par Israël",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-liban-l-onu-d%C3%A9nonce-de-probables-crimes-contre-l-humanit%C3%A9-commis-par-isra%C3%ABl",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T16:55:25+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'ONU a accusé Israël d'avoir probablement commis des crimes de guerre et des crimes contre l'humanité au Liban, appelant à des enquêtes et à une action internationale pour mettre fin à l'\"impunité\". \"Il existe des motifs raisonnables de croire qu'Israël a commis des crimes de guerre et que…"
+ },
+ {
+  "id": "955ec70eee41",
+  "titre": "ORPAILLAGE CLANDESTIN DANS LE SÉNÉGAL ORIENTAL : L’or clandestin, un enjeu de sécurité à la frontière malienne",
+  "lien": "https://www.enqueteplus.com/content/orpaillage-clandestin-dans-le-s%C3%A9n%C3%A9gal-oriental-l%E2%80%99or-clandestin-un-enjeu-de-s%C3%A9curit%C3%A9-%C3%A0-la",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-01T16:53:05+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "ORPAILLAGE CLANDESTIN DANS LE SÉNÉGAL ORIENTAL L’or clandestin, un enjeu de sécurité à la frontière malienne La région de Kédougou concentre 98 % des sites d’orpaillage du Sénégal, dont une part importante est exploitée hors du cadre légal. L’extension des activités des groupes armés dans l’ouest…"
+ },
+ {
+  "id": "bd1b7d3c58ba",
+  "titre": "Plus de 100 morts dans le naufrage d'un bateau de migrants au large de la Mauritanie",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-plus-de-100-morts-dans-le-naufrage-d-un-bateau-de-migrants-au-large-de-la-mauritanie",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T16:52:08+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plus ​de ​100 personnes sont décédées au ​large ‌de ⁠la ‌Mauritanie dans ⁠le naufrage d'un ​bateau transportant des ‌migrants, a appris ‌mardi ​Reuters de trois sources."
+ },
+ {
+  "id": "8005060b5652",
+  "titre": "Mondial U17 : Le Sénégal affrontera la Grèce en huitièmes de finale",
+  "lien": "https://wiwsport.com/2026/12/01/mondial-u17-le-senegal-affrontera-la-grece-en-huitiemes-de-finale/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-01T16:51:33+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Le Sénégal connaît son prochain adversaire à la Coupe du monde U17. Les Lionceaux croiseront la Grèce en huitièmes de finale, le vendredi 4 décembre. Les Grecs ont obtenu leur billet après avoir éliminé l’Équateur aux tirs au but (4-3), à l’issue d’un match nul (1-1) dans le temps…",
+  "categories": [
+   "Coupe du monde",
+   "Equipe nationale Football",
+   "Football",
+   "U-17"
+  ]
+ },
+ {
+  "id": "8cb9ba08ae31",
+  "titre": "Coupe du monde U17 2026 : le Sénégal bat l’Australie et file en huitièmes de finale",
+  "lien": "https://senego.com/coupe-du-monde-u17-2026-le-senegal-bat-laustralie-et-file-en-huitiemes-de-finale_2030309.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T16:51:21+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Sénégal poursuit son parcours à la Coupe du monde U17 2026. Les Lionceaux ont décroché leur qualification pour les huitièmes de finale en s’imposant face à l’Australie sur le score de 2-0. Cette victoire porte les signatures de Sega Fall Mbodji et d’Ibrahima Dione, auteurs des deux buts…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "Sports",
+   "Australie"
+  ]
+ },
+ {
+  "id": "a8c695c1a6f6",
+  "titre": "Louga : les anciens combattants appellent à transmettre aux jeunes la mémoire du massacre de Thiaroye",
+  "lien": "https://www.rewmi.com/louga-les-anciens-combattants-appellent-a-transmettre-aux-jeunes-la-memoire-du-massacre-de-thiaroye/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-01T16:49:13+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’École élémentaire Artillerie Sud de Louga a accueilli, ce mardi 1er décembre 2026, une cérémonie commémorant le 82e anniversaire du massacre de Thiaroye. À cette occasion, les anciens combattants ont insisté sur la nécessité de transmettre aux jeunes générations l’histoire et le sacrifice des…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "cee067237d23",
+  "titre": "Présidentielle en Gambie : la CEDEAO mobilise 480 000 dollars et 66 observateurs pour sécuriser le scrutin",
+  "lien": "https://www.pressafrik.com/Presidentielle-en-Gambie-la-CEDEAO-mobilise-480-000-dollars-et-66-observateurs-pour-securiser-le-scrutin_a315371.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-01T16:49:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Commission de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO) déploie u... www.pressafrik.com",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "450270a6dc25",
+  "titre": "Kaolack : le préfet Mamadou Guèye salue une mémoire de Thiaroye partagée à l’échelle nationale",
+  "lien": "https://www.rewmi.com/kaolack-le-prefet-mamadou-gueye-salue-une-memoire-de-thiaroye-partagee-a-lechelle-nationale/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-01T16:47:35+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour la première fois, la commémoration du massacre de Thiaroye a été décentralisée dans les régions et les départements du Sénégal. Le préfet de Kaolack, Mamadou Guèye, a estimé, ce mardi 1er décembre 2026, que « cette décision permettra à toute la nation sénégalaise de participer à ce devoir de…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "2712063df0a1",
+  "titre": "Épidémie d'Ebola : un vaccin expérimental testé en RD Congo",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-%C3%A9pid%C3%A9mie-d-ebola-un-vaccin-exp%C3%A9rimental-test%C3%A9-en-rd-congo",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T16:46:56+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les essais d'un vaccin expérimental contre la souche Bundibugyo du virus Ebola ont débuté lundi 30 novembre à Bunia, dans l'est de la République démocratique du Congo. Alors qu'aucun vaccin ni traitement n'est actuellement homologué contre cette souche, l'épidémie a déjà fait plus de 6 000 morts…"
+ },
+ {
+  "id": "ae6bfc6e8615",
+  "titre": "Massacre de Thiaroye : Guirassy annonce l’enseignement de cette page d’histoire dans toutes les écoles du Sénégal",
+  "lien": "https://www.rewmi.com/massacre-de-thiaroye-guirassy-annonce-lenseignement-de-cette-page-dhistoire-dans-toutes-les-ecoles-du-senegal/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-01T16:46:18+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal veut renforcer la transmission de l’histoire du massacre de Thiaroye aux jeunes générations. Le ministre de l’Éducation nationale, Moustapha Mamba Guirassy, a annoncé l’intégration de cet événement dans les programmes scolaires, la traduction des contenus pédagogiques dans les langues…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "8a6e910032c2",
+  "titre": "Un remake de la finale de la CAN : le Ballon d'Or africain 2026 sera-t-il marocain ou sénégalais ?",
+  "lien": "https://www.france24.com/fr/sports/20261201-afrique-ballon-or-hakimi-diaz-saibiri-gueye-mane-meilleur-joueur",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T16:45:42+00:00",
+  "rubrique": "Sport",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cinq joueurs se disputent le titre de meilleur joueur africain de l'année. Les Marocains Achraf Hakimi, Brahim Diaz et Ismael Saibiri, ainsi que les Sénégalais Pape Gueye et Sadio Mané sont encore dans la course pour décrocher le Ballon d'Or. Un nouveau duel entre les pays finalistes de la dernière…",
+  "categories": [
+   "Sports"
+  ]
+ },
+ {
+  "id": "0757bd733deb",
+  "titre": "CAN Beach Soccer 2026 : Le Mozambique s’impose aux tirs au but et élimine le Ghana",
+  "lien": "https://wiwsport.com/2026/12/01/can-beach-soccer-2026-le-mozambique-simpose-aux-tirs-au-but-et-elimine-le-ghana/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-01T16:45:12+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Poussé dans ses derniers retranchements, le Mozambique est tout de même venu à bout d’une équipe ghanéenne qui, comme face au Sénégal, n’aura pas encore été récompensée de ses beaux efforts (4-4, 4-3 après TAB). Les Mambas éliminent donc les Black Stars et font un grand pas vers les…",
+  "categories": [
+   "Beach soccer",
+   "CAN",
+   "Equipe nationale Football"
+  ]
+ },
+ {
+  "id": "05b027658583",
+  "titre": "Bras de fer au sommet de l’État : l’Armée en arbitre inattendu des tensions entre l’Exécutif et le Parlement ?",
+  "lien": "https://www.rewmi.com/bras-de-fer-au-sommet-de-letat-larmee-en-arbitre-inattendu-des-tensions-entre-lexecutif-et-le-parlement/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-01T16:44:31+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’armée sénégalaise serait-elle en train de jouer, sans en avoir officiellement le mandat, un rôle inattendu de rapprochement entre les plus hautes autorités de l’État ? C’est la question que suscitent les récentes apparitions communes du président de la République et du président de l’Assemblée…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "d61d7a2f1bbc",
+  "titre": "Deux disques d’or plus tard : Dip Doundou Guiss raconte son ascension à France 24",
+  "lien": "https://www.senenews.com/senenews-people/deux-disques-dor-plus-tard-dip-doundou-guiss-raconte-son-ascension-a-france-24_608297.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-01T16:44:17+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le rappeur sénégalais Dip Doundou Guiss revient sur son parcours, sa carrière musicale et les consécrations qui ont marqué son ascension, notamment l'obtention de ses deux disques d'or. Dans un entretien accordé à France 24, l'artiste se livre sur son évolution, ses ambitions et sa vision de la…",
+  "categories": [
+   "SeneNews People",
+   "Sénégal - Actualités",
+   "Dip Doundou Guiss"
+  ]
+ },
+ {
+  "id": "5276b4bcf8e1",
+  "titre": "Digitalisation des services de santé : une amélioration de la traçabilité des soins notée au Sénégal",
+  "lien": "https://lesoleil.sn/actualites/sante/digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilite-des-soins-notee-au-senegal/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-01T16:43:39+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au 30 novembre 2026, le déploiement national du Dossier Patient Informatisé (DPI) a permis de comptabiliser 834 810 patients enregistrés, 310 074 prestations médicales et prescriptions, 2 831 945 prestations financières facturées et 27 877 rendez-vous digitalisés. Ce qui représente selon la tutelle…",
+  "categories": [
+   "Santé",
+   "déploiement national du Dossier Patient ",
+   "gestion des informations médicales",
+   "Le ministère de la Santé et de l'hygiène",
+   "suivi de la prise en charge des patients"
+  ]
+ },
+ {
+  "id": "c908712e89db",
+  "titre": "Pointe-Sarène : 91 candidats à la migration irrégulière interceptés par la gendarmerie",
+  "lien": "https://www.pressafrik.com/Pointe-Sarene-91-candidats-a-la-migration-irreguliere-interceptes-par-la-gendarmerie_a315370.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-01T16:43:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Suite à un renseignement faisant état d’un éventuel départ de candidats à la migration irrégulièr... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "02a1989574da",
+  "titre": "Coupe du monde U17 : Ibrahima Dione « Vampire » élu homme du match pour la deuxième fois",
+  "lien": "https://www.seneweb.com/fr/news/Sport/coupe-du-monde-u17-ibrahima-dione-vampire-elu-homme-du-match-pour-la-deuxieme-fois_n_999005215.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T16:42:42+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ibrahima Dione « Vampire » continue de briller à la Coupe du monde U17"
+ },
+ {
+  "id": "e8262d20d3d5",
+  "titre": "VIOLENCES BASÉES SUR LE GENRE À THIÈS : Safiétou Mbaye appelle à informer sans raviver les traumatismes",
+  "lien": "https://www.enqueteplus.com/content/violences-bas%C3%A9es-sur-le-genre-%C3%A0-thi%C3%A8s-safi%C3%A9tou-mbaye-appelle-%C3%A0-informer-sans-raviver-les",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-01T16:36:24+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "VIOLENCES BASÉES SUR LE GENRE À THIÈS Safiétou Mbaye appelle à informer sans ravir les traumatismes À l'ouverture d'un atelier sur les violences basées sur le genre facilitées par les technologies, le commissaire central de Thiès a appelé policiers et journalistes à mieux protéger les victimes.…"
+ },
+ {
+  "id": "c78789022623",
+  "titre": "Linguère : Un mariage vire au drame, un jeune de 18 ans tué à coups de machette par trois individus",
+  "lien": "https://senego.com/linguere-un-mariage-vire-au-drame-un-jeune-de-18-ans-tue-a-coups-de-machette-par-trois-individus_2030299.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T16:36:16+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La célébration d’un mariage a été endeuillée par un meurtre à Lombi-Coli, dans les environs de Barkédjéli. Un jeune de 18 ans a succombé à ses blessures après une violente agression à la machette. Un drame s’est produit à Lombi-Coli, une localité située près de la commune de Barkédjéli, dans le…",
+  "categories": [
+   "Drame",
+   "Société",
+   "Vedette"
+  ]
+ },
+ {
+  "id": "7c49bb820f92",
+  "titre": "Succession d’Antonio Guterres: le blocage peut-il menacer la survie de l’ONU?",
+  "lien": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261201-succession-d-antonio-guterres-le-blocage-peut-il-menacer-la-survie-de-l-onu",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2026-12-01T16:34:55+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Conseil de sécurité de l’ONU n’a toujours pas trouvé de successeur à Antonio Guterres malgré un dixième tour de table ce lundi 30 novembre. Le temps presse car le mandat arrive à son terme le 31 décembre. Si le blocage persiste, l'ONU n'aura pas de secrétaire général au 1ᵉʳ janvier, une…",
+  "categories": [
+   "La fabrique du monde"
+  ]
+ },
+ {
+  "id": "06a42e05c6dc",
+  "titre": "82e anniversaire du massacre de Thiaroye : L’IA de Thiès organise une « Grande classe » dédiée aux élèves et aux jeunes",
+  "lien": "https://www.seneweb.com/fr/news/Video/82e-anniversaire-du-massacre-de-thiaroye-lia-de-thies-organise-une-grande-classe-dediee-aux-eleves-et-aux-jeunes_n_999005214.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T16:33:27+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La commémoration du 82e anniversaire du massacre de Thiaroye a été une opportunité pour l'Inspection d'Académie (IA) de Thiès d'organiser, ce mardi 1er décembre 2026, une..."
+ },
+ {
+  "id": "f07f2715e806",
+  "titre": "RFI consacre un numéro spécial à la rappeuse sénégalaise Magui Diop",
+  "lien": "https://senego.com/rfi-consacre-un-numero-special-a-la-rappeuse-senegalaise-magui-diop_2030301.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T16:30:55+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La rappeuse et chanteuse de Pikine est au centre d’un numéro spécial de « Fais ton boucan » sur RFI. Elle préside aussi l’association Gënji hip-hop.",
+  "categories": [
+   "Culture",
+   "Femme",
+   "Sénégal",
+   "Festival Africolor",
+   "Gënji Hip Hop"
+  ]
+ },
+ {
+  "id": "842253d47f4b",
+  "titre": "Commémoration du massacre de Thiaroye : Diomaye Faye exige à la France l’ouverture des archives et annonce de nouvelles initiatives mémorielles",
+  "lien": "https://www.seneweb.com/fr/news/Politique/commemoration-du-massacre-de-thiaroye-diomaye-faye-exige-a-la-france-louverture-des-archives-et-annonce-de-nouvelles-initiatives-memorielles_n_999005213.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T16:27:04+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal entend poursuivre ses recherches pour établir toute la vérité sur le massacre de Thiaroye"
+ },
+ {
+  "id": "b04eafd5c09a",
+  "titre": "Touba : La grande délégation des Nations Unies sollicite les prières de Serigne Mountakha",
+  "lien": "https://senego.com/touba-la-grande-delegation-des-nations-unies-sollicite-les-prieres-de-serigne-mountakha_2030281.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T16:26:34+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une importante délégation du Système des Nations Unies au Sénégal, conduite par sa Coordonnatrice résidente, Aminata Maïga, a été reçue ce lundi 30 novembre 2026 par le Khalife général des Mourides, Serigne Mountakha Mbacké, à sa résidence de Darou Minam, à Touba. Une visite marquée par des…",
+  "categories": [
+   "Actualités",
+   "Religion",
+   "Sénégal",
+   "Société",
+   "Délégation NU"
+  ]
+ },
+ {
+  "id": "2695d392534d",
+  "titre": "Lutte anti-drogue : la Douane mise sur un Centre de traitement et d’analyse des données (CTAD)",
+  "lien": "https://www.pressafrik.com/Lutte-anti-drogue-la-Douane-mise-sur-un-Centre-de-traitement-et-d-analyse-des-donnees-CTAD_a315369.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-01T16:24:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Bureau régional de liaison chargé du renseignement pour l’Afrique de l’Ouest (BRLR-AO) a ouvert... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "c879a7329a81",
+  "titre": "Un empire crypto et financier qui se fissure : la fin des bonnes affaires pour Donald Trump ?",
+  "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261201-un-empire-crypto-et-financier-qui-se-fissure-la-fin-des-bonnes-affaires-pour-donald-trump",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T16:21:51+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Tout allait bien jusqu'à présent pour les avoirs financiers de la famille Trump. Mais la chute boursière semble avoir débuté pour le président américain, et les actifs gérés par ses fils. Et d’après les économistes et les politologues interrogés par France 24, l’atterrissage pourrait être très…",
+  "categories": [
+   "Éco/Tech"
+  ]
+ },
+ {
+  "id": "69f66c9e0103",
+  "titre": "Thiaroye 44 : Paris s’apprête à dédier une place au massacre des tirailleurs",
+  "lien": "https://lesoleil.sn/actualites/politique/thiaroye-44-paris-sapprete-a-dedier-une-place-aux-tirailleurs/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-01T16:21:10+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La mémoire des tirailleurs sénégalais va bientôt être inscrite dans la toponymie parisienne. Une place de la capitale française portera prochainement le nom de ces soldats africains qui ont participé aux deux guerres mondiales et combattu, pour certains jusqu’au sacrifice de leur vie, pour défendre…",
+  "categories": [
+   "Politique",
+   "France",
+   "Paris",
+   "Sénégalais",
+   "tirailleurs sénégalais"
+  ]
+ },
+ {
+  "id": "07870131d98a",
+  "titre": "Coupe du monde U17 : Les Lionceaux éliminent l’Australie et filent en 8es de finale",
+  "lien": "https://www.rewmi.com/coupe-du-monde-u17-les-lionceaux-eliminent-laustralie-et-filent-en-8es-de-finale/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-01T16:18:42+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les Lionceaux du Sénégal poursuivent leur parcours à la Coupe du monde U17. Ils ont décroché leur billet pour les 8es de finale en dominant l’Australie (2-0) ce mardi, en 16es de finale. Après une première période équilibrée, durant laquelle les Sénégalais se sont tout de même procuré la meilleure…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "e859713582e5",
+  "titre": "Lutte contre le trafic international de drogues : les Douanes et l’OCRTIS arment leurs agents",
+  "lien": "https://lesoleil.sn/societe/lutte-contre-le-trafic-international-de-drogues-les-douanes-et-locrtis-arment-leurs-agents/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-01T16:17:50+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un atelier national de formation sur le thème : « Le renseignement douanier face au défi de la lutte contre le trafic international de drogues » a été ouvert le mardi 1er décembre 2026 à Dakar. Plus d’une vingtaine d’agents des Douanes et de l’Office central de répression du trafic illicite des…",
+  "categories": [
+   "Société",
+   "BRLR-AO",
+   "centre de prise en charge intégrée des a",
+   "Centre de traitement et d'analyse des do",
+   "Douanes sénégalaises"
+  ]
+ },
+ {
+  "id": "3343e78a0460",
+  "titre": "Niger : des dizaines de soldats tués dans des attaques djihadistes",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-niger-des-dizaines-de-soldats-tu%C3%A9s-dans-des-attaques-djihadistes",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-01T16:16:29+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "🇳🇪 L’armée nigérienne endeuillée après la mort de dizaines de soldats ces derniers jours. Malgré des succès dans la lutte antiterroriste, le pays fait face à une recrudescence des attaques djihadistes."
+ },
+ {
+  "id": "6a87a0ac406a",
+  "titre": "Dahira bi: Xunuut ci julli Suba sax na ci Sunna, moo tax École lu Malick di saxal !",
+  "lien": "https://www.seneweb.com/fr/news/EN%20DIRECT/dahira-bi-xunuut-ci-julli-suba-sax-na-ci-sunna-moo-tax-ecole-lu-malick-di-saxal_n_999005212.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T16:15:45+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dahira bi: Xunuut ci julli Suba sax na ci Sunna, moo tax École lu Malick di saxal !"
+ },
+ {
+  "id": "24629df905d9",
+  "titre": "Tragédie migratoire : Pastef décale son « Téra meeting »",
+  "lien": "https://www.rewmi.com/tragedie-migratoire-pastef-decale-son-tera-meeting/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-01T16:15:29+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ousmane Sonko avait annoncé, lors de sa dernière sortie, la tenue d’un « Téra meeting » au cours de cette semaine. Mais, celui-ci vient d’être reporté, de même que les autres activités initialement prévues les 4, 5 et 6 décembre. « En raison des circonstances douloureuses que traverse le pays, ils…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "c7f7ca5a94a7",
+  "titre": "Beach soccer : le Maroc bat l’Angola 7-4 et prend seul la tête du groupe",
+  "lien": "https://senego.com/beach-soccer-le-maroc-bat-langola-7-4-et-prend-seul-la-tete-du-groupe_2030290.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T16:12:58+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Vainqueur de l’Angola 7-4, le Maroc compte six points et occupe seul la tête de son groupe. Les Lions de l’Atlas retrouveront la Mauritanie pour leur dernier match.",
+  "categories": [
+   "Afrique",
+   "Autres sports",
+   "Sports",
+   "Angola",
+   "Beach Soccer"
+  ]
+ },
+ {
+  "id": "8ed28492bdec",
+  "titre": "Thiaroye : le préfet de Mbour veut faire de la mémoire un héritage pour les jeunes",
+  "lien": "https://senego.com/thiaroye-le-prefet-de-mbour-veut-faire-de-la-memoire-un-heritage-pour-les-jeunes_2030288.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T16:12:53+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Mbour, le préfet Amadou Diop appelle à transmettre aux jeunes la mémoire du massacre de Thiaroye, lors d’une commémoration placée sous le thème de la vérité historique et de la justice mémorielle.",
+  "categories": [
+   "Évènement",
+   "Sénégal",
+   "Société",
+   "Amadou Diop",
+   "Hamady Nday"
+  ]
+ },
+ {
+  "id": "2630d3f27116",
+  "titre": "Thiaroye 44 : une leçon organisée dans toutes les écoles de Tivaouane",
+  "lien": "https://senego.com/thiaroye-44-une-lecon-organisee-dans-toutes-les-ecoles-de-tivaouane_2030286.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T16:12:48+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Tivaouane, la commémoration du 1er décembre a été marquée par une leçon sur Thiaroye 44 dans les écoles et un hommage à Serigne Sidy Ahmed Sy.",
+  "categories": [
+   "Éducation",
+   "Sénégal",
+   "Société",
+   "éducation",
+   "mémoire"
+  ]
+ },
+ {
+  "id": "f402fd334a89",
+  "titre": "ÉMIGRATION IRRÉGULIÈRE : MATAR DIÈNE APPELLE À INTENSIFIER LES RECHERCHES DES DISPARUS EN MER",
+  "lien": "https://www.rewmi.com/emigration-irreguliere-matar-diene-appelle-a-intensifier-les-recherches-des-disparus-en-mer/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-01T16:12:27+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président du mouvement Initiative citoyenne pour le développement du Sénégal (ICDS), Matar Diène, a lancé mardi un appel au chef de l’État, Bassirou Diomaye Faye, pour une mobilisation accrue des moyens humains, maritimes et aériens afin de retrouver les personnes portées disparues après les…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "b433b97f7be0",
+  "titre": "Mondial U17 : « Je savais que mon équipe avait les ressources nécessaires pour tenir physiquement », Lamine Sané après la victoire face à l’Australie",
+  "lien": "https://wiwsport.com/2026/12/01/mondial-u17-je-savais-que-mon-equipe-avait-les-ressources-necessaires-pour-tenir-physiquement-lamine-sane-apres-la-victoire-face-a-laustralie/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-01T16:08:01+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Qualifié pour les huitièmes de finale de la Coupe du monde U17 après son succès face à l’Australie (2-0), le Sénégal poursuit son parcours dans la compétition. Après la rencontre, Lamine Sané est revenu sur les choix tactiques opérés face aux Australiens et sur l’état d’esprit de ses…",
+  "categories": [
+   "Coupe du monde",
+   "Football",
+   "U-17"
+  ]
+ },
+ {
+  "id": "91c030dbb612",
+  "titre": "DAFCON 2026 : le Sénégal démarre fort en battant le Cameroun (2-0)",
+  "lien": "https://www.pressafrik.com/DAFCON-2026-le-Senegal-demarre-fort-en-battant-le-Cameroun-2-0_a315367.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-01T16:07:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Belle entrée de l’équipe Sénégal. Les “Lions” se sont imposés face au Cameroun (2-0), c... www.pressafrik.com",
+  "categories": [
+   "Sport"
+  ]
+ },
+ {
+  "id": "6158d76081df",
+  "titre": "Pape Alé Niang, le patron de la RTS défend la retenue et le recul du chef de l’État",
+  "lien": "https://www.senenews.com/actualites/pape-ale-niang-le-patron-de-la-rts-defend-la-retenue-et-le-recul-du-chef-de-letat_608295.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-01T16:05:34+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La dernière sortie médiatique du président de la République continue de susciter des réactions. Cette fois, c'est le directeur général de la RTS, Pape Alé Niang, qui prend position. Dans une contribution intitulée « Prendre de la hauteur », il défend la posture de Bassirou Diomaye Faye, qu'il…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Pape Alé Niang"
+  ]
+ },
+ {
   "id": "f46a0904db58",
   "titre": "Mondial U17 : le Japon élimine la Corée du Sud 3-0",
   "lien": "https://senego.com/mondial-u17-le-japon-elimine-la-coree-du-sud-3-0_2030283.html",
@@ -35,6 +851,35 @@
    "Société / Fait divers",
    "tirailleurs sénégalais",
    "Tivaouane"
+  ]
+ },
+ {
+  "id": "6c3a1fadfe43",
+  "titre": "Mondial U17 - le Sénégal fait sauter le verrou australien et file en huitièmes",
+  "lien": "https://www.seneplus.com/article/mondial-u17-le-senegal-fait-sauter-le-verrou-australien-et-file-en-huitiemes",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-01T16:04:12+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Mondial U17 - le Sénégal fait sauter le verrou australien et file en huitièmes Daouda Toumbou Tue, 12/01/2026 - 16:04"
+ },
+ {
+  "id": "03a94130dce9",
+  "titre": "Massacre de Thiaroye : Guirassy annonce l’intégration de cet épisode historique dans les programmes scolaires",
+  "lien": "https://www.xibaaru.sn/massacre-de-thiaroye-guirassy-annonce-lintegration-de-cet-episode-historique-dans-les-programmes-scolaires/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-01T16:00:45+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Sénégal entend renforcer la transmission de l’histoire du massacre de Thiaroye aux jeunes générations. Le ministre de l’Éducation nationale, Moustapha Mamba Guirassy, a annoncé l’intégration de cet événement dans les programmes…",
+  "categories": [
+   "Société"
   ]
  },
  {
@@ -80,6 +925,19 @@
   "extrait": "Baba Camara : :\"Nous voulons aller le plus loin possible\"."
  },
  {
+  "id": "5c042d14df98",
+  "titre": "Chine : première visite d'État du dirigeant nord-coréen Kim Jong-un",
+  "lien": "http://fr.africanews.com/2026/12/01/chine-premiere-visite-detat-du-dirigeant-nord-coreen-kim-jong-un/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-01T15:58:51+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Kim devrait principalement viser à consolider ses liens avec son principal soutien économique et à mettre en avant son influence régionale grandissante."
+ },
+ {
   "id": "f8d80acc1698",
   "titre": "Auchan-Plateau : un homme déféré au procureur pour vol à l’étalage",
   "lien": "https://senego.com/auchan-plateau-un-homme-defere-au-procureur-pour-vol-a-letalage_2030280.html",
@@ -117,22 +975,6 @@
    "Sénégal",
    "dip doundou guiss",
    "France 24"
-  ]
- },
- {
-  "id": "c0a2087f57a6",
-  "titre": "​Bras de fer au sommet de l’État : l’Armée en arbitre inattendu des tensions entre l’Exécutif et le Parlement ?",
-  "lien": "https://www.pressafrik.com/​Bras-de-fer-au-sommet-de-l-Etat-l-Armee-en-arbitre-inattendu-des-tensions-entre-l-Executif-et-le-Parlement_a315366.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-01T15:55:00+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’armée sénégalaise serait-elle en train de jouer, sans en avoir officiellement le mandat, un rôl... www.pressafrik.com",
-  "categories": [
-   "Société"
   ]
  },
  {
@@ -421,17 +1263,20 @@
   "extrait": "Diomaye Faye réclame l’ouverture des archives françaises Paap Seen Tue, 12/01/2026 - 15:32"
  },
  {
-  "id": "ef7eb8d78e56",
-  "titre": "Coupe du monde U17 : Les Lionceaux éliminent l’Australie et filent en 8es de finale",
-  "lien": "https://www.igfm.sn/coupe-du-monde-u17-les-lionceaux-eliminent-l-australie-et-filent-en-8es-de-finale",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-12-01T15:32:21+00:00",
-  "rubrique": "Sport",
+  "id": "539470e508c7",
+  "titre": "Paris : une place « Thiaroye 1944 » en hommage aux tirailleurs africains",
+  "lien": "http://www.ndarinfo.com/Paris-une-place-Thiaroye-1944-en-hommage-aux-tirailleurs-africains_a47392.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-01T15:31:00+00:00",
+  "rubrique": "Afrique",
   "zone": null,
   "diaspora": false,
   "secondaire": false,
-  "extrait": ""
+  "extrait": "Le Conseil de Paris a adopté en octobre un vœu pour baptiser une place de la capitale française « Thiaroye 1944 », en hommage au...",
+  "categories": [
+   "Actualité nationale"
+  ]
  },
  {
   "id": "381be7a913a1",
@@ -675,6 +1520,22 @@
   ]
  },
  {
+  "id": "501abbcd144b",
+  "titre": "Patrimoine de l’État : la Commission d’enquête met au jour de sérieuses failles dans la gestion foncière autour de l’aéroport militaire",
+  "lien": "https://www.pressafrik.com/Patrimoine-de-l-Etat-la-Commission-d-enquete-met-au-jour-de-serieuses-failles-dans-la-gestion-fonciere-autour-de-l_a315368.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-01T15:03:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Commission d’enquête parlementaire sur le patrimoine bâti de l’État relève de grave... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
   "id": "5e72400c909d",
   "titre": "Niger : l'armée endeuillée par une série d'attaques jihadistes",
   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-niger-l-arm%C3%A9e-endeuill%C3%A9e-par-une-s%C3%A9rie-d-attaques-jihadistes",
@@ -699,6 +1560,22 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Au Soudan du Sud, le recensement électoral s'est achevé ce week-end en vue des premières élections présidentielle et législatives depuis l'indépendance du pays, il y a 15 ans. L'État entend tout mettre en œuvre pour que le scrutin puisse se tenir le 11 février prochain. Mais, pour de nombreux…"
+ },
+ {
+  "id": "feff0e39108a",
+  "titre": "PASTEF reporte son Téra-Meeting : les activités reprogrammées aux 12 et 13 décembre",
+  "lien": "https://www.xibaaru.sn/pastef-reporte-son-tera-meeting-les-activites-reprogrammees-aux-12-et-13-decembre/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-01T15:00:15+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Bureau politique de PASTEF-Les Patriotes a annoncé le report de ses activités, dont son Téra-Meeting initialement prévu les 4, 5 et 6 décembre 2026. Les manifestations sont désormais reprogrammées aux 12…",
+  "categories": [
+   "Politique"
+  ]
  },
  {
   "id": "e01f88c3bb00",
@@ -787,26 +1664,6 @@
   ]
  },
  {
-  "id": "635630e86852",
-  "titre": "Mondial U17 : le Sénégal fait sauter le verrou australien et file en huitièmes",
-  "lien": "https://lesoleil.sn/actualites/sports/mondial-u17-le-senegal-fait-sauter-le-verrou-australien-et-file-en-huitiemes/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-01T14:57:32+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Sénégal est toujours en course au Mondial U17. Ce mardi 1er décembre, à Doha, sur le complexe d’Aspire Zone, les jeunes Lions ont battu l’Australie 2-0 en seizièmes de finale, décrochant ainsi leur ticket pour le prochain tour. Il leur a fallu attendre l’heure de jeu passée pour faire céder des…",
-  "categories": [
-   "Sports",
-   "Australie",
-   "Coupe du monde U17",
-   "Mondial U17",
-   "Sénégal"
-  ]
- },
- {
   "id": "72de63d1a8f5",
   "titre": "La rupture amoureuse déclenche une guerre de gangs : Le meurtrier de Baye Saliou Faye enfin arrêté",
   "lien": "https://www.senenews.com/actualites/la-rupture-amoureuse-declenche-une-guerre-de-gangs-le-meurtrier-de-baye-saliou-faye-enfin-arrete_608290.html",
@@ -838,19 +1695,6 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "La relation avec le Maroc est un thème récurrent des campagnes électorales espagnoles et celle des dernières législatives n’a pas échappé à la règle. La victoire de la droite va-t-elle entraîner un raidissement ? La vraie-fausse polémique lancée en fin de campagne autour d’Abdellatif Hammouchi, le…"
- },
- {
-  "id": "6ebe47afe286",
-  "titre": "Tragédie migratoire : Pastef décale son « Téra meeting »",
-  "lien": "https://www.seneweb.com/fr/news/Actualites/tragedie-migratoire-pastef-decale-son-tera-meeting_n_999005206.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T14:52:18+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ousmane Sonko avait annoncé, lors de sa dernière sortie, la tenue d’un « Téra meeting » au cours de cette semaine"
  },
  {
   "id": "b29efbaa1cc6",
@@ -1373,6 +2217,22 @@
   ]
  },
  {
+  "id": "7e1e99a28b89",
+  "titre": "Affaire du financement libyen : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme",
+  "lien": "https://www.xibaaru.sn/affaire-du-financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-01T14:00:29+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’ancien président français Nicolas Sarkozy a été condamné ce lundi, en appel, à cinq ans de prison ferme dans l’affaire du financement libyen présumé de sa campagne présidentielle de 2007. La cour…",
+  "categories": [
+   "International"
+  ]
+ },
+ {
   "id": "6a76530622c3",
   "titre": "Au Bangladesh, un fragile accord entre syndicats et patrons du textile sur l’augmentation du salaire minimum après des semaines de contestation",
   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/au-bangladesh-un-fragile-accord-entre-syndicats-et-patrons-du-textile-sur-l-augmentation-du-salaire-minimum-apres-des-semaines-de-contestation_6817219_3234.html",
@@ -1384,22 +2244,6 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Depuis le mois d’octobre, des milliers d’ouvriers du secteur du textile, durement touchés par l’inflation, manifestent pour obtenir une hausse du salaire minimum, dans un contexte de fortes tensions politiques."
- },
- {
-  "id": "955cb9b323f3",
-  "titre": "​Kaolack : le préfet Mamadou Guèye salue une mémoire de Thiaroye partagée à l’échelle nationale",
-  "lien": "https://www.pressafrik.com/​Kaolack-le-prefet-Mamadou-Gueye-salue-une-memoire-de-Thiaroye-partagee-a-l-echelle-nationale_a315363.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-01T13:59:00+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Pour la première fois, la commémoration du massacre de Thiaroye a été décentralisée dans le... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
  },
  {
   "id": "af5c798860be",
@@ -2041,6 +2885,22 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Dans un entretien au « Monde », le chercheur finlandais Vili Lehdonvirta dresse un état des lieux des infrastructures informatiques pour les capacités de calcul dans le monde. Les Etats-Unis concentrent actuellement 40 % de la puissance électrique internationale des centre de données, la Chine…"
+ },
+ {
+  "id": "09cdee948ce4",
+  "titre": "Diomaye sur le massacre de Thiaroye : « Rendre à chaque tirailleur son nom »",
+  "lien": "https://www.xibaaru.sn/diomaye-sur-le-massacre-de-thiaroye-rendre-a-chaque-tirailleur-son-nom/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-01T13:00:15+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a présidé ce mardi 1er décembre 2026, au cimetière national de Thiaroye, la cérémonie marquant le 82e anniversaire du massacre des tirailleurs sénégalais. Devant…",
+  "categories": [
+   "Société"
+  ]
  },
  {
   "id": "81df9fceb8d5",
@@ -2686,22 +3546,6 @@
   ]
  },
  {
-  "id": "0ad65fadf086",
-  "titre": "Massacre de Thiaroye : Guirassy annonce l’enseignement de cette page d’histoire dans toutes les écoles du Sénégal",
-  "lien": "https://www.pressafrik.com/Massacre-de-Thiaroye-Guirassy-annonce-l-enseignement-de-cette-page-d-histoire-dans-toutes-les-ecoles-du-Senegal_a315358.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-01T12:12:00+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Sénégal veut renforcer la transmission de l’histoire du massacre de Thiaroye aux jeune... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
   "id": "89b44c2819f3",
   "titre": "Les premières images de la frontière estonienne, fermée face à la Russie",
   "lien": "https://www.lemonde.fr/international/video/2026/12/01/les-premieres-images-de-la-frontiere-estonienne-fermee-face-a-la-russie_6817195_3210.html",
@@ -2784,6 +3628,22 @@
    "Sénégal",
    "Evacuation sanitaire",
    "Mor Talla Tine"
+  ]
+ },
+ {
+  "id": "366298143131",
+  "titre": "Émigration clandestine : 229 candidats interceptés par la Marine royale marocaine",
+  "lien": "https://www.xibaaru.sn/emigration-clandestine-229-candidats-interceptes-par-la-marine-royale-marocaine/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-01T12:00:45+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La Marine royale marocaine a intercepté, ce matin, deux pirogues parties du Sénégal avec 229 candidats à l’émigration à leur bord, dont 203 Sénégalais et 26 Gambiens. Les deux embarcations ont été…",
+  "categories": [
+   "Société"
   ]
  },
  {
@@ -3017,22 +3877,6 @@
    "Sénégal - Actualités",
    "Société",
    "professeur d'espagnol"
-  ]
- },
- {
-  "id": "d0672bbf17a6",
-  "titre": "​Louga : les anciens combattants appellent à transmettre aux jeunes la mémoire du massacre de Thiaroye",
-  "lien": "https://www.pressafrik.com/​Louga-les-anciens-combattants-appellent-a-transmettre-aux-jeunes-la-memoire-du-massacre-de-Thiaroye_a315357.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-01T11:43:00+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’École élémentaire Artillerie Sud de Louga a accueilli, ce mardi 1er décembre 2026, une cérémoni... www.pressafrik.com",
-  "categories": [
-   "Société"
   ]
  },
  {
@@ -76100,822 +76944,6 @@
   "extrait": "Selon l'Unicef, plus de la moitié des enfants handicapés malgaches ne sont pas scolarisés. Pour remédier à cette situation...",
   "categories": [
    "International"
-  ]
- },
- {
-  "id": "fe63d5019e2f",
-  "titre": "CAN 2025 : le « field of play », clé juridique du sacre sénégalais au TAS",
-  "lien": "https://lesoleil.sn/actualites/sports/can-2025-le-field-of-play-cle-juridique-du-sacre-senegalais-au-tas/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-24T17:04:52+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En annulant la décision du Jury d’appel de la Confédération africaine de football (CAF), le Tribunal arbitral du sport (TAS) a rétabli ce mardi 24 novembre 2026 à Lausanne, le résultat de la finale de la CAN 2025. Une décision unanime de ses trois arbitres, fondée principalement sur l’autorité de…",
-  "categories": [
-   "Sports"
-  ]
- },
- {
-  "id": "063b3cdc55e7",
-  "titre": "CAN 2025 : pourquoi le TAS a donné raison à l'arbitre et au Sénégal",
-  "lien": "https://www.france24.com/fr/sports/20261124-can-2025-pourquoi-tas-arbitre-senegal-maroc",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-24T17:02:32+00:00",
-  "rubrique": "Sport",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Tribunal arbitral du sport (TAS) a invalidé, mardi, la décision du jury d'appel de la CAF et rendu au Sénégal son titre de champion d'Afrique 2025 face au Maroc. L'instance basée à Lausanne estime que l'arbitre de la finale était seul juge pour reprendre la partie après l'interruption provoquée…",
-  "categories": [
-   "Sports"
-  ]
- },
- {
-  "id": "83b66771148b",
-  "titre": "La Fédération royale marocaine de football (FRMF) ne compte pas en rester là après la décision du Tribunal arbitral du sport (TAS) confirmant la victoire du Sénégal dans la finale de la Coupe d’Afrique des nations 2025. Dans un communiqué publié ce mardi 24 novembre, l’instance marocaine exprime son mécontentement et annonce son intention d’engager toutes les procédures juridiques disponibles pour contester la décision.",
-  "lien": "https://www.rewmi.com/la-federation-royale-marocaine-de-football-frmf-ne-compte-pas-en-rester-la-apres-la-decision-du-tribunal-arbitral-du-sport-tas-confirmant-la-victoire-du-senegal-dans-la-finale-de-la-coupe-d/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-11-24T17:01:45+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Fédération marocaine dit notamment « exprimer son étonnement et sa protestation face au fait que sa demande n’a pas été prise en considération ». Une demande qui portait, selon elle, sur « l’application des conséquences juridiques nécessaires aux pratiques susceptibles de porter atteinte à…",
-  "categories": [
-   "Rewmi.com",
-   "GRANDE UNE"
-  ]
- },
- {
-  "id": "890ec5e95e2e",
-  "titre": "Serigne Saliou Guèye dénonce deux procédures judiciaires venues du Palais",
-  "lien": "https://kewoulo.info/serigne-saliou-gueye-denonce-deux-procedures-judiciaires-venues-du-palais/",
-  "source": "Kewoulo",
-  "site_source": "https://www.kewoulo.info",
-  "date": "2026-11-24T17:00:47+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le journaliste Serigne Saliou Guèye est visé par deux plaintes pour diffamation émanant du Palais de la République. La première a été déposée par le porte-parole de la…",
-  "categories": [
-   "A LA UNE",
-   "Featured",
-   "Justice",
-   "Dénonce",
-   "deux"
-  ]
- },
- {
-  "id": "6c320880eeae",
-  "titre": "Devant le TAS, le Sénégal récupère son titre de champion d'Afrique aux dépens du Maroc",
-  "lien": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261124-devant-le-tas-le-s%C3%A9n%C3%A9gal-r%C3%A9cup%C3%A8re-son-titre-de-champion-d-afrique-aux-d%C3%A9pens-du-maroc",
-  "source": "RFI Sports",
-  "site_source": "https://www.rfi.fr/fr/sports",
-  "date": "2026-11-24T17:00:46+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Radio Foot mardi 24 novembre en direct à 16h10 T.U, (également sur YouTube Live RFI). Rediffusion 21h10 T.U. Au sommaire : l'attente du dénouement judiciaire devant le TAS, qui du Sénégal ou du Maroc sera déclaré vainqueur de la CAN 2025 ? Et la 5è journée de la phase de Ligue de la C1, du lourd…",
-  "categories": [
-   "Radio Foot Internationale"
-  ]
- },
- {
-  "id": "1613fda89fa4",
-  "titre": "Assemblée : les députés convoqués en plénière autour de la LFR 2026",
-  "lien": "https://www.xibaaru.sn/assemblee-les-deputes-convoques-en-pleniere-autour-de-la-lfr-2026/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-11-24T17:00:18+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Les députés de la XVe législature sont convoqués en séance plénière ce mercredi 25 novembre 2026, à partir de 15 heures, à l’Assemblée nationale. Selon la convocation signée le lundi 23 novembre…",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "643d265a6f93",
-  "titre": "A Porto Rico, des candidates africaines privées de concours Miss Univers par les lois anti-immigration de Donald Trump",
-  "lien": "https://www.lemonde.fr/afrique/article/2026/11/24/a-porto-rico-des-candidates-africaines-privees-de-concours-miss-univers-par-les-lois-anti-immigration-de-donald-trump_6814825_3212.html",
-  "source": "Le Monde Afrique",
-  "site_source": "https://www.lemonde.fr/afrique/",
-  "date": "2026-11-24T17:00:15+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Parmi les 116 prétendantes à la couronne, cinq Miss originaires de pays africains n’ont pas pu obtenir de visa américain ou l’ont reçu trop tardivement pour pouvoir participer au concours mondial de beauté."
- },
- {
-  "id": "103331f34dd0",
-  "titre": "Hackers et médias révèlent ce que le Kremlin voulait cacher : le bilan de 500 000 morts au moins sur le front ukrainien",
-  "lien": "https://www.lemonde.fr/international/article/2026/11/24/hackers-et-medias-revelent-ce-que-le-kremlin-voulait-cacher-le-bilan-de-500-000-morts-au-moins-sur-le-front-ukrainien_6814823_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-24T17:00:11+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Depuis que les troupes russes ont envahi l’Ukraine en février 2022, Vladimir Poutine a empêché la publication des chiffres de décès. Mais des hackers ont piraté les registres de l’agence de statistiques. Et des médias en exil ont passé au crible les données. Le décompte dépasserait les 700 000…"
- },
- {
-  "id": "3f3f20a0af3e",
-  "titre": "«Le TAS a rendu justice au sport » : la réaction officielle de la FSF après le verdict",
-  "lien": "https://senego.com/le-tas-a-rendu-justice-au-sport-la-reaction-officielle-de-la-fsf-apres-le-verdict_2027544.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-24T16:59:36+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La Fédération sénégalaise de football (FSF) a officiellement réagi à la décision du Tribunal arbitral du sport (TAS) dans le différend qui l’opposait à la Confédération africaine de football (CAF) et à la Fédération royale marocaine de football (FRMF). Dans un communiqué, l’instance dirigeante du…",
-  "categories": [
-   "Football"
-  ]
- },
- {
-  "id": "dba63a1062ef",
-  "titre": "Classement FIFA : Après le verdict du TAS, le Maroc doit rendre 18 points au Sénégal",
-  "lien": "https://wiwsport.com/2026/11/24/classement-fifa-apres-le-verdict-du-tas-le-maroc-doit-rendre-18-points-au-senegal/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-11-24T16:59:22+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Le verdict du Tribunal arbitral du sport (TAS), qui a rétabli le Sénégal dans son titre de champion d’Afrique, pourrait aussi avoir des répercussions sur le classement FIFA du Maroc. En effet, si les 18 points attribués aux Lions de l’Atlas à la suite de leur sacre contesté leur…",
-  "categories": [
-   "Equipe nationale Football",
-   "Football"
-  ]
- },
- {
-  "id": "d89e07a56c25",
-  "titre": "Thiès : un enseignant tué dans une collision entre un camion et une moto-Jakarta",
-  "lien": "https://www.senenews.com/actualites/thies-un-enseignant-tue-dans-une-collision-entre-un-camion-et-une-moto-jakarta_607529.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-11-24T16:58:38+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un accident mortel s'est produit ce matin, vers 10 heures, à proximité de la gare routière de Dakar, dans la commune de Thiès-Ouest. La collision entre un camion et une moto-Jakarta a coûté la vie à un enseignant, qui se trouvait à bord de la moto en qualité de passager. Une enquête a été ouverte…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "enseignant"
-  ]
- },
- {
-  "id": "80ab94315857",
-  "titre": "Nigeria : un golfeur sud-africain interpellé avec 50 kg de cannabis à Lagos",
-  "lien": "https://www.seneweb.com/fr/news/Afrique/nigeria-un-golfeur-sud-africain-interpelle-avec-50-kg-de-cannabis-a-lagos_n_999004533.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-24T16:57:57+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un golfeur professionnel sud-africain a été arrêté à l’aéroport de Lagos, au Nigeria, après la découverte de 50,40 kg de cannabis dans ses bagages..."
- },
- {
-  "id": "2d4c90e22342",
-  "titre": "CAN 2025 : les explications du TAS après sa décision en faveur du Sénégal",
-  "lien": "https://wiwsport.com/2026/11/24/can-2025-les-explications-du-tas-apres-sa-decision-en-faveur-du-senegal/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-11-24T16:55:20+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Le Tribunal arbitral du sport (TAS) a rendu sa décision ce 24 novembre 2026 dans le litige opposant la Fédération sénégalaise de football (FSF) à la Confédération africaine de football (CAF) et à la Fédération royale marocaine de football (FRMF). L’instance basée à Lausanne a annulé…",
-  "categories": [
-   "CAN",
-   "Equipe nationale Football",
-   "Football"
-  ]
- },
- {
-  "id": "3098868ecbb9",
-  "titre": "Verdict du TAS : la classe de Sadio Mané envers le Maroc et son hommage au peuple sénégalais",
-  "lien": "https://www.seneweb.com/fr/news/Reactions/verdict-du-tas-la-classe-de-sadio-mane-envers-le-maroc-et-son-hommage-au-peuple-senegalais_n_999004532.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-24T16:54:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La décision du Tribunal arbitral du sport (TAS), qui rétablit le Sénégal dans son titre de champion d’Afrique, suscite de nombreuses réactions. Parmi elles, celle de Sadio Mané, qui..."
- },
- {
-  "id": "53db1f21bcec",
-  "titre": "CAN 2025 : Le verdict du terrain s’impose, le TAS argumente la victoire du Sénégal",
-  "lien": "https://lesoleil.sn/actualites/can-2025-le-verdict-du-terrain-simpose-le-tas-argumente-la-victoire-du-senegal/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-24T16:53:45+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Tribunal arbitral du sport (TAS) a donné raison à la Fédération sénégalaise de football (FSF) dans le contentieux relatif à la finale de la CAN 2025. Dans sa décision rendue ce mardi 24 novembre 2026 à Lausanne, l’instance a annulé la décision du Jury d’appel de la CAF déclarant le Sénégal…",
-  "categories": [
-   "Actualités",
-   "Sports"
-  ]
- },
- {
-  "id": "5f4f2e817244",
-  "titre": "Benoit Perrochais après le verdict du TAS : « Les instances africaines déshonorent le foot africain »",
-  "lien": "https://www.seneweb.com/fr/news/Sport/benoit-perrochais-apres-le-verdict-du-tas-les-instances-africaines-deshonorent-le-foot-africain_n_999004531.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-24T16:48:55+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "C’est un camouflet pour la Confédération africaine de football (CAF)"
- },
- {
-  "id": "2d30e07b778f",
-  "titre": "CAN 2025 : Le Sénégal retrouve son titre, la FSF savoure",
-  "lien": "https://lesoleil.sn/actualites/sports/can-2025-le-senegal-retrouve-son-titre-la-fsf-savoure/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-24T16:46:41+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Tribunal arbitral du sport annule la décision du Jury d’appel de la CAF et rétablit la victoire des Lions de la Teranga en finale (1-0 a.p.). La Fédération sénégalaise de football (Fsf) a communiqué sur cette décision pour exprimer sa satisfaction. Dix mois après la finale controversée de la CAN…",
-  "categories": [
-   "Sports"
-  ]
- },
- {
-  "id": "c9b0b815b77d",
-  "titre": "De la Fragilité à l’Anti Fragilité, Il y a vingt-trois ans !",
-  "lien": "https://www.seneplus.com/article/de-la-fragilite-lanti-fragilite-il-y-vingt-trois-ans",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-24T16:44:28+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "De la Fragilité à l’Anti Fragilité, Il y a vingt-trois ans ! Daouda Toumbou Tue, 11/24/2026 - 16:44"
- },
- {
-  "id": "cad92dd4eedb",
-  "titre": "David Lisnard, le candidat ultralibéral qui chamboule la campagne à droite",
-  "lien": "https://www.france24.com/fr/france/20261124-france-presidentielle-2027-david-lisnard-candidat-ultraliberal-chamboule-campagne-droite",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-24T16:43:24+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président de l'Association des maires de France, David Lisnard, est le candidat surprise de la droite à l'élection présidentielle. Issu du parti Les Républicains, il est entré en campagne au printemps malgré la désignation par les adhérents de Bruno Retailleau comme candidat. Avec ses positions…",
-  "categories": [
-   "France"
-  ]
- },
- {
-  "id": "2f600120e096",
-  "titre": "CNFPLF : attribution définitive du marché de mini bus et de pick-up à deux entreprises",
-  "lien": "https://www.leral.net/CNFPLF-attribution-definitive-du-marche-de-mini-bus-et-de-pick-up-a-deux-entreprises_a412191.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-11-24T16:40:19+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Centre National de la Fonction Publique Locale et de la Formation (CNFPLF) a publié l'avis d'attribution définitive de so...",
-  "categories": [
-   "Economie"
-  ]
- },
- {
-  "id": "cf59fc4259a1",
-  "titre": "ALAIRES IMPAYÉS ET EMPLOIS PRÉCAIRES : Le Santes hausse le ton à Thiès",
-  "lien": "https://www.enqueteplus.com/content/alaires-impay%C3%A9s-et-emplois-pr%C3%A9caires-le-santes-hausse-le-ton-%C3%A0-thi%C3%A8s",
-  "source": "EnQuête",
-  "site_source": "https://www.enqueteplus.com",
-  "date": "2026-11-24T16:40:01+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "ALAIRES IMPAYÉS ET EMPLOIS PRÉCAIRES Le Santes hausse le ton à Thiès Au 23 novembre, des contractuels du ministère de la Santé attendaient toujours leur salaire d’octobre, selon la coordination régionale du Syndicat autonome des techniciens et autres personnels de santé. Réuni lundi à Thiès, le…"
- },
- {
-  "id": "0e398b9fbd9b",
-  "titre": "Finale CAN 2025 : quel recours possible pour le Maroc après la décision du TAS ?",
-  "lien": "https://www.afrik-foot.com/finale-can-2025-quel-recours-possible-pour-le-maroc-apres-la-decision-du-tas",
-  "source": "Afrik-Foot",
-  "site_source": "https://www.afrik-foot.com",
-  "date": "2026-11-24T16:38:59+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Tribunal arbitral du sport (TAS) a rétabli le Sénégal dans son titre de champion d’Afrique 2025, en annulant la décision de la CAF qui avait déclaré les Lions de la Teranga forfaits en finale. Un revers brutal pour le Maroc, qui conserve toutefois une possibilité de contestation devant la…",
-  "categories": [
-   "News",
-   "Maroc",
-   "Sénégal"
-  ]
- },
- {
-  "id": "5cd2b43f0078",
-  "titre": "Vidéo injurieuse contre Mbaye Pékh : Cheikh Bèye placé sous mandat de dépôt",
-  "lien": "https://www.senenews.com/actualites/video-injurieuse-contre-mbaye-pekh-cheikh-beye-place-sous-mandat-de-depot_607526.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-11-24T16:36:17+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le tailleur Cheikh Bèye, 47 ans, domicilié à Thiaroye, a été placé sous mandat de dépôt hier par le procureur du tribunal de Pikine-Guédiawaye pour diffusion de fausses nouvelles, collecte illicite de données à caractère personnel, injure par le moyen d'un système informatique, discours contraire…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "Mbaye Pekh"
-  ]
- },
- {
-  "id": "95ffd6385c8e",
-  "titre": "Verdict en faveur du Sénégal : L’annonce officielle de la Fédération royale marocaine de football",
-  "lien": "https://www.seneweb.com/fr/news/Sport/verdict-en-faveur-du-senegal-lannonce-officielle-de-la-federation-royale-marocaine-de-football_n_999004530.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-24T16:33:18+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Fédération royale marocaine de football (FRMF) ne compte pas en rester là après la décision du Tribunal arbitral du sport (TAS) confirmant la victoire du Sénégal dans..."
- },
- {
-  "id": "c91fea4cefad",
-  "titre": "Bande Annonce, Toumaal Gor – Saison 01 – Episode 18",
-  "lien": "https://senego.com/bande-annonce-toumaal-gor-saison-01-episode-18_2027541.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-24T16:33:15+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "TOUMAAL GOR – Saison 01 – EPISODE 18 Bande Annonce",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "9703100fcaa1",
-  "titre": "​Gaz domestique (GPL) : le Sénégal parmi les marchés prioritaires du Groupe Sahara",
-  "lien": "https://www.pressafrik.com/​Gaz-domestique-GPL-le-Senegal-parmi-les-marches-prioritaires-du-Groupe-Sahara_a315039.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-24T16:33:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Groupe Sahara a annoncé la mise en service au Japon d... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "4566670d4f95",
-  "titre": "Décret sur la LFR 2026 : La proposition de résolution examinée en plénière ce mercredi",
-  "lien": "https://www.dakaractu.com/Decret-sur-la-LFR-2026-La-proposition-de-resolution-examinee-en-pleniere-ce-mercredi_a278546.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-24T16:32:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La proposition de résolution relative au décret n°2026-2416 du 19 novembre 2026 sera examinée en séance plénière ce mercredi 25 novembre 2026, à 15 heures, à l'Assemblée nationale. Le texte a été adopté ce matin en commission. Dans une convocation datée de ce mardi, les députés sont invités à…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "b05b13d6f8d8",
-  "titre": "Pape Samba Mboup appelle à la dissolution de l’Assemblée nationale (Senego TV)",
-  "lien": "https://senego.com/pape-samba-mboup-appelle-a-la-dissolution-de-lassemblee-nationale-senego-tv_2027496.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-24T16:31:35+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Face aux tensions entre l’Exécutif et le Parlement, l’ancien ministre chef de Cabinet de Me Abdoulaye Wade estime que de nouvelles élections législatives sont nécessaires pour sortir de l’impasse politique. Pape Samba Mboup, ancien ministre et proche de l’ancien président Abdoulaye Wade, se…",
-  "categories": [
-   "Actualités",
-   "Politique",
-   "Sénégal",
-   "Senego TV",
-   "dissolution de l’Assemblée nationale"
-  ]
- },
- {
-  "id": "bfa5d74904e8",
-  "titre": "« Il était une fois Gaza » sur Arte, raconté par ceux qui y vivent",
-  "lien": "https://www.lemonde.fr/culture/article/2026/11/24/il-etait-une-fois-gaza-sur-arte-raconte-par-ceux-qui-y-vivent_6814819_3246.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-24T16:30:13+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un documentaire fort, aux archives rares, montre la continuité entre l’expulsion de 1948 et l’anéantissement de Gaza mené par Israël après le 7 octobre 2023."
- },
- {
-  "id": "a435326b4c8c",
-  "titre": "Suède : le centre gauche échoue à former un gouvernement",
-  "lien": "https://www.lemonde.fr/international/article/2026/11/24/suede-le-centre-gauche-echoue-a-former-un-gouvernement_6814817_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-24T16:30:10+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Deux mois et demi après les élections législatives, les sociaux-démocrates, les centristes, les Verts et le Parti de la gauche ont acté leur incapacité à constituer une coalition. Le premier ministre sortant conservateur, Ulf Kristersson, se dit prêt à briguer un second mandat à la tête de la…"
- },
- {
-  "id": "fb3a66201c52",
-  "titre": "Visite de Péter Magyar en Ukraine : Kiev et Budapest ouvrent \"un nouveau chapitre\"",
-  "lien": "https://www.france24.com/fr/europe/20261124-visite-de-p%C3%A9ter-magyar-en-ukraine-kiev-et-budapest-ouvrent-un-nouveau-chapitre",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-24T16:29:25+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Premier ministre hongrois Péter Magyar s'est rendu en Ukraine mardi où il a rencontré le président Volodymyr Zelensky, de quoi ouvrir un \"nouveau chapitre\" après des années de tension entre les deux pays sous l'ancien dirigeant hongrois prorusse Viktor Orban.",
-  "categories": [
-   "Europe"
-  ]
- },
- {
-  "id": "612e30b311b9",
-  "titre": "Eau et assainissement : Dakar accueille une concertation continentale sur la mise en œuvre de la Vision africaine 2063",
-  "lien": "https://www.dakaractu.com/Eau-et-assainissement-Dakar-accueille-une-concertation-continentale-sur-la-mise-en-oeuvre-de-la-Vision-africaine-2063_a278545.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-24T16:27:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Sénégal accueille la deuxième Réunion de consultation et de validation des États membres consacrée au premier Plan de mise en œuvre 2026-2033 de la Vision africaine de l’eau 2063 et de sa politique connexe, ainsi qu’à la Position commune et aux priorités de l’Afrique. La rencontre est présidée…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "041bbddaabb1",
-  "titre": "La Fédération royale marocaine conteste la décision du TAS de déclarer le Sénégal vainqueur de la CAN 2025",
-  "lien": "https://www.lequipe.fr/Football/Actualites/La-federation-royale-marocaine-conteste-la-decision-du-tas-de-declarer-le-senegal-vainqueur-de-la-can-2025/1745836#at_medium=RSS_feeds",
-  "source": "L'Équipe",
-  "site_source": "https://www.lequipe.fr",
-  "date": "2026-11-24T16:24:58+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après avoir récupéré son titre de champion d'Afrique à la suite de la décision du Tribunal arbitral du sport (TAS), le Sénégal voit le Maroc réagir. La Fédération royale marocaine de football a annoncé contester le verdict, dénonçant notamment des irrégularités dans la procédure.",
-  "categories": [
-   "Foot, CAN 2025"
-  ]
- },
- {
-  "id": "8a732fdcba0b",
-  "titre": "Me Seydou Diagne après le verdict du TAS : « Le Maroc est un pays ami »",
-  "lien": "https://senego.com/me-seydou-diagne-apres-le-verdict-du-tas-le-maroc-est-un-pays-ami_2027530.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-24T16:24:23+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après la décision du Tribunal arbitral du sport (TAS) en faveur du Sénégal, Me Seydou Diagne, membre de l’équipe internationale d’avocats ayant défendu les intérêts du pays à Lausanne, savoure la victoire judiciaire sans céder à l’esprit de revanche. Tout en saluant le rétablissement du Sénégal…",
-  "categories": [
-   "Actualités",
-   "Football",
-   "Politique",
-   "Sénégal",
-   "sport"
-  ]
- },
- {
-  "id": "70dbc1adceca",
-  "titre": "Gabon : coupures d'électricité programmées à Libreville avant la mise en service d'un nouveau barrage",
-  "lien": "https://www.leral.net/Gabon-coupures-d-electricite-programmees-a-Libreville-avant-la-mise-en-service-d-un-nouveau-barrage_a411928.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-11-24T16:23:00+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le ministre gabonais de l'Énergie, Olivier Mouckocko, a annoncé que plusieurs quartiers de Libreville seraient privé...",
-  "categories": [
-   "International"
-  ]
- },
- {
-  "id": "128bdede2eb5",
-  "titre": "Finale CAN 2025: Pourquoi le TAS a annulé la décision de la CAF et rétabli le Sénégal dans son titre de champion d’Afrique",
-  "lien": "https://www.seneweb.com/fr/news/Sport/finale-can-2025-pourquoi-le-tas-a-annule-la-decision-de-la-caf-et-retabli-le-senegal-dans-son-titre-de-champion-dafrique_n_999004529.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-24T16:22:47+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Tribunal arbitral du sport (TAS) a donné raison à la Fédération sénégalaise de football (FSF), ce mardi 24 novembre 2026, dans le contentieux relatif à la finale de la CAN 2025"
- },
- {
-  "id": "ba7dbdb8fa1b",
-  "titre": "Le Sénégal confirmé champion par le TAS, la FSF annonce des poursuites pour diffamation",
-  "lien": "https://www.senenews.com/actualites/le-senegal-confirme-champion-par-le-tas-la-fsf-annonce-des-poursuites-pour-diffamation_607523.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-11-24T16:18:32+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Tribunal arbitral du sport (TAS) a finalement confirmé le Sénégal comme vainqueur de la CAN 2025, ce mardi 24 novembre 2025. Mais alors que le titre est officiellement rétabli, le président de la Fédération sénégalaise de football (FSF), Abdoulaye Fall, n'entend pas laisser sans suite les…",
-  "categories": [
-   "Football",
-   "Sénégal - Actualités",
-   "SeneNews Sport",
-   "Abdoulaye Fall",
-   "TAS"
-  ]
- },
- {
-  "id": "b2e24bff5e16",
-  "titre": "Gazoduc Nigeria-Maroc : 26 ONG interpellent Diomaye Faye et réclament des garanties",
-  "lien": "https://www.seneweb.com/fr/news/Hydrocarbures/gazoduc-nigeria-maroc-26-ong-interpellent-diomaye-faye-et-reclament-des-garanties_n_999004528.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-24T16:18:27+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le projet de Gazoduc Africain Atlantique Nigeria-Maroc suscite de nouvelles inquiétudes au sein de la société civile ouest-africaine"
- },
- {
-  "id": "c4827f03dd9e",
-  "titre": "La reprise de Lonely par les enfants de Carlou D relayée par l’OM et la Ligue 1",
-  "lien": "https://senego.com/la-reprise-de-lonely-par-les-enfants-de-carlou-d-relayee-par-lom-et-la-ligue-1_2027533.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-24T16:16:31+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La reprise a cappella de « Lonely » par les enfants de Carlou D a été relayée par les comptes TikTok de l’Olympique de Marseille et de la Ligue 1.",
-  "categories": [
-   "Buzz",
-   "Culture",
-   "People",
-   "Birane",
-   "Carlou D"
-  ]
- },
- {
-  "id": "8601f5700b41",
-  "titre": "Face à des ambassadeurs - Abdoulaye Sow plaide pour une diplomatie de résultats !",
-  "lien": "https://www.igfm.sn/face-a-des-ambassadeurs-abdoulaye-sow-plaide-pour-une-diplomatie-de-resultats",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-11-24T16:14:37+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "293846879d3d",
-  "titre": "Sadio Mané tend la main au Maroc après le verdict du TAS : « Que la passion du football continue de nous rapprocher »",
-  "lien": "https://senego.com/sadio-mane-tend-la-main-au-maroc-apres-le-verdict-du-tas-que-la-passion-du-football-continue-de-nous-rapprocher_2027528.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-24T16:14:05+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après la décision du Tribunal arbitral du sport (TAS) en faveur du Sénégal dans le contentieux de la finale de la CAN 2025, Sadio Mané a adressé un message de reconnaissance au peuple sénégalais et de respect au Maroc. Dans sa dernière publication sur Instagram, l’attaquant des Lions a exprimé sa…",
-  "categories": [
-   "Football",
-   "sport"
-  ]
- },
- {
-  "id": "d5b36ab44cf1",
-  "titre": "Protection des forêts : les peuples autochtones veulent peser dans les décisions",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261124-protection-des-for%C3%AAts-les-peuples-autochtones-veulent-peser-dans-les-d%C3%A9cisions",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-24T16:14:03+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ils veulent faire entendre leurs voix dans le tumulte du monde. Réunis à Paris pour un premier sommet international qui leur est consacré, les peuples autochtones entendent faire reconnaître leurs droits et leur rôle dans la préservation de la biodiversité. Au cœur des discussions : la protection…"
- },
- {
-  "id": "4473f8c87653",
-  "titre": "Sadio Mané : « La décision du TAS nous remplit de joie »",
-  "lien": "https://lesoleil.sn/actualites/sports/sadio-mane-la-decision-du-tas-nous-remplit-de-joie/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-24T16:13:05+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ce 24 novembre 2026, Sadio Mané a réagi sur ses réseaux sociaux, après la décision du Tribunal arbitral du Sport (TAS) qui rétablit le Sénégal dans son titre de champion d’Afrique de la CAN 2025. La star sénégalaise, a tenu à remercier le peuple sénégalais, au pays comme dans la diaspora, ainsi que…",
-  "categories": [
-   "Sports",
-   "CAN 2025",
-   "Maroc",
-   "Sadio Mané",
-   "Sénégal"
-  ]
- },
- {
-  "id": "19c6d68ed9f0",
-  "titre": "Yeumbeul : une course-poursuite entre conducteurs de bennes coûte la vie à un adolescent",
-  "lien": "https://www.leral.net/Yeumbeul-une-course-poursuite-entre-conducteurs-de-bennes-coute-la-vie-a-un-adolescent_a412192.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-11-24T16:12:00+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "",
-  "categories": [
-   "Fait divers"
-  ]
- },
- {
-  "id": "a9d5ac2ced30",
-  "titre": "Sadio Mané remercie les Sénégalais après le verdict du TAS et salue le Maroc",
-  "lien": "https://senego.com/sadio-mane-remercie-les-senegalais-apres-le-verdict-du-tas-et-salue-le-maroc_2027527.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-24T16:09:38+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après le verdict du TAS qui rétablit le Sénégal comme champion d’Afrique, Sadio Mané remercie les Sénégalais et adresse un message de fraternité au Maroc.",
-  "categories": [
-   "Afrique",
-   "CAN 2025",
-   "Football",
-   "Sénégal",
-   "can 2025"
-  ]
- },
- {
-  "id": "007cc8ac33b8",
-  "titre": "CEDEAO : l’inspection au Nigeria précède un déploiement antiterroriste visé en 2027",
-  "lien": "https://senego.com/cedeao-linspection-au-nigeria-precede-un-deploiement-antiterroriste-vise-en-2027_2027525.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-24T16:09:34+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après l’inspection d’unités et d’équipements au Nigeria, la CEDEAO fixe à décembre 2027 l’objectif de déploiement de sa force antiterroriste, malgré ses fractures avec l’AES.",
-  "categories": [
-   "Afrique",
-   "Défense",
-   "Diplomatie",
-   "AES",
-   "CEDEAO"
-  ]
- },
- {
-  "id": "5f3b8ecedf5e",
-  "titre": "Le TAS communique sa sentence complète, le recours au Tribunal fédéral reste limité",
-  "lien": "https://senego.com/le-tas-communique-sa-sentence-complete-le-recours-au-tribunal-federal-reste-limite_2027524.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-24T16:09:27+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le TAS a transmis aux parties sa sentence motivée en faveur du Sénégal. Un recours en annulation reste possible en Suisse, mais seulement pour des motifs limités.",
-  "categories": [
-   "CAN 2025",
-   "Football",
-   "Justice",
-   "Sénégal",
-   "can 2025"
-  ]
- },
- {
-  "id": "798a967004fb",
-  "titre": "Women in Energy 2026 : le Sénégal mise sur le leadership féminin pour transformer son secteur énergétique",
-  "lien": "https://www.pressafrik.com/Women-in-Energy-2026-le-Senegal-mise-sur-le-leadership-feminin-pour-transformer-son-secteur-energetique_a315038.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-24T16:09:00+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le forum Women in Energy 2026, organisé les 23 et 24 novembre a... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "f3b7da810cae",
-  "titre": "Univers de la mode sénégalaise, le manque de formation dédiée freine l’essor du secteur",
-  "lien": "https://www.seneplus.com/article/univers-de-la-mode-senegalaise-le-manque-de-formation-dediee-freine-lessor-du-secteur",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-24T16:08:58+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Univers de la mode sénégalaise, le manque de formation dédiée freine l’essor du secteur Daouda Toumbou Tue, 11/24/2026 - 16:08"
- },
- {
-  "id": "9a18e0c2b8a6",
-  "titre": "Accusations contre Abdoulaye Fall : L'annonce formelle d'un avocat de la Fédération",
-  "lien": "https://www.seneweb.com/fr/news/Sport/accusations-contre-abdoulaye-fall-lannonce-formelle-dun-avocat-de-la-federation_n_999004527.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-24T16:08:57+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Sénégal a finalement été confirmé vainqueur de la dernière Coupe d’Afrique des nations (CAN) par le Tribunal arbitral du Sport (TAS)"
- },
- {
-  "id": "7807d8584951",
-  "titre": "Le TAS justifie sa décision de débouter le Maroc et de donner le Sénégal vainqueur de la CAN 2025 : « L'arbitre n'a commis aucune erreur de droit »",
-  "lien": "https://www.lequipe.fr/Football/Actualites/Le-tas-justifie-sa-decision-de-debouter-le-maroc-et-de-donner-le-senegal-vainqueur-de-la-can-2025-l-arbitre-n-a-commis-aucune-erreur-de-droit/1745830#at_medium=RSS_feeds",
-  "source": "L'Équipe",
-  "site_source": "https://www.lequipe.fr",
-  "date": "2026-11-24T16:07:06+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ce mardi, le Tribunal arbitral du sport (TAS) a déclaré le Sénégal vainqueur de la dernière CAN. Son jury d'experts a estimé que l'arbitre de la finale tendue « n'avait commis aucune erreur de droit » en permettant à la rencontre de reprendre après le faux départ des Sénégalais, rentrés rapidement…",
-  "categories": [
-   "Foot, CAN"
   ]
  }
 ]
