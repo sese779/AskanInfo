@@ -1,5 +1,232 @@
 [
  {
+  "id": "cdc096c7aec0",
+  "titre": "Mondial U 17 de la FIFA : battus par l'Italie, les ivoiriens jouent leur avenir face à la Jamaïque",
+  "lien": "http://fr.africanews.com/2026/11/24/mondial-u-17-de-la-fifa-battus-par-litalie-les-ivoiriens-jouent-leur-avenir-face-a-la-jama/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-24T06:03:38+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une victoire lors de ce dernier match de groupe permettra à la sélection ivoirienne de composter son billet pour le prochain tour du tournoi."
+ },
+ {
+  "id": "d53d8da59242",
+  "titre": "La Matinale Senego : Diomaye, Babacar Ba et le TAS au cœur de l’actualité",
+  "lien": "https://senego.com/la-matinale-senego-diomaye-babacar-ba-et-le-tas-au-coeur-de-lactualite_2027321.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T06:03:29+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Bonjour et bienvenue dans la matinale de Senego du mardi 24 novembre 2026. Cette nuit, les prises de parole autour du décret sur la LFR 2026 ont relancé les échanges entre responsables politiques et institutions. Au Palais, un lieu de culte musulman a été aménagé, tandis que l’attente monte autour…",
+  "categories": [
+   "Actualités",
+   "La Matinale",
+   "Sénégal",
+   "Vedette",
+   "Vidéos"
+  ]
+ },
+ {
+  "id": "a7cae7a97ef5",
+  "titre": "EN DIRECT, guerre en Ukraine : au moins deux morts et plus de 30 blessés dans des frappes nocturnes sur Zaporijia",
+  "lien": "https://www.lemonde.fr/international/live/2026/11/24/en-direct-guerre-en-ukraine-au-moins-deux-morts-et-plus-de-30-blesses-dans-des-frappes-nocturnes-sur-zaporijia_6814183_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-24T06:02:10+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Quatre mineurs, dont un bébé de moins d’un an, font partie des blessés. La ville de Zaporijia avait déjà été visée par des frappes dans la journée de lundi, faisant trois morts."
+ },
+ {
+  "id": "e6d909d43aec",
+  "titre": "Champignons : un super-aliment à cuisiner à toutes les sauces",
+  "lien": "https://www.rfi.fr/fr/podcasts/8-milliards-de-voisins/20261124-champignons-un-super-aliment-%C3%A0-cuisiner-%C3%A0-toutes-les-sauces",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2026-11-24T06:00:25+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En France, avec l’arrivée de l’automne et le retour des pluies, la saison des champignons bat son plein. Place à la cueillette ! Une culture ancestrale qui s’est également développée dans de nombreux pays africains.",
+  "categories": [
+   "8 milliards de voisins"
+  ]
+ },
+ {
+  "id": "c5517347c15a",
+  "titre": "En Iran, 74 coups de fouet infligés à une chanteuse pour \"atteinte à la décence publique\"",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261124-en-iran-74-coups-de-fouet-inflig%C3%A9s-%C3%A0-une-chanteuse-pour-atteinte-%C3%A0-la-d%C3%A9cence-publique",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-24T05:47:07+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "A la une de la presse, ce mardi 24 novembre, l’exécution, hier, en Iran, de la peine de flagellation contre la chanteuse Parastoo Ahmadi, figure du mouvement «Femme, vie, liberté», et quatre membres de son équipe. Les femmes privées de nom en Afghanistan. L’humour et la poésie comme armes de la «…",
+  "categories": [
+   "Dans la presse"
+  ]
+ },
+ {
+  "id": "1691e21941e9",
+  "titre": "Archives judiciaires – Cour des comptes du Sénégal : Résultats définitifs CRAC 2023",
+  "lien": "https://www.leral.net/Archives-judiciaires-Cour-des-comptes-du-Senegal-Resultats-definitifs-CRAC-2023_a412118.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-24T05:32:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Document publié par Cour des comptes du Sénégal, daté du mercredi 15 novembre 2023.",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "6f3e998b77f4",
+  "titre": "Ministère de la Justice du Sénégal : CNDH : le ministère de la Justice lance l’appel à candidatures pour un re",
+  "lien": "https://www.leral.net/Ministere-de-la-Justice-du-Senegal-CNDH-le-ministere-de-la-Justice-lance-l-appel-a-candidatures-pour-un-re_a412115.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-24T05:31:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Document publié par Ministère de la Justice du Sénégal, daté du lundi 23 novembre 2026.",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "a20b505bfc72",
+  "titre": "Tribunal de Commerce Hors Classe de Dakar – Contentieux des sociétés : Banque Agricole Lba SA parmi les 39 dossiers",
+  "lien": "https://www.leral.net/Tribunal-de-Commerce-Hors-Classe-de-Dakar-Contentieux-des-societes-Banque-Agricole-Lba-SA-parmi-les-39-dossiers_a412116.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-24T05:31:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "39 affaires ont été appelées de l'audience (contentieux des sociétés) du mardi 24 novembre 2026 devant le Tribunal de Commerc...",
+  "categories": [
+   "Au Tribunal ..."
+  ]
+ },
+ {
+  "id": "cfb0321713a6",
+  "titre": "Election présidentielle américaine de 2028 : chez les démocrates, un casting très riche pour un premier rôle",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/24/election-presidentielle-americaine-de-2028-chez-les-democrates-un-casting-tres-riche-pour-un-premier-role_6814712_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-24T05:30:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les midterms à peine passées, les démocrates se tournent déjà vers la présidentielle. Tous les candidats potentiels étaient réunis pour deux jours de conférence à Denver, dans le Colorado, les 12 et 13 novembre. Le jeu est plus ouvert que jamais dans la perspective des primaires, alors que la soif…"
+ },
+ {
+  "id": "bc74114fd35b",
+  "titre": "SynDev dénonce l’injustice : l’Afrique ne reçoit que 3 à 5 % des financements climatiques",
+  "lien": "https://senego.com/syndev-denonce-linjustice-lafrique-ne-recoit-que-3-a-5-des-financements-climatiques_2027319.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T05:30:13+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Saint-Louis, des communautés du littoral ont tenu une Contre-COP pour dénoncer l’injustice climatique. Elles ont aussi alerté sur la pêche, l’érosion et les financements.",
+  "categories": [
+   "Énergie",
+   "Environnement",
+   "Sénégal",
+   "Société",
+   "communautés du littoral"
+  ]
+ },
+ {
+  "id": "35b3042b5275",
+  "titre": "Une princesse d’ébène venue de Djilor",
+  "lien": "https://lesoleil.sn/enquetes/trait-pour-trait/une-princesse-debene-venue-de-djilor/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-24T05:15:18+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À 27 ans, Jeanne Mariane Diam conjugue les études en commerce international à une carrière de top-modèle. Native de Djilor, elle s’est présentée sous le numéro 10 à la quatrième édition du Festival « Mosaan », où onze prétendantes, venues de dix communes du Sénégal, se sont disputé la couronne. Un…",
+  "categories": [
+   "Trait pour trait"
+  ]
+ },
+ {
+  "id": "160ada0844ba",
+  "titre": "Football pour amputés : le Ghana sacré champion du monde après sa victoire sur le Maroc",
+  "lien": "https://lesoleil.sn/actualites/sports/football-pour-amputes-le-ghana-sacre-champion-du-monde-apres-sa-victoire-sur-le-maroc/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-24T05:15:03+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Ghana entre dans l’histoire du football pour amputés. La sélection ghanéenne a remporté, dimanche 22 novembre 2026, la Coupe du monde de football pour amputés, disputée au Mexique, en s’imposant en finale face au Maroc sur le score de 1 but à 0. Au terme d’une compétition marquée par de belles…",
+  "categories": [
+   "Sports"
+  ]
+ },
+ {
+  "id": "8a5c04b78d68",
+  "titre": "Mamadou Alassane Ndiaye primé pour sa photographie institutionnelle, au-delà du protocole",
+  "lien": "https://senego.com/mamadou-alassane-ndiaye-prime-pour-sa-photographie-institutionnelle-au-dela-du-protocole_2027317.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-24T05:11:56+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Lauréat du prix du Meilleur photographe institutionnel à Lomé, Mamadou Alassane Ndiaye veut faire des images un témoignage durable des actions des institutions.",
+  "categories": [
+   "Afrique",
+   "Culture",
+   "Sénégal",
+   "Lomé",
+   "Mamadou Alassane Ndiaye"
+  ]
+ },
+ {
+  "id": "5ecfd582a47e",
+  "titre": "Seize jours d’activisme pour intensifier la lutte contre les violences faites aux femmes et aux filles",
+  "lien": "https://lesoleil.sn/societe/seize-jours-dactivisme-pour-intensifier-la-lutte-contre-les-violences-faites-aux-femmes-et-aux-filles/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-24T05:10:19+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans une note d’information, le ministère de la Famille, de l’Action sociale et des Solidarités annonce la célébration, au Sénégal, des 16 jours d’activisme contre les violences faites aux femmes et aux filles, du 25 novembre au 10 décembre 2026. La cérémonie officielle de lancement est prévue le…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
   "id": "47a13029226c",
   "titre": "L’art de raconter les institutions en images",
   "lien": "https://lesoleil.sn/actualites/arts-et-culture/lart-de-raconter-les-institutions-en-images/",
