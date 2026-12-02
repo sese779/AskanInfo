@@ -1,5 +1,79 @@
 [
  {
+  "id": "b3110838d936",
+  "titre": "En direct : des médias houthis font état de frappes saoudiennes sur plusieurs villes du Yémen",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261202-en-direct-moyen-orient-yemen-houthis-frappes-arabie-saoudite-iran-liban",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-02T04:00:21+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des médias houthis ont fait état mercredi matin de frappes saoudiennes contre plusieurs villes contrôlées par ce mouvement pro-iranien, dont la capitale Sanaa et le port stratégique d'Hodeida sur la mer Rouge. Suivez notre direct.",
+  "categories": [
+   "Moyen-Orient"
+  ]
+ },
+ {
+  "id": "8f14324aeaf8",
+  "titre": "Au Liban, les tensions s’accentuent après la décision du gouvernement de porter l’affaire des explosifs du Hezbollah devant une justice d’exception",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/02/au-liban-les-tensions-s-accentuent-apres-la-decision-du-gouvernement-de-porter-l-affaire-des-explosifs-du-hezbollah-devant-une-justice-d-exception_6817475_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-02T03:58:34+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des partisans du groupe pro-iranien ont manifesté et bloqué des routes pour protester contre la décision de porter devant le Conseil de justice les personnes arrêtées après la saisie d’une demi-tonne d’explosifs appartenant au Hezbollah, en octobre."
+ },
+ {
+  "id": "142c9e17a18b",
+  "titre": "La justice suisse alourdit en appel la peine de l'ex-ministre gambien Ousman Sonko pour crimes contre l'humanité",
+  "lien": "https://www.rfi.fr/fr/afrique/20261202-la-justice-suisse-alourdit-en-appel-la-peine-de-l-ex-ministre-gambien-ousman-sonko-pour-crimes-contre-l-humanit%C3%A9",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-02T03:46:16+00:00",
+  "rubrique": "Politique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La peine d’Ousman Sonko a été alourdie par la justice. Depuis près de 10 ans (2017), le ministre de l'Intérieur de l'ex-chef d'État Yahya Jammeh est poursuivi en Suisse pour des crimes contre l'humanité commis durant le régime du président déchu. Lors de son procès en appel mardi 1er décembre,…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "1e5c23ead4de",
+  "titre": "Audition de Jensen Huang au Congrès : le patron de Nvidia jugé \"très naïf\" et peu transparent",
+  "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261202-audition-jensen-huang-congres-patron-de-nvidia-juge-tres-naif-peu-transparent",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-02T03:46:13+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des poids lourds du Congrès ont fait part de leurs impressions, mardi soir, à l'issue de l'audition à huis-clos du patron de Nvidia au Capitole. Le président de la commission des Affaires étrangères de la Chambre des représentants, Brian Mast, a dénoncé l'\"aveuglement très volontaire\" de Jensen…",
+  "categories": [
+   "Éco/Tech"
+  ]
+ },
+ {
+  "id": "a02980b98051",
+  "titre": "Chili : le site archéologique où sont entrés illégalement des sportifs français a été altéré, selon le gouvernement",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/02/chili-le-site-archeologique-ou-sont-entres-illegalement-des-sportifs-francais-a-ete-altere-selon-le-gouvernement_6817442_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-02T03:08:06+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une inspection du site, qui abrite notamment le célèbre Géant de Tarapaca, dans le désert d’Atacama, a révélé des traces de passage humain dans des zones interdites d’accès, a annoncé le ministre de la culture chilien."
+ },
+ {
   "id": "1802866bc96a",
   "titre": "En Turquie, Nur Artiran, guide spirituelle et écrivaine, défend un islam qui dérange les plus radicaux",
   "lien": "https://www.lemonde.fr/international/article/2026/12/02/en-turquie-nur-artiran-guide-spirituelle-et-ecrivaine-defend-un-islam-qui-derange-les-plus-radicaux_6817441_3210.html",
@@ -91,6 +165,22 @@
   "extrait": "En République démocratique du Congo, la situation était encore tendue mardi 1er décembre à Uvira, dans l’est du pays. Après la prise dimanche soir de la localité de Luvungi - a environ 60 km au nord d’Uvira - par le FRN, anciennement AFC-M23, groupe armé dirigé par l'ancien président Joseph Kabila,…",
   "categories": [
    "Afrique"
+  ]
+ },
+ {
+  "id": "f5f9136a072e",
+  "titre": "La présidente du Venezuela annonce des grâces politiques et veut renégocier la dette extérieure",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261202-la-pr%C3%A9sidente-du-venezuela-annonce-des-gr%C3%A2ces-politiques-et-veut-ren%C3%A9gocier-la-dette-ext%C3%A9rieure",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-02T01:31:33+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Delcy Rodriguez, la présidente par intérim du Venezuela, a annoncé mardi des grâces de prisonniers politiques, au lendemain de la publication du programme de gouvernement de l'opposante Maria Corina Machado. La dirigeante a par ailleurs dit vouloir trouver un accord à l'amiable avec les créanciers…",
+  "categories": [
+   "Amériques"
   ]
  },
  {
@@ -77225,87 +77315,6 @@
    "Sénégal",
    "mercredi 25 novembre 2026",
    "revue de presse sénégalaise"
-  ]
- },
- {
-  "id": "6fcaf44d2e12",
-  "titre": "Le Salvadorien Kilmar Abrego Garcia, symbole des expulsions sous Donald Trump, quitte les Etats-Unis",
-  "lien": "https://www.lemonde.fr/international/article/2026/11/25/le-salvadorien-kilmar-abrego-garcia-symbole-des-expulsions-sous-trump-quitte-les-etats-unis_6814999_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-25T03:25:48+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Cet habitant du Maryland, marié à une Américaine, a pris un vol pour l’Espagne, mardi. Expulsé en mars 2025 vers le Salvador puis ramené aux Etats-Unis, il avait été inculpé par la justice fédérale américaine avant qu’un juge mette fin à ces poursuites, fin mai."
- },
- {
-  "id": "506d602e7e02",
-  "titre": "Au Yémen, l'Arabie saoudite attaque Hodeïda, les Houthis menacent de représailles",
-  "lien": "https://www.france24.com/fr/moyen-orient/20261125-yemen-arabie-saoudite-attaque-hodeida-houthis-menacent-represailles",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-25T03:22:42+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La coalition militaire dirigée par l'Arabie saoudite a confirmé mercredi avoir \"visé des capacités opérationnelles dans le port de Hodeïda\", au Yémen. Les Houthis menacent de représailles contre \"le port de Jeddah et tous les autres ports ennemis sur la mer Rouge\".",
-  "categories": [
-   "Moyen-Orient"
-  ]
- },
- {
-  "id": "2b487cf83e81",
-  "titre": "Trois journalistes de l’APS décorés chevaliers de l’Ordre national du Mérite",
-  "lien": "https://senego.com/trois-journalistes-de-laps-decores-chevaliers-de-lordre-national-du-merite_2027692.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-25T03:19:04+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Amadou Samba Gaye, Sokhna Bator Sarr et Boury Sock ont été élevés au grade de chevalier de l’Ordre national du Mérite lors d’une cérémonie au ministère.",
-  "categories": [
-   "Administration",
-   "Sénégal",
-   "Société",
-   "Amadou Samba Gaye",
-   "Aps"
-  ]
- },
- {
-  "id": "bbe72ab7c6fc",
-  "titre": "Cameroun: le leader séparatiste anglophone Lucas Cho Ayaba plaide non coupable à son procès en Norvège",
-  "lien": "https://www.rfi.fr/fr/afrique/20261125-cameroun-le-leader-s%C3%A9paratiste-anglophone-lucas-cho-ayaba-plaide-non-coupable-%C3%A0-son-proc%C3%A8s-en-norv%C3%A8ge",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-25T03:09:19+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le leader séparatiste anglophone camerounais Lucas Cho Ayaba a plaidé non coupable, mardi 24 novembre, à l'ouverture de son procès en Norvège, où il vit depuis 2008. Poursuivi pour complicité de crimes de guerre et d'actes de terrorisme, il est notamment accusé d'avoir participé à distance à la…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "2e5900a2f2b4",
-  "titre": "Sahara occidental: l'Agence française de développement annonce un prêt de 15 millions d'euros à Dakhla",
-  "lien": "https://www.rfi.fr/fr/afrique/20261125-sahara-occidental-l-agence-fran%C3%A7aise-de-d%C3%A9veloppement-annonce-un-pr%C3%AAt-de-15-millions-d-euros-%C3%A0-dakhla",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-25T03:08:48+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'ambassadeur français au Maroc, Philippe Lalliot, arrivé en mai dernier, a achevé mardi 24 novembre une visite de deux jours dans la ville de Dakhla, située au Sahara occidental. Parmi les temps forts de ce déplacement, la signature d'un nouveau financement de l'Agence française de développement…",
-  "categories": [
-   "Afrique"
   ]
  }
 ]
