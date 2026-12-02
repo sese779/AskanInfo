@@ -1,5 +1,34 @@
 [
  {
+  "id": "1802866bc96a",
+  "titre": "En Turquie, Nur Artiran, guide spirituelle et écrivaine, défend un islam qui dérange les plus radicaux",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/02/en-turquie-nur-artiran-guide-spirituelle-et-ecrivaine-defend-un-islam-qui-derange-les-plus-radicaux_6817441_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-02T03:00:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Première femme à la tête d’une confrérie soufie, veine mystique de l’islam, elle œuvre pour la paix et aborde des questions aussi sensibles que le statut de la femme, le port du voile ou la difficile adaptation des musulmans à la modernité, loin des cercles islamo-nationalistes au pouvoir à Ankara."
+ },
+ {
+  "id": "b2bc3ecbac73",
+  "titre": "Le lanceur d’alerte centrafricain Ephrem Yalike obtient finalement l'asile en France",
+  "lien": "https://www.rfi.fr/fr/france/20261202-le-lanceur-d-alerte-centrafricain-ephrem-yalike-obtient-finalement-l-asile-en-france",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-02T02:25:23+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le lanceur d’alerte centrafricain Ephrem Yalike a obtenu l’asile en France. Après s’être vu rejeter sa première demande, celui qui avait révélé l’emprise du groupe paramilitaire russe Wagner sur son pays a obtenu gain de cause devant la Cour nationale du droit d’asile.",
+  "categories": [
+   "France"
+  ]
+ },
+ {
   "id": "1f955e55d8a6",
   "titre": "Drame de Bargny : Macky Sall brise le silence et prend une décision forte pour…",
   "lien": "https://senego.com/drame-de-bargny-macky-sall-brise-le-silence-et-prend-une-decision-forte-pour_2030484.html",
@@ -17,6 +46,22 @@
   ]
  },
  {
+  "id": "8e90c8998144",
+  "titre": "Espagne: après la victoire de la droite aux législatives, quel avenir pour les relations avec le Maroc?",
+  "lien": "https://www.rfi.fr/fr/afrique/20261202-espagne-apr%C3%A8s-la-victoire-de-la-droite-aux-l%C3%A9gislatives-quel-avenir-pour-les-relations-avec-le-maroc",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-02T01:56:33+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Deux jours après la victoire du Parti Populaire, classé à droite, lors des dernières élections législatives en Espagne, le sujet des relations diplomatiques avec le Maroc a animé le débat politique. Les prises de positions du PP, et surtout de Vox, sont plus radicales, notamment sur la question de…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
   "id": "c7bd4b6c4402",
   "titre": "Un navire marchand russe aurait sombré au large de l'Égypte",
   "lien": "https://www.rfi.fr/fr/monde/20261202-un-navire-marchand-russe-aurait-sombr%C3%A9-au-large-de-l-%C3%A9gypte",
@@ -30,6 +75,22 @@
   "extrait": "Selon l’agence Reuters s'appuyant sur plusieurs sources, un cargo commercial russe a été visé en mer Méditerranée le 11 novembre dernier à 180 km au large des côtes égyptiennes, soit une dizaine de jours avant l’attaque de Benghazi qui a visé deux navires russes.",
   "categories": [
    "Monde"
+  ]
+ },
+ {
+  "id": "fd213d6e46ea",
+  "titre": "«Les rebelles n’ont pas reculé»: des combats signalés au nord d'Uvira, à l'est de la RDC",
+  "lien": "https://www.rfi.fr/fr/afrique/20261202-les-rebelles-n-ont-pas-recul%C3%A9-des-combats-signal%C3%A9s-au-nord-d-uvira-%C3%A0-l-est-de-la-rdc",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-02T01:53:34+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En République démocratique du Congo, la situation était encore tendue mardi 1er décembre à Uvira, dans l’est du pays. Après la prise dimanche soir de la localité de Luvungi - a environ 60 km au nord d’Uvira - par le FRN, anciennement AFC-M23, groupe armé dirigé par l'ancien président Joseph Kabila,…",
+  "categories": [
+   "Afrique"
   ]
  },
  {
@@ -77245,58 +77306,6 @@
   "extrait": "L'ambassadeur français au Maroc, Philippe Lalliot, arrivé en mai dernier, a achevé mardi 24 novembre une visite de deux jours dans la ville de Dakhla, située au Sahara occidental. Parmi les temps forts de ce déplacement, la signature d'un nouveau financement de l'Agence française de développement…",
   "categories": [
    "Afrique"
-  ]
- },
- {
-  "id": "a6bcfc6b3dfc",
-  "titre": "RDC: la reprise des combats en Ituri fait craindre une nouvelle propagation d'Ebola",
-  "lien": "https://www.rfi.fr/fr/afrique/20261125-rdc-la-reprise-des-combats-en-ituri-fait-craindre-une-nouvelle-propagation-d-ebola",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-25T03:05:32+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En République démocratique du Congo (RDC), la situation sécuritaire s’est fortement dégradée ces derniers jours dans la province de l’Ituri. Depuis une semaine, des affrontements au nord de Bunia opposent l’armée congolaise à la Convention pour la révolution populaire (CRP), le groupe armé de…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "13584c5725ee",
-  "titre": "Ukraine en direct : deux militaires libyens tués dans les attaques de navires russes à Benghazi",
-  "lien": "https://www.france24.com/fr/europe/20261125-en-direct-ukraine-russie-libye-benghazi-union-europeenne-zelensky-poutine",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-25T03:02:35+00:00",
-  "rubrique": "Afrique",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Deux militaires libyens ont succombé à leurs blessures à la suite des attaques contre des navires russes à Benghazi en Libye le 22 novembre, revendiquées par l'Ukraine, ont annoncé dans la nuit de mardi à mercredi les autorités de l'Est libyen. Suivez notre direct.",
-  "categories": [
-   "Europe"
-  ]
- },
- {
-  "id": "814066863f4f",
-  "titre": "Forum du MACN : le Premier ministre appelle à plus de transparence dans les ports",
-  "lien": "https://senego.com/forum-du-macn-le-premier-ministre-appelle-a-plus-de-transparence-dans-les-ports_2027691.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-25T02:55:50+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À l’ouverture du premier forum du MACN, le Premier ministre appelle à renforcer la transparence et l’intégrité portuaires, au-delà de la modernisation des infrastructures.",
-  "categories": [
-   "Administration",
-   "Économie",
-   "Sénégal",
-   "Ahmadou Alhaminou Mohamed Lo",
-   "gouvernance portuaire"
   ]
  }
 ]
