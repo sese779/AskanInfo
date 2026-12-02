@@ -1,5 +1,522 @@
 [
  {
+  "id": "f2ccf51d469c",
+  "titre": "Togo : pressé par la Cedeao, Faure Gnassingbé s’apprête-t-il à rejouer la carte des urnes ?",
+  "lien": "https://www.jeuneafrique.com/1865276/politique/togo-presse-par-la-cedeao-faure-gnassingbe-sapprete-t-il-a-rejouer-la-carte-des-urnes/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-25T19:02:07+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le pouvoir togolais tente de rallier une opposition divisée au principe d’éventuelles élections législatives anticipées dès 2027. Faure Gnassingbé cherche ainsi à contrer la décision de la Cour de Justice de la Cedeao, qui a jugé que la Ve République constituait un « changement de gouvernement…"
+ },
+ {
+  "id": "01fe10180dff",
+  "titre": "Félicité Mbougane Sarr : « Ils n’ont jamais voulu que Diomaye Faye réussisse »",
+  "lien": "https://www.xibaaru.sn/felicite-mbougane-sarr-ils-nont-jamais-voulu-que-diomaye-faye-reussisse/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-11-25T19:00:50+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les tensions entre les camps du président Bassirou Diomaye Faye et du Premier ministre Ousmane Sonko se sont une nouvelle fois invitées dans les débats à l’Assemblée nationale. Lors de la séance…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "2f54b57f30d8",
+  "titre": "Idrissa Seck, le retour du jardinier des rêves (Par Sidy DIOP)",
+  "lien": "https://lesoleil.sn/le-decodeur/chronique/idrissa-seck-le-retour-du-jardinier-des-reves-par-sidy-diop/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-25T19:00:29+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Idrissa Seck reprend du service. Le silence aura été long, presque interminable, depuis la déroute électorale du 2 avril 2024, lorsque l’ancien maire de Thiès a dû se contenter d’un maigre 0,90 % des suffrages. Une sanction politique qui ressemblait à un verdict personnel. L’homme qui avait…",
+  "categories": [
+   "Chronique"
+  ]
+ },
+ {
+  "id": "2dcdd5f6c65b",
+  "titre": "Le secret derrière les performances XXL à l’examen de sortie des élèves-maîtres",
+  "lien": "https://lesoleil.sn/actualites/education/le-secret-derriere-les-performances-xxl-a-lexamen-de-sortie-des-eleves-maitres/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-25T19:00:22+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "‎Le Centre régional de formation des personnels de l’éducation (CRFPE) de Fatick a encore frappé fort cette année grâce à sa pensionnaire Mame Diarra Ndiane qui, au plan national, est sortie major de la 13e génération d’élèves-maîtres à l’examen de Certificat de fin de stage (CFS). En plus,…",
+  "categories": [
+   "Éducation"
+  ]
+ },
+ {
+  "id": "d7c53c552579",
+  "titre": "Sept personnes en garde à vue après le lynchage filmé de Tivaouane-Peulh",
+  "lien": "https://senego.com/sept-personnes-en-garde-a-vue-apres-le-lynchage-filme-de-tivaouane-peulh_2028000.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-25T19:00:11+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Sept personnes ont été placées en garde à vue après le lynchage d’I. Diallo à Tivaouane-Peulh. La victime, blessée, a été évacuée au centre de santé de Keur Massar.",
+  "categories": [
+   "Dakar",
+   "Faits Divers",
+   "Justice",
+   "Sénégal",
+   "Garde à vue"
+  ]
+ },
+ {
+  "id": "a32498777f28",
+  "titre": "Sur la piste de Robert Surcouf et de son implication dans l’esclavage, une histoire française passée sous silence",
+  "lien": "https://www.lemonde.fr/histoire/article/2026/11/25/sur-la-piste-de-robert-surcouf-et-de-son-implication-dans-l-esclavage-une-histoire-francaise-passee-sous-silence_6815166_4655323.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-11-25T19:00:06+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« L’esclavage en héritage » (3/3). Après s’être rendue au Mozambique sur le site archéologique sous-marin de l’« Aurore », ce navire de traite à bord duquel plus de 300 Africains ont péri, notre journaliste, descendante de l’illustre navigateur Surcouf, présent lors du naufrage, revient en France…"
+ },
+ {
+  "id": "e66e8dfd3949",
+  "titre": "Migrations en Afrique : le Collectif Africain pour la Paix projette la création d’un Observatoire africain des migrants",
+  "lien": "https://emedia.sn/migrations-en-afrique-le-collectif-africain-pour-la-paix-projette-la-creation-dun-observatoire-africain-des-migrants/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-11-25T18:59:27+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Collectif Africain pour la Paix (CAP) envisage la mise en place d’un Observatoire africain des migrants afin de mieux documenter et analyser les dynamiques migratoires sur le continent. Cette perspective a été au centre d’une rencontre entre une délégation de l’organisation, conduite par son…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Me Patrick Kabou",
+   "migration"
+  ]
+ },
+ {
+  "id": "b6badd90585c",
+  "titre": "« Le sauvetage de Nvidia est bien plus dangereux que celui des banques après la crise de 2008 »",
+  "lien": "https://www.lemonde.fr/idees/article/2026/11/25/le-sauvetage-de-nvidia-est-bien-plus-dangereux-que-celui-des-banques-apres-la-crise-de-2008_6815165_3232.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-25T18:58:15+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Que Donald Trump soit venu au secours de Jensen Huang pour éviter un krach constitue une forme très risquée d’interventionnisme, selon l’historien Harold James, qui rappelle, dans une tribune au « Monde », des précédents édifiants, comme la catastrophe causée par John Law au XVIIIᵉ siècle."
+ },
+ {
+  "id": "ff589c383a2a",
+  "titre": "Teddy Riner affirme, à propos de la guerre en Ukraine, que la France doit « arrêter de donner de l’argent » qu’elle n’a pas",
+  "lien": "https://www.lemonde.fr/politique/article/2026/11/25/teddy-riner-affirme-a-propos-de-la-guerre-en-ukraine-que-la-france-doit-arreter-de-donner-de-l-argent-que-nous-n-avons-pas_6815137_823449.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-25T18:57:23+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plus tôt, le candidat à l’élection présidentielle a critiqué le déploiement de soldats français en Ukraine pour des missions non combattantes, déclarant : « Je ne comprends pas qu’on envoie des troupes en Ukraine alors que ce n’est pas notre guerre »."
+ },
+ {
+  "id": "2219d06fe480",
+  "titre": "Assemblée nationale : Félicité Mbougane Sarr accuse Sonko d’avoir voulu faire de Diomaye Faye son « rat de laboratoire »",
+  "lien": "https://www.seneweb.com/fr/news/Politique/assemblee-nationale-felicite-mbougane-sarr-accuse-sonko-davoir-voulu-faire-de-diomaye-faye-son-rat-de-laboratoire_n_999004653.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-25T18:49:33+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Ils n’ont jamais voulu que Diomaye Faye réussisse », affirme la députée Félicité Mbougane Sarr pendant les débats en plénière portant examen de la résolution sur l'exécution du,,,"
+ },
+ {
+  "id": "b62372e1d57b",
+  "titre": "Abou Sy, premier lauréat du Prix Pulaar à Doha, de retour au Sénégal.",
+  "lien": "https://emedia.sn/abou-sy-premier-laureat-du-prix-pulaar-a-doha-de-retour-au-senegal/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-11-25T18:49:19+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal accueille ce mercredi 25 novembre 2026 l’un de ses nouveaux ambassadeurs culturels. Abou Sy, sacré Premier Prix Pulaar à la 12e édition du Prix Cheikh Hamad pour la Traduction et la Compréhension Internationale, organisée le 24 novembre à Doha, au Qatar, est attendu à l’aéroport…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Abou Sy"
+  ]
+ },
+ {
+  "id": "bbf9ff72a0c9",
+  "titre": "Sécurité hydrique mondiale au xxiᵉ siècle : le Sénégal face à un rendez-vous historique à Abu Dhabi (Par Elimane Abdoul FALL)",
+  "lien": "https://lesoleil.sn/opinions/securite-hydrique-mondiale-au-xxi%e1%b5%89-siecle-le-senegal-face-a-un-rendez-vous-historique-a-abu-dhabi-par-elimane-abdoul-fall/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-25T18:46:11+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "De la gouvernance de l’eau à l’hydrodiplomatie : pour une nouvelle ambition mondiale fondée sur la science, la coopération et la résilience climatique La Conférence des Nations Unies sur l’eau, prévue du 8 au 10 décembre 2026 à Abu Dhabi et coorganisée par le Sénégal et les Émirats arabes unis,…",
+  "categories": [
+   "Opinions",
+   "Contribution"
+  ]
+ },
+ {
+  "id": "a4dfd3cfc2b3",
+  "titre": "« Gouverner contre la majorité, c’est impossible » : TAS livre ses vérités à Diomaye Faye",
+  "lien": "https://senego.com/gouverner-contre-la-majorite-cest-impossible-tas-livre-ses-verites-a-diomaye-faye_2027975.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-25T18:39:16+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Alors que l’Assemblée nationale examine la proposition de résolution relative au décret mettant en vigueur la LFR 2026, Thierno Alassane Sall a vivement critiqué la démarche du président Bassirou Diomaye Faye. Le leader de la République des Valeurs dénonce une violation de la Constitution et estime…",
+  "categories": [
+   "Assemblée nationale",
+   "Politique",
+   "Vedette"
+  ]
+ },
+ {
+  "id": "8bb8a6a6b30c",
+  "titre": "Organisation du Magal : les autorités de Diourbel et le comité d'organisation évaluent les failles de l'édition 2026",
+  "lien": "https://www.pressafrik.com/Organisation-du-Magal-les-autorites-de-Diourbel-et-le-comite-d-organisation-evaluent-les-failles-de-l-edition-2026_a315097.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-25T18:38:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un tableau de bord va encadrer l'exécution des engagements pris par les services publics pou... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "8a937f7dbf17",
+  "titre": "Groupe EDK : l’emprunt obligataire de 30 milliards de FCFA entièrement souscrit avant terme",
+  "lien": "https://emedia.sn/groupe-edk-lemprunt-obligataire-de-30-milliards-de-fcfa-entierement-souscrit-avant-terme/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-11-25T18:37:36+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Groupe EDK a réussi à mobiliser l’intégralité des 30 milliards de FCFA recherchés sur le marché financier de l’Union économique et monétaire ouest-africaine (UEMOA). Lancée le 10 novembre 2026, l’opération dénommée « GROUPE EDK 7,50 % 2026-2033 », dont la clôture était initialement prévue le 30…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Emprunt obligataire",
+   "Groupe EDK"
+  ]
+ },
+ {
+  "id": "95bfb7d1fe74",
+  "titre": "Trafic de drogue Paris-Sénégal : un individu arrêté à Yeumbeul avec 24 plaquettes de haschich",
+  "lien": "https://www.leral.net/Trafic-de-drogue-Paris-Senegal-un-individu-arrete-a-Yeumbeul-avec-24-plaquettes-de-haschich_a412260.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-25T18:37:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "",
+  "categories": [
+   "Fait divers"
+  ]
+ },
+ {
+  "id": "152745035384",
+  "titre": "Un bilan toujours plus alarmant",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261125-un-bilan-toujours-plus-alarmant",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-25T18:36:07+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l’occasion de la Journée internationale de lutte contre les violences faites aux femmes, le 25 novembre, les chiffres restent alarmants : 47 000 femmes et filles ont été tuées par un proche dans le monde en 2025. Comment mieux protéger les victimes et prévenir les féminicides ? Lorraine…",
+  "categories": [
+   "Questions directes"
+  ]
+ },
+ {
+  "id": "ee29597f4e2e",
+  "titre": "Armées : Trois colonels promus généraux de brigade",
+  "lien": "https://lesoleil.sn/actualites/armees-trois-colonels-promus-generaux-de-brigade/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-25T18:32:15+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Trois officiers supérieurs des Forces armées sénégalaises accèdent au grade de général de brigade à compter du 3 décembre 2026. Selon une information de la Direction de l’information et des relations publiques des Armées (DIRPA), il s’agit des colonels Amadou Makhtar Ndiaye, Directeur général du…",
+  "categories": [
+   "Actualités",
+   "Société"
+  ]
+ },
+ {
+  "id": "7a15f289c45a",
+  "titre": "A Madagacar, l’éviction du numéro deux de la junte, symptôme des divisions au sommet",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/11/25/a-madagacar-l-eviction-du-numero-deux-de-la-junte-symptome-des-divisions-au-sommet_6815164_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-11-25T18:30:05+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de l’Assemblée nationale a été destitué mardi 24 novembre. Il avait joué un rôle de premier plan dans la chute du chef de l’Etat Andry Rajoelina en octobre 2025 et a été un élément central de l’alliance nouée entre Antananarivo et la Russie."
+ },
+ {
+  "id": "29c964d9ce1d",
+  "titre": "L’Afrique en tête des féminicides dans le monde en 2025",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261125-l-afrique-en-t%C3%AAte-des-f%C3%A9minicides-dans-le-monde-en-2025",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-11-25T18:30:02+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "🌍 L’Afrique est la région du monde la plus touchée par les féminicides, selon l’ONU. À l’échelle mondiale, cinq femmes sont tuées chaque heure par leur conjoint ou un proche, soit près de 50 000 victimes en 2025."
+ },
+ {
+  "id": "c1fa2d3b0e26",
+  "titre": "Décret n° 2026-2416 : Pape Djibril Fall dénonce l’absence du gouvernement",
+  "lien": "https://senego.com/decret-n-2026-2416-pape-djibril-fall-denonce-labsence-du-gouvernement_2027987.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-25T18:30:01+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le gouvernement n’a pas assisté à l’examen de la résolution sur le décret n° 2026-2416. Pape Djibril Fall accuse la majorité Pastef de fragiliser les institutions.",
+  "categories": [
+   "Assemblée nationale",
+   "Politique",
+   "Sénégal",
+   "décret 2026-2416",
+   "gouvernement"
+  ]
+ },
+ {
+  "id": "13f16051b020",
+  "titre": "Enseignement supérieur : près de 2 000 évaluations réalisées en dix ans par l’ANAQ-Sup avec un taux de réussite de 99 %",
+  "lien": "https://www.pressafrik.com/Enseignement-superieur-pres-de-2-000-evaluations-realisees-en-dix-ans-par-l-ANAQ-Sup-avec-un-taux-de-reussite-de-99_a315096.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-25T18:30:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Autorité nationale d’assurance qualité de l’enseignement supérieur (ANAQ-Sup) a engagé près de... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "52718d43b3a2",
+  "titre": "Podcast « Afrique Football Club » - Le Sénégal conserve son titre : tout comprendre à la décision du TAS",
+  "lien": "https://www.lequipe.fr/Football/Actualites/Podcast-afrique-football-club-le-senegal-conserve-son-titre-tout-comprendre-a-la-decision-du-tas/1746126#at_medium=RSS_feeds",
+  "source": "L'Équipe",
+  "site_source": "https://www.lequipe.fr",
+  "date": "2026-11-25T18:30:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Tribunal arbitral du sport a débouté le Maroc et attribué le titre de champion d'Afrique 2025 au Sénégal, après un combat juridique long de dix mois. « AFC » décrypte le verdict du TAS, qui consacre l'autorité de l'arbitre sur le déroulement d'un match. Quelles seront les conséquences pour le…",
+  "categories": [
+   "Foot, Podcast"
+  ]
+ },
+ {
+  "id": "9d0f0ce21bdd",
+  "titre": "Un symposium appelle à renforcer la diplomatie féministe en Afrique",
+  "lien": "https://www.seneplus.com/article/un-symposium-appelle-renforcer-la-diplomatie-feministe-en-afrique",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-25T18:24:33+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un symposium appelle à renforcer la diplomatie féministe en Afrique Paap Seen Wed, 11/25/2026 - 18:24"
+ },
+ {
+  "id": "d0657d255f47",
+  "titre": "Félicité Mbougane Sarr défend la temporisation de l’exécutif sur les élections : « Le président prendra tout le temps qu’il faudra »",
+  "lien": "https://www.dakaractu.com/Felicite-Mbougane-Sarr-defend-la-temporisation-de-l-executif-sur-les-elections-Le-president-prendra-tout-le-temps-qu-il_a278585.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-25T18:24:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Lors de la plénière de ce mercredi, Félicité Mbougane Sarr a défendu la posture attentiste du président de la République face à la crise institutionnelle. « Le président prendra tout le temps qu’il faudra », a-t-elle affirmé, estimant que le chef de l’État agit « en chef de famille » et « en…",
+  "categories": [
+   "Télévision"
+  ]
+ },
+ {
+  "id": "ba82505264ec",
+  "titre": "ÉDITORIAL : Bruits du Monde",
+  "lien": "https://emedia.sn/editorial-bruits-du-monde/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-11-25T18:22:59+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le sport peut-il sauver le Sénégal ? Il y a lieu de le penser en épluchant les heureux épisodes qui se succèdent et s’enchaînent. La réception en grandes pompes des Jeux Olympiques de la Jeunesse (JOJ) au mois d’octobre a représenté une fontaine de Jouvence pour tout le pays en termes de…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Éditorial"
+  ]
+ },
+ {
+  "id": "ba443bfc16b8",
+  "titre": "Serigne Mboup publie trois justificatifs et demande la démission d’Amy Mara Dièye",
+  "lien": "https://senego.com/serigne-mboup-publie-trois-justificatifs-et-demande-la-demission-damy-mara-dieye_2027982.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-25T18:22:36+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Serigne Mboup publie trois pièces justificatives dans l’affaire du camion frigorifique et réclame la démission ou la révocation de la ministre Amy Mara Dièye.",
+  "categories": [
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "Amy Mara Dieye",
+   "camion frigorifique"
+  ]
+ },
+ {
+  "id": "10af791b8d3d",
+  "titre": "Kataba 1 : le maire demande à l’État de clarifier le blocage du projet de zircon",
+  "lien": "https://senego.com/kataba-1-le-maire-demande-a-letat-de-clarifier-le-blocage-du-projet-de-zircon_2027980.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-25T18:22:27+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Kataba 1, Alassane Diatta alerte sur des départs clandestins et des familles sans nouvelles. Il demande à l’État de clarifier les arrêts du projet de zircon.",
+  "categories": [
+   "Bignona",
+   "Économie",
+   "Sénégal",
+   "Société",
+   "Alassane Diatta"
+  ]
+ },
+ {
+  "id": "b6534759f185",
+  "titre": "Grèce : 14 000 personnes manifestent à Athènes contre la hausse du coût de la vie",
+  "lien": "http://fr.africanews.com/2026/11/25/grece-14-000-personnes-manifestent-a-athenes-contre-la-hausse-du-cout-de-la-vie/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-25T18:21:55+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des milliers de personnes ont manifesté en Grèce mercredi 25 novembre 2026 lors d'une grève de 24 heures contre la hausse du coût de la vie et la stagnation des salaires, perturbant métro, vols et ferries."
+ },
+ {
+  "id": "2c8f19485f10",
+  "titre": "Sécurité routière : Un appel à la responsabilité collective reiteré",
+  "lien": "https://lesoleil.sn/actualites/securite-routiere-un-appel-a-la-responsabilite-collective-reitere/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-25T18:19:57+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Journée mondiale du souvenir des victimes des accidents de la route a été célébrée, le 24 novembre à travers une cérémonie d’hommage et de recueillement. L’occasion de rendre hommage aux personnes disparues, de témoigner de la solidarité aux familles endeuillées et de renouveler l’engagement en…",
+  "categories": [
+   "Actualités",
+   "Société"
+  ]
+ },
+ {
+  "id": "cdc384eeb93e",
+  "titre": "Sénégal, l’Assemblée nationale divisée sur la mise en vigueur de la LFR",
+  "lien": "https://www.seneplus.com/article/senegal-lassemblee-nationale-divisee-sur-la-mise-en-vigueur-de-la-lfr",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-25T18:19:56+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sénégal, l’Assemblée nationale divisée sur la mise en vigueur de la LFR Alioune Diatta Wed, 11/25/2026 - 18:19"
+ },
+ {
+  "id": "f34ad7311944",
+  "titre": "L'actu en dessin : le 25 novembre, une journée contre les violences faites aux femmes et aux filles",
+  "lien": "https://www.france24.com/fr/france/20261125-actu-dessin-25-novembre-journ%C3%A9e-contre-violences-faites-femmes-filles-physiques-sexuelles-sexistes-psychologiques",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-25T18:16:15+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une journée internationale pour l'élimination de la violence à l'égard des femmes se tient chaque 25 novembre. Selon les Nations unies, environ 47 000 femmes et filles ont été tuées par leur partenaire ou un membre de leur famille en 2025.",
+  "categories": [
+   "France"
+  ]
+ },
+ {
   "id": "3985a8f2ee9a",
   "titre": "Kataba 1 : le maire Alassane Diatta alerte sur l’ampleur de l’émigration clandestine et interpelle l’État sur le blocage de l’exploitation du zircon",
   "lien": "https://emedia.sn/kataba-1-le-maire-alassane-diatta-alerte-sur-lampleur-de-lemigration-clandestine-et-interpelle-letat-sur-le-blocage-de-lexploitation-du-zircon-2/",
