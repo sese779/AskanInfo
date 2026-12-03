@@ -93,7 +93,7 @@ jobs:
 
       # Les MP3 du podcast sont servis depuis askaninfo.com (même site, bon
       # format audio) : on récupère les épisodes récents depuis la release.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: cache-podcast
           key: podcast-${{ hashFiles('data/podcast/*.json', 'data/audio/*.json') }}
