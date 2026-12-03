@@ -1,5 +1,390 @@
 [
  {
+  "id": "18faf8a1e43b",
+  "titre": "🔴🔴Artiste dou Danou ak DJ GASS",
+  "lien": "https://www.igfm.sn/artiste-dou-danou-ak-dj-gass",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-11-26T19:04:04+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "e87ed5b186e1",
+  "titre": "Bukele assoit sa popularité en Haïti",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261126-bukele-assoit-sa-popularit%C3%A9-en-ha%C3%AFti",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-26T19:02:23+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Haïti, le gouvernement fait appel au Salvador pour lutter contre les gangs. Plus de 2 000 soldats salvadoriens ont été déployés à Port-au-Prince, mais cet accord suscite des inquiétudes sur le respect des droits humains. Cette coopération peut-elle rétablir la sécurité sans aggraver les…",
+  "categories": [
+   "Questions directes"
+  ]
+ },
+ {
+  "id": "89d015f052f7",
+  "titre": "Navires russes ciblés en Libye : que sait-on des drones navals utilisés par l'armée ukrainienne ?",
+  "lien": "https://www.france24.com/fr/europe/20261126-navires-russes-cibl%C3%A9s-libye-que-sait-on-drones-navals-utilis%C3%A9s-arm%C3%A9e-ukrainienne",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-26T19:01:04+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Lundi, le président ukrainien Volodymyr Zelensky a revendiqué l'attaque de deux navires russes le long des côtes libyennes avec des drones navals. Ces modèles de drones ont été utilisés à plusieurs reprises ces derniers mois par l'armée ukrainienne.",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "4725903449e5",
+  "titre": "Cabinets étrangers à Dakar : le barreau de Guinée appuie Me Aly Fall",
+  "lien": "https://senego.com/cabinets-etrangers-a-dakar-le-barreau-de-guinee-appuie-me-aly-fall_2028404.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-26T19:00:41+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le barreau de Guinée soutient celui du Sénégal face aux installations contestées de cabinets étrangers à Dakar et appelle les autorités à donner suite à la plainte.",
+  "categories": [
+   "Afrique",
+   "Justice",
+   "Sénégal",
+   "Barreau de Guinée",
+   "Barreau du Sénégal"
+  ]
+ },
+ {
+  "id": "8dd174cd19be",
+  "titre": "Ibrahima Fall signale 34 cas de diphtérie avant le Gamou de Médina Niassène",
+  "lien": "https://senego.com/ibrahima-fall-signale-34-cas-de-diphterie-avant-le-gamou-de-medina-niassene_2028402.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-26T19:00:34+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "En préparant le Gamou de Médina Niassène, le préfet de Nioro, Ibrahima Fall, a alerté sur les 34 cas de diphtérie recensés dans le département.",
+  "categories": [
+   "Religion",
+   "Santé",
+   "Sénégal",
+   "Diphtérie",
+   "Gamou"
+  ]
+ },
+ {
+  "id": "5b299d5aa54c",
+  "titre": "Tournée économique : Diomaye entame son déplacement dans le Sud-Est par Kédougou",
+  "lien": "https://www.xibaaru.sn/tournee-economique-diomaye-entame-son-deplacement-dans-le-sud-est-par-kedougou/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-11-26T19:00:04+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a entamé ce jeudi une tournée économique dans les régions de Kédougou et de Tambacounda. Le chef de l’État a été accueilli dans la…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "f6db5db84840",
+  "titre": "LE SÉNÉGAL A GAGNÉ SUR LE TERRAIN, LE DROIT LUI A DONNÉ RAISON ! (Par Amsatou Fall)",
+  "lien": "https://www.seneweb.com/fr/news/Contribution/le-senegal-a-gagne-sur-le-terrain-le-droit-lui-a-donne-raison-par-amsatou-fall_n_999004765.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-26T18:55:20+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une victoire sportive confirmée par une éclatante victoire juridique !"
+ },
+ {
+  "id": "643dee476cf9",
+  "titre": "​Afrique de l'Ouest : des banques exposées à la dette publique, mais des avancées dans l'assurance agricole et le capital-risque",
+  "lien": "https://www.pressafrik.com/​Afrique-de-l-Ouest-des-banques-exposees-a-la-dette-publique-mais-des-avancees-dans-l-assurance-agricole-et-le_a315145.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-26T18:55:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les réalités de l'Afrique de l'Ouest apparaissent à traver... www.pressafrik.com",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "bd29b09856d0",
+  "titre": "\"Barça ou Barsakh\" : 537 migrants, dont 189 Sénégalais, interceptés en Gambie",
+  "lien": "https://www.seneweb.com/fr/news/Immigration/barca-ou-barsakh-537-migrants-dont-189-senegalais-interceptes-en-gambie_n_999004764.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-26T18:48:32+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Département gambien de l’immigration (GID) a mené, ce mercredi 25 novembre 2026, une vaste opération de lutte contre l’émigration irrégulière..."
+ },
+ {
+  "id": "1c75e4053eb6",
+  "titre": "Festival Métissons: Saint-Louis au rythme de la 16e édition",
+  "lien": "https://lesoleil.sn/actualites/arts-et-culture/festival-metissons-saint-louis-au-rythme-de-la-16e-edition/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-26T18:47:59+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Festival Métissons de Saint-Louis revient les 27 et 28 novembre 2026 avec une programmation mêlant artistes confirmés et talents émergents. Pour cette 16e édition, le rendez-vous culturel innove avec la délocalisation de ses activités hors de l’Institut français, dans une dynamique de…",
+  "categories": [
+   "Arts et culture"
+  ]
+ },
+ {
+  "id": "cc678c2208cf",
+  "titre": "Drame à Oulampane : aspergé d’essence et brûlé dans son sommeil, le maire Sagar Coly dans un état préoccupant",
+  "lien": "https://senego.com/drame-a-oulampane-asperge-dessence-et-brule-dans-son-sommeil-le-maire-sagar-coly-dans-un-etat-preoccupant_2028389.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-26T18:46:53+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La commune d’Oulampane, dans le département de Bignona, est sous le choc après un acte d’une extrême violence dont a été victime son édile. Grièvement brûlé, le maire a été évacué d’urgence, tandis que son épouse, soupçonnée d’être à l’origine de l’agression, a été interpellée par la gendarmerie.…",
+  "categories": [
+   "Drame",
+   "Faits Divers",
+   "Vedette"
+  ]
+ },
+ {
+  "id": "aa837d41b9d6",
+  "titre": "Gambie : la CEDEAO mobilise 480 000 dollars et déploie des observateurs avant le vote",
+  "lien": "https://senego.com/gambie-la-cedeao-mobilise-480-000-dollars-et-deploie-des-observateurs-avant-le-vote_2028397.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-26T18:46:50+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La CEDEAO apporte 480 000 dollars à la Gambie pour préparer la présidentielle du 5 décembre 2026. Des observateurs de long terme sont présents depuis le 10 novembre.",
+  "categories": [
+   "Actualités",
+   "Afrique",
+   "Élections",
+   "agents électoraux",
+   "CEDEAO"
+  ]
+ },
+ {
+  "id": "3079c9d0a29b",
+  "titre": "Coumba Diallo: Sa première réaction après son limogeage…",
+  "lien": "https://senego.com/coumba-diallo-sa-premiere-reaction-apres-son-limogeage_2028394.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-26T18:45:17+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dans une publication, Coumba Diallo, ancienne présidente du Conseil d’administration (PCA) du Théâtre national Daniel-Sorano, a annoncé la fin de sa mission. Elle a tenu à remercier le président de la République ainsi que l’ancien Premier ministre Ousmane Sonko pour la confiance placée en elle.…",
+  "categories": [
+   "Buzz",
+   "Culture",
+   "People",
+   "Queen Biz",
+   "Réaction"
+  ]
+ },
+ {
+  "id": "28c1d15d13f9",
+  "titre": "Cultures urbaines : le forum FOR XAM 2026 lancé à Ouakam pour repenser la trajectoire du hip-hop sénégalais",
+  "lien": "https://www.seneweb.com/fr/news/Video/cultures-urbaines-le-forum-for-xam-2026-lance-a-ouakam-pour-repenser-la-trajectoire-du-hip-hop-senegalais_n_999004763.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-26T18:42:35+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Maison des cultures urbaines (MCU) de Ouakam accueille, du 26 au 28 novembre, FOR XAM 2026, un forum consacré aux enjeux des cultures urbaines et à l’avenir du hip-hop sénégalais"
+ },
+ {
+  "id": "f8f210af68b2",
+  "titre": "Gamou de Médina Niassène de Keur Madiabel : l’État mobilise ses services pour une bonne organisation",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/religion/gamou-de-medina-niassene-de-keur-madiabel-letat-mobilise-ses-services-pour-une-bonne-organisation/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-26T18:42:31+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le préfet du département de Nioro du Rip, Ibrahima Fall, a présidé, ce jeudi 26 novembre, un Comité départemental de développement (CDD) consacré aux préparatifs du Gamou de Médina Niassène de Keur Madiabel. Au terme de la rencontre, la famille religieuse s’est félicitée des engagements pris par…",
+  "categories": [
+   "Religion"
+  ]
+ },
+ {
+  "id": "8667a9fd96ae",
+  "titre": "ANACIM : des pluies plus marquées dans le Centre et le Nord les 27, 29 et 30 novembre",
+  "lien": "https://senego.com/anacim-des-pluies-plus-marquees-dans-le-centre-et-le-nord-les-27-29-et-30-novembre_2028393.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-26T18:40:19+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Du 26 au 30 novembre, des pluies fines à faibles sont prévues au Sénégal, avec des épisodes plus significatifs dans le Centre et le Nord. Les températures devraient baisser.",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Anacim",
+   "Centre du Sénégal",
+   "Météo"
+  ]
+ },
+ {
+  "id": "29528429109f",
+  "titre": "David Lisnard et sa position face au RN, propos de Teddy Riner sur l'Ukraine",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261126-david-lisnard-et-sa-position-face-au-rn-propos-de-teddy-riner-sur-l-ukraine",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-26T18:36:31+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La présidentielle est dans cinq mois et un candidat monte dans les sondages : le maire de Cannes, David Lisnard. Est-il ambigu vis-à-vis de l'extrême droite comme l'accusent ses opposants ? Autre sujet : l'actualité à gauche avec François Hollande qui avance ses pions et la polémique créée par…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "cd9462431657",
+  "titre": "Industrie minière : une enveloppe de 933 millions de dollars pour relancer le projet de fer de la Falémé",
+  "lien": "https://lesoleil.sn/actualites/economie/industrie-miniere-une-enveloppe-de-933-millions-de-dollars-pour-relancer-le-projet-de-fer-de-la-faleme/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-26T18:35:28+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La première pierre du chantier a été posée à Kédougou en partenariat avec la Miferso et le groupe émirati Planet One, avec l’ambition de développer une sidérurgie locale et de structurer le pôle du Sud-Est. Un investissement de 933 millions de dollars, soit environ 530 milliards de FCfa, accompagne…",
+  "categories": [
+   "Économie",
+   "Economie",
+   "Industrie",
+   "mines"
+  ]
+ },
+ {
+  "id": "eb9387860ae5",
+  "titre": "Sur TikTok, la traversée vers les Canaries se vend comme un exploit",
+  "lien": "https://www.seneplus.com/article/sur-tiktok-la-traversee-vers-les-canaries-se-vend-comme-un-exploit",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-26T18:29:27+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sur TikTok, la traversée vers les Canaries se vend comme un exploit Farid Akele Thu, 11/26/2026 - 18:29"
+ },
+ {
+  "id": "233ce51f9a7c",
+  "titre": "Bardella, Lavalette… la dédiabolisation du RN à l’épreuve des affaires d’antisémitisme",
+  "lien": "https://www.france24.com/fr/france/20261126-france-jordan-bardella-laure-lavalette-dediabolisation-rassemblement-national-epreuve-affaires-antisemitisme",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-26T18:29:20+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "De nouvelles accusations sur les écrits antisémites de jeunesse de Jordan Bardella ont été publiées jeudi, quelques jours seulement après d’autres révélations concernant Laure Lavalette, porte-parole de Marine Le Pen. Même si ces accusations n’ont jusqu’ici pas eu d’impact sur les intentions de…",
+  "categories": [
+   "France"
+  ]
+ },
+ {
+  "id": "8eea55ea3fea",
+  "titre": "Guinée-Bissau: report de deux ans de la présidentielle initialement prévue le 6 décembre (décret)",
+  "lien": "https://www.seneweb.com/fr/news/Afrique/guinee-bissau-report-de-deux-ans-de-la-presidentielle-initialement-prevue-le-6-decembre-decret_n_999004761.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-26T18:24:48+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La junte au pouvoir en Guinée-Bissau a annoncé jeudi un report au 26 novembre 2028 des élections présidentielle et législatives prévues le 6 décembre prochain et..."
+ },
+ {
+  "id": "093e88e4f099",
+  "titre": "LOI DE FINANCES RECTIFICATIVE 2026 Diomaye Faye demande une exécution “sans délai”",
+  "lien": "https://www.enqueteplus.com/content/loi-de-finances-rectificative-2026-diomaye-faye-demande-une-ex%C3%A9cution-%E2%80%9Csans-d%C3%A9lai%E2%80%9D",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-11-26T18:23:38+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "LOI DE FINANCES RECTIFICATIVE 2026 Diomaye Faye demande une exécution “sans délai” Six jours après avoir mis en vigueur par décret le projet de loi de finances rectificative pour 2026, Bassirou Diomaye Faye a demandé au gouvernement d’appliquer les programmes qui y sont inscrits. Le chef de l’État…"
+ },
+ {
+  "id": "f5040d7880d3",
+  "titre": "Appui électoral en Gambie : la CEDEAO mobilise 480 000 dollars et déploie des observateurs avant le vote du 5 décembre",
+  "lien": "https://www.pressafrik.com/Appui-electoral-en-Gambie-la-CEDEAO-mobilise-480-000-dollars-et-deploie-des-observateurs-avant-le-vote-du-5-decembre_a315143.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-26T18:22:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La CEDEAO a accordé une aide financière de 480 000 dollars américains à la Gambie pour appuyer l... www.pressafrik.com",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "eefe2dfce0f6",
+  "titre": "Un investissement de 933 millions de dollars pour le fer du Falémé",
+  "lien": "https://www.seneplus.com/article/un-investissement-de-933-millions-de-dollars-pour-le-fer-du-faleme",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-26T18:21:09+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un investissement de 933 millions de dollars pour le fer du Falémé Farid Akele Thu, 11/26/2026 - 18:21"
+ },
+ {
   "id": "f1a403b8d512",
   "titre": "Hôpital Abass Ndao : Dr Demba Diedhiou limogé par Diomaye Faye",
   "lien": "https://senego.com/hopital-abass-ndao-le-dr-demba-diedhiou-limoge-par-diomaye-faye_2028385.html",
