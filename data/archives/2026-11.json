@@ -1,5 +1,202 @@
 [
  {
+  "id": "b34e120954e3",
+  "titre": "Au Mexique, le calvaire numérique d’une écrivaine féministe",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/26/au-mexique-le-calvaire-numerique-d-une-ecrivaine-feministe_6815332_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-26T02:00:07+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dahlia de la Cerda est victime d’un violent cyberharcèlement après ses prises de position en faveur de l’avortement, des droits des prostituées et contre la transphobie."
+ },
+ {
+  "id": "254cf3a8d48c",
+  "titre": "SpaceX reçoit l’autorisation de lancer jusqu’à un million de satellites pour ses centres de données spatiaux",
+  "lien": "https://www.lemonde.fr/sciences/article/2026/11/26/spacex-recoit-l-autorisation-de-lancer-jusqu-a-un-million-de-satellites-pour-ses-centres-de-donnees-spatiaux_6815331_1650684.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-26T01:52:31+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La course aux data centers spatiaux s’intensifie, l’espace offrant de nombreux avantages par rapport à la terre. Google mène ses propres travaux et Blue Origin a soumis une demande pour son projet."
+ },
+ {
+  "id": "2b53a1f043f2",
+  "titre": "Lamine Diagne nommé Directeur général de la SOGIP SA, en remplacement de Dame Mbodj",
+  "lien": "https://www.seneweb.com/fr/news/Politique/lamine-diagne-nomme-directeur-general-de-la-sogip-sa-en-remplacement-de-dame-mbodj_n_999004687.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-26T01:38:13+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Lamine Diagne prend la tête de la Société de Gestion des Infrastructures publiques dans les Pôles Urbains de Diamniadio et du Lac Rose (SOGIP SA)."
+ },
+ {
+  "id": "a21db518519d",
+  "titre": "Conseil des ministres : Dame Mbodj et Coumba Diallo alias Queen Biz limogés voici la liste des nominations",
+  "lien": "https://www.pressafrik.com/Conseil-des-ministres-Dame-Mbodj-et-Coumba-Diallo-alias-Queen-Biz-limoges-voici-la-liste-des-nominations_a315113.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-26T01:36:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Conseil des ministres de ce mercredi 25 novembre 2026 a été marqué par une vaste vague d... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "817c19ea6735",
+  "titre": "Décret sur la LFR 2026 : l’Assemblée nationale prévient les comptables publics et les gestionnaires de la dette",
+  "lien": "https://www.pressafrik.com/Decret-sur-la-LFR-2026-l-Assemblee-nationale-previent-les-comptables-publics-et-les-gestionnaires-de-la-dette_a315112.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-26T01:26:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Assemblée nationale accentue son offensive autour de la loi de finances rectificative (LFR) 2026... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "127d68dcf6f5",
+  "titre": "Conseil des ministres du 25 novembre 2026 : la liste complète des nominations",
+  "lien": "https://www.leral.net/Conseil-des-ministres-du-25-novembre-2026-la-liste-complete-des-nominations_a412264.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-26T01:26:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Lamine Diagne remplace Dame Mbodj à la tête de la SOGIP SA : c'est l'une des nombreuses nominations du Conseil des ministres d...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "23da1deb0bbf",
+  "titre": "SSPP Le Soleil : Mame Birame Wathie limogé par Diomaye",
+  "lien": "https://senego.com/sspp-le-soleil-mame-birame-wathie-limoge-par-diomaye_2028087.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-26T01:25:09+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un changement est annoncé à la tête du Conseil d’administration de la Société sénégalaise de Presse et de Publication (SSPP), éditrice du quotidien national Le Soleil. Ousmane Ndour, professeur de CEM à la retraite, est annoncé comme le nouveau Président du Conseil d’administration (PCA), en…",
+  "categories": [
+   "Actualités",
+   "Communiqués",
+   "Politique",
+   "Sénégal",
+   "logomé"
+  ]
+ },
+ {
+  "id": "dae528128219",
+  "titre": "Issa Damaan Sarr relie croyances ancestrales et protection des îles du Saloum à Dionewar",
+  "lien": "https://senego.com/issa-damaan-sarr-relie-croyances-ancestrales-et-protection-des-iles-du-saloum-a-dionewar_2028086.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-26T01:16:42+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Dionewar, le poète Issa Damaan Sarr a échangé avec des lycéens sur le rôle des récits et des croyances dans la protection des îles du Saloum.",
+  "categories": [
+   "Culture",
+   "Éducation",
+   "Environnement",
+   "Sénégal",
+   "Dionewar"
+  ]
+ },
+ {
+  "id": "1fe2e8855466",
+  "titre": "SOGIP : Dame Mbodj limogé par Diomaye",
+  "lien": "https://senego.com/sogip-dame-mbodj-limoge-par-diomaye_2028081.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-26T01:10:04+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un changement intervient à la tête de la Société de Gestion des Infrastructures publiques dans les Pôles urbains de Diamniadio et du Lac Rose (SOGIP SA). À l’issue du Conseil des ministres, Lamine Diagne a été nommé Directeur général de la société, en remplacement de Dame Mbodj. Titulaire d’un…",
+  "categories": [
+   "Actualités",
+   "Communiqués",
+   "Politique",
+   "Sénégal",
+   "Dame MBOD"
+  ]
+ },
+ {
+  "id": "1ae5033f7028",
+  "titre": "Dakar Art Platform met en lumière les artistes laissés en marge",
+  "lien": "https://senego.com/dakar-art-platform-met-en-lumiere-les-artistes-laisses-en-marge_2028083.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-26T01:09:56+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À la place de la Nation, Dakar Art Platform réunit jusqu’au 26 novembre des artistes aux démarches singulières, de la pollution plastique à l’émancipation féminine.",
+  "categories": [
+   "Culture",
+   "Dakar",
+   "Environnement",
+   "Sénégal",
+   "Abdou Khadre Dieylani Seydi"
+  ]
+ },
+ {
+  "id": "fa939b194bf9",
+  "titre": "Hôpital Cheikhoul Khadim de Touba : trois patients sur cinq en ophtalmologie souffrent de la cataracte (Dr Dieynaba Bâ)",
+  "lien": "https://www.seneweb.com/fr/news/Sante/hopital-cheikhoul-khadim-de-touba-trois-patients-sur-cinq-en-ophtalmologie-souffrent-de-la-cataracte-dr-dieynaba-ba_n_999004686.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-26T01:06:41+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cinq cents patients ont été opérés de la cataracte, gratuitement, au Centre Hospitalier National Cheikh Ahmadoul Khadim (CHNCAK) de Touba, du 23 au 25 novembre 2026."
+ },
+ {
+  "id": "421f74f773a4",
+  "titre": "Conseil des ministres : Le Soleil, la santé, la formation… une vague de nominations dans les structures publiques",
+  "lien": "https://lesoleil.sn/actualites/politique/conseil-des-ministres-le-soleil-la-sante-la-formation-une-vague-de-nominations-dans-les-structures-publiques/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-26T01:06:40+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Conseil des ministres du mercredi 25 novembre 2026 a été marqué par une importante vague de nominations à la tête de plusieurs directions générales, agences nationales, établissements publics et sociétés nationales. Parmi les changements notables figurent la nomination d’Ousmane Ndour à la…",
+  "categories": [
+   "Politique",
+   "conseil des ministres"
+  ]
+ },
+ {
   "id": "508324895e41",
   "titre": "SOGIP SA : Lamine Diagne nommé Directeur général en remplacement de Dame Mbodj",
   "lien": "https://www.dakaractu.com/SOGIP-SA-Lamine-Diagne-nomme-Directeur-general-en-remplacement-de-Dame-Mbodj_a278592.html",
