@@ -1,5 +1,21 @@
 [
  {
+  "id": "ca653945cc96",
+  "titre": "À la Une: la Russie multiplie les provocations contre les alliés de l’Ukraine",
+  "lien": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261203-%C3%A0-la-une-la-russie-multiplie-les-provocations-contre-les-alli%C3%A9s-de-l-ukraine",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2026-12-03T08:54:42+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "",
+  "categories": [
+   "Revue de presse internationale"
+  ]
+ },
+ {
   "id": "a1e8676b5374",
   "titre": "Maher Genena : « Sadio Mané a été informé qu’il avait gagné le Ballon d’Or africain »",
   "lien": "https://www.senenews.com/actualites/maher-genena-sadio-mane-a-ete-informe-quil-avait-gagne-le-ballon-dor-africain_608475.html",
@@ -76,6 +92,22 @@
    "Sénégal - Actualités",
    "Société",
    "aby ndour"
+  ]
+ },
+ {
+  "id": "37e6b8c2944d",
+  "titre": "Mali: Amnesty et des influenceurs en campagne pour la libération de «Rose vie chère»",
+  "lien": "https://www.pressafrik.com/Mali-Amnesty-et-des-influenceurs-en-campagne-pour-la-liberation-de-Rose-vie-chere_a315473.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-03T08:39:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Mali, Rokiatou Doumbia, alias « Rose vie chère » ou « Tantie Rose poivrons », est en priso... www.pressafrik.com",
+  "categories": [
+   "Afrique"
   ]
  },
  {
@@ -1375,22 +1407,6 @@
    "Sénégal",
    "Apix",
    "Investissements"
-  ]
- },
- {
-  "id": "d70691079fe2",
-  "titre": "Mali: Amnesty et des influenceurs en campagne pour la libération de «Rose vie chère»",
-  "lien": "https://www.rfi.fr/fr/afrique/20261203-mali-amnesty-et-des-influenceurs-en-campagne-pour-la-lib%C3%A9ration-de-rose-vie-ch%C3%A8re",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-03T06:42:41+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au Mali, Rokiatou Doumbia, alias « Rose vie chère » ou « Tantie Rose poivrons », est en prison depuis près de quatre ans pour avoir notamment dénoncé la cherté de la vie et critiqué les autorités de transition. En collaboration avec l’ONG Amnesty International, des influenceurs français se…",
-  "categories": [
-   "Afrique"
   ]
  },
  {
@@ -77086,57 +77102,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Le général Kainerugaba a menacé de mener une campagne rebelle pour prendre le contrôle d'une zone riche en minéraux en République démocratique du Congo dans des publications controversées sur X."
- },
- {
-  "id": "ee5428675a42",
-  "titre": "Si ce n’est moi, alors personne d’autre : le prix de l’ambition d’Ousmane Sonko",
-  "lien": "https://lequotidien.sn/si-ce-nest-moi-alors-personne-dautre-le-prix-de-lambition-dousmane-sonko/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-11-26T08:54:28+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ousmane Sonko s’est peut-être déjà imposé comme la figure la plus clivante de la jeune histoire politique du Sénégal. Depuis son entrée fracassante sur...",
-  "categories": [
-   "Opinions & débats"
-  ]
- },
- {
-  "id": "42743bbed448",
-  "titre": "LFR 2026 : Bassirou Diomaye Faye presse le gouvernement d'accélérer l'exécution des programmes publics",
-  "lien": "https://www.leral.net/LFR-2026-Bassirou-Diomaye-Faye-presse-le-gouvernement-d-accelerer-l-execution-des-programmes-publics_a412272.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-11-26T08:54:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "En introduction à sa communication, le Président de la République Bassirou Diomaye fait observer que par décret n° 2026-2416 d...",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "0af6aa4b30d4",
-  "titre": "Revue de presse (Wolof) RFM du jeudi 26 novembre 2026 | Par Mamadou Mouhamed Ndiaye",
-  "lien": "https://senego.com/revue-de-presse-wolof-rfm-du-jeudi-26-novembre-2026-par-mamadou-mouhamed-ndiaye_2027695.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-26T08:52:47+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Revue de presse (Wolof) RFM du jeudi 26 novembre 2026 | Par Mamadou Mouhamed Ndiaye",
-  "categories": [
-   "Actualités",
-   "Audio",
-   "Revue de presse",
-   "Sénégal",
-   "Vidéos"
-  ]
  }
 ]
