@@ -2,5 +2,5 @@ feedparser==6.0.14
 PyYAML==6.0.3
 Jinja2==3.1.6
 Markdown==3.11.2
-nh3==0.3.7
+nh3==0.3.8
 Pillow==12.3.0
