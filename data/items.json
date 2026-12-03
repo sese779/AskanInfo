@@ -1,16 +1,681 @@
 [
  {
-  "id": "6a0192e0093c",
-  "titre": "CEDEAO : La mission d’observation mobilisée pour des élections apaisées en Gambie",
-  "lien": "https://www.seneweb.com/fr/news/Politique/cedeao-la-mission-dobservation-mobilisee-pour-des-elections-apaisees-en-gambie_n_999005439.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-03T15:03:34+00:00",
+  "id": "4c3546a3bbcf",
+  "titre": "Naufrage de Bargny : les imams appelés à consacrer leurs sermons du vendredi aux dangers de l’émigration irrégulière",
+  "lien": "https://www.rewmi.com/naufrage-de-bargny-les-imams-appeles-a-consacrer-leurs-sermons-du-vendredi-aux-dangers-de-lemigration-irreguliere/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-03T16:06:03+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Face au drame survenu à Bargny, le Président de l’Association nationale des imams et oulémas du Sénégal, Imam Omar Diène, a annoncé avoir transmis des instructions aux imams du pays pour consacrer leurs sermons du vendredi aux dangers de l’émigration irrégulière et aux arnaques liées aux voyages…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "237d61863ab6",
+  "titre": "Gambie : la Commission électorale assure être prête pour la présidentielle du 5 décembre",
+  "lien": "https://www.rewmi.com/gambie-la-commission-electorale-assure-etre-prete-pour-la-presidentielle-du-5-decembre/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-03T16:01:47+00:00",
   "rubrique": "Afrique",
   "zone": null,
   "diaspora": false,
   "secondaire": false,
-  "extrait": "Le chef de la mission d’observation électorale de la CEDEAO, l’ancien Premier ministre capverdien José Ulisses de Pina Correia e Silva, a rencontré les ambassadeurs des États membres et..."
+  "extrait": "La Commission électorale indépendante (CEI) de Gambie affirme avoir pris toutes les dispositions nécessaires pour assurer le bon déroulement de l’élection présidentielle prévue le 5 décembre prochain. « Toutes les dispositions nécessaires sont déjà prises par la Commission électorale indépendante…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "9786828d0dae",
+  "titre": "Hongkong, troisième capitale mondiale du vin aux côtés de Londres et de New York",
+  "lien": "https://www.lemonde.fr/m-styles/article/2026/12/03/hongkong-troisieme-capitale-mondiale-du-vin-aux-cotes-de-londres-et-de-new-york_6817903_4497319.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-03T16:00:09+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Entre jeunes amateurs avides de découvertes, collectionneurs fortunés et professionnels du monde entier, l’ancienne colonie britannique s’est imposée comme un carrefour incontournable du marché mondial du vin, pour les grands crus comme pour les bouteilles plus accessibles."
+ },
+ {
+  "id": "b23246a8c8cc",
+  "titre": "Saly Portudal : les Douanes interceptent une pirogue avec 49 candidats à l’émigration",
+  "lien": "https://www.seneweb.com/fr/news/Immigration/saly-portudal-les-douanes-interceptent-une-pirogue-avec-49-candidats-a-lemigration_n_999005445.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-03T15:58:54+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La lutte contre l’émigration irrégulière se poursuit sur le littoral sénégalais"
+ },
+ {
+  "id": "811dcedeea51",
+  "titre": "Crise migratoire aux Canaries : Bruxelles négocie avec Dakar le déploiement d’avions Frontex",
+  "lien": "https://www.rewmi.com/crise-migratoire-aux-canaries-bruxelles-negocie-avec-dakar-le-deploiement-davions-frontex/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-03T15:58:29+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Commission européenne négocie actuellement avec les autorités sénégalaises le déploiement d’avions de surveillance de l’agence Frontex au-dessus des zones de recherche et de sauvetage du Sénégal, à partir d’un appareil basé au Cap-Vert, selon la presse ibérique. Lors d’une rencontre à Bruxelles…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "94aa7bf5d9da",
+  "titre": "Le Sénégal demande à TikTok de supprimer les contenus encourageant les départs de migrants",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261203-le-s%C3%A9n%C3%A9gal-demande-%C3%A0-tiktok-de-supprimer-les-contenus-encourageant-les-d%C3%A9parts-de-migrants",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-03T15:58:11+00:00",
+  "rubrique": "Diaspora",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "TikTok dans le viseur des autorités sénégalaises. La police a demandé à la plateforme de supprimer les contenus \"qui encouragent la migration irrégulière par voie maritime\" alors que des centaines de migrants tentant de rejoindre les îles Canaries ont été déclarés morts ou portés ​disparus ces…"
+ },
+ {
+  "id": "a010c1dd9209",
+  "titre": "Ouakam sans stade, jeunesse tentée par l’émigration : le maire interpelle directement le président de la République",
+  "lien": "https://www.dakaractu.com/Ouakam-sans-stade-jeunesse-tentee-par-l-emigration-le-maire-interpelle-directement-le-president-de-la-Republique_a278837.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-03T15:58:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l’occasion de l’inauguration de l’usine de dessalement des Mamelles, le maire de Ouakam, Abdou Aziz Guèye, a profité de la tribune présidentielle pour lancer un plaidoyer en faveur de la jeunesse de sa commune. Face au président de la République, l’édile a mis en lumière deux préoccupations…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "15af00f82c48",
+  "titre": "Plus de deux ans sans nouvelle : L’inquiétude s’agrandit autour de la disparition de Mouhamadou Habib Ndao",
+  "lien": "https://www.senenews.com/actualites/plus-de-deux-ans-sans-nouvelle-linquietude-sagrandit-autour-de-la-disparition-de-mouhamadou-habib-ndao_608518.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-03T15:56:47+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'inquiétude grandit autour de la disparition de Mouhamadou Habib Ndao. Âgé de 28 ans au moment des faits et domicilié aux Mamelles-Ouakam, à Dakar, le jeune homme n'a plus donné signe de vie depuis plus de deux ans. Selon ses proches, il a été aperçu pour la dernière fois au lendemain de…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Mouhamadou Habib Ndao"
+  ]
+ },
+ {
+  "id": "80044a12791f",
+  "titre": "Emigration irrégulière : neuf pirogues transportant 1350 migrants secourus par la Marine nationale",
+  "lien": "https://www.rewmi.com/emigration-irreguliere-neuf-pirogues-transportant-1350-migrants-secourus-par-la-marine-nationale/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-03T15:55:22+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Marine nationale a annoncé avoir secouru 1 350 migrants irréguliers à bord de 9 pirogues, entre le 24 novembre et le 2 décembre, a-t-on appris de source officielle. “Entre le 24 novembre et le 2 décembre 2026, les patrouilleurs en mer et les unités de la Base navale de Saint-Louis ont secouru…",
+  "categories": [
+   "Rewmi.com",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "888dae31d44b",
+  "titre": "MANCHESTER UNITED : La descente en Championship, c’est leur destin ?",
+  "lien": "https://www.enqueteplus.com/content/manchester-united%E2%80%AF-la-descente-en-championship-c%E2%80%99est-leur-destin%E2%80%AF",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-03T15:52:45+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "MANCHESTER UNITED La descente en Championship, c’est leur destin ? Avant-dernier de Premier League, Manchester United n’a jamais vécu une situation aussi catastrophique. Malgré une décennie de galères, personne ne pouvait imaginer les Red Devils finir de cette manière. Mais quand on voit la…"
+ },
+ {
+  "id": "d6ec7e090f2e",
+  "titre": "Une femme enceinte meurt à Yeumbeul, son petit ami et un aide-soignant arrêtés",
+  "lien": "https://senego.com/une-femme-enceinte-meurt-a-yeumbeul-son-petit-ami-et-un-aide-soignant-arretes_2031152.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T15:52:40+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Yeumbeul, une femme de 26 ans enceinte de quatre mois est morte après une intervention présumée. Son petit ami et un aide-soignant à domicile ont été arrêtés.",
+  "categories": [
+   "Faits Divers",
+   "Justice",
+   "Sénégal",
+   "Cheikh Dia",
+   "faits-divers"
+  ]
+ },
+ {
+  "id": "6d88bcd6ef37",
+  "titre": "Naufrage de Bargny : Ñoo Lank réclame un deuil national au président Diomaye",
+  "lien": "https://senego.com/naufrage-de-bargny-noo-lank-reclame-un-deuil-national-au-president-diomaye_2031150.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T15:52:35+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après le naufrage au large de la Mauritanie, le collectif Ñoo Lank demande à Bassirou Diomaye Faye de décréter un deuil national et critique des parents.",
+  "categories": [
+   "Drame",
+   "Sénégal",
+   "Société",
+   "Bargny",
+   "Bassirou diomaye Faye"
+  ]
+ },
+ {
+  "id": "ba42dfc4836b",
+  "titre": "Usine de dessalement des Mamelles : 137 milliards FCFA investis, Ouakam attend désormais des réponses pour sa jeunesse",
+  "lien": "https://www.dakaractu.com/Usine-de-dessalement-des-Mamelles-137-milliards-FCFA-investis-Ouakam-attend-desormais-des-reponses-pour-sa-jeunesse_a278836.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-03T15:52:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’inauguration de l’usine de dessalement d’eau de mer des Mamelles marque une étape importante dans le renforcement de l’approvisionnement en eau potable au Sénégal. D’un coût de 137 milliards de FCFA, cette infrastructure affiche une capacité de production initiale de 50 000 m3 d’eau par jour,…",
+  "categories": [
+   "Télévision"
+  ]
+ },
+ {
+  "id": "cf4695121ee5",
+  "titre": "Handicap au Sénégal, 16 ans de mépris institutionnel, ça suffit - L'inclusion n'est pas une faveur, c'est un droit",
+  "lien": "https://www.seneplus.com/article/handicap-au-senegal-16-ans-de-mepris-institutionnel-ca-suffit-linclusion-nest-pas-une",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-03T15:50:05+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Handicap au Sénégal, 16 ans de mépris institutionnel, ça suffit - L'inclusion n'est pas une faveur, c'est un droit Daouda Toumbou Thu, 12/03/2026 - 15:50"
+ },
+ {
+  "id": "12b8d168bfea",
+  "titre": "Thiènaba: Un adolescent succombe à ses blessures suite à une bagarre avec son cousin au village de Diayane",
+  "lien": "https://www.dakaractu.com/Thienaba-Un-adolescent-succombe-a-ses-blessures-suite-a-une-bagarre-avec-son-cousin-au-village-de-Diayane_a278835.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-03T15:50:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les faits se sont produits le vendredi 27 novembre 2026 au village de Diayane, près de Mbampana Fall, dans la commune de Thiénaba. Selon nos informations, un adolescent âgé d'une quinzaine d'années a succombé à ses blessures, suite une bagarre avec un de ses cousins du nom de D. Diagne. Létat de…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "b3bab3380aef",
+  "titre": "Drame de Bargny: 399 rescapés attendus, le maire Djibril Faye réclame le rapatriement des malades et des dépouilles",
+  "lien": "https://www.rewmi.com/drame-de-bargny-399-rescapes-attendus-le-maire-djibril-faye-reclame-le-rapatriement-des-malades-et-des-depouilles/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-03T15:48:22+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La commune de Bargny, durement éprouvée par le naufrage d’une pirogue au large de la Mauritanie, poursuit le suivi des opérations de rapatriement des rescapés. Après l’arrivée de 143 personnes à Dakar dans la nuit, 399 autres sont attendues ce jeudi, selon le maire de Bargny, Djibril Faye. Il a…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "f9a8328704f8",
+  "titre": "Drame de Bargny : La Coalition Natangué Askan Wi suspend ses activités politiques jusqu’à nouvel ordre",
+  "lien": "https://senego.com/drame-de-bargny-la-coalition-natangue-askan-wi-suspend-ses-activites-politiques-jusqua-nouvel-ordre_2031144.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T15:46:53+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La Coalition Natangué Askan Wi a décidé de suspendre l’ensemble de ses activités politiques jusqu’à nouvel ordre, à la « suite du naufrage meurtrier » ayant coûté la vie à plusieurs jeunes Sénégalais. Une décision prise en signe de solidarité avec les familles endeuillées et de respect à la mémoire…",
+  "categories": [
+   "Actualités",
+   "Drame",
+   "Faits Divers",
+   "Politique",
+   "Sénégal"
+  ]
+ },
+ {
+  "id": "6c797e3ed4f4",
+  "titre": "Critiques sur la Fondation Sénégal Solidaire: «Elles ne constituent pas un obstacle à notre engagement» (Absa Faye)",
+  "lien": "https://www.rewmi.com/critiques-sur-la-fondation-senegal-solidaire-elles-ne-constituent-pas-un-obstacle-a-notre-engagement-absa-faye/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-03T15:45:04+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Face aux critiques visant la Fondation nationale Sénégal Solidaire, Absa Faye, épouse du président Diomaye Faye, affiche sa sérénité et entend poursuivre son engagement en faveur des populations. Dans un entretien accordé au journal L’Observateur, elle affirme que les résultats obtenus, notamment…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "79cf6f275be2",
+  "titre": "CEDEAO : La mission d’observation mobilisée pour des élections apaisées en Gambie",
+  "lien": "https://www.rewmi.com/cedeao-la-mission-dobservation-mobilisee-pour-des-elections-apaisees-en-gambie/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-03T15:43:30+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l’approche de l’élection présidentielle prévue le 5 décembre 2026 en Gambie, le chef de la mission d’observation électorale de la CEDEAO, l’ancien Premier ministre capverdien José Ulisses de Pina Correia e Silva, a rencontré les ambassadeurs des États membres et les responsables des missions…",
+  "categories": [
+   "Actualité"
+  ]
+ },
+ {
+  "id": "98502e5e744e",
+  "titre": "L’Algérie obtient l’inscription du zellige au patrimoine de l’Unesco, une victoire symbolique face au Maroc",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/12/03/l-algerie-obtient-l-inscription-du-zellige-au-patrimoine-de-l-unesco-une-victoire-symbolique-face-au-maroc_6817902_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-03T15:41:18+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La décision intervient sur fond de rivalité patrimoniale récurrente entre l’Algérie et le Maroc. Les deux pays se sont déjà opposés autour de plusieurs éléments culturels du Maghreb, comme le caftan ou encore le couscous."
+ },
+ {
+  "id": "a57ce7f8cf76",
+  "titre": "Drame à Bargny :TikTok responsable ?",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20261203-drame-%C3%A0-bargny-tiktok-responsable",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-03T15:39:37+00:00",
+  "rubrique": "Diaspora",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plusieurs jours après le naufrage d'une embarcation de migrants au large de la Mauritanie, le Sénégal demande à TikTok de supprimer les contenus \"qui encouragent la migration irrégulière par voie maritime\". Le drame aurait fait au moins 100 morts. Le bateau était parti de Bargny, près de Dakar.",
+  "categories": [
+   "Le rendez-vous Afrique"
+  ]
+ },
+ {
+  "id": "da4dac2c8d85",
+  "titre": "48 % des Sénégalais rêvent de quitter le pays: les chiffres qui donnent le vertige",
+  "lien": "https://senego.com/48-des-senegalais-revent-de-quitter-le-pays-les-chiffres-qui-donnent-le-vertige_2031143.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T15:38:26+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dans une analyse des ressorts de la migration internationale, le Pr Ahmadou Aly Mbaye, agrégé en économie et recteur de l’Université Cheikh Anta Diop de Dakar (UCAD), met en lumière l’ampleur des départs et les fortes aspirations migratoires des Sénégalais. Il invite notamment à dépasser…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "migration",
+   "Pr Ahmadou Aly Mbaye",
+   "sénégalais"
+  ]
+ },
+ {
+  "id": "7f678fcb39e2",
+  "titre": "Exploitation minière semi-mécanisée : L’ultimatum du ministère des Mines et de la Géologie",
+  "lien": "https://www.seneweb.com/fr/news/Societe/exploitation-miniere-semi-mecanisee-lultimatum-du-ministere-des-mines-et-de-la-geologie_n_999005443.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-03T15:37:52+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les opérateurs miniers titulaires d’autorisations d’exploitation semi-mécanisée ont jusqu’au 15 janvier 2027 pour se signaler auprès de l’Administration minière"
+ },
+ {
+  "id": "6b53b33de6ae",
+  "titre": "Dessalement des Mamelles, l’État mobilise 1,3 milliard pour les communautés",
+  "lien": "https://www.seneplus.com/article/dessalement-des-mamelles-letat-mobilise-13-milliard-pour-les-communautes",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-03T15:33:28+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dessalement des Mamelles, l’État mobilise 1,3 milliard pour les communautés Alioune Diatta Thu, 12/03/2026 - 15:33"
+ },
+ {
+  "id": "b67fd2fc07d6",
+  "titre": "Huitième de finale du Mondial U17 : les Lionceaux prêts tactiquement et mentalement face à la Grèce",
+  "lien": "https://www.seneweb.com/fr/news/Video/huitieme-de-finale-du-mondial-u17-les-lionceaux-prets-tactiquement-et-mentalement-face-a-la-grece_n_999005442.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-03T15:31:56+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À la veille du huitième de finale de la Coupe du monde U17 face à la Grèce, l’entraîneur adjoint du Sénégal, Moussa Diatta, et deux joueurs de la sélection ont fait le point sur..."
+ },
+ {
+  "id": "13e17d99bcb9",
+  "titre": "Tensions Algérie-Maroc : objet de discorde, le zellige inscrit au patrimoine immatériel de l'Unesco",
+  "lien": "https://www.france24.com/fr/afrique/20261203-tensions-alg%C3%A9rie-maroc-objet-discorde-zellige-inscrit-patrimoine-immat%C3%A9riel-unesco",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-03T15:31:24+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le zellige, pièce de céramique traditionnellement utilisée au Maghreb et en Andalousie pour former des mosaïques, a été ajouté jeudi au patrimoine immatériel de l'Unesco après une intense bataille entre l'Algérie et le Maroc, qui s'en disputent la paternité.",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "895dec76d20a",
+  "titre": "Le président Bassirou Diomaye Faye inaugure l’usine de dessalement des Mamelles, 50 000 m³ d’eau potable attendus par jour",
+  "lien": "https://emedia.sn/le-president-bassirou-diomaye-faye-inaugure-lusine-de-dessalement-des-mamelles-50-000-m%c2%b3-deau-potable-attendus-par-jour/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-03T15:29:19+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal franchit une nouvelle étape dans le renforcement de son approvisionnement en eau potable. Le président de la République, Bassirou Diomaye Faye, a inauguré jeudi l’usine de dessalement d’eau de mer des Mamelles, à Dakar. Présentée comme la première infrastructure de ce type dans le pays,…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Bassirou Diomaye Faye",
+   "Usine de dessalement de l'eau"
+  ]
+ },
+ {
+  "id": "23df41e17534",
+  "titre": "4 mouvements à éviter pour avoir une colonne vertébrale en bonne santé",
+  "lien": "https://www.bbc.com/afrique/articles/ck5y1592q2l3o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-03T15:28:48+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Notre colonne vertébrale est la structure principale de notre corps. Et pourtant, la plupart du temps, nous lui accordons peu d'attention."
+ },
+ {
+  "id": "edae8bc75f34",
+  "titre": "Gambie : la CEDEAO déploie plus de 70 observateurs pour suivre le processus électoral",
+  "lien": "https://emedia.sn/gambie-la-cedeao-deploie-plus-de-70-observateurs-pour-suivre-le-processus-electoral/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-03T15:27:51+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le chef de la mission d’observation électorale de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO) en Gambie, l’ancien Premier ministre cap-verdien José Ulisses de Pina Correia e Silva, a réaffirmé l’engagement de son organisation à accompagner le pays dans le bon déroulement du…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Cedeao",
+   "Gambie"
+  ]
+ },
+ {
+  "id": "a29402507d2b",
+  "titre": "PELL Afrique 2026 : Cambérène avec le maire Doune Pathé Mbengue décroche la 1ère place de la catégorie « Politiques d’inclusion, d’égalité et d’équité",
+  "lien": "https://www.seneweb.com/fr/news/Societe/pell-afrique-2026-camberene-avec-le-maire-doune-pathe-mbengue-decroche-la-1ere-place-de-la-categorie-politiques-dinclusion-degalite-et-dequite_n_999005441.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-03T15:26:05+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dévoilé lors du webinaire de la 2ème édition panafricaine du Prix d’Excellence du Leadership Local (PELL), le palmarès place la commune de Cambérène..."
+ },
+ {
+  "id": "3dfaa23d1e1e",
+  "titre": "Cinéma : Seetaan lance son ciné-club panafricain à Dakar avec « Les Yeux bleus de Yonta »",
+  "lien": "https://www.dakaractu.com/Cinema-Seetaan-lance-son-cine-club-panafricain-a-Dakar-avec-Les-Yeux-bleus-de-Yonta_a278834.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-03T15:25:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ciné-club panafricain Seetaan a été officiellement lancé ce mercredi 2 décembre 2026 au Pathé Dakar, avec la projection du film \" Les Yeux bleus de Yonta\" du réalisateur bissau-guinéen Flora Gomes. Portée par Gorée Cinéma, cette initiative ambitionne de fédérer des communautés de spectateurs…",
+  "categories": [
+   "People & Sports"
+  ]
+ },
+ {
+  "id": "27b919de1df9",
+  "titre": "Abdou Ndiaye devra verser 600 millions FCFA aux plaignants",
+  "lien": "https://senego.com/abdou-ndiaye-devra-verser-600-millions-fcfa-aux-plaignants_2031140.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T15:18:35+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’entrepreneur Abdou Ndiaye a été condamné pour faux et usage de faux dans une affaire de parcelles à Dougar puis Yène. Il devra verser 600 millions FCFA aux plaignants.",
+  "categories": [
+   "Justice",
+   "Sénégal",
+   "Société",
+   "Abdou Ndiaye",
+   "Dougar"
+  ]
+ },
+ {
+  "id": "1cae1c0f1251",
+  "titre": "Drame de Bargny : 143 rescapés déjà rapatriés, 399 autres attendus à Dakar",
+  "lien": "https://senego.com/drame-de-bargny-143-rescapes-deja-rapatries-399-autres-attendus-a-dakar_2031136.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T15:17:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le drame de la migration irrégulière au large de la Mauritanie continue de bouleverser les familles sénégalaises. Selon le maire de Bargny, Djibril Fall, 143 rescapés sont arrivés à Dakar dans la nuit, tandis que 399 autres sont attendus ce jour. L’édile sollicite également l’intervention de l’État…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Djibril Fall",
+   "drame Bargny",
+   "rescapés"
+  ]
+ },
+ {
+  "id": "39b95572b9cf",
+  "titre": "Mondial U17 : la FSF fait appel pour réduire la suspension d’Ibrahima Konté à un match",
+  "lien": "https://www.senenews.com/actualites/mondial-u17-la-fsf-fait-appel-apres-la-lourde-suspension-dibrahima-konte_608516.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-03T15:14:47+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Coup dur pour les Lionceaux du Sénégal à la Coupe du monde U17. Expulsé d'un carton rouge direct à la 70e minute lors du match nul contre le Tadjikistan (1-1), en phase de groupes, Ibrahima Konté a écopé d'une suspension de deux rencontres. Une sanction qui tombe au mauvais moment pour la sélection…",
+  "categories": [
+   "Football",
+   "Sénégal - Actualités",
+   "SeneNews Sport",
+   "Ibrahima Konté",
+   "Mondial U17"
+  ]
+ },
+ {
+  "id": "b9b06ae3e00b",
+  "titre": "Sénégal, 1 350 migrants secourus en mer en neuf jours",
+  "lien": "https://www.seneplus.com/article/senegal-1-350-migrants-secourus-en-mer-en-neuf-jours",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-03T15:14:19+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sénégal, 1 350 migrants secourus en mer en neuf jours Alioune Diatta Thu, 12/03/2026 - 15:14"
+ },
+ {
+  "id": "dbcd062b736b",
+  "titre": "Essai politique : Avec \"De la légèreté dans du sérieux\", Mouhamadou Moustapha Sy interroge les fondements éthiques de la République au Sénégal",
+  "lien": "https://www.seneweb.com/fr/news/Culture/essai-politique-avec-de-la-legerete-dans-du-serieux-mouhamadou-moustapha-sy-interroge-les-fondements-ethiques-de-la-republique-au-senegal_n_999005440.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-03T15:13:37+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Paru aux éditions Salamata, l’essai de Mouhamadou Moustapha Sy met en garde contre l’improvisation et la personnalisation du débat public"
+ },
+ {
+  "id": "9be5edd2c307",
+  "titre": "Renouvellement massif des cartes biometriques, le risque d'une double facture pour le contribuable",
+  "lien": "https://www.seneplus.com/article/renouvellement-massif-des-cartes-biometriques-le-risque-dune-double-facture-pour-le",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-03T15:09:13+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Renouvellement massif des cartes biometriques, le risque d'une double facture pour le contribuable Farid Akele Thu, 12/03/2026 - 15:09"
+ },
+ {
+  "id": "0ddb4e22fae9",
+  "titre": "La Scala de Milan va renoncer au « blackface » dans *Otello*",
+  "lien": "http://fr.africanews.com/2026/12/03/la-scala-de-milan-va-renoncer-au-blackface-dans-otello/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-03T15:08:48+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La décision d’abandonner cette pratique dans la nouvelle production de l’opéra de Verdi relance le débat en Italie."
+ },
+ {
+  "id": "3d16f3063a5c",
+  "titre": "Émigration irrégulière, disparus en mer et stade de Ouakam : Diomaye Faye prend des engagements et annonce une rencontre avec le maire",
+  "lien": "https://www.dakaractu.com/Emigration-irreguliere-disparus-en-mer-et-stade-de-Ouakam-Diomaye-Faye-prend-des-engagements-et-annonce-une-rencontre_a278833.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-03T15:06:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Face à la persistance du phénomène de l’émigration irrégulière et au drame survenu au large des côtes mauritaniennes, le président Bassirou Diomaye Faye a affiché la volonté de l’État d’accompagner les familles touchées. Lors de l’inauguration de l’usine de dessalement des Mamelles, le chef de…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "cb64fa869560",
+  "titre": "Kyiv : une vidéo de surveillance montre une frappe de drone russe sur un centre commercial",
+  "lien": "http://fr.africanews.com/2026/12/03/kyiv-une-video-de-surveillance-montre-une-frappe-de-drone-russe-sur-un-centre-commercial/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-03T15:05:49+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au moins quatre personnes ont été tuées et sept blessées lors d'une frappe russe sur un centre commercial à Kyiv. La vidéosurveillance montre l'explosion brisant les vitres et endommageant un magasin."
+ },
+ {
+  "id": "475be04b23d7",
+  "titre": "Entre la Russie et l’Ukraine, l’escalade de frappes de drones continue",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261203-entre-la-russie-et-l-ukraine-l-escalade-de-frappes-de-drones-continue",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-03T15:05:38+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La guerre des drones continue entre la Russie et l'Ukraine. Moscou affirme avoir abattu 918 drones ukrainiens dans la nuit du mercredi au jeudi 3 décembre. La veille, des frappes russes avaient fait 24 morts en Ukraine et endommagé plusieurs bâtiments à Kiev, dont l'ambassade d'Allemagne."
+ },
+ {
+  "id": "8b1167c3ce10",
+  "titre": "Les vieux fauves flairent l’ouverture",
+  "lien": "https://www.seneplus.com/article/les-vieux-fauves-flairent-louverture",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-03T15:04:55+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les vieux fauves flairent l’ouverture Alioune Diatta Thu, 12/03/2026 - 15:04"
+ },
+ {
+  "id": "2b36801382ab",
+  "titre": "​Drame de Bargny: le collectif Ñoo Lank demande à Diomaye de \"décréter un deuil national\"",
+  "lien": "https://www.pressafrik.com/​Drame-de-Bargny-le-collectif-Noo-Lank-demande-a-Diomaye-de-decreter-un-deuil-national_a315499.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-03T15:04:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le collectif Ñoo Lank « invite le président de la République à décréter un deuil national » e... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
  },
  {
   "id": "777fee3a413e",
@@ -409,6 +1074,19 @@
   "extrait": "Une frappe a touché jeudi le toit d’un centre commercial d’Obolon, quartier du nord de la capitale ukrainienne, provoquant des destructions et un incendie dans le bâtiment, a annoncé sur Telegram le maire de Kiev, Vitali Klitschko."
  },
  {
+  "id": "83314516b18f",
+  "titre": "Ouganda : une cérémonie nationale en hommage à José Chameleone",
+  "lien": "http://fr.africanews.com/2026/12/03/ouganda-une-ceremonie-nationale-en-hommage-a-jose-chameleone/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-03T14:32:17+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après le décès de José Chameleone, le gouvernement ougandais a annoncé l'organisation de funérailles nationales en hommage à la star de la musique."
+ },
+ {
   "id": "63569f7471f8",
   "titre": "Après le naufrage de Bargny, Jacques Boyer (UNICEF) plaide pour protéger les enfants",
   "lien": "https://senego.com/apres-le-naufrage-de-bargny-jacques-boyer-unicef-plaide-pour-proteger-les-enfants_2031118.html",
@@ -442,6 +1120,19 @@
   "extrait": "Alors que la question du coût de la vie et des soutiens publics divise l’exécutif et l’Assemblée nationale, Ousmane Sonko précise dans le New York Times sa vision sociale et fiscale"
  },
  {
+  "id": "bc8449bcaa66",
+  "titre": "À UCL, Helios, sculpture solaire de 9 m, devient outil scientifique géant",
+  "lien": "http://fr.africanews.com/2026/12/03/a-ucl-helios-sculpture-solaire-de-9-m-devient-outil-scientifique-geant/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-03T14:22:22+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une spectaculaire réplique du Soleil de neuf mètres illumine l'University College London. Créée à partir de plus de 400 000 photographies, l'installation allie ambition artistique et précision scientifique."
+ },
+ {
   "id": "782741e0c65d",
   "titre": "Mondial U17 : suspendu pour deux matchs, Ibrahima Konté fait l’objet d’un appel de la FSF",
   "lien": "https://www.seneweb.com/fr/news/Sport/mondial-u17-suspendu-pour-deux-matchs-ibrahima-konte-fait-lobjet-dun-appel-de-la-fsf_n_999005433.html",
@@ -466,22 +1157,6 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "SAINT LOUIS : COUVERTURE SANITAIRE UNIVERSELLE Des centaines de travailleurs et des milliers d’élèves enrôlés La capitale du Nord a accueilli, hier, une cérémonie de signature de conventions entre la SEN-CSU, le Crous/UGB et la mairie de Ndombo-Sandjiri, dans le département de Dagana. Une…"
- },
- {
-  "id": "6eae9fdac95e",
-  "titre": "​Naufrage de Bargny : les imams appelés à consacrer leurs sermons du vendredi aux dangers de l’émigration irrégulière",
-  "lien": "https://www.pressafrik.com/​Naufrage-de-Bargny-les-imams-appeles-a-consacrer-leurs-sermons-du-vendredi-aux-dangers-de-l-emigration-irreguliere_a315498.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-03T14:13:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Face au drame survenu à Bargny, le Président de l’Association nationale des imams et oulémas d... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
  },
  {
   "id": "c11a3e6cc49d",
@@ -1076,23 +1751,6 @@
   "extrait": "Depuis une semaine, applications bancaires et services de mobile money sont perturbés au Ghana. La Banque centrale a fini par reconnaître une cyberattaque, qu’elle attribue à des « essaims d’agents d’intelligence artificielle »."
  },
  {
-  "id": "a68fd7f91194",
-  "titre": "Emigration irrégulière : neuf pirogues transportant 1350 migrants secourus par la Marine nationale",
-  "lien": "https://actusen.sn/emigration-irreguliere-neuf-pirogues-transportant-1350-migrants-secourus-par-la-marine-nationale/",
-  "source": "Actusen",
-  "site_source": "https://actusen.sn",
-  "date": "2026-12-03T13:33:25+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les unités de la Marine nationale poursuivent les opérations de secours aux personnes impliquées dans l’émigration irrégulière. Ainsi, entre le 24 novembre et le 2 décembre 2026, informe le communiqué, les patrouilleurs en mer et les unités de la Base navale de Saint-Louis, ont secouru 1350…",
-  "categories": [
-   "News",
-   "UNE"
-  ]
- },
- {
   "id": "9b7cc213ab2f",
   "titre": "Mali : Bamako rend hommage au duo Amadou et Mariam avec un monument",
   "lien": "https://www.seneweb.com/fr/news/Afrique/mali-bamako-rend-hommage-au-duo-amadou-et-mariam-avec-un-monument_n_999005428.html",
@@ -1377,22 +2035,6 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Et si on parlait de l’autre miroir de la violence conjugale : les victimes masculines ! Farid Akele Thu, 12/03/2026 - 13:08"
- },
- {
-  "id": "da01c1c498c7",
-  "titre": "Drame de Bargny: 399 rescapés attendus, le maire Djibril Faye réclame le rapatriement des malades et des dépouilles",
-  "lien": "https://www.pressafrik.com/Drame-de-Bargny-399-rescapes-attendus-le-maire-Djibril-Faye-reclame-le-rapatriement-des-malades-et-des-depouilles_a315492.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-03T13:08:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La commune de Bargny, durement éprouvée par le naufrage d’une pirogue au large de la Mauritanie... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
  },
  {
   "id": "65a2bbf4fe8d",
@@ -3599,22 +4241,6 @@
   ]
  },
  {
-  "id": "6f57fa0c98ac",
-  "titre": "​Gambie : la Commission électorale assure être prête pour la présidentielle du 5 décembre",
-  "lien": "https://www.pressafrik.com/​Gambie-la-Commission-electorale-assure-etre-prete-pour-la-presidentielle-du-5-decembre_a315483.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-03T10:46:00+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Commission électorale indépendante (CEI) de Gambie affirme avoir pris toutes les disposition... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
   "id": "6e2feb329e73",
   "titre": "Climat : 2026 s'annonce comme l'année \"la plus chaude jamais enregistrée en France\"",
   "lien": "https://www.france24.com/fr/plan%C3%A8te/20261203-climat-2026-s-annonce-comme-l-ann%C3%A9e-la-plus-chaude-jamais-enregistr%C3%A9e-en-france",
@@ -5399,38 +6025,6 @@
   "extrait": "",
   "categories": [
    "Revue de presse internationale"
-  ]
- },
- {
-  "id": "af8eedd70b9b",
-  "titre": "​Crise migratoire aux Canaries : Bruxelles négocie avec Dakar le déploiement d'avions Frontex",
-  "lien": "https://www.pressafrik.com/​Crise-migratoire-aux-Canaries-Bruxelles-negocie-avec-Dakar-le-deploiement-d-avions-Frontex_a315475.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-03T08:54:00+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Commission européenne négocie actuellement avec les autorité... www.pressafrik.com",
-  "categories": [
-   "Actu en filet"
-  ]
- },
- {
-  "id": "1d1268a49c57",
-  "titre": "Critiques sur la Fondation Sénégal Solidaire: «Elles ne constituent pas un obstacle à notre engagement» (Absa Faye)",
-  "lien": "https://www.pressafrik.com/Critiques-sur-la-Fondation-Senegal-Solidaire-Elles-ne-constituent-pas-un-obstacle-a-notre-engagement-Absa-Faye_a315474.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-03T08:53:00+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Face aux critiques visant la Fondation nationale Sénégal Solidaire, Absa Faye, épouse du présiden... www.pressafrik.com",
-  "categories": [
-   "Société"
   ]
  },
  {
@@ -77351,630 +77945,5 @@
    "Actualité",
    "UNE"
   ]
- },
- {
-  "id": "f2a2eb95d11d",
-  "titre": "Faux médicaments : 7 tonnes saisies au Sénégal, 50 milliards FCFA de produits interceptés et 300 000 enfants victimes chaque année dans le monde",
-  "lien": "https://www.seneweb.com/fr/news/Sante/faux-medicaments-7-tonnes-saisies-au-senegal-50-milliards-fcfa-de-produits-interceptes-et-300-000-enfants-victimes-chaque-annee-dans-le-monde_n_999004743.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-26T16:02:30+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La menace est plus proche qu'on ne le pense. Au Sénégal, plus de 7 tonnes de faux médicaments ont été recensées par l'Agence de réglementation pharmaceutique (ARP)"
- },
- {
-  "id": "38a9db51d964",
-  "titre": "Ces sept Sénégalais dans le Top 100 du Choiseul Africa",
-  "lien": "https://lesoleil.sn/actualites/economie/ces-sept-senegalais-dans-le-top-100-du-choiseul-africa/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-26T16:01:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Choiseul a publié son classement des figures économiques les plus influentes. Sept sénégalais figurent parmi les nominés. A la découverte de ces figures qui font bouger les lignes. Marie-Reine Tekou-Asubonteng, figure féminine du secteur minier Parmi les décideurs économiques figurant au…",
-  "categories": [
-   "Économie",
-   "Africa",
-   "Choiseul Africa",
-   "Economie",
-   "Sénégal"
-  ]
- },
- {
-  "id": "45372396eb85",
-  "titre": "Face à la menace russe, le Royaume-Uni propose des formations de l'Otan à des réservistes",
-  "lien": "https://www.france24.com/fr/europe/20261126-face-menace-russe-royaume-uni-propose-formations-otan-r%C3%A9servistes",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-26T16:00:53+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le ministre britannique de la Défense a fait savoir jeudi que l'armée avait pris contact avec des milliers d'anciens militaires pour leur proposer de participer à des formations et exercices de l'Otan. Wes Streeting évoque une mesure de \"précaution\" face notamment à la menace russe.",
-  "categories": [
-   "Europe"
-  ]
- },
- {
-  "id": "b85726ccb3a8",
-  "titre": "La vente du diamantaire De Beers se dessine, dans un secteur ébranlé par les pierres de synthèse",
-  "lien": "https://www.lemonde.fr/economie/article/2026/11/26/la-vente-du-diamantaire-de-beers-se-dessine-dans-un-secteur-ebranle-par-les-pierres-de-synthese_6815560_3234.html",
-  "source": "Le Monde Afrique",
-  "site_source": "https://www.lemonde.fr/afrique/",
-  "date": "2026-11-26T16:00:07+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un consortium d’entreprises diamantaire, allié à plusieurs Etats producteurs comme le Bostwana, l’Angola et la Namibie, se positionne pour acheter la société sud-africaine De Beers au groupe minier Anglo American."
- },
- {
-  "id": "dbff1f4400b2",
-  "titre": "Queen Biz après son limogeage : « Ma constance politique est restée intacte »",
-  "lien": "https://www.xibaaru.sn/queen-biz-apres-son-limogeage-ma-constance-politique-est-restee-intacte/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-11-26T16:00:02+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Coumba Diallo, plus connue sous le nom de Queen Biz, a réagi à son départ de la présidence du conseil d’administration du Théâtre national Daniel Sorano. Démise de ses fonctions lors du…",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "f283ea7760f1",
-  "titre": "Cyberattaque à la FIFA : des hackers revendiquent le vol de plus de 12 Go de données",
-  "lien": "https://www.rewmi.com/cyberattaque-a-la-fifa-des-hackers-revendiquent-le-vol-de-plus-de-12-go-de-donnees/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-11-26T15:59:04+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Fédération internationale de football (FIFA) a été la cible d’une cyberattaque. Le groupe de hackers baptisé « Boy Hacking Club » revendique une intrusion dans les systèmes informatiques de l’instance mondiale, au cours de laquelle plus de 12 Go de données confidentielles auraient été récupérés.…",
-  "categories": [
-   "Rewmi.com",
-   "UNE"
-  ]
- },
- {
-  "id": "dcd184858e5d",
-  "titre": "À Dak’Art 2026, les œuvres explorent la fragilité et les voies de la réparation",
-  "lien": "https://senego.com/a-dakart-2026-les-oeuvres-explorent-la-fragilite-et-les-voies-de-la-reparation_2028342.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-26T15:56:14+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La 16e Biennale de Dakar explore mémoire, traumatismes et reconstruction. La RDC est l’invitée d’honneur, tandis que le pavillon sénégalais présente une exposition consacrée aux temps inaudibles.",
-  "categories": [
-   "Afrique",
-   "Culture",
-   "Dakar",
-   "Évènement",
-   "art africain"
-  ]
- },
- {
-  "id": "31859c785634",
-  "titre": "Trafic présumé de migrants, le promoteur de lutte Mansour Barro et le marabout « Sa Touba » interpellés à Grand-Yoff",
-  "lien": "https://www.rewmi.com/trafic-presume-de-migrants-le-promoteur-de-lutte-mansour-barro-et-le-marabout-sa-touba-interpelles-a-grand-yoff/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-11-26T15:54:41+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un renseignement sur un projet de traversée vers l’Espagne a conduit la jusqu’à quatre suspects. Parmi eux figurent le promoteur de lutte Mansour Barro, le marabout Aliou Karé, dit « Sa Touba », un commerçant et un pêcheur. Les enquêteurs cherchent encore d’autres personnes soupçonnées d’avoir pris…",
-  "categories": [
-   "Actualité",
-   "GRANDE UNE"
-  ]
- },
- {
-  "id": "d65bda72d389",
-  "titre": "Le design prend sa place à la Biennale de Dakar, entre tradition et production locale",
-  "lien": "https://www.seneplus.com/article/le-design-prend-sa-place-la-biennale-de-dakar-entre-tradition-et-production-locale",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-26T15:52:29+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le design prend sa place à la Biennale de Dakar, entre tradition et production locale Farid Akele Thu, 11/26/2026 - 15:52"
- },
- {
-  "id": "f770e6f4a8f0",
-  "titre": "Faux médicaments : l’ARP alerte après plus de 50 milliards FCFA saisis en quatre ans",
-  "lien": "https://senego.com/faux-medicaments-larp-alerte-apres-plus-de-50-milliards-fcfa-saisis-en-quatre-ans_2028337.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-26T15:49:05+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Plus de 50 milliards FCFA de faux médicaments ont été saisis par les Douanes entre 2021 et 2025. L’ARP alerte sur les dangers sanitaires et appelle à privilégier les pharmacies autorisées.",
-  "categories": [
-   "Santé",
-   "Sénégal",
-   "Société",
-   "ARP",
-   "Dakar"
-  ]
- },
- {
-  "id": "66d21050dc9c",
-  "titre": "L’Afrique de l’Ouest renforce ses acquis contre le blanchiment",
-  "lien": "https://lesoleil.sn/actualites/economie/lafrique-de-louest-renforce-ses-acquis-contre-le-blanchiment/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-26T15:43:54+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les pays d’Afrique de l’Ouest affichent des résultats encourageants dans la lutte contre le blanchiment de capitaux et le financement du terrorisme. Réunis du 22 au 28 novembre 2026 à Saly, dans le cadre de la 46e réunion de la Commission technique plénière et des Groupes de travail du Giaba, les…",
-  "categories": [
-   "Économie"
-  ]
- },
- {
-  "id": "b8ac7b7c0faf",
-  "titre": "Mercato : Mbaye Diagne résilie son contrat avec Amedspor",
-  "lien": "https://wiwsport.com/2026/11/26/mercato-mbaye-diagne-resilie-son-contrat-avec-amedspor/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-11-26T15:43:46+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - L’ancien international sénégalais quitte les Amedspor par la petite porte, mettant fin à une aventure qui pourtant permis au club kurde de retrouver l’élite du football turc. Qui l’aurait vraiment pu imaginer… Héros du retour d’Amedspor en Süper Lig turque la saison dernière, grâce à…",
-  "categories": [
-   "Mercato"
-  ]
- },
- {
-  "id": "6dbc49d2eb9c",
-  "titre": "Beach Soccer – Remise du drapeau national : « Vous portez 19 millions d’âmes sur vos épaules », le message de l’État aux Lions",
-  "lien": "https://senego.com/beach-soccer-remise-du-drapeau-national-vous-portez-19-millions-dames-sur-vos-epaules-le-message-de-letat-aux-lions_2028330.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-26T15:43:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À quelques jours du coup d’envoi de la Coupe d’Afrique des Nations (CAN) de Beach Soccer 2026, prévue du 28 novembre au 6 décembre à Saly, l’équipe nationale du Sénégal a reçu le drapeau national, ce jeudi, lors d’une cérémonie officielle. À travers le discours prononcé au nom de la ministre de la…",
-  "categories": [
-   "Actualités",
-   "Football",
-   "lions-du-senegal",
-   "Sénégal",
-   "Sports"
-  ]
- },
- {
-  "id": "d4bf3c524b8d",
-  "titre": "À Léona, une quatrième victime succombe après la collision, la gendarmerie enquête",
-  "lien": "https://senego.com/a-leona-une-quatrieme-victime-succombe-apres-la-collision-la-gendarmerie-enquete_2028334.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-26T15:42:13+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Léona, le bilan de la collision sur l’axe Potou-Gabar est passé à quatre morts après le décès d’une victime à l’hôpital Amadou Sakhir Mbaye de Louga.",
-  "categories": [
-   "Faits Divers",
-   "Sénégal",
-   "Société",
-   "accident de la route",
-   "gendarmerie de Potou"
-  ]
- },
- {
-  "id": "3c24601d8e3a",
-  "titre": "Drame sur la route de Potou : Un quatrième décès enregistré après la collision entre un « War Gaindé » et un 4×4",
-  "lien": "https://senego.com/a-leona-une-quatriedrame-sur-la-route-de-potou-un-quatrieme-deces-enregistre-apres-la-collision-entre-un-war-gainde-et-un-4x4me-victime-succombe-apres-la-collision-la-gendarmerie-enquete_2028334.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-26T15:42:13+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Léona, le bilan de la collision sur l’axe Potou-Gabar est passé à quatre morts après le décès d’une victime à l’hôpital Amadou Sakhir Mbaye de Louga.",
-  "categories": [
-   "Drame",
-   "Sénégal",
-   "Société",
-   "Vedette",
-   "accident de la route"
-  ]
- },
- {
-  "id": "b77e442b24ac",
-  "titre": "Données statistiques : La DGPPE lance un appel pressant à la société civile",
-  "lien": "https://senego.com/donnees-statistiques-la-dgppe-lance-un-appel-pressant-a-la-societe-civile_2028329.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-26T15:42:04+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La Direction générale de la Planification et des Politiques économiques (DGPPE) mise sur une meilleure implication de la société civile pour renforcer la production et l’utilisation des données inclusives au Sénégal. À l’ouverture, ce jeudi 26 novembre, de l’atelier de renforcement des capacités…",
-  "categories": [
-   "Actualités",
-   "Sénégal",
-   "DGPPE",
-   "données statistiques"
-  ]
- },
- {
-  "id": "03fe70e637db",
-  "titre": "Réorganisation chez Saham : Moulay Mhamed Elalamy à la banque, Moulay Hafid Elalamy au groupe",
-  "lien": "https://www.jeuneafrique.com/1865749/economie-entreprises/reorganisation-chez-saham-moulay-mhamed-elalamy-a-la-banque-moulay-hafid-elalamy-au-groupe/",
-  "source": "Jeune Afrique",
-  "site_source": "https://www.jeuneafrique.com",
-  "date": "2026-11-26T15:40:32+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Nommé à la tête de Saham Bank à compter de 2027, Moulay Mhamed Elalamy deviendra, à 36 ans, le plus jeune patron de banque du Maroc. Coulisses d’une transition planifiée au sommet du groupe fondé par son père, Moulay Hafid Elalamy (MHE)."
- },
- {
-  "id": "0ec5e1e06e1b",
-  "titre": "Rome met en garde contre une extension de la guerre en Ukraine à la Méditerranée",
-  "lien": "http://fr.africanews.com/2026/11/26/rome-met-en-garde-contre-une-extension-de-la-guerre-en-ukraine-a-la-mediterranee/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-11-26T15:38:51+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En marge du Conseil européen extraordinaire à Bruxelles, elle a réagi à une attaque de drones navals ukrainiens visant deux navires russes dans les eaux libyennes"
- },
- {
-  "id": "d75f3ca17d2d",
-  "titre": "Madagascar : des militantes réclament la légalisation de l'avortement",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261126-madagascar-des-militantes-r%C3%A9clament-la-l%C3%A9galisation-de-l-avortement",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-26T15:37:04+00:00",
-  "rubrique": "Afrique",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "🇲🇬 À Madagascar, l’avortement reste interdit, même en cas de viol, d’inceste ou de danger pour la mère. Chaque année, des milliers de femmes ont recours à des avortements clandestins à risque. Des militantes réclament un changement de la loi."
- },
- {
-  "id": "f58d4898e91e",
-  "titre": "Louga : Le bilan de la collision de Potou-Gabar s’alourdit à quatre morts",
-  "lien": "https://www.senenews.com/actualites/louga-le-bilan-de-la-collision-de-potou-gabar-salourdit-a-quatre-morts_607720.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-11-26T15:33:18+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le bilan de la collision survenue ce jeudi matin vers 7 h sur l'axe routier Potou – Gabar, dans la commune de Léona (département de Louga), s'est alourdi à quatre morts. Selon une source sécuritaire, une quatrième victime a succombé à ses blessures à l'hôpital Amadou Sakhir Mbaye de Louga. Le bilan…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "collision"
-  ]
- },
- {
-  "id": "578107c0ed42",
-  "titre": "SÉCURISATION DES JOJ DAKAR 2026 : Le FBI salue le dispositif sénégalais",
-  "lien": "https://www.enqueteplus.com/content/s%C3%A9curisation-des-joj-dakar-2026-le-fbi-salue-le-dispositif-s%C3%A9n%C3%A9galais",
-  "source": "EnQuête",
-  "site_source": "https://www.enqueteplus.com",
-  "date": "2026-11-26T15:32:47+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "SÉCURISATION DES JOJ DAKAR 2026 Le FBI salue le dispositif sénégalais Les Jeux olympiques de la jeunesse Dakar 2026 continuent de susciter des réactions au-delà des frontières sénégalaises. Dans une correspondance datée du 18 novembre et rendue publique par le ministère de l’Intérieur, le Bureau…"
- },
- {
-  "id": "2e031def5d8a",
-  "titre": "Burkina Faso : un réseau de trafic de produits pharmaceutiques et de chanvre indien démantelé",
-  "lien": "https://www.seneweb.com/fr/news/Afrique/burkina-faso-un-reseau-de-trafic-de-produits-pharmaceutiques-et-de-chanvre-indien-demantele_n_999004741.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-26T15:32:06+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Police nationale du Burkina a démantelé un réseau présumé de trafic de produits pharmaceutiques prohibés à Pô..."
- },
- {
-  "id": "df7307cd6fe0",
-  "titre": "Réflexions autour de la gouvernance et du financement",
-  "lien": "https://lesoleil.sn/actualites/reflexions-autour-de-la-gouvernance-et-du-financement/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-26T15:28:04+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La gouvernance, la coordination des acteurs et la soutenabilité financière du secteur de l’eau ont été au centre d’un side event organisé jeudi 26 novembre par SEN’EAU, en marge de la deuxième Conférence internationale « L’eau dans tous ses états dans un monde globalisé », à l’Université Gaston…",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "70cc3ee580d8",
-  "titre": "Propos antisémites : Bardella tente se dit victime de \"persécution\" par \"certains médias\"",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261126-propos-antis%C3%A9mites-bardella-tente-se-dit-victime-de-pers%C3%A9cution-par-certains-m%C3%A9dias",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-26T15:25:11+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président du Rassemblement national, Jordan Bardella affirme que les nouveaux propos antisémites révélés par Médiapart et Le Monde \"ne correspondent ni à mes idées, ni à mes valeurs, ni à mes convictions, hier comme aujourd'hui\" dénonçant \"avec la plus grande fermeté les méthodes employées\" par…"
- },
- {
-  "id": "9b76ed7e87a6",
-  "titre": "L’ONU alerte sur un risque d’escalade des violences dans l’ouest du Nigéria",
-  "lien": "http://fr.africanews.com/2026/11/26/nigeria-lonu-alerte-sur-un-risque-descalade-des-violences-dans-louest-du-pays/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-11-26T15:23:27+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Des affrontements « intercommunautaires » et des attaques de représailles ont causé, les 21 et 22 novembre dernier, des dizaines de morts et disparitions dans l’ouest du Nigéria, selon le Haut-Commissariat des Nations Unies pour les droits de l’homme."
- },
- {
-  "id": "c26da33f6d7a",
-  "titre": "Propos antisémites : Jordan Bardella persiste à nier les accusations malgré les preuves",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261126-propos-antis%C3%A9mites-jordan-bardella-persiste-%C3%A0-nier-les-accusations-malgr%C3%A9-les-preuves",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-26T15:22:20+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "De nouveaux mis en cause ce jeudi 26 novembre par de nouveaux éléments lui attribuant des écrits antisémites, Jordan Bardella se dit dans un communiqué victime d'une \"entreprise de persécution\". Les révélations s'appuient sur une conversation Facebook datant de 2013 dont l'authenticité a été…"
- },
- {
-  "id": "6e1393bad0a4",
-  "titre": "Sénégal: l’imam Mouhamed Sankhé, petit-fils de Tafsir Demba Bouna Sy, est décédé à l’âge de 89 ans",
-  "lien": "https://www.pressafrik.com/Senegal-l-imam-Mouhamed-Sankhe-petit-fils-de-Tafsir-Demba-Bouna-Sy-est-decede-a-l-age-de-89-ans_a315136.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-26T15:21:00+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le monde religieux sénégalais est en deuil. L’imam Mouhamed Sankhé est décédé, selon le journal L... www.pressafrik.com",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "67cd99594f0b",
-  "titre": "Entre anticipation et prévention, rigueur et responsabilité",
-  "lien": "https://lesoleil.sn/actualites/economie/entre-anticipation-et-prevention-rigueur-et-responsabilite/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-26T15:18:48+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Entre anticipation et prévention, rigueur et responsabilité Caroline Diadhiou est chef d’unité conduite à la SETER. Elle assure la gestion d’une équipe de 130 personnes. Pour ce qui est de son travail, on parle d’abord, et bien sûr, de leur habilitation, du suivi de leur management à proprement…",
-  "categories": [
-   "Économie"
-  ]
- },
- {
-  "id": "8c985166ee0d",
-  "titre": "Au Koweït, deux techniciens Italiens tués par des drones iraniens",
-  "lien": "https://www.lemonde.fr/international/article/2026/11/26/deux-italiens-tues-par-des-drones-iraniens-au-koweit_6815554_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-26T15:18:43+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les victimes sont deux techniciens de Rheinmetall Italia chargés d’une station de détection de la défense antiaérienne, a précisé le chef de la diplomatie italienne."
- },
- {
-  "id": "d3a0ffe70720",
-  "titre": "Norwich : Philippe Clement donne des nouvelles encourageantes de Pape Amadou Diallo, blessé depuis plus de deux mois",
-  "lien": "https://wiwsport.com/2026/11/26/norwich-philippe-clement-donne-des-nouvelles-encourageantes-de-pape-amadou-diallo-blesse-depuis-plus-de-deux-mois/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-11-26T15:18:42+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Éloigné des terrains depuis plusieurs semaines, Pape Amadou Diallo se rapproche progressivement d’un retour à la compétition. L’entraîneur de Norwich City, Philippe Clement, a donné des nouvelles plutôt rassurantes de l’attaquant sénégalais, qui poursuit sa récupération. La dernière…",
-  "categories": [
-   "Gaindés Football"
-  ]
- },
- {
-  "id": "35b0f69227af",
-  "titre": "Injures, diffamation et accusations de lesbianisme : Les détails de l’affaire Nabou GP et Pendo Guissé",
-  "lien": "https://www.seneweb.com/fr/news/Justice/injures-diffamation-et-accusations-de-lesbianisme-les-details-de-laffaire-nabou-gp-et-pendo-guisse_n_999004740.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-26T15:17:56+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’affaire opposant la chanteuse Penda Guissé, dite \"Pendo\", à la commerçante Seynabou Fall, alias \"Nabou GP\", sera jugée lundi prochain devant le tribunal des flagrants délits de Pikine-Guédiawaye"
- },
- {
-  "id": "b5768ea8dc1a",
-  "titre": "États-Unis : des marées historiques inondent le littoral californien",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261126-%C3%A9tats-unis-des-mar%C3%A9es-historiques-inondent-le-littoral-californien",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-26T15:16:59+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les grandes marées historiques qui touchent la Californie ont inondé mercredi 25 novembre quelques zones résidentielles côtières, en particulier dans la région de San Francisco, sans toutefois provoquer les dévastations auxquelles s'attendait la capitale mondiale de la tech à la veille de…"
- },
- {
-  "id": "938c86bb1fd6",
-  "titre": "Au Burkina, 15 bachelières distinguées en maths, physique et chimie",
-  "lien": "https://senego.com/au-burkina-15-bachelieres-distinguees-en-maths-physique-et-chimie_2028326.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-26T15:16:26+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Au Burkina Faso, le concours HAKILI Mousso a distingué 15 bachelières en mathématiques, physique et chimie. Les 84 candidates bénéficient d’un accompagnement universitaire.",
-  "categories": [
-   "Afrique",
-   "Éducation",
-   "Femme",
-   "Burkina Faso",
-   "éducation"
-  ]
- },
- {
-  "id": "8e72d13994d3",
-  "titre": "Chine : commémoration un an après l'incendies de gratte-ciels à Hong Kong",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261126-chine-comm%C3%A9moration-un-an-apr%C3%A8s-l-incendies-de-gratte-ciels-%C3%A0-hong-kong",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-26T15:15:01+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un an après l'immense incendie qui a tué 168 habitants de la résidence de Wang Fuk Court à Hong Kong, des citoyens déposent des fleurs jeudi 26 novembre devant les sept gratte-ciels sinistrés, malgré les mises en garde des autorités."
- },
- {
-  "id": "77e56013eecb",
-  "titre": "Politiques publiques : Le CONGAD veut mettre les réalités des communautés au cœur des décisions",
-  "lien": "https://senego.com/politiques-publiques-le-congad-veut-mettre-les-realites-des-communautes-au-coeur-des-decisions_2028315.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-26T15:14:58+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Dans le cadre de la mise en œuvre de son plan d’action GDC, le Conseil des organisations non gouvernementales d’appui au développement (CONGAD) a organisé un atelier de dialogue consacré à la prise en compte des données inclusives dans la mise en œuvre de la Stratégie nationale de développement de…",
-  "categories": [
-   "Actualités",
-   "Sénégal",
-   "Senego TV",
-   "Vidéos",
-   "Communautés"
-  ]
- },
- {
-  "id": "54b8be499c19",
-  "titre": "Maroc : Visa for Music fait rayonner les talents d'Afrique et du Moyen-Orient",
-  "lien": "http://fr.africanews.com/2026/11/26/maroc-visa-for-music-fait-rayonner-les-talents-africains-et-du-moyen-orient/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-11-26T15:12:49+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La capitale marocaine a accueilli une nouvelle édition du festival Visa for Music, consacré à la promotion des musiques d’Afrique et du Moyen-Orient."
- },
- {
-  "id": "1fb576f7f146",
-  "titre": "Hakili Mousso, un concours pour couronner l’excellence scientifique féminine",
-  "lien": "https://lesoleil.sn/international/infos-afrique/hakili-mousso-un-concours-pour-couronner-lexcellence-scientifique-feminine/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-26T15:11:12+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après la suspension des concours de beauté, le 8 juin 2026, le Burkina Faso met à l’honneur les jeunes filles qui excellent dans les disciplines scientifiques. Lancé le 29 août 2026, HAKILI Mousso a réuni 84 bachelières en mathématiques, physique et chimie. Quinze d’entre elles ont été distinguées…",
-  "categories": [
-   "Infos Afrique"
-  ]
- },
- {
-  "id": "2c7b536d7f3a",
-  "titre": "Rencontre régionale à Dakar pour trouver des solutions aux crises pastorales en Afrique de l'Ouest et centrale",
-  "lien": "https://www.rfi.fr/fr/afrique/20261126-rencontre-r%C3%A9gionale-%C3%A0-dakar-pour-trouver-des-solutions-aux-crises-pastorales-en-afrique-de-l-ouest-et-centrale",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-26T15:10:31+00:00",
-  "rubrique": "Actualité",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dix pays de la zone sahélienne sont réunis à Dakar pour deux jours, jusqu'au 26 novembre, afin de trouver des solutions d'urgence à la crise pastorale qui sévit dans la région. Face à un manque d'eau et de fourrage critique, des associations d'éleveurs et des organisations pastorales du Burkina…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "33d849f22c6e",
-  "titre": "France : le candidat à la Présidentielle Teddy Riner fait polémique sur l'Ukraine",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261126-congr%C3%A8s-des-maires-de-france-le-candidat-teddy-riner-fait-pol%C3%A9mique-sur-l-ukraine",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-26T15:10:16+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le candidat à la présidentielle Teddy Riner a exhorté mercredi 25 novembre à arrêter \"de donner de l'argent que nous n'avons pas\" pour soutenir l'Ukraine, d'autant que \"ce n'est pas notre guerre\", à propos du déploiement de soldats français pour des missions non-combattantes."
- },
- {
-  "id": "ef6dea209ec5",
-  "titre": "Gaza : un nouveau haut responsable du Hamas, Khaled Abou Nada, tué dans un bombardement israélien",
-  "lien": "https://www.lemonde.fr/international/article/2026/11/26/gaza-un-nouveau-haut-responsable-du-hamas-khaled-abou-nada-tue-dans-un-bombardement-israelien_6815551_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-26T15:06:14+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le « responsable de la gestion des banques du Hamas », selon Israël, a été tué dans une frappe, avec son épouse. Six personnes au total ont été tuées dans des attaques israéliennes, jeudi, sur l’enclave palestinienne."
  }
 ]
