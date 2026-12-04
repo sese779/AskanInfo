@@ -1,5 +1,38 @@
 [
  {
+  "id": "f790759d0304",
+  "titre": "CAF Awards : la FSF conteste les trophées marocains après le verdict du TAS",
+  "lien": "https://senego.com/caf-awards-la-fsf-conteste-les-trophees-marocains-apres-le-verdict-du-tas_2031312.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-04T02:56:06+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La FSF exprime sa colère après les CAF Awards dominés par le Maroc. Les votes, clos avant le verdict du TAS rétablissant le Sénégal champion, alimentent la controverse.",
+  "categories": [
+   "Afrique",
+   "Football",
+   "Sénégal",
+   "Sports",
+   "Caf Awards"
+  ]
+ },
+ {
+  "id": "f63c65300956",
+  "titre": "L’ancien comédien britannique Russell Brand lance des démarches pour faire appel après sa condamnation pour viol",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/04/l-ancien-comedien-britannique-russell-brand-lance-des-demarches-pour-faire-appel-apres-sa-condamnation-pour-viol_6818101_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-04T02:31:51+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En droit britannique, un juge doit désormais dire s’il autorise ou non l’ex-présentateur de télévision, condamné à dix ans et six mois de prison, à faire appel."
+ },
+ {
   "id": "7fc638e157d4",
   "titre": "Scandale bancaire au Paraguay : une deuxième phase de restitution de fonds commence",
   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261204-paraguay-ueno-scandale-bancaire-deuxieme-phase-restitution-fonds",
@@ -14,6 +47,19 @@
   "categories": [
    "Éco/Tech"
   ]
+ },
+ {
+  "id": "69f3184350f3",
+  "titre": "Rybar, le réseau russe qui a donné un écho politique à la fuite militaire",
+  "lien": "https://www.seneplus.com/article/rybar-le-reseau-russe-qui-donne-un-echo-politique-la-fuite-militaire",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-04T01:31:13+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Rybar, le réseau russe qui a donné un écho politique à la fuite militaire Farid Akele Fri, 12/04/2026 - 01:31"
  },
  {
   "id": "1f2d6006e3a2",
@@ -77694,31 +77740,5 @@
   "categories": [
    "Afrique"
   ]
- },
- {
-  "id": "d2f18e8c37d3",
-  "titre": "Des intempéries frappent les États-Unis, pas de parade pour Thanksgiving à New York",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261127-des-intemp%C3%A9ries-frappent-les-%C3%A9tats-unis-pas-de-parade-pour-thanksgiving-%C3%A0-new-york",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-27T02:58:01+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Pour la première fois en 100 ans d'histoire, le défilé de Macy's n'aura pas lieu le jour de Thanksgiving. En raison d'intempéries et pour des raisons de sécurité, il a été décalé à samedi. À New York, l'état d'urgence est déclaré, rapporte la correspondante de France 24 à New York, Émilie Musset,…"
- },
- {
-  "id": "66f821a42a24",
-  "titre": "Football : Emmanuel Macron condamne fermement les violences contre des supporteurs bulgares à Marseille, Sofia réclame une enquête",
-  "lien": "https://www.lemonde.fr/sport/article/2026/11/27/football-emmanuel-macron-condamne-fermement-les-violences-contre-des-supporteurs-bulgares-a-marseille-sofia-reclame-une-enquete_6815725_3242.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-27T02:27:04+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les affrontements survenus avant la rencontre de Ligue Europa entre l’Olympique de Marseille et le Levski Sofia, jeudi, au Stade-Vélodrome, ont fait une douzaine de blessés parmi les supporteurs bulgares, selon la préfecture de police des Bouches-du-Rhône."
  }
 ]
