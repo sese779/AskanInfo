@@ -1,5 +1,102 @@
 [
  {
+  "id": "0ae4e18254e1",
+  "titre": "Le Royaume-Uni précise les conditions pour les échanges entre jeunes Européens et Britanniques",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/05/le-royaume-uni-precise-les-conditions-pour-les-echanges-entre-jeunes-europeens-et-britanniques_6818534_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-05T09:00:21+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le programme d’échange, Youth Experience Scheme, doit permettre aux jeunes Européens et Britanniques âgés de 18 à 31 ans de renouer avec une forme de mobilité rendue difficile depuis la mise en place du Brexit, en janvier 2021. La France bénéficie d’un quota de plus de 15 000 places."
+ },
+ {
+  "id": "72489fe9e0da",
+  "titre": "Sarkozy maintient son innocence et annonce poursuivre son combat devant la Cour de cassation",
+  "lien": "https://www.xibaaru.sn/sarkozy-maintient-son-innocence-et-annonce-poursuivre-son-combat-devant-la-cour-de-cassation/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-05T09:00:20+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au lendemain de sa condamnation, Nicolas Sarkozy est sorti de son silence pour remercier ses soutiens et réaffirmer son innocence. Dans un message adressé à ses proches et à ceux qui lui…",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "3b56eba260a1",
+  "titre": "Présidentielle en Gambie : forte affluence dans le calme à Yarambamba",
+  "lien": "https://www.seneweb.com/fr/news/Afrique/presidentielle-en-gambie-forte-affluence-dans-le-calme-a-yarambamba_n_999005582.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-05T09:00:11+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les opérations de vote ont démarré, ce samedi 5 décembre, au matin sur l’ensemble du territoire gambien."
+ },
+ {
+  "id": "3c59a942016b",
+  "titre": "Tidiane Sané, ancien gendarme : une vie irriguée par la musique",
+  "lien": "https://lesoleil.sn/actualites/arts-et-culture/tidiane-sane-ancien-gendarme-une-vie-irriguee-par-la-musique/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-05T08:56:32+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À 60 ans, Tidiane Sané a fait de la musique le prolongement naturel d’un parcours façonné par la gendarmerie, la mémoire de son père et une passion née à Louga en 1977. Aujourd’hui musicien, guitariste et harmoniciste, il se revendique « dylanalogue » et prépare un « Dylan day » (une journée en…",
+  "categories": [
+   "Arts et culture",
+   "Bob Dylan",
+   "Bob Marley",
+   "Dylan Day",
+   "pionnier du folk et du rock au Sénégal"
+  ]
+ },
+ {
+  "id": "3cbbd3ab8a52",
+  "titre": "Votes aux CAF Awards : L’Algérie a tout fait pour le Sénégal !",
+  "lien": "https://www.senenews.com/actualites/sport/votes-aux-caf-awards-lalgerie-a-tout-fait-pour-le-senegal_608669.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-05T08:54:02+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au milieu de la polémique entourant le sacre d'Achraf Hakimi, le détail des bulletins publié par la CAF révèle un cas à part. Le sélectionneur algérien Brahim Hemdani et son capitaine Ramy Bensebaïni ont rempli un bulletin très favorable aux Lions : trois Sénégalais dans leurs trois premières…",
+  "categories": [
+   "Afrique - Actualité",
+   "Football",
+   "SeneNews Sport",
+   "CAF AWARDS"
+  ]
+ },
+ {
+  "id": "ccf74ced41ba",
+  "titre": "Élection présidentielle en Gambie : enjeux, candidats et déroulement du scrutin du 5 décembre 2026",
+  "lien": "https://www.pressafrik.com/Election-presidentielle-en-Gambie-enjeux-candidats-et-deroulement-du-scrutin-du-5-decembre-2026_a315583.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-05T08:52:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les citoyens gambiens se rendent aux urnes, ce samedi 5 décembre 2026, pour désigner le chef d... www.pressafrik.com",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
   "id": "b83c934b6d24",
   "titre": "Manœuvre nationale : « Boundou 2026 » a pris fin à Goudiry",
   "lien": "https://www.seneweb.com/fr/news/S%C3%A9curit%C3%A9/manoeuvre-nationale-boundou-2026-a-pris-fin-a-goudiry_n_999005581.html",
@@ -40,6 +137,24 @@
   "categories": [
    "Drame",
    "Vedette"
+  ]
+ },
+ {
+  "id": "89a48c4adea4",
+  "titre": "Maristes : Les enquêteurs ont finalement cerné le ressortissant indien, Jennit Yogesh Amin",
+  "lien": "https://www.senenews.com/actualites/maristes-les-enqueteurs-ont-finalement-cerne-le-ressortissant-indien-jennit-yogesh-amin_608649.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-05T08:43:42+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ressortissant indien Jennit Yogesh Amin (28 ans) a été déféré au parquet de Dakar hier dans le cadre d'une vaste affaire de contrefaçon visant la société Sika Sénégal Suarl. Dans la plainte déposée à la Brigade nationale de lutte contre la piraterie et la contrefaçon (Bnlpc), Sika Sénégal avait…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Jennit Yogesh Amin"
   ]
  },
  {
@@ -77432,106 +77547,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "DÉCÈS SUSPECTS À DAKAR Une enquête ouverte après la mort de deux hommes Le parquet de Dakar a annoncé l’ouverture d’une enquête sur les décès d’Adama Salif Lamine Diallo et d’Abdou Tidiane Diop, survenus le samedi 14 novembre 2026. Les premiers éléments font état d’une défaillance multiviscérale…"
- },
- {
-  "id": "3d0746b2ecec",
-  "titre": "Chez Sokhna Aïda Diallo, le maçon voulait 2 millions pour partir en Europe",
-  "lien": "https://senego.com/chez-sokhna-aida-diallo-le-macon-voulait-2-millions-pour-partir-en-europe_2028979.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-28T09:05:14+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Mbour, un maçon de 24 ans a reconnu s’être introduit dans la résidence de Sokhna Aïda Diallo pour demander 2 millions FCFA. Le jugement est attendu le 10 décembre.",
-  "categories": [
-   "Faits Divers",
-   "Justice",
-   "Religion",
-   "Sénégal",
-   "Mbour"
-  ]
- },
- {
-  "id": "72d8e38df229",
-  "titre": "Les pluies hors saison vont encore frapper ce samedi, voici les localités concernées",
-  "lien": "https://www.senenews.com/actualites/les-pluies-hors-saison-vont-encore-frapper-ce-samedi-voici-les-localites-concernees_607892.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-11-28T09:01:12+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un nouvel épisode de pluies inhabituelles pour la saison sèche touche le Sénégal. Prévu au départ jusqu’à ce samedi 28 novembre, il devrait finalement se prolonger jusqu’au lundi 30, selon le dernier bulletin de l’Agence nationale de l’aviation civile et de la météorologie (ANACIM). Le ciel reste…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "Pluie"
-  ]
- },
- {
-  "id": "1af41aac0441",
-  "titre": "“Si vous attendez de moi que je sache tout, ça n’arrivera jamais”: Teddy Riner, les déboires d’un apprenti candidat",
-  "lien": "https://www.dakaractu.com/Si-vous-attendez-de-moi-que-je-sache-tout-ca-n-arrivera-jamais-Teddy-Riner-les-deboires-d-un-apprenti-candidat_a278668.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-28T09:01:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Comme champion, il n’a plus rien à prouver. Comme candidat, tout reste à faire. Teddy Riner a poursuivi vendredi sa campagne tumultueuse à Béziers, sous le regard critique du maire Robert Ménard, catastrophé par ses prises de position sur l’Ukraine. L’invitation avait été lancée par l’édile il y a…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "5f5606191a65",
-  "titre": "Centenaire de la mort de Battling Siki : Saint-Louis prépare activement sa commémoration",
-  "lien": "https://www.leral.net/Centenaire-de-la-mort-de-Battling-Siki-Saint-Louis-prepare-activement-sa-commemoration_a412330.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-11-28T09:01:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "40d07de09140",
-  "titre": "Décès d’Adama Salif Lamine Diallo et Abdou Tidiane Diop : les résultats des examens toxicologiques attendus dans 6 mois",
-  "lien": "https://lesoleil.sn/societe/deces-dadama-salif-lamine-diallo-et-abdou-tidiane-diop-les-resultats-des-examens-toxicologiques-attendus-dans-6-mois/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-28T08:59:26+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Des examens toxicologiques pour déterminer les causes précises et les circonstances des décès d’Adama Salif Lamine Diallo et d’Abdou Tidiane Diop survenus le samedi 14 novembre 2026 à Dakar sont en cours en France et les résultats attendus dans un délai estimé à six mois. L’annonce a été faite par…",
-  "categories": [
-   "Société",
-   "Décès d’Adama Salif Lamine Diallo et Abd",
-   "le Procureur de la République"
-  ]
- },
- {
-  "id": "1f207727f295",
-  "titre": "Can Beach Soccer 2026, les Lions en quête d’un neuvième sacre continental",
-  "lien": "https://www.seneplus.com/article/can-beach-soccer-2026-les-lions-en-quete-dun-neuvieme-sacre-continental",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-28T08:57:59+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Can Beach Soccer 2026, les Lions en quête d’un neuvième sacre continental Daouda Toumbou Sat, 11/28/2026 - 08:57"
  }
 ]
