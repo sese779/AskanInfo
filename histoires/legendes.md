@@ -102,7 +102,7 @@ Voix de synthèse.
 Né à Niamey en 1946, normalien, acteur chez Godard, militant de Mai 68 à Nanterre : la jeunesse d'Omar Blondin Diop. Partie 1/3
 
 Sources : Wikipédia, SenePlus, Afrik.com, La Libre Belgique, Florian Bobin (Africa is a Country, ROAPE).
-Photos : FloGalsen (CC BY-SA 4.0, Wikimedia Commons).
+Images : FloGalsen (CC BY-SA 4.0, Wikimedia Commons) ; film « La Chinoise », Jean-Luc Godard (1967), droits réservés.
 Voix de synthèse.
 
 #OmarBlondinDiop #Sénégal #Histoire #Mai68 #AskanHistoires #AskanInfo
@@ -130,7 +130,7 @@ Voix de synthèse.
 11 mai 1973 : Omar Blondin Diop meurt en détention à Gorée, à 26 ans. Version officielle : un suicide. Sa famille la conteste. Plus de cinquante ans après, la justice n'a jamais tranché. Partie 3/3
 
 Sources : Wikipédia, SenePlus, Seneweb, Dakaractu, Al Jazeera, Survie, RFI.
-Photos (Wikimedia Commons) : FloGalsen (CC BY-SA 4.0) ; HaguardDuNord (CC BY-SA 3.0).
+Images : FloGalsen (CC BY-SA 4.0) et HaguardDuNord (CC BY-SA 3.0), via Wikimedia Commons ; tract de 1973, journal « Le Témoin », affiche du documentaire « Un révolté sénégalais » de Djeydi Djigo, photo de sa tombe : droits réservés.
 Voix de synthèse.
 
 #OmarBlondinDiop #Sénégal #Histoire #Justice #AskanHistoires #AskanInfo
