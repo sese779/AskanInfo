@@ -19,12 +19,17 @@ plans:
     photo: blondin-id
   - date: "Le juge"
     voix: "Le juge d'instruction Moustapha Touré relève des irrégularités dans le registre de la prison, et inculpe des gardiens. Puis il est dessaisi du dossier. L'affaire n'aboutira jamais à un procès."
-  - voix: "Sa mort provoque la colère d'une partie de la jeunesse sénégalaise."
-    photo: blondin-sorbonne
+  - voix: "Sa mort provoque la colère d'une partie de la jeunesse sénégalaise. Des tracts dénoncent un crime."
+    haut: "Tract militant, 1973"
+    photo: blondin-tract-1973
+  - haut: "Sa tombe"
+    voix: "Sur sa tombe, deux dates et deux lieux : Niamey, 1946. Gorée, 1973."
+    photo: blondin-tombe
   - date: "2013 · 2023"
     voix: "En 2013, pour les quarante ans de sa mort, sa famille demande la réouverture du dossier. En 2023, une cinquantaine de personnalités la réclament à nouveau."
   - voix: "Films, livres, expositions : Omar Blondin Diop est devenu une figure de la jeunesse militante."
-    photo: blondin-lecture
+    photo: blondin-documentaire
   - grand: "Suicide ou crime ? La justice n'a jamais tranché."
+    photo: blondin-temoin
     voix: "Suicide, ou crime ? Plus de cinquante ans après, la justice n'a jamais tranché. C'était Askan Histoires. Abonnez-vous pour ne pas manquer la prochaine histoire."
     sans_sous_titres: true
