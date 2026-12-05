@@ -1,5 +1,31 @@
 [
  {
+  "id": "b83c934b6d24",
+  "titre": "Manœuvre nationale : « Boundou 2026 » a pris fin à Goudiry",
+  "lien": "https://www.seneweb.com/fr/news/S%C3%A9curit%C3%A9/manoeuvre-nationale-boundou-2026-a-pris-fin-a-goudiry_n_999005581.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-05T08:51:33+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La manœuvre nationale dénommée « Boundou 2026 », un exercice des Forces de défense et de sécurité (FDS) sénégalaises, a pris fin ce vendredi, par un défilé militaire en présence de l'Inspecteur généra…"
+ },
+ {
+  "id": "fd0d6c80d5b0",
+  "titre": "Migration irrégulière : 115 migrants dont 58 Sénégalais secourus en Gambie",
+  "lien": "https://www.seneweb.com/fr/news/Immigration/migration-irreguliere-115-migrants-dont-58-senegalais-secourus-en-gambie_n_999005580.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-05T08:48:29+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le jeudi 3 décembre 2026, le Département de l’immigration de la Gambie (GID) a secouru 115 migrants en détresse et intercepté 13 autres candidats à l’émigration irrégulière.L’opération s’est déroulée à Ndanka et Nuimi Tubakolong, dans la région de North Bank."
+ },
+ {
   "id": "4f2bb578d8e9",
   "titre": "Manifestation à Yoff : L’autopsie doit faire la lumière sur la mort de Chérif Diène",
   "lien": "https://senego.com/affrontements-a-yoff-lautopsie-devra-faire-la-lumiere-sur-la-mort-de-cherif-diene_2031746.html",
@@ -33,6 +59,24 @@
   "id": "ad23cd5f3cf1",
   "titre": "Bargny : le chef de l’État exprime sa compassion aux victimes du drame maritime",
   "lien": "https://www.senenews.com/actualites/embouteillages-dautorites-a-bargny-le-samedi-de-toutes-les-promesses-apres-le-drame_608667.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-05T08:40:29+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après le déplacement du Premier ministre Al Aminou Lo mercredi, c'est au tour du chef de l'État de se rendre à Bargny. Bassirou Diomaye Faye est attendu ce samedi 5 décembre dans la commune, plongée dans le deuil depuis la disparition en mer de plus de 200 personnes qui tentaient de rallier…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "bargny"
+  ]
+ },
+ {
+  "id": "971d1d119e40",
+  "titre": "Embouteillage d’autorités à Bargny, le samedi de toutes les promesses après le drame",
+  "lien": "https://www.senenews.com/actualites/embouteillage-dautorites-a-bargny-le-samedi-de-toutes-les-promesses-apres-le-drame_608667.html",
   "source": "Senenews",
   "site_source": "https://www.senenews.com",
   "date": "2026-12-05T08:40:29+00:00",
@@ -718,6 +762,22 @@
   "categories": [
    "Actualité",
    "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "a631a4f3a864",
+  "titre": "Émigration : Ousmane Sonko dénonce les pratiques de la pêche industrielle",
+  "lien": "http://www.ndarinfo.com/Emigration-Ousmane-Sonko-denonce-les-pratiques-de-la-peche-industrielle_a47436.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-05T07:51:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En visite de condoléances à Bargny vendredi, le président de l'Assemblée nationale, Ousmane Sonko, a pointé le manque de perspective...",
+  "categories": [
+   "Actualité nationale"
   ]
  },
  {
@@ -77473,55 +77533,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Can Beach Soccer 2026, les Lions en quête d’un neuvième sacre continental Daouda Toumbou Sat, 11/28/2026 - 08:57"
- },
- {
-  "id": "6ade379c74b0",
-  "titre": "Seydi Gassama accuse Diomaye et Sonko d’avoir trahi le « don de soi » et évoque 76 morts",
-  "lien": "https://senego.com/seydi-gassama-accuse-diomaye-et-sonko-davoir-trahi-le-don-de-soi-et-evoque-76-morts_2028977.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-28T08:53:10+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Seydi Gassama reproche à Bassirou Diomaye Faye et Ousmane Sonko d’avoir trahi leur slogan du « don de soi pour la patrie » et évoque 76 décès.",
-  "categories": [
-   "Politique",
-   "Sénégal",
-   "Société",
-   "76 décès",
-   "Bassirou diomaye Faye"
-  ]
- },
- {
-  "id": "58f6039817d5",
-  "titre": "Trafic de médicaments : les Douanes frappent fort au large de Djifer, 146 millions FCFA",
-  "lien": "https://senego.com/trafic-de-medicaments-les-douanes-frappent-fort-au-large-de-djifer-146-millions-fcfa_2028970.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-28T08:52:29+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La Brigade maritime des Douanes de Joal a réalisé une importante saisie de médicaments illicites au large de Djifer, lors d’une opération de surveillance maritime menée en début de semaine. Selon la Direction générale des Douanes, 1 700 kilogrammes de médicaments, d’une contrevaleur estimée à 146…",
-  "categories": [
-   "Société",
-   "Vedette"
-  ]
- },
- {
-  "id": "359fd557ed62",
-  "titre": "Les Piques de l'As de ce samedi 28 novembre 2026",
-  "lien": "https://www.seneplus.com/article/les-piques-de-las-de-ce-samedi-28-novembre-2026",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-28T08:51:33+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les Piques de l'As de ce samedi 28 novembre 2026 Daouda Toumbou Sat, 11/28/2026 - 08:51"
  }
 ]
