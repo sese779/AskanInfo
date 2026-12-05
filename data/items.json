@@ -1,5 +1,75 @@
 [
  {
+  "id": "7c07c9035c9d",
+  "titre": "Dernière minute : Deux Sénégalais arrêtés en marge de la Présidentielle en Gambie",
+  "lien": "https://www.senenews.com/actualites/derniere-minute-deux-senegalais-arretes-en-marge-de-la-presidentielle-en-gambie_608708.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-05T17:54:39+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ibrahima Diallo, ancien chef de la Cellule Média et Communication du BIC-GOUV, et Abdoulaye Dione, journaliste, ont été arrêtés à Banjul ce samedi 5 décembre 2026, jour du scrutin présidentiel en Gambie. Les raisons officielles de leur interpellation restent inconnues, mais l'affaire a déjà pris…",
+  "categories": [
+   "Afrique - Actualité",
+   "Sénégal - Actualités",
+   "Société",
+   "gambie"
+  ]
+ },
+ {
+  "id": "91fdf1d6d8f3",
+  "titre": "Gambie : les électeurs votent dans le calme pour départager Barrow et Darboe",
+  "lien": "https://senego.com/gambie-les-electeurs-votent-dans-le-calme-pour-departager-barrow-et-darboe_2031891.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-05T17:52:39+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Près de dix ans après la fin de la dictature de Yahya Jammeh, les Gambiens élisent leur président samedi lors d’un scrutin à un tour qui pourrait être serré : Adama Barrow, au pouvoir et candidat à un troisième mandat, affronte notamment l’opposant historique Ousainou Darboe. Plus de 1,1 million…",
+  "categories": [
+   "Actualités",
+   "International",
+   "Election",
+   "gambie"
+  ]
+ },
+ {
+  "id": "c2fd0f03ac2f",
+  "titre": "Premier League : Ibrahim Mbaye sauve Aston Villa",
+  "lien": "https://www.seneweb.com/fr/news/Sport/premier-league-ibrahim-mbaye-sauve-aston-villa_n_999005625.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-05T17:52:14+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Mené (3-0) à la mi-temps par Crystal Palace, Aston Villa a réussi à arracher le match nul en seconde période(3-3)"
+ },
+ {
+  "id": "7d7fc0a40de1",
+  "titre": "« C’est lui » : Lirou Diane révèle le nom du lutteur qui serait derrière sa chute de Balla Gaye 2",
+  "lien": "https://www.senenews.com/actualites/sport/lamb-sport/cest-lui-lirou-diane-revele-le-nom-du-lutteur-qui-serait-derriere-sa-chute-de-balla-gaye-2_608706.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-05T17:50:55+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À 40 ans, Balla Gaye 2 vient d'essuyer la huitième défaite de sa carrière. Un nouveau revers qui vient assombrir davantage le parcours du Lion de Guédiawaye, confronté à de nombreux défis pour retrouver son meilleur niveau sur le ring. Mais cette défaite contre Ada Fass serait particulièrement…",
+  "categories": [
+   "Lamb",
+   "Sénégal - Actualités",
+   "BALLA GAYE 2",
+   "Lirou Diane"
+  ]
+ },
+ {
   "id": "6456bc28fa6b",
   "titre": "Chantage et diffusion de vidéos intimes : la DSC défère un suspect au parquet",
   "lien": "https://senego.com/chantage-et-diffusion-de-videos-intimes-la-dsc-defere-un-suspect-au-parquet_2031894.html",
@@ -309,6 +379,19 @@
   "categories": [
    "Société"
   ]
+ },
+ {
+  "id": "2af7021ce0cb",
+  "titre": "Crash d’un F-16 près du détroit d’Ormuz : Washington et Téhéran se rejettent la responsabilité",
+  "lien": "http://fr.africanews.com/2026/12/05/crash-dun-f-16-pres-du-detroit-dormuz-washington-et-teheran-se-rejettent-la-responsabilite/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-05T16:59:37+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un avion de combat américain F-16 s’est écrasé vendredi 4 décembre au large des côtes d’Oman, à proximité du détroit d’Ormuz. Son pilote, qui a pu s’éjecter, a été secouru et se trouve en bonne santé."
  },
  {
   "id": "2d7dfc71db10",
@@ -76996,31 +77079,5 @@
    "Equipe nationale Football",
    "Football"
   ]
- },
- {
-  "id": "dabc99d21579",
-  "titre": "Allemagne: le Bayern au ralenti à Hambourg (0-0), Kimmich voit rouge",
-  "lien": "https://www.seneweb.com/fr/news/Sport/allemagne-le-bayern-au-ralenti-a-hambourg-0-0-kimmich-voit-rouge_n_999004943.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-28T17:53:21+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Bayern a enchaîné samedi un troisième match sans victoire, accroché sur la pelouse de Hambourg (0-0)..."
- },
- {
-  "id": "83399f97b0b4",
-  "titre": "À quoi sert le Fonds monétaire international (FMI) ?",
-  "lien": "https://www.enqueteplus.com/content/%C3%A0-quoi-sert-le-fonds-mon%C3%A9taire-international-fmi",
-  "source": "EnQuête",
-  "site_source": "https://www.enqueteplus.com",
-  "date": "2026-11-28T17:53:12+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À quoi sert le Fonds monétaire international (FMI) ? Quand la mission du FMI a annoncé le 1er septembre 2026 un accord avec le gouvernement du Sénégal, les partisans d’un tel accord ont poussé un grand ouf de soulagement. Après avoir résisté pendant plusieurs mois, le Sénégal avait fini par…"
  }
 ]
