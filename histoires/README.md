@@ -48,3 +48,8 @@ ne pas insister, espacer les appels, s'identifier avec un User-Agent générique
 3. Automatisation (épisodes dans un dossier, fabrication par GitHub Actions, page de
    téléchargement avec légende et crédits), puis liste d'épisodes : procès Habré, Joola,
    Me Babacar Sèye, Gorée, Lat Dior…
+
+## Photos fournies par le propriétaire
+Le propriétaire a confirmé (5 décembre 2026) disposer des droits d'utilisation des photos qu'il a
+fournies (séries Thiaroye et Omar Blondin Diop). Elles sont créditées « droits réservés (fournie
+par AskanInfo) » dans `photos/credits.json` ; remplacer par l'auteur ou la source dès qu'ils sont connus.
