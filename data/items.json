@@ -1,5 +1,18 @@
 [
  {
+  "id": "bf0c29ec1323",
+  "titre": "Les réactions à l’exécution de Nidal Hasan par peloton militaire au Texas : « Il nous a tiré dessus avec une arme, c’est comme ça qu’il est parti »",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/06/les-reactions-a-l-execution-de-nidal-hasan-par-peloton-militaire-au-texas-il-nous-a-tire-dessus-avec-une-arme-c-est-comme-ca-qu-il-est-parti_6818695_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-06T01:18:23+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Malgré plusieurs recours présentés devant la justice, l’auteur de l’attentat mortel sur une base militaire du Texas en 2009 a été fusillé par plusieurs soldats, samedi, devant des proches de victimes et des survivants de l’attaque."
+ },
+ {
   "id": "31399144a851",
   "titre": "Présidentielle en Gambie : À Banjul, Adama Barrow passe de 62,29 % en 2021 à 38,6 % en 2026",
   "lien": "https://www.dakaractu.com/Presidentielle-en-Gambie-A-Banjul-Adama-Barrow-passe-de-6229-en-2021-a-386-en-2026_a278899.html",
@@ -135,6 +148,22 @@
    "Sports",
    "Dakar SC",
    "Ligue 1 sénégalaise"
+  ]
+ },
+ {
+  "id": "37db9e6838db",
+  "titre": "États-Unis : Trump salue l’exécution de l’auteur de l’attaque meurtrière de Fort Hood",
+  "lien": "https://www.leral.net/Etats-Unis-Trump-salue-l-execution-de-l-auteur-de-l-attaque-meurtriere-de-Fort-Hood_a412588.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-06T00:30:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président américain Donald Trump a réagi à l’exécution par peloton d’exécution de l’auteur d’une attaque meurtrière contr...",
+  "categories": [
+   "International"
   ]
  },
  {
@@ -76502,18 +76531,5 @@
    "angers",
    "football sénégalais"
   ]
- },
- {
-  "id": "40184fe10a1c",
-  "titre": "Lutte-Balla Gaye 2 et Ada Fass : Radiographie des palmarès des deux protagonistes",
-  "lien": "https://www.seneweb.com/fr/news/Sport/lutte-balla-gaye-2-et-ada-fass-radiographie-des-palmares-des-deux-protagonistes_n_999004975.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-29T01:42:22+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À l’heure de leur confrontation, Balla Gaye 2 et Ada Fass présentent deux parcours qui témoignent de leur vécu dans l’arène."
  }
 ]
