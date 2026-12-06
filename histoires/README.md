@@ -1,6 +1,6 @@
 # Askan Histoires (prototype)
 
-Second compte TikTok, séparé d'AskanInfo : de grands récits de l'histoire du Sénégal,
+Second compte TikTok, séparé d'AskanInfo : de grands récits de l'histoire du Sénégal et de l'Afrique,
 en vidéo verticale (photos d'archives libres avec zoom lent, voix de synthèse,
 sous-titres). Ce dossier n'est pas publié sur askaninfo.com.
 
@@ -53,3 +53,6 @@ ne pas insister, espacer les appels, s'identifier avec un User-Agent générique
 Le propriétaire a confirmé (5 décembre 2026) disposer des droits d'utilisation des photos qu'il a
 fournies (séries Thiaroye et Omar Blondin Diop). Elles sont créditées « droits réservés (fournie
 par AskanInfo) » dans `photos/credits.json` ; remplacer par l'auteur ou la source dès qu'ils sont connus.
+
+## Périmètre (décision du 6 décembre 2026)
+Askan Histoires ne se limite pas au Sénégal : grands récits de toute l'Afrique (exemple : Thomas Sankara).
