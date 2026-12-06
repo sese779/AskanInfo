@@ -6,6 +6,8 @@ sources:
   - "Encyclopædia Universalis, « Sankara Thomas (1949-1987) »"
   - "Burkina24, « 29 juillet 1987 : le discours sur la dette de Thomas Sankara »"
   - "Thomas Sankara, « Un front uni contre la dette » (transcription, thomassankara.net)"
+  - "Élysée, allocution de François Mitterrand au dîner offert par le président Sankara, Ouagadougou, 17 novembre 1986 (texte officiel)"
+  - "BBC, via Wikipédia : le discours de Sankara sur les visites de Botha et Savimbi"
   - "RFI via AllAfrica, « Révolution démocratique et populaire : 43 ans après »"
 plans:
   - grand: "Il a changé jusqu'au nom de son pays."
@@ -23,6 +25,12 @@ plans:
   - date: "1986"
     voix: "Le gouvernement se fixe un objectif simple : deux repas et dix litres d'eau par jour pour chaque habitant. Il affirme l'avoir atteint en 1986."
   - voix: "Mais la révolution a aussi sa face sombre. Les Comités de défense de la révolution sont accusés d'abus, et des opposants sont réprimés."
+  - date: "17 nov. 1986"
+    voix: "Le 17 novembre 1986, le président français François Mitterrand est reçu à Ouagadougou. Au dîner officiel, Sankara lui reproche d'avoir laissé venir en France le président sud-africain de l'apartheid, Pieter Botha, et le chef rebelle angolais Jonas Savimbi."
+  - grand: "« Un homme un peu dérangeant »"
+    haut: "François Mitterrand, 17 novembre 1986"
+    voix: "Mitterrand lui répond : c'est un homme un peu dérangeant, le président Sankara. Avec lui, il n'est pas facile de dormir en paix. Il admire ses qualités, mais juge qu'il va plus loin qu'il ne faut."
+    sans_sous_titres: true
   - date: "29 juillet 1987"
     voix: "Le 29 juillet 1987, à Addis-Abeba, il appelle les pays africains à refuser ensemble de payer la dette. Et il prévient : si le Burkina Faso refuse seul, je ne serai pas là à la prochaine conférence."
   - grand: "Moins de trois mois plus tard, il est assassiné."

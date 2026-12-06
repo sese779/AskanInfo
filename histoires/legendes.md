@@ -201,9 +201,9 @@ Voix de synthèse.
 **Titre YouTube :** Thomas Sankara : la révolution du Burkina Faso (2/3) | Askan Histoires
 
 ```
-La Haute-Volta devient le Burkina Faso, le pays des hommes intègres. Renault 5 pour les ministres, droits des femmes, discours sur la dette… mais aussi des abus et des opposants réprimés. Partie 2/3
+La Haute-Volta devient le Burkina Faso, le pays des hommes intègres. Renault 5 pour les ministres, droits des femmes, face-à-face avec Mitterrand en 1986, discours sur la dette… mais aussi des abus et des opposants réprimés. Partie 2/3
 
-Sources : Wikipédia, Encyclopædia Universalis, Burkina24, thomassankara.net, RFI.
+Sources : Wikipédia, Encyclopædia Universalis, Élysée (allocution de F. Mitterrand, 17 novembre 1986), Burkina24, thomassankara.net, RFI.
 Photos : Ernest Harsch, The Militant ; CIA (domaine public, Wikimedia Commons).
 Voix de synthèse.
 
