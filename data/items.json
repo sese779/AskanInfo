@@ -1,5 +1,114 @@
 [
  {
+  "id": "72c01c99b13a",
+  "titre": "De saint Nicolas à Santa Claus, le Père Noël sous tous ses avatars",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/06/de-saint-nicolas-a-santa-claus-le-pere-noel-sous-tous-ses-avatars_6155575_3211.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-06T04:00:20+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des croisades à Coca-Cola, le mythe a connu de multiples métamorphoses à travers ses péréginations."
+ },
+ {
+  "id": "6a6ae25242bf",
+  "titre": "Burkina Faso: le gouvernement reprend la main sur la filière coton",
+  "lien": "https://www.rfi.fr/fr/afrique/20261206-burkina-faso-le-gouvernement-reprend-la-main-sur-la-fili%C3%A8re-coton",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-06T03:49:10+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que les zones de production jusqu'alors gérées par la Sofitex et la Socoma vont passer sous sa coupe, celui-ci entend aussi être à la manoeuvre sur la question des prix ainsi que sur toutes les étapes qui vont de la collecte à la délivrance des licences d'exportation. Objectif: augmenter la…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "8431d22f2344",
+  "titre": "RDC: le chef de l'État procède à une réorganisation du haut commandement des FARDC",
+  "lien": "https://www.rfi.fr/fr/afrique/20261206-rdc-le-chef-de-l-%C3%A9tat-proc%C3%A8de-%C3%A0-une-r%C3%A9organisation-du-haut-commandement-des-fardc",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-06T03:48:50+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Félix Tshisekedi a notamment décidé de nommer trois adjoints au chef d’état-major général qui auront chacun sous leur autorité directe la responsabilité d’une vaste zone opérationnelle dans l'est du pays en proie à la violence. L'objectif de cette nouvelle architecture semble être de rapprocher le…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "8ee2443bc1de",
+  "titre": "L'Algérie et l'Allemagne poursuivent le renforcement de leur partenariat économique",
+  "lien": "https://www.rfi.fr/fr/afrique/20261206-l-alg%C3%A9rie-et-l-allemagne-poursuivent-le-renforcement-de-leur-partenariat-%C3%A9conomique",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-06T03:48:31+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après la visite d'État du président algérien Abdelmadjid Tebboune en Allemagne en juillet dernier, un délégation de 14 entreprises allemandes s'est rendue à Alger cette semaine pour rencontrer les principales institutions économiques du pays. L'occasion pour elles aussi de conclure de nouveaux…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "17a80a16a8f4",
+  "titre": "Ghana: face à la multiplication des Chinois arrêtés pour extraction minière illégale, Accra en appelle à Pékin",
+  "lien": "https://www.rfi.fr/fr/afrique/20261206-ghana-face-%C3%A0-la-multiplication-des-chinois-arr%C3%AAt%C3%A9s-pour-extraction-mini%C3%A8re-ill%C3%A9gale-accra-en-appelle-%C3%A0-p%C3%A9kin",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-06T03:47:55+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que plusieurs ressortissants chinois ont été arrêtés pour leur implication dans cette activité clandestine aux conséquences économiques, environnementales et sanitaires néfastes, Accra interpelle Pékin et compte sur sa coopération pour démanteler les réseaux qui l'alimentent.",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "e85352f54f23",
+  "titre": "DGCAF : expropriation, cadastre, droits fonciers… les missions de la nouvelle direction",
+  "lien": "https://www.leral.net/DGCAF-expropriation-cadastre-droits-fonciers-les-missions-de-la-nouvelle-direction_a412591.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-06T03:40:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Placée sous l'autorité du ministre chargé des Domaines, la DGCAF prépare et met en œuvre la politique de l'État en matièr...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "63b441a8cbdd",
+  "titre": "Réforme foncière : pourquoi l'État retire les Domaines et le Cadastre à la DGID",
+  "lien": "https://www.leral.net/Reforme-fonciere-pourquoi-l-Etat-retire-les-Domaines-et-le-Cadastre-a-la-DGID_a412590.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-06T03:10:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le rapport de présentation signé par le ministre de l'Économie, des Finances et du Plan, Cheikh Diba, justifie la création de l...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
   "id": "1536bbd21472",
   "titre": "Foncier : le décret n° 2026-2668 crée la Direction générale des Domaines, du Cadastre et des Affaires foncières",
   "lien": "https://www.leral.net/Foncier-le-decret-n-2026-2668-cree-la-Direction-generale-des-Domaines-du-Cadastre-et-des-Affaires-foncieres_a412589.html",
@@ -76420,112 +76529,5 @@
   "categories": [
    "Afrique"
   ]
- },
- {
-  "id": "a450383c6da7",
-  "titre": "La CEEAC confirme le départ du Rwanda de l’organisation régionale",
-  "lien": "https://www.rfi.fr/fr/afrique/20261129-la-ceeac-confirme-le-d%C3%A9part-du-rwanda-de-l-organisation-r%C3%A9gionale",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-29T04:01:46+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "C'est désormais officiel : le Rwanda ne fera plus partie de la Communauté économique des États de l'Afrique centrale (CEEAC). Kigali avait annoncé son retrait de l'organisation en juin 2025, l'accusant de pencher du côté de Kinshasa dans le conflit qui oppose les deux pays dans l'est de la RDC.…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "b1e91b6daa05",
-  "titre": "Sénégal: l'Assemblée nationale veut enquêter sur 22 ans de gestion de plusieurs institutions",
-  "lien": "https://www.rfi.fr/fr/afrique/20261129-s%C3%A9n%C3%A9gal-l-assembl%C3%A9e-nationale-veut-enqu%C3%AAter-sur-22-ans-de-gestion-de-plusieurs-institutions",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-29T04:01:39+00:00",
-  "rubrique": "Politique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président de l'Assemblée nationale au Sénégal, Ousmane Sonko, veut faire la lumière sur la gestion de plusieurs institutions depuis 22 ans. Le leader du parti politique Pastef, majoritaire à l’assemblée nationale, annonce quatre propositions de résolution pour créer des commissions d’enquête…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "43325f0b4ffd",
-  "titre": "Elections parlementaires en Espagne : le risque d’une entrée de l’extrême droite au gouvernement",
-  "lien": "https://www.lemonde.fr/international/article/2026/11/29/elections-parlementaires-en-espagne-le-risque-d-une-entree-de-l-extreme-droite-au-gouvernement_6816223_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-29T04:00:20+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les Espagnols sont appelés à voter dimanche 29 novembre pour renouveler les deux chambres du Parlement, au terme d’une campagne particulièrement tendue. Un scrutin aux allures de référendum sur l’avenir du socialiste Pedro Sanchez comme premier ministre."
- },
- {
-  "id": "bb3a036fea06",
-  "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
-  "lien": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-29T04:00:09+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est. Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à…"
- },
- {
-  "id": "fad5d5eef1e2",
-  "titre": "Guinée: le FMI veut rassurer sur une éventuelle réduction des subventions aux carburants",
-  "lien": "https://www.rfi.fr/fr/afrique/20261129-guin%C3%A9e-le-fmi-veut-rassurer-sur-une-%C3%A9ventuelle-r%C3%A9duction-des-subventions-aux-carburants",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-29T03:45:17+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En Guinée, le nouveau programme économique conclu avec le Fonds monétaire international (FMI) suscite déjà des interrogations, notamment sur une éventuelle réduction des subventions aux carburants et à l'électricité. Le représentant résidant du FMI, Nérée Noumon, a tenu à rassurer. Selon lui,…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "a864cdf2ce05",
-  "titre": "Aniela Munteanu et Joachim Marx sacrés à Dakar avant la J60 à élimination directe",
-  "lien": "https://senego.com/aniela-munteanu-et-joachim-marx-sacres-a-dakar-avant-la-j60-a-elimination-directe_2029252.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-29T03:37:44+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La Française Aniela Munteanu et le Canadien Joachim Marx ont remporté les finales de simple du Sénégal World Tennis Tour. La J60 débute le 30 novembre à Dakar.",
-  "categories": [
-   "Autres sports",
-   "Dakar",
-   "Sénégal",
-   "Sports",
-   "Aniela Munteanu"
-  ]
- },
- {
-  "id": "461edae9e68f",
-  "titre": "Cisjordanie occupée : l’armée israélienne tue un Palestinien au cours d’un affrontement près de Naplouse",
-  "lien": "https://www.lemonde.fr/international/article/2026/11/29/cisjordanie-occupee-l-armee-israelienne-tue-un-palestinien-au-cours-d-un-affrontement-pres-de-naplouse_6816187_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-29T03:08:00+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La victime, âgée de 57 ans, selon le ministère de la santé palestinien, a été abattue dans le village de Madama, dans le nord du territoire."
  }
 ]
