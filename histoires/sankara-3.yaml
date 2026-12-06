@@ -10,6 +10,7 @@ sources:
 plans:
   - grand: "15 octobre 1987, Ouagadougou."
     haut: "Thomas Sankara · partie 3 sur 3"
+    photo: sankara-1987
     voix: "Quinze octobre 1987, à Ouagadougou. Voici la dernière partie de l'histoire de Thomas Sankara."
     sans_sous_titres: true
   - date: "15 oct. 1987"
@@ -20,9 +21,11 @@ plans:
     voix: "En 2015, ses restes sont exhumés pour l'enquête. Le procès de son assassinat s'ouvre à Ouagadougou en octobre 2021."
   - date: "6 avril 2022"
     voix: "Le 6 avril 2022, le tribunal militaire condamne Blaise Compaoré à la prison à perpétuité, par contumace. Le chef présumé du commando, Hyacinthe Kafando, et le général Gilbert Diendéré reçoivent la même peine."
-  - date: "23 fév. 2023"
+  - haut: "Mémorial Thomas-Sankara, Ouagadougou"
+    photo: sankara-memorial
     voix: "Le 23 février 2023, Sankara et ses compagnons sont inhumés au Conseil de l'Entente, là où ils ont été tués. Sa famille désapprouvait le choix de ce lieu."
-  - voix: "Aujourd'hui, Thomas Sankara reste une icône pour une partie de la jeunesse africaine. On l'appelle souvent le Che africain."
+  - photo: sankara-graffiti
+    voix: "Aujourd'hui, Thomas Sankara reste une icône pour une partie de la jeunesse africaine. On l'appelle souvent le Che africain."
   - grand: "Abonnez-vous pour la prochaine histoire"
     voix: "C'était Askan Histoires. Abonnez-vous pour ne pas manquer la prochaine histoire."
     sans_sous_titres: true

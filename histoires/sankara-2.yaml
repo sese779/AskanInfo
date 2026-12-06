@@ -10,12 +10,16 @@ sources:
 plans:
   - grand: "Il a changé jusqu'au nom de son pays."
     haut: "Thomas Sankara · partie 2 sur 3"
+    photo: sankara-harlem
     voix: "Il a changé jusqu'au nom de son pays. Voici la deuxième partie de l'histoire de Thomas Sankara."
     sans_sous_titres: true
   - date: "4 août 1984"
     voix: "Pour le premier anniversaire de la révolution, la Haute-Volta devient le Burkina Faso : le pays des hommes intègres."
-  - voix: "Le train de vie de l'État est réduit. Les ministres roulent en Renault 5, et les salaires des fonctionnaires sont ponctionnés."
-  - voix: "Pour les femmes, l'excision est interdite, la dot supprimée. Un jour, il demande même aux hommes d'aller faire le marché."
+  - haut: "Harlem, New York, 1984"
+    photo: sankara-harlem
+    voix: "Le train de vie de l'État est réduit. Les ministres roulent en Renault 5, et les salaires des fonctionnaires sont ponctionnés."
+  - photo: sankara-1984
+    voix: "Pour les femmes, l'excision est interdite, la dot supprimée. Un jour, il demande même aux hommes d'aller faire le marché."
   - date: "1986"
     voix: "Le gouvernement se fixe un objectif simple : deux repas et dix litres d'eau par jour pour chaque habitant. Il affirme l'avoir atteint en 1986."
   - voix: "Mais la révolution a aussi sa face sombre. Les Comités de défense de la révolution sont accusés d'abus, et des opposants sont réprimés."

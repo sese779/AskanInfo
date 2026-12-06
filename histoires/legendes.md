@@ -179,3 +179,47 @@ Voix de synthèse.
 
 #Senghor #Sénégal #Histoire #Francophonie #AcadémieFrançaise #AskanHistoires #AskanInfo
 ```
+
+---
+
+## Thomas Sankara (1/3) : le capitaine
+
+**Titre YouTube :** Thomas Sankara, le capitaine devenu président (1/3) | Askan Histoires
+
+```
+Né à Yako en 1949, officier formé à Madagascar, démissionnaire en direct à la télévision : « Malheur à ceux qui bâillonnent le peuple ! ». Le 4 août 1983, à 33 ans, Thomas Sankara prend la tête de la Haute-Volta. Partie 1/3
+
+Sources : Wikipédia, Encyclopædia Britannica, Encyclopædia Universalis, BlackPast.
+Photos : The Militant (Sam Manuel), CIA (domaine public, Wikimedia Commons).
+Voix de synthèse.
+
+#ThomasSankara #BurkinaFaso #Afrique #Histoire #AskanHistoires #AskanInfo
+```
+
+## Thomas Sankara (2/3) : la révolution
+
+**Titre YouTube :** Thomas Sankara : la révolution du Burkina Faso (2/3) | Askan Histoires
+
+```
+La Haute-Volta devient le Burkina Faso, le pays des hommes intègres. Renault 5 pour les ministres, droits des femmes, discours sur la dette… mais aussi des abus et des opposants réprimés. Partie 2/3
+
+Sources : Wikipédia, Encyclopædia Universalis, Burkina24, thomassankara.net, RFI.
+Photos : Ernest Harsch, The Militant ; CIA (domaine public, Wikimedia Commons).
+Voix de synthèse.
+
+#ThomasSankara #BurkinaFaso #Afrique #Histoire #Dette #AskanHistoires #AskanInfo
+```
+
+## Thomas Sankara (3/3) : 15 octobre 1987
+
+**Titre YouTube :** L'assassinat de Thomas Sankara et le procès de 2022 (3/3) | Askan Histoires
+
+```
+15 octobre 1987 : Thomas Sankara et douze compagnons sont tués à Ouagadougou. Trente-cinq ans plus tard, Blaise Compaoré est condamné par contumace à la perpétuité. Partie 3/3
+
+Sources : Wikipédia, Al Jazeera, Burkina24, AllAfrica, Koaci.
+Photos (Wikimedia Commons) : Ernest Harsch, The Militant ; Lamine Traoré, VOA (domaine public) ; EKokou (CC BY-SA 4.0).
+Voix de synthèse.
+
+#ThomasSankara #BurkinaFaso #Afrique #Histoire #Justice #AskanHistoires #AskanInfo
+```
