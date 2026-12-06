@@ -223,3 +223,17 @@ Voix de synthèse.
 
 #ThomasSankara #BurkinaFaso #Afrique #Histoire #Justice #AskanHistoires #AskanInfo
 ```
+
+## Sankara face à Mitterrand (épisode spécial)
+
+**Titre YouTube :** Sankara face à Mitterrand : le discours de Ouagadougou (1986) | Askan Histoires
+
+```
+17 novembre 1986, Ouagadougou. Devant François Mitterrand, Thomas Sankara dénonce la venue en France de Pieter Botha et Jonas Savimbi : « la France si belle et si propre… ». La réponse de Mitterrand : « un homme un peu dérangeant ». Épisode spécial
+
+Sources : texte du discours de Thomas Sankara (La Nouvelle Tribune), allocution de François Mitterrand (Élysée), London Review of Books, Wikipédia.
+Photos : The Militant (Sam Manuel, Ernest Harsch), CIA (domaine public, Wikimedia Commons).
+Voix de synthèse.
+
+#ThomasSankara #Mitterrand #BurkinaFaso #Afrique #Histoire #AskanHistoires #AskanInfo
+```
