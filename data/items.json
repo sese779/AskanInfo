@@ -1,5 +1,625 @@
 [
  {
+  "id": "d82063f172e8",
+  "titre": "Fidèles, ministres, sécurocrates… Au Bénin, sur qui s’appuie Patrice Talon pour diriger le Sénat ?",
+  "lien": "https://www.jeuneafrique.com/1867126/politique/fideles-ministres-securocrates-au-benin-sur-qui-sappuie-patrice-talon-pour-diriger-le-senat/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-06T12:25:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien chef de l’État, qui a pris la tête de la chambre haute du Parlement en août dernier, devrait continuer d’influer sur la vie politique béninoise. Il compte pour cela sur des personnalités politiques qui lui sont restées loyales."
+ },
+ {
+  "id": "003eb9ef5160",
+  "titre": "Gambie : Découvrez pourquoi les journalistes sénégalais Ibrahima Diallo et Abdoulaye Dione ont été arrêtés",
+  "lien": "https://senego.com/gambie-decouvrez-pourquoi-les-journalistes-senegalais-ibrahima-diallo-et-abdoulaye-dione-ont-ete-arretes_2032028.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-06T12:05:33+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les raisons de l’arrestation d’Ibrahima Diallo, ancien chef de la Cellule Média et Communication du BIC-GOUV, et du journaliste Abdoulaye Dione, interpellés jeudi à Banjul, commencent à se préciser. Selon des informations rapportées par Seneweb, visité par Senego, les deux hommes auraient été…",
+  "categories": [
+   "Actualités",
+   "Afrique",
+   "International",
+   "Médias",
+   "Politique"
+  ]
+ },
+ {
+  "id": "cb5e5cc447b1",
+  "titre": "Officiel : Par décret, le président Bassirou Diomaye Faye valide la nomination du Dr Assane Yade",
+  "lien": "https://www.senenews.com/actualites/officiel-par-decret-le-president-bassirou-diomaye-faye-valide-la-nomination-du-dr-assane-yade_608736.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-06T12:02:48+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "C'est désormais officiel. Par décret, le président de la République, Bassirou Diomaye Faye, a confirmé la nomination du Dr Assane Yade au poste de directeur de l'Hôpital Ndamatou de Touba. Il succède à Ibrahima Tito Tamba. Titulaire d'un doctorat en médecine et d'un master en management des…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Assane Yade"
+  ]
+ },
+ {
+  "id": "0c526346f0c5",
+  "titre": "Comité officiel des créanciers : pourquoi sa création est-elle importante pour le Sénégal ? (Par Oumar FÉDIOR)",
+  "lien": "https://lesoleil.sn/actualites/economie/comite-officiel-des-creanciers-pourquoi-sa-creation-est-elle-importante-pour-le-senegal-par-oumar-fedior/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-06T12:00:48+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les créanciers publics du Sénégal viennent de franchir une étape importante, en décidant de se regrouper au sein d’un comité officiel. Coprésidée par la Chine et la France, cette instance doit permettre de négocier avec Dakar les modalités de traitement de sa dette bilatérale. Mais pourquoi cette…",
+  "categories": [
+   "Chronique",
+   "Économie"
+  ]
+ },
+ {
+  "id": "37e37675a366",
+  "titre": "Présidentielle en Gambie : Les résultats partiels dévoilés, Adama Barrow creuse l’écart",
+  "lien": "https://www.senenews.com/actualites/politique/presidentielle-en-gambie-les-resultats-partiels-devoiles-adama-barrow-creuse-lecart_608734.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-06T11:56:02+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les nouveaux résultats attribués à la Commission électorale indépendante (IEC) pour le scrutin du samedi 5 décembre 2026 confirment la domination du président sortant dans deux circonscriptions supplémentaires. Adama Barrow arrive en tête à Sandu comme à Niamina East, mais les rapports de force y…",
+  "categories": [
+   "Afrique - Actualité",
+   "Politique",
+   "ADAMA BARROW",
+   "gambie"
+  ]
+ },
+ {
+  "id": "3ad42dcbd6be",
+  "titre": "Drame maritime à Bargny : Pape Djibril Fall réclame des mesures fortes pour la jeunesse",
+  "lien": "https://senego.com/drame-maritime-a-bargny-pape-djibril-fall-reclame-des-mesures-fortes-pour-la-jeunesse_2032026.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-06T11:55:58+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le député et leader du parti Les Serviteurs, Pape Djibril Fall, s’est rendu à Bargny pour présenter ses condoléances aux familles endeuillées par la tragédie maritime. Face à ce drame, le parlementaire a réitéré son appel à un deuil national et à la mise en berne du drapeau national. « C’est une…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Bargny",
+   "Pape Djibril Fall"
+  ]
+ },
+ {
+  "id": "a4550bafdede",
+  "titre": "​Abass Ndao : des soupçons de détournement de 50 millions de FCFA au cœur d’une question écrite",
+  "lien": "https://www.pressafrik.com/​Abass-Ndao-des-soupcons-de-detournement-de-50-millions-de-FCFA-au-coeur-d-une-question-ecrite_a315622.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-06T11:53:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le député Guy Marius Sagna a interpellé le gouvernement du Sénégal sur la nomination du nouvea... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "646490e97483",
+  "titre": "Après \"Papicha\" et \"Houria\", Mounia Meddour est de retour avec \"Malika\"",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-apr%C3%A8s-papicha-et-houria-mounia-meddour-est-de-retour-avec-malika",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-06T11:51:16+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Elle a décroché un César pour son premier film, \"Papicha\", en 2020. Depuis, elle n'a pas cessé de filmer des femmes libres qui, chacune à leur manière, ont trouvé dans l'art un espace de résistance. Dans \"Malika\", elle retrace le destin hors du commun de Malika Bellaribi, une chanteuse lyrique née…"
+ },
+ {
+  "id": "b629055beba9",
+  "titre": "Inclusion des enfants en situation de handicap : le consortium INIS inaugure un nouveau centre médico-éducatif à Touba",
+  "lien": "https://www.leral.net/Inclusion-des-enfants-en-situation-de-handicap-le-consortium-INIS-inaugure-un-nouveau-centre-medico-educatif-a-Touba_a412609.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-06T11:45:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le consortium INIS, regroupant l’ONG Enfant Soleil Monde et l’association Les Frères et Sœurs,...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "3f3bd06f1b4d",
+  "titre": "Bethléem : Noël entre espoir et relance économique",
+  "lien": "http://fr.africanews.com/2026/12/06/bethleem-noel-entre-espoir-et-relance-economique/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-06T11:43:42+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les festivités de Noël ont débuté samedi 5 décembre à Bethléem avec l’illumination du traditionnel sapin sur la place de la Mangeoire. Dans cette ville de Cisjordanie occupée, les célébrations suscitent l’espoir d’une reprise économique après plusieurs années de crise."
+ },
+ {
+  "id": "3198683c3fb0",
+  "titre": "Estonie : l'Otan s'entraîne à faire face à une éventuelle guerre avec la Russie",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-estonie-l-otan-s-entra%C3%AEne-%C3%A0-faire-face-%C3%A0-une-%C3%A9ventuelle-guerre-avec-la-russie",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-06T11:41:55+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Estonie organise actuellement l'entraînement militaire \"PIKNE\". Un millier de soldats de l'Otan sont déployés en terrain civil et dans les zones habitées jusqu'au 11 décembre. Des Français, des Britanniques et des Estoniens de la Ligue de défense, une organisation de combattants civils qui compte…"
+ },
+ {
+  "id": "c340c8111004",
+  "titre": "Après sa défaite face à Ada Ndakaru, Balla Gaye 2 pourrait manquer le face-à-face du 9 décembre",
+  "lien": "https://senego.com/apres-sa-defaite-face-a-ada-ndakaru-balla-gaye-2-pourrait-manquer-le-face-a-face-du-9-decembre_2032022.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-06T11:41:49+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La présence de Balla Gaye 2 au face-à-face du 9 décembre reste incertaine après sa défaite contre Ada Ndakaru. Le camp d’Ada Fass se dit prêt.",
+  "categories": [
+   "Lutte sénégalaise",
+   "Sénégal",
+   "Sports",
+   "Ada Fass",
+   "Ada Ndakaru"
+  ]
+ },
+ {
+  "id": "4eaf590691aa",
+  "titre": "Daouda Ba élu président de l’Association des Journalistes en Migration et Sécurité",
+  "lien": "https://www.seneweb.com/fr/news/M%C3%A9dias/daouda-ba-elu-president-de-lassociation-des-journalistes-en-migration-et-securite_n_999005671.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-06T11:41:14+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le journaliste de l’Agence de Presse Sénégalaise (APS), Daouda Ba, a été élu à la tête de l’Association des Journalistes en Migration et Sécurité du Sénégal (AJMS) pour un mandat de deux ans, à l’issu…"
+ },
+ {
+  "id": "2c316320f382",
+  "titre": "Elon Musk attaque Lewis Hamilton après ses critiques sur les inégalités et la fortune des milliardaires",
+  "lien": "https://www.leral.net/Elon-Musk-attaque-Lewis-Hamilton-apres-ses-critiques-sur-les-inegalites-et-la-fortune-des-milliardaires_a412608.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-06T11:41:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une passe d’armes a éclaté entre le septuple champion du monde de Formule 1 et le patron de Tesla et de SpaceX. Après avoi...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "8b3f2dff7748",
+  "titre": "Départ vers l’Espagne : Les nouvelles décisions de l’Union Européenne pour bloquer les arrivées",
+  "lien": "https://www.senenews.com/actualites/societe/depart-vers-lespagne-les-nouvelles-decisions-de-lunion-europeenne-pour-bloquer-les-arrivees_608732.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-06T11:40:39+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Espagne et l'Union européenne renforcent leur dispositif de contrôle des frontières en Afrique de l'Ouest. La Guardia Civil espagnole va bénéficier d'un financement de 11 235 000 euros pour maintenir ses agents dans sept pays, dont le Sénégal. L'annonce tombe alors que les pirogues se sont…",
+  "categories": [
+   "International",
+   "Société",
+   "union européenne"
+  ]
+ },
+ {
+  "id": "9f4fce66f786",
+  "titre": "Sextorsion au Sénégal : la cybercriminalité interpelle un suspect après des mois de chantage",
+  "lien": "https://www.leral.net/Sextorsion-au-Senegal-la-cybercriminalite-interpelle-un-suspect-apres-des-mois-de-chantage_a412607.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-06T11:40:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La Division spéciale de lutte contre la cybercriminalité (DSC) a déféré au parquet un individu accusé d’avoir exercé u...",
+  "categories": [
+   "Fait divers"
+  ]
+ },
+ {
+  "id": "1a652d91f379",
+  "titre": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-06T11:39:48+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La recrudescence des affrontements dans l’Est « perturbe grandement la réponse à Ebola en Ituri, au Haut-Uele et au Nord-Kivu », l’épicentre de l’épidémie où plus de 95 % des nouveaux cas sont signalés, a déclaré, dimanche, le chef de l’OMS."
+ },
+ {
+  "id": "730233e8534c",
+  "titre": "Présidentielle: Le Pen ne se représentera plus si elle est battue au printemps",
+  "lien": "https://www.dakaractu.com/Presidentielle-Le-Pen-ne-se-representera-plus-si-elle-est-battue-au-printemps_a278907.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-06T11:39:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La candidate du RN à l'Elysée Marine Le Pen, qui se présente pour la quatrième fois à la présidentielle, a assuré samedi qu'elle ne se représenterait pas si elle ne remportait pas les élections au printemps. \"Oui. Je pense que je peux vous le dire tranquillement\", a déclaré sur LCI la candidate du…",
+  "categories": [
+   "Actu"
+  ]
+ },
+ {
+  "id": "58e002fb583d",
+  "titre": "​Lutte contre la migration irrégulière : Banjul intercepte 88 migrants, dont 20 Sénégalais et 17 mineurs",
+  "lien": "https://www.pressafrik.com/​Lutte-contre-la-migration-irreguliere-Banjul-intercepte-88-migrants-dont-20-Senegalais-et-17-mineurs_a315621.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-06T11:37:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les forces de sécurité gambiennes ont intercepté 88 candidats... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "e7b031d55b38",
+  "titre": "Ndeye Codou Fall : « Écrire en wolof ne s’improvise pas »",
+  "lien": "https://www.seneweb.com/fr/news/Entretien/ndeye-codou-fall-ecrire-en-wolof-ne-simprovise-pas_n_999005670.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-06T11:36:50+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Directrice de la maison d’édition EJO-Édition et enseignante au CESTI, Ndeye Codou Fall plaide dans cet entretien accordé à Seneweb pour une place pleine et entière des langues nationales — à commence…"
+ },
+ {
+  "id": "6494371a287d",
+  "titre": "Mondiaux de natation : les Bleus en finale du relais 4x100 m quatre nages avec Marchand",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-mondiaux-de-natation-les-bleus-en-finale-du-relais-4x100-m-quatre-nages-avec-marchand",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-06T11:36:47+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Portés par Léon Marchand, les relayeurs français se sont qualifiés pour la finale du 4x100 m quatre nages des Mondiaux de natation en petit bassin, dimanche 6 décembre à Pékin. Le sportif a été acclamé par \"de nombreuses fans\", rapporte notre correspondant Baptiste Fallevoz."
+ },
+ {
+  "id": "a55c55fc817e",
+  "titre": "CAN Beach Soccer 2026 : Sénégal – Maroc, une finale électrique à Saly",
+  "lien": "https://wiwsport.com/2026/12/06/can-beach-soccer-2026-senegal-maroc-une-finale-electrique-a-saly/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-06T11:36:39+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Alors que la rivalité entre les deux pays bat son plein, le Sénégal et le Maroc se retrouvent en finale de la CAN Beach Soccer 2026 ce dimanche soir (18h30 GMT). Un choc qui sent la poudre. Bien plus qu’un match. Après une phase de poules aboutie (Ghana, Ouganda, Mozambique) et un…",
+  "categories": [
+   "Beach soccer",
+   "CAN",
+   "Equipe nationale Football"
+  ]
+ },
+ {
+  "id": "76e4f5f37d92",
+  "titre": "CAN Beach Soccer 2026 : le Sénégal vise un sixième sacre consécutif face au Maroc",
+  "lien": "https://www.leral.net/CAN-Beach-Soccer-2026-le-Senegal-vise-un-sixieme-sacre-consecutif-face-au-Maroc_a412606.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-06T11:34:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les Lions de la plage retrouvent le Maroc ce dimanche à Saly pour une finale historique. Devant leur public, les champions e...",
+  "categories": [
+   "Sport"
+  ]
+ },
+ {
+  "id": "d3eba1c7bc80",
+  "titre": "Migration vers les Canaries : les départs explosent, entre crise économique et absence de perspectives",
+  "lien": "https://www.leral.net/Migration-vers-les-Canaries-les-departs-explosent-entre-crise-economique-et-absence-de-perspectives_a412605.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-06T11:31:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après une période de recul, la route migratoire de l’Atlantique connaît une nouvelle flambée des arrivées aux îles Canaries. L...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "8d822bcb1883",
+  "titre": "Commune de Yoff : Les ressources propres passent de 131 à 458 millions de FCfa en 4 ans",
+  "lien": "https://lesoleil.sn/actualites/economie/commune-de-yoff-les-ressources-propres-passent-de-131-a-458-millions-de-fcfa-en-4-ans/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-06T11:30:46+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "S’il y a une commune qui semble respirer la santé financière, c’est bien celle de Yoff. Depuis quelques années, les ressources propres de la collectivité territoriale ont connu un bond de l’ordre de 250%. Cela a permis, selon le maire Seydina Issa Laye Samb, de prendre en charge les domaines…",
+  "categories": [
+   "Économie",
+   "commune",
+   "Economie",
+   "Seydina Issa Laye Samb",
+   "Yoff"
+  ]
+ },
+ {
+  "id": "eb4adab26cae",
+  "titre": "En Egypte, les livreuses à scooter, reflet de la précarisation croissante de la société",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/12/06/en-egypte-les-livreuses-a-scooter-reflet-de-la-precarisation-croissante-de-la-societe_6818804_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-06T11:30:08+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Exclusivement masculin à l’origine, le métier de livreur à deux-roues commence à se féminiser à cause de la crise économique. Au Caire, des femmes, souvent seules à subvenir aux besoins de leur famille, rejoignent les plateformes de livraison, sans véritable protection sociale ni garantie de…"
+ },
+ {
+  "id": "057183f363fe",
+  "titre": "Présidentielle en Gambie : Darboe domine à Brikama South, Almameh Gibba rafle trois circonscriptions du Foni",
+  "lien": "https://www.leral.net/Presidentielle-en-Gambie-Darboe-domine-a-Brikama-South-Almameh-Gibba-rafle-trois-circonscriptions-du-Foni_a412604.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-06T11:28:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les résultats communiqués par la Commission électorale indépendante révèlent des tendances contrastées dans plusieur...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "d24298edefd8",
+  "titre": "Nidal Hasan fusillé au Texas pour le meurtre de soldats américains",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-nidal-hasan-fusill%C3%A9-au-texas-pour-le-meurtre-de-soldats-am%C3%A9ricains",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-06T11:27:46+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'armée américaine a fusillé samedi 5 décembre l'auteur d'un attentat mortel contre des soldats sur une base militaire au Texas en 2009, recourant pour la première fois depuis 1945 à un peloton d'exécution."
+ },
+ {
+  "id": "4f5c8f908c54",
+  "titre": "Drame en mer à Bargny : Abdou Karim Sall conduit une délégation de Mbao pour présenter ses condoléances",
+  "lien": "https://www.dakaractu.com/Drame-en-mer-a-Bargny-Abdou-Karim-Sall-conduit-une-delegation-de-Mbao-pour-presenter-ses-condoleances_a278906.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-06T11:27:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une délégation de la commune de Mbao, conduite par Abdou Karim Sall, s’est rendue à Bargny samedi 5 décembre 2026 pour présenter ses condoléances aux familles endeuillées par le drame survenu en mer. Abdou Karim Sall indique que la délégation a été accueillie à la mairie de Bargny par des notables…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "e3eb10bff253",
+  "titre": "\"Ma famille a été assassinée en Ukraine. Ma mère en tient les troupes de Zelensky pour responsables. La vérité est plus complexe que cela\"",
+  "lien": "https://www.bbc.com/afrique/articles/cm930wjgnz4do?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-06T11:24:52+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La journaliste de la BBC, Anastasiya Gribanova, mène l'enquête pour découvrir qui a tué son père et ses grands-parents dans un village ukrainien occupé par les troupes russes."
+ },
+ {
+  "id": "08ea845fde6b",
+  "titre": "Fatoumata Bernadette Sonko veut intégrer les hommes victimes au débat sur les violences conjugales",
+  "lien": "https://senego.com/fatoumata-bernadette-sonko-veut-integrer-les-hommes-victimes-au-debat-sur-les-violences-conjugales_2032019.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-06T11:23:10+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’universitaire sénégalaise Fatoumata Bernadette Sonko demande de mieux prendre en compte les hommes victimes de violences conjugales et relève l’absence de services officiels pour les accompagner.",
+  "categories": [
+   "Contribution",
+   "Sénégal",
+   "Société",
+   "Dakar",
+   "Fatoumata Bernadette Sonko"
+  ]
+ },
+ {
+  "id": "07aaffcce5e0",
+  "titre": "Israël: annoncer un gouvernement ou poursuivre les tractations, l'heure du choix pour Eisenkot",
+  "lien": "https://www.france24.com/fr/info-en-continu/20261206-isra%C3%ABl-annoncer-un-gouvernement-ou-poursuivre-les-tractations-l-heure-du-choix-pour-eisenkot",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-06T11:15:29+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'ancien général israélien Gadi Eisenkot doit annoncer dimanche s'il a réussi à former un gouvernement ou s'il a besoin d'un délai supplémentaire pour continuer les tractations, alors que la réponse de potentiels partenaires de coalition ultra-orthodoxes juifs se fait attendre."
+ },
+ {
+  "id": "4d0873cb981b",
+  "titre": "Toilettes : Durée, téléphone, grosse commission… Les étonnantes habitudes des Français aux WC",
+  "lien": "https://www.seneweb.com/fr/news/International/toilettes-duree-telephone-grosse-commission-les-etonnantes-habitudes-des-francais-aux-wc_n_999005669.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-06T11:14:30+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un sondage révèle les habitudes inattendues des Français durant leurs 47 minutes quotidiennes passées aux toilettes, entre réunions de travail et peur de la grosse commissione petit coin porte décidément bien son nom."
+ },
+ {
+  "id": "27ecc3ec80a0",
+  "titre": "Jensen Huang sur le grill, l'Espagne vire à droite, Léon Marchand insatiable : la semaine en images",
+  "lien": "https://www.france24.com/fr/europe/20261206-jensen-huang-grill-espagne-vire-droite-l%C3%A9on-marchand-insatiable-semaine-images",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-06T11:13:57+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Retour sur les temps forts de l'actualité de la semaine écoulée et sur ses images les plus marquantes : le patron de Nvidia Jensen Huang sommé de s'expliquer devant le Congrès américain, la droite et l'extrême droite main dans la main en Espagne pour gouverner après leur percée aux législatives…",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "12230bbebb61",
+  "titre": "Marine Le Pen à Rome pour nouer de nouvelles alliances européennes",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-marine-le-pen-%C3%A0-rome-pour-nouer-de-nouvelles-alliances-europ%C3%A9ennes",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-06T11:13:43+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Favorite de l'élection présidentielle française, Marine Le Pen rencontre dimanche à Rome la Première ministre italienne, Giorgia Meloni, à la recherche d'alliances dans la droite européenne en cas de victoire."
+ },
+ {
+  "id": "99706c0df8a3",
+  "titre": "Présidentielle en Gambie : Darboe en tête à Brikama South, Gibba s’impose dans trois circonscriptions du Foni",
+  "lien": "https://www.seneweb.com/fr/news/Afrique/presidentielle-en-gambie-darboe-en-tete-a-brikama-south-gibba-simpose-dans-trois-circonscriptions-du-foni_n_999005668.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-06T11:10:30+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ousainu Darboe, candidat de l’UDP, arrive en tête à Brikama South avec 13 651 voix, selon les résultats communiqués par la Commission électorale indépendante (IEC)."
+ },
+ {
+  "id": "687f409982df",
+  "titre": "Liban : le Hezbollah assure qu'il continuera à manifester contre les autorités",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-liban-le-hezbollah-assure-qu-il-continuera-%C3%A0-manifester-contre-les-autorit%C3%A9s",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-06T11:08:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président libanais Joseph Aoun a mis en garde dimanche 6 décembre contre une escalade des tensions après plusieurs jours de manifestations de partisans du Hezbollah, qui, selon lui, sont sorties de leur \"cadre pacifique\"."
+ },
+ {
+  "id": "a3635d4b1e0b",
+  "titre": "​Conteneurs multipliés par six, connectivité en hausse de 129 % : la percée logistique de Lomé en Afrique de l'Ouest",
+  "lien": "https://www.pressafrik.com/​Conteneurs-multiplies-par-six-connectivite-en-hausse-de-129-la-percee-logistique-de-Lome-en-Afrique-de-l-Ouest_a315620.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-06T11:08:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Afrique de l'Ouest occupe une place centrale dans l... www.pressafrik.com",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "07ef97c6d7c1",
+  "titre": "Officiel : Par décret, le président Bassirou Diomaye Faye se sépare de Cheikh Biteye",
+  "lien": "https://www.senenews.com/actualites/officiel-par-decret-le-president-bassirou-diomaye-faye-se-separe-de-cheikh-biteye_608731.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-06T11:07:16+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a mis fin par décret aux fonctions de Cheikh Biteye à la tête du conseil d'administration de l'Agence sénégalaise d'électrification rurale (ASER). Il le remplace par Mouhamadou Diaité, inspecteur des Impôts et Domaines à la retraite. Cette…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Bassirou Diomaye Faye"
+  ]
+ },
+ {
+  "id": "d8cf4496af54",
+  "titre": "Gadi Eisenkot : un gouvernement attendu pour aujourd'hui",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-gadi-eisenkot-un-gouvernement-attendu-pour-aujourd-hui",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-06T11:05:01+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Heures cruciales pour Gadi Eisenkot : ce dimanche 6 décembre, il a jusqu'à 23 heures, heure de Paris, pour dire s'il est prêt à soumettre un gouvernement à un vote de confiance au Parlement israélien. Ces quatre semaines de tractations ont été délicates et pourraient le contraindre à former un…"
+ },
+ {
   "id": "5be928994b14",
   "titre": "« Au lieu de réfléchir aux défauts de l’euro, on s’en prend aux fonctionnaires, aux pauvres et à la protection sociale »",
   "lien": "https://www.lemonde.fr/idees/article/2026/12/06/au-lieu-de-reflechir-aux-defauts-de-l-euro-on-s-en-prend-aux-fonctionnaires-aux-pauvres-et-a-la-protection-sociale_6818801_3232.html",
@@ -76130,530 +76750,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Le commandant de la Force de la mission d’appui à la stabilisation de la CEDEAO en Guinée-Bissau (ESSMGB), le général de brigade Danjuma Ribah Dantani, ainsi que le contingent ivoirien et des officier…"
- },
- {
-  "id": "b7bd7271ca95",
-  "titre": "Forces armées : Les dernières nominations actées par le président Bassirou Diomaye Faye",
-  "lien": "https://www.senenews.com/actualites/forces-armees-les-dernieres-nominations-actees-par-le-president-bassirou-diomaye-faye_608016.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-11-29T12:05:39+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le chef de l'État Bassirou Diomaye Faye a signé cinq décrets relatifs à l'état-major général des Armées, sur le rapport du ministre des Forces armées. Cinq nouveaux décrets consacrent trois nominations d'officiers généraux et redistribuent deux postes de commandement : la direction générale du…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "Bassirou Diomaye Faye"
-  ]
- },
- {
-  "id": "a8af75816227",
-  "titre": "L’« humiliation » de Sanae Takaichi à Shenzhen illustre l’isolement diplomatique du Japon",
-  "lien": "https://www.lemonde.fr/idees/article/2026/11/29/l-humiliation-de-sanae-takaichi-a-shenzhen-illustre-l-isolement-diplomatique-du-japon_6816338_3232.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-29T12:00:09+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Identifiée comme conservatrice, hostile à toute repentance historique et actrice d’un renouveau militariste, la première ministre japonaise se heurte à une dégradation des relations de son pays avec la Chine, à un durcissement des positions russes et à une distanciation américaine."
- },
- {
-  "id": "ad99f43f448e",
-  "titre": "Les leçons d’une tournée économique réussie (Par Mary Teuw Niane)",
-  "lien": "https://www.xibaaru.sn/les-lecons-dune-tournee-economique-reussie-par-mary-teuw-niane/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-11-29T12:00:08+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Depuis vendredi, le Président de la République, Bassirou Diomaye Diakhar Faye, effectue sa deuxième tournée économique dans le Sénégal oriental. Partout, il reçoit un accueil chaleureux, enthousiaste et même passionné. C’est l’accueil…",
-  "categories": [
-   "Contribution"
-  ]
- },
- {
-  "id": "b9e39f570382",
-  "titre": "​ Vélingara : un arrêté préfectoral a interdit la circulation nocturne des motos-taxis et a déclenché la colère",
-  "lien": "https://www.pressafrik.com/​-Velingara-un-arrete-prefectoral-a-interdit-la-circulation-nocturne-des-motos-taxis-et-a-declenche-la-colere_a315249.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-29T11:58:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'autorité administrative a interdit par arrêté préfectoral la circulation nocturne des motos-taxi... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "2e2833219422",
-  "titre": "Série noire au Cap-Skirring : la mort tragique d’un jeune conducteur à Kabrousse remet l’urgence sécuritaire sur la table",
-  "lien": "https://www.seneweb.com/fr/news/Societe/serie-noire-au-cap-skirring-la-mort-tragique-dun-jeune-conducteur-a-kabrousse-remet-lurgence-securitaire-sur-la-table_n_999004991.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-29T11:57:30+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un jeune conducteur de « taf-taf » a perdu la vie à Kabrousse, dans le département d’Oussouye, à la suite d’une altercation."
- },
- {
-  "id": "998788ed1fde",
-  "titre": "Maguèye Kassé célébré par la Cacsen lors des 70 ans du congrès de 1956",
-  "lien": "https://senego.com/magueye-kasse-celebre-par-la-cacsen-lors-des-70-ans-du-congres-de-1956_2029329.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-29T11:54:56+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La Cacsen a rendu hommage à Maguèye Kassé lors de la commémoration des 70 ans du congrès de 1956. Sa famille a rappelé son engagement pour la culture africaine.",
-  "categories": [
-   "Culture",
-   "Éducation",
-   "Sénégal",
-   "Cacsen",
-   "Cinéma africain"
-  ]
- },
- {
-  "id": "39968eddc676",
-  "titre": "Sept responsables de santé limogés par Diomaye Faye, dont quatre dirigeants d’hôpitaux",
-  "lien": "https://senego.com/sept-responsables-de-sante-limoges-par-diomaye-faye-dont-quatre-dirigeants-dhopitaux_2029327.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-29T11:54:50+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Sept responsables du secteur public de la santé ont été limogés par Bassirou Diomaye Faye. Parmi eux, quatre dirigeaient des hôpitaux, dont ceux de Touba et de Dakar.",
-  "categories": [
-   "Administration",
-   "Politique",
-   "Santé",
-   "Sénégal",
-   "Bassirou diomaye Faye"
-  ]
- },
- {
-  "id": "17514d91f124",
-  "titre": "Sénégal : Djim Ousmane Dramé annonce 500 millions FCFA pour les diplômés en arabe",
-  "lien": "https://senego.com/senegal-djim-ousmane-drame-annonce-500-millions-fcfa-pour-les-diplomes-en-arabe_2029325.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-29T11:54:46+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Dakar, Djim Ousmane Dramé a annoncé une enveloppe de 500 millions FCFA pour les projets des diplômés en arabe, dont plus de 300 millions ont déjà été décaissés.",
-  "categories": [
-   "Afrique",
-   "Économie",
-   "Éducation",
-   "Sénégal",
-   "Dakar"
-  ]
- },
- {
-  "id": "a03c7e186a68",
-  "titre": "​Sénégal-Maroc : El Malick Mbaye appelle à « dépasser l’épisode » de la finale de la CAN 2025",
-  "lien": "https://www.pressafrik.com/​Senegal-Maroc-El-Malick-Mbaye-appelle-a-depasser-l-episode-de-la-finale-de-la-CAN-2025_a315248.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-29T11:54:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En marge de la 18e édition du Forum MEDays, organisée du 25 au 28 novembre 2026 à Tanger, au Maroc... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "3a1521e7b693",
-  "titre": "​Sénégal-Maroc : Maodo Malick Mbaye appelle à « dépasser l’épisode » de la finale de la CAN 2025",
-  "lien": "https://www.pressafrik.com/​Senegal-Maroc-Maodo-Malick-Mbaye-appelle-a-depasser-l-episode-de-la-finale-de-la-CAN-2025_a315248.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-29T11:54:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En marge de la 18e édition du Forum MEDays, organisée du 25 au 28 novembre 2026 à Tanger, au Maroc... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "29f4b14db65a",
-  "titre": "En France, un château au cœur d'une escroquerie internationale",
-  "lien": "https://www.seneweb.com/fr/news/International/en-france-un-chateau-au-coeur-dune-escroquerie-internationale_n_999004990.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-29T11:53:05+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Promis à devenir un complexe hôtelier de luxe, le domaine de la Cazine, dans le centre de la France, n'est plus qu'un chantier abandonné, au centre d'une vaste enquête financière."
- },
- {
-  "id": "095104e98671",
-  "titre": "Deux masters, Miss Élite et Marodi : les multiples facettes d’Aïcha Ly, alias Amsatou",
-  "lien": "https://www.seneweb.com/fr/news/Culture/deux-masters-miss-elite-et-marodi-les-multiples-facettes-daicha-ly-alias-amsatou_n_999004989.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-29T11:51:07+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "De la Suisse au Sénégal, en passant par les podiums de Miss Élite et les plateaux de tournage, Aïcha Ly s’est forgé un parcours aussi singulier que brillant."
- },
- {
-  "id": "2dddc112bf2c",
-  "titre": "Enseignement de l’arabe : le Sénégal veut renforcer son leadership en Afrique",
-  "lien": "https://emedia.sn/enseignement-de-larabe-le-senegal-veut-renforcer-son-leadership-en-afrique/",
-  "source": "Emedia",
-  "site_source": "https://emedia.sn",
-  "date": "2026-11-29T11:49:30+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Sénégal entend consolider sa place dans la promotion et le développement de la langue arabe en Afrique. C’est l’un des principaux enseignements de la troisième édition du colloque international sur l’enseignement de l’arabe en Afrique, organisée à Dakar depuis le 25 novembre, avec la…",
-  "categories": [
-   "A L'INSTANT",
-   "ACTUALITÉS",
-   "UNE",
-   "enseignement arabe"
-  ]
- },
- {
-  "id": "d106f9421af3",
-  "titre": "Élections législatives en Espagne : la finale du Mondial 2030 s’invite dans la campagne",
-  "lien": "https://www.seneweb.com/fr/news/Sport/elections-legislatives-en-espagne-la-finale-du-mondial-2030-sinvite-dans-la-campagne_n_999004988.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-29T11:48:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’organisation de la Coupe du monde 2030 pourrait devenir un enjeu politique majeur en Espagne."
- },
- {
-  "id": "544531621b93",
-  "titre": "​Université Assane Seck de Ziguinchor : La colère des étudiants face aux conditions sociales et pédagogiques",
-  "lien": "https://www.pressafrik.com/​Universite-Assane-Seck-de-Ziguinchor-La-colere-des-etudiants-face-aux-conditions-sociales-et-pedagogiques_a315247.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-29T11:43:00+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les étudiants de l’université Assane Seck de Ziguinchor ont exprimé leur mécontentement, au micr... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "9b268c7605c8",
-  "titre": "Israël : Netanyahu propose une alternance à Eisenkot",
-  "lien": "http://fr.africanews.com/2026/11/29/israel-netanyahu-propose-une-alternance-a-eisenkot/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-11-29T11:41:55+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Premier ministre israélien, Benyamin Netanyahu, et le chef du parti Yashar, Gadi Eisenkot, ont entamé dimanche des discussions en vue de former un gouvernement d'union nationale. La veille, Netanyahu s'était dit prêt à laisser son rival exercer en premier les fonctions de Premier ministre."
- },
- {
-  "id": "2521191efc95",
-  "titre": "Direct chez Balla Gaye : Les derniers préparatifs du Lion de Guediaway",
-  "lien": "https://senego.com/direct-chez-balla-gaye-les-derniers-preparatifs-du-lion-de-guediaway_2029310.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-29T11:41:34+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Balla Gaye 2 se prépare à affronter Ada Fass. Avant de partir à l’arène Nationale, le Lion de Guediawaye et ses proches effectuent les derniers préparatifs.",
-  "categories": [
-   "Actualités",
-   "Lutte sénégalaise",
-   "Sénégal",
-   "Sports",
-   "Vedette"
-  ]
- },
- {
-  "id": "1eb93fc54927",
-  "titre": "Diomaye Faye annonce 5 milliards FCFA de crédits aux entrepreneurs de Tambacounda",
-  "lien": "https://senego.com/diomaye-faye-annonce-5-milliards-fcfa-de-credits-aux-entrepreneurs-de-tambacounda_2029321.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-29T11:41:17+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Tambacounda, Bassirou Diomaye Faye demande 5 milliards de FCFA de financements en 2027 pour les entrepreneurs de la région et de Kédougou.",
-  "categories": [
-   "Agriculture",
-   "Économie",
-   "Santé",
-   "Sénégal",
-   "Bassirou diomaye Faye"
-  ]
- },
- {
-  "id": "bf36554330e2",
-  "titre": "Lamb – Live : En direct chez Balla Gaye 2 le Lion de Guédiawaye !",
-  "lien": "https://wiwsport.com/2026/11/29/lamb-live-en-direct-chez-balla-gaye-2-le-lion-de-guediawaye/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-11-29T11:38:32+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Retrouvez l’ambiance en direct de Guédiawaye chez Balla Gaye 2. L’ancien Roi des Arènes s’apprête à prendre son départ pour l’arène nationale de Pikine où il affrontera Ada Fass ce dimanche 29 novembre. Wiwsport.com Cet article a été initialement publié sur wiwsport : site n°1 de…",
-  "categories": [
-   "Lamb"
-  ]
- },
- {
-  "id": "7db5ad720c3e",
-  "titre": "Limogeages en série : Le grand ménage de Bassirou Diomaye Faye au ministère de la Santé",
-  "lien": "https://www.senenews.com/actualites/limogeages-en-serie-le-grand-menage-de-bassirou-diomaye-faye-au-ministere-de-la-sante_608015.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-11-29T11:37:48+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Sept responsables de la santé publique ont été limogés d'un coup par le président Bassirou Diomaye Faye. Hôpitaux, centre d'oncologie, agences de régulation et d'approvisionnement : le secteur est secoué de la tête de ses établissements aux agences qui l'encadrent. Plus de la moitié de ces…",
-  "categories": [
-   "A-La-Une",
-   "Politique",
-   "Sénégal - Actualités",
-   "sante"
-  ]
- },
- {
-  "id": "4c610983003b",
-  "titre": "​Ballon d’Or africain : Diomansy Kamara en colère après l’absence d’Ismaïla Sarr parmi les finalistes",
-  "lien": "https://www.pressafrik.com/​Ballon-d-Or-africain-Diomansy-Kamara-en-colere-apres-l-absence-d-Ismaila-Sarr-parmi-les-finalistes_a315246.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-29T11:37:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’absence d’Ismaïla Sarr parmi les cinq finalistes du Ballon d’Or africain fait réagir. Son agent... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "99d76b533a40",
-  "titre": "Mali : L’usage de pétards et autres engins pyrotechniques interdits sur l’ensemble du territoire national",
-  "lien": "https://www.seneweb.com/fr/news/Afrique/mali-lusage-de-petards-et-autres-engins-pyrotechniques-interdits-sur-lensemble-du-territoire-national_n_999004987.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-29T11:32:57+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Pas de pétards et de feux d’artifices pour les Maliens en cette fin d’année. Dans un communiqué publié hier vendredi 27 novembre, le ministre de la Sécurité et de la Protection civile Daoud Aly Mohamm…"
- },
- {
-  "id": "ac2227354066",
-  "titre": "🔴Direct - chez Ada Fass",
-  "lien": "https://www.pressafrik.com/🔴Direct-chez-Ada-Fass_a315245.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-29T11:29:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "9f76dac06f73",
-  "titre": "Paris SG : Luis Campos annonce souffrir d'un \"problème de santé\"",
-  "lien": "https://www.seneweb.com/fr/news/Sport/paris-sg-luis-campos-annonce-souffrir-dun-probleme-de-sante_n_999004986.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-29T11:27:41+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le conseiller sportif du Paris SG Luis Campos, absent depuis trois matches, a annoncé dans la nuit de samedi à dimanche sur X souffrir d'un \"problème personnel de santé\".Le Portugais âgé de 62 ans n'a…"
- },
- {
-  "id": "2366baa146b2",
-  "titre": "Niger : l’Algérie condamne l’attaque contre la Garde nationale",
-  "lien": "https://www.seneweb.com/fr/news/Afrique/niger-lalgerie-condamne-lattaque-contre-la-garde-nationale_n_999004985.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-29T11:25:40+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’Algérie a condamné fermement l’attaque terroriste visant un site de la Garde nationale nigérienne à Sanam, dans la région de Tillabéri, qui a fait plusieurs victimes et blessés."
- },
- {
-  "id": "71c9b2ce180b",
-  "titre": "10 erreurs surprenantes qui ont coûté cher aux astronautes",
-  "lien": "https://www.bbc.com/afrique/articles/cm3wgd975pj8o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Afrique",
-  "site_source": "https://www.bbc.com/afrique",
-  "date": "2026-11-29T11:24:13+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Qu’il s’agisse d’oublier d’allumer la radio ou d’astronautes qui lâchent des gaz, voici 10 événements survenus au cours de l’histoire de l’exploration spatiale."
- },
- {
-  "id": "36325499eb8f",
-  "titre": "Direct| Chez Balla Gaye 2",
-  "lien": "https://www.pressafrik.com/Direct-Chez-Balla-Gaye-2_a315244.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-29T11:24:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "b665a6d30263",
-  "titre": "Pétrole au Niger : série de sanctions contre trois sociétés chinoises",
-  "lien": "https://www.jeuneafrique.com/1866631/economie-entreprises/petrole-au-niger-serie-de-sanctions-contre-trois-societes-chinoises/",
-  "source": "Jeune Afrique",
-  "site_source": "https://www.jeuneafrique.com",
-  "date": "2026-11-29T11:23:41+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le ministre nigérien des Affaires étrangères, Bakary Yaou Sangaré, a annoncé que Niamey avait dû prendre des « mesures », dont des pénalités et le retrait de gisements non exploités, reprochant à ces entreprises de ne pas avoir respecté plusieurs engagements."
- },
- {
-  "id": "31a054b0599b",
-  "titre": "El Hadji Gorgui Wade Ndoye remporte le premier Prix Ébène de la communauté africaine et afrodescendante",
-  "lien": "https://lesoleil.sn/medias/el-hadji-gorgui-wade-ndoye-remporte-le-premier-prix-ebene-de-la-communaute-africaine-et-afrodescendante/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-29T11:20:57+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le journaliste El Hadji Gorgui Wade Ndoye a remporté, samedi 28 novembre 2026, à Genève, le premier Prix Ébène de la Communauté africaine et des Afrodescendants en Suisse. Une distinction qui vient saluer son parcours professionnel et son engagement en faveur du rayonnement de l’Afrique. Il a dédié…",
-  "categories": [
-   "Médias"
-  ]
- },
- {
-  "id": "ece09b26da71",
-  "titre": "Inal (Mauritanie): l'histoire d'un massacre qui refuse de tomber dans l'oubli",
-  "lien": "https://www.bbc.com/afrique/articles/c623k0ggjmgo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Afrique",
-  "site_source": "https://www.bbc.com/afrique",
-  "date": "2026-11-29T11:18:53+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Plusieurs personnes ont été arrêtées en Mauritanie pour avoir voulu commémorer le massacre d'Inal, le 28 novembre 1990, jour d'anniversaire de l'indépendance du pays, acquise en 1960."
- },
- {
-  "id": "d44b541884e4",
-  "titre": "Lamb : (vidéo) Première apparition de Ada Fass accompagné de son marabout",
-  "lien": "https://wiwsport.com/2026/11/29/lamb-video-premiere-apparition-de-ada-fass-accompagne-de-son-marabout/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-11-29T11:15:39+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Le lutteur de Fass Benno a effectué sa première apparition devant ses fans. Accompagné de son marabout Serigne Abdallah Diouf, Ada Fass s’est adonné à quelques pratiques mystiques avant de retourner dans sa maison. Wiwsport.com Cet article a été initialement publié sur wiwsport :…",
-  "categories": [
-   "Lamb",
-   "Vidéo"
-  ]
- },
- {
-  "id": "787c685cd488",
-  "titre": "Massalikul Jinaan : Une journée culturelle dédiée à Serigne Mbaye Diakhaté, pionnier du Wolofal",
-  "lien": "https://senego.com/massalikul-jinaan-une-journee-culturelle-dediee-a-serigne-mbaye-diakhate-pionnier-du-wolofal_2029308.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-29T11:11:09+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La première édition de la Journée culturelle dédiée à Serigne Mbaye Diakhaté se tient ce dimanche 29 novembre 2026, sur l’esplanade Est de la Grande Mosquée Massalikul Jinaan, à Dakar. Cette initiative entend mettre en lumière l’héritage littéraire, spirituel et culturel de ce grand poète en langue…",
-  "categories": [
-   "Religion",
-   "Sénégal",
-   "Société",
-   "mosquée Massalikul Jinaan",
-   "pionnier du Wolofal"
-  ]
- },
- {
-  "id": "c8f0ad6f94e9",
-  "titre": "Les Suisses approuvent par referendum la facilitation des exportation d'armes",
-  "lien": "https://www.france24.com/fr/europe/20261129-les-suisses-approuvent-l-all%C3%A8gement-des-r%C3%A8gles-encadrant-l-exportation-d-armes",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-29T11:09:26+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les Suisses ont accepté dimanche d'alléger les règles encadrant les exportations d'armes, à l'occasion d'un référendum lancé par les milieux de gauche pour contester cette réforme. La Suisse est classée au 20ᵉ rang des pays exportateurs d'armes, principalement à destination des pays européens.",
-  "categories": [
-   "Europe"
-  ]
  }
 ]
