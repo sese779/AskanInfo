@@ -1,5 +1,246 @@
 [
  {
+  "id": "9909c06562f4",
+  "titre": "Mali : Alger dénonce l'\"alliance\" du FLA et du Jnim",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-mali-alger-d%C3%A9nonce-l-alliance-du-fla-et-du-jnim",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T01:05:11+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministre algérien des Affaires étrangères a tenu des propos très virulents contre le Front de libération de l'Azawad (FLA), lors d'une conférence de presse jeudi 26 novembre à Alger."
+ },
+ {
+  "id": "1e903c76b44e",
+  "titre": "Bassirou Diomaye Faye se disait prêt à donner sa vie au Sénégal",
+  "lien": "https://senego.com/bassirou-diomaye-faye-se-disait-pret-a-donner-sa-vie-au-senegal_2029548.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T00:57:22+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "En tournée dans le Sénégal oriental, Bassirou Diomaye Faye souhaitait que son amitié avec Ousmane Sonko résiste aux épreuves, tout en affirmant sa priorité nationale.",
+  "categories": [
+   "Politique",
+   "Sénégal",
+   "amitié",
+   "Bassirou diomaye Faye",
+   "Ousmane Sonko"
+  ]
+ },
+ {
+  "id": "0cbabffe5877",
+  "titre": "À Déni, Génération Foot inflige un 3-0 à Guédiawaye FC",
+  "lien": "https://senego.com/a-deni-generation-foot-inflige-un-3-0-a-guediawaye-fc_2029546.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T00:57:17+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Génération Foot a dominé Guédiawaye FC (3-0) à Déni lors de la 7e journée de Ligue 1, après trois nuls et deux défaites. L’US Ouakam a aussi quitté la zone rouge.",
+  "categories": [
+   "Football",
+   "Sénégal",
+   "Sports",
+   "déni",
+   "Génération Foot"
+  ]
+ },
+ {
+  "id": "1ac0708297b6",
+  "titre": "Afrique du Sud : le DA, grand perdant des alliances politiques",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-afrique-du-sud-le-da-grand-perdant-des-alliances-politiques",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T00:57:04+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Afrique du Sud, le parti de Nelson Mandela a gardé la main sur les grandes villes malgré son revers historique aux municipales. Caroline Dumay nous en dit plus."
+ },
+ {
+  "id": "9e2a86491ad8",
+  "titre": "La droite et l'extrême droite en passe d'obtenir la majorité absolue aux élections législatives",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-la-droite-et-l-extr%C3%AAme-droite-en-passe-d-obtenir-la-majorit%C3%A9-absolue-aux-%C3%A9lections-l%C3%A9gislatives",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T00:53:34+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Parti populaire (PP) et son allié d'extrême droite Vox sont en passe d'obtenir la majorité absolue aux élections législatives en Espagne, selon les premières projections basées sur le dépouillement dimanche de près de 75% des bulletins."
+ },
+ {
+  "id": "186ff0a42be3",
+  "titre": "Diomaye : « Si le Sénégal avait besoin de ma vie, je la lui donnerais… »",
+  "lien": "https://www.xibaaru.sn/diomaye-si-le-senegal-avait-besoin-de-ma-vie-je-la-lui-donnerais/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-11-30T00:49:26+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, s’est exprimé sur la nature de ses relations avec son Premier ministre Ousmane Sonko, alors que les interrogations se multiplient sur leur entente. Interrogé…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "cf7cf334fc8a",
+  "titre": "La marginalisation continue de l’Afrique dans la gouvernance mondiale",
+  "lien": "https://www.seneplus.com/article/la-marginalisation-continue-de-lafrique-dans-la-gouvernance-mondiale",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-30T00:44:22+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La marginalisation continue de l’Afrique dans la gouvernance mondiale Farid Akele Mon, 11/30/2026 - 00:44"
+ },
+ {
+  "id": "06c92629b73a",
+  "titre": "Comment l'extrême droite espagnole est passée de la marginalité aux portes du pouvoir",
+  "lien": "https://www.dakaractu.com/Comment-l-extreme-droite-espagnole-est-passee-de-la-marginalite-aux-portes-du-pouvoir_a278704.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-30T00:36:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En capitalisant sur les tensions croissantes autour de l'immigration en Espagne, le parti Vox a fait sortir l'extrême droite de sa marginalité politique pour l'amener à une percée électorale historique, susceptible de la rapprocher du pouvoir à Madrid. Le parti présidé par Santiago Abascal, un…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "1aac9eb4b5af",
+  "titre": "LFR 2026 : Bassirou Diomaye Faye invite les députés à attaquer son décret en justice",
+  "lien": "https://www.pressafrik.com/LFR-2026-Bassirou-Diomaye-Faye-invite-les-deputes-a-attaquer-son-decret-en-justice_a315290.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-30T00:30:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a défié les députés opposés à la mise e... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "1677564df364",
+  "titre": "Diomaye annonce une concertation sur la date des élections territoriales de 2027",
+  "lien": "https://www.seneplus.com/article/diomaye-annonce-une-concertation-sur-la-date-des-elections-territoriales-de-2027",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-30T00:22:15+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Diomaye annonce une concertation sur la date des élections territoriales de 2027 Alioune Diatta Mon, 11/30/2026 - 00:22"
+ },
+ {
+  "id": "e0536442dbc0",
+  "titre": "Cherté de la vie : «iIl n'y a pas de solution miracle, comme un bouton sur lequel on appuie le matin »,Bassirou Diomaye Faye",
+  "lien": "https://www.pressafrik.com/Cherte-de-la-vie-iIl-n-y-a-pas-de-solution-miracle-comme-un-bouton-sur-lequel-on-appuie-le-matin-Bassirou-Diomaye-Faye_a315289.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-30T00:17:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a affirmé qu'il n'existe pas de remèd... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "0ed0ab145082",
+  "titre": "CPI : le procès pour crimes contre l'humanité de l'ex-président philippin Rodrigo Duterte s'ouvre",
+  "lien": "https://www.france24.com/fr/asie-pacifique/20261130-cpi-le-proc%C3%A8s-pour-crimes-contre-l-humanit%C3%A9-de-l-ex-pr%C3%A9sident-philippin-rodrigo-duterte-s-ouvre",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T00:13:26+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "",
+  "categories": [
+   "Asie-Pacifique"
+  ]
+ },
+ {
+  "id": "04ddfa22186b",
+  "titre": "Diomaye Faye affirme que les conditions principales avec le FMI sont satisfaites",
+  "lien": "https://senego.com/diomaye-faye-affirme-que-les-conditions-principales-avec-le-fmi-sont-satisfaites_2029542.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T00:10:17+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Face au délai de 70 jours accordé à l’Assemblée pour examiner le budget, Bassirou Diomaye Faye estime qu’une loi de finances est nécessaire et assure que les conditions des discussions avec le FMI sont satisfaites.",
+  "categories": [
+   "Assemblée nationale",
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye"
+  ]
+ },
+ {
+  "id": "a0b3cfced6fc",
+  "titre": "Ada Fass bat Balla Gaye 2 et porte l’héritage de l’école de Fass",
+  "lien": "https://senego.com/ada-fass-bat-balla-gaye-2-et-porte-lheritage-de-lecole-de-fass_2029540.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T00:10:13+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après Eumeu Sène, Ada Fass a battu Balla Gaye 2. Cette victoire nourrit les discussions sur ses prochains adversaires et souligne la place de l’école de Fass.",
+  "categories": [
+   "Lutte sénégalaise",
+   "Sénégal",
+   "Sports",
+   "Ada Fass",
+   "Balla Gaye 2"
+  ]
+ },
+ {
+  "id": "ca8603a5e503",
+  "titre": "Financement libyen : la cour d'appel rend sa décision, Nicolas Sarkozy joue sa liberté",
+  "lien": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T00:09:04+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La cour d'appel de Paris rendra sa décision lundi après-midi à l'encontre de dix prévenus, dont l'ancien président Nicolas Sarkozy, dans le dossier des soupçons de financement libyen de sa campagne de 2007. Il avait été condamné, en première instance, à cinq ans de prison.",
+  "categories": [
+   "France"
+  ]
+ },
+ {
   "id": "3bb0ebac446e",
   "titre": "Décret LFR 2026 : Diomaye Faye affirme sa légalité faute de recours",
   "lien": "https://senego.com/decret-lfr-2026-diomaye-faye-affirme-sa-legalite-faute-de-recours_2029538.html",
