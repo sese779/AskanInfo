@@ -1,18 +1,396 @@
 [
  {
-  "id": "3eae23a17c98",
-  "titre": "Kédougou : deux militaires du 34e bataillon d’infanterie retrouvés morts dans la Falémé",
-  "lien": "https://www.xibaaru.sn/kedougou-deux-militaires-du-34e-bataillon-dinfanterie-retrouves-morts-dans-la-faleme/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-12-07T22:00:20+00:00",
+  "id": "866099fdc1b9",
+  "titre": "PACASEN : les clés d'une réussite collective au service des territoires sénégalais",
+  "lien": "https://www.seneweb.com/fr/news/Societe/pacasen-les-cles-dune-reussite-collective-au-service-des-territoires-senegalais_n_999005828.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-07T23:00:27+00:00",
   "rubrique": "Actualité",
   "zone": null,
   "diaspora": false,
+  "secondaire": false,
+  "extrait": "À quelques mois de la clôture du Programme d'Appui aux Communes et Agglomérations du Sénégal (PACASEN), le Directeur général de l'Agence..."
+ },
+ {
+  "id": "cdae529694a0",
+  "titre": "Lutte : la Fédération suspend tous les face-à-face après les incidents entre Siteu et Sa Thiès",
+  "lien": "https://www.xibaaru.sn/lutte-la-federation-suspend-tous-les-face-a-face-apres-les-incidents-entre-siteu-et-sa-thies/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-07T23:00:06+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
   "secondaire": true,
-  "extrait": "L’armée sénégalaise est en deuil après le décès de deux militaires du 34e bataillon d’infanterie de Kédougou. Portés disparus depuis le samedi 5 décembre, les deux hommes ont été retrouvés sans vie…",
+  "extrait": "La Fédération sénégalaise de lutte (FSL) a décidé de suspendre, jusqu’à nouvel ordre, l’organisation de tous les face-à-face promotionnels précédant les combats. Cette mesure, annoncée ce lundi 7 décembre 2026, fait suite…",
+  "categories": [
+   "Sports"
+  ]
+ },
+ {
+  "id": "d2b081acf213",
+  "titre": "Dak’Art 2026, les artistes femmes au cœur des mémoires et des imaginaires africains",
+  "lien": "https://www.seneplus.com/article/dakart-2026-les-artistes-femmes-au-coeur-des-memoires-et-des-imaginaires-africains",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-07T22:58:32+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dak’Art 2026, les artistes femmes au cœur des mémoires et des imaginaires africains Alioune Diatta Mon, 12/07/2026 - 22:58"
+ },
+ {
+  "id": "02bf91ac3d26",
+  "titre": "Ibrahim Mbaye face au PSG : Emery évalue son potentiel à 50 %",
+  "lien": "https://senego.com/ibrahim-mbaye-face-au-psg-emery-evalue-son-potentiel-a-50_2032551.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-07T22:57:52+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Avant le match d’Aston Villa contre le PSG, Unai Emery estime qu’Ibrahim Mbaye n’a atteint que la moitié de son potentiel. Le Sénégalais a brillé contre Crystal Palace.",
+  "categories": [
+   "Football",
+   "Sports",
+   "Aston Villa",
+   "Ibrahim Mbaye",
+   "ligue des champions"
+  ]
+ },
+ {
+  "id": "b2a9a4b048d2",
+  "titre": "THIÈS- Serigne Mountakha remet 20 millions à la famille Ndiéguène dans le cadre de la rénovation de leur mosquée",
+  "lien": "https://www.dakaractu.com/THIES-Serigne-Mountakha-remet-20-millions-a-la-famille-Ndieguene-dans-le-cadre-de-la-renovation-de-leur-mosquee_a278954.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-07T22:55:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Serigne Mountakha Mbacké a remis une enveloppe de 20 millions de francs CFA à la famille Ndiéguène, dans le cadre de la rénovation de leur mosquée. L'enveloppe a été acheminée par Serigne Abdou Samad Mbacké Ibn Serigne Souhaïbou Khadim Rassoul. Un geste hautement salué par Serigne Mouhamadoul…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "f78c906863e6",
+  "titre": "Sénégal-Mali : Lamine Sané dévoile le choix tactique qui a tout changé après l’expulsion",
+  "lien": "https://senego.com/senegal-mali-lamine-sane-devoile-le-choix-tactique-qui-a-tout-change-apres-lexpulsion_2032542.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-07T22:52:30+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après la qualification historique du Sénégal pour les demi-finales de la Coupe du monde U17, obtenue face au Mali (2-2, 6-5 tab) alors que les Lionceaux évoluaient à dix contre onze, Lamine Sané est revenu sur les choix tactiques qui ont permis à son équipe de renverser la situation. Le…",
+  "categories": [
+   "Football",
+   "Sports"
+  ]
+ },
+ {
+  "id": "1f8a0ce8f56d",
+  "titre": "Émigration ou roulette russe ?",
+  "lien": "https://www.seneplus.com/article/emigration-ou-roulette-russe",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-07T22:51:36+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Émigration ou roulette russe ? Farid Akele Mon, 12/07/2026 - 22:51"
+ },
+ {
+  "id": "7a0135fade2c",
+  "titre": "Alioune Mbaye Nder dévoile son nouveau clip « Ma Lumière »",
+  "lien": "https://senego.com/alioune-mbaye-nder-devoile-son-nouveau-clip-ma-lumiere_2032547.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-07T22:51:31+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Alioune Mbaye Nder revient avec « Ma Lumière », un nouveau morceau. Kawtef évoque un voyage musical porté par l’univers artistique et la sensibilité du chanteur.",
+  "categories": [
+   "Culture",
+   "Divertissement",
+   "Alioune Mbaye Nder",
+   "Clip",
+   "Ma Lumière"
+  ]
+ },
+ {
+  "id": "36be9a3b0417",
+  "titre": "Après la disparition de centaines de jeunes en mer, Mgr André Guèye appelle au sursaut collectif",
+  "lien": "https://senego.com/apres-la-disparition-de-centaines-de-jeunes-en-mer-mgr-andre-gueye-appelle-au-sursaut-collectif_2032545.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-07T22:51:27+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Poponguine, Mgr André Guèye exprime les condoléances de l’Église après la disparition de jeunes en mer et appelle l’État et les familles à agir.",
+  "categories": [
+   "Religion",
+   "Sénégal",
+   "Société",
+   "église catholique",
+   "Emigration clandestine"
+  ]
+ },
+ {
+  "id": "66e3499246fe",
+  "titre": "Sénégal, deux soldats retrouvés morts dans la Falémé à Moussala",
+  "lien": "https://www.seneplus.com/article/senegal-deux-soldats-retrouves-morts-dans-la-faleme-moussala",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-07T22:49:04+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sénégal, deux soldats retrouvés morts dans la Falémé à Moussala Alioune Diatta Mon, 12/07/2026 - 22:49"
+ },
+ {
+  "id": "8083a4fe080c",
+  "titre": "Télécoms : Le Groupe Sonatel entre au capital de Comium Gambia à hauteur de 35 % et vise le contrôle intégral",
+  "lien": "https://www.seneweb.com/fr/news/Telecommunication/telecoms-le-groupe-sonatel-entre-au-capital-de-comium-gambia-a-hauteur-de-35-et-vise-le-controle-integral_n_999005827.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-07T22:47:12+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Groupe Sonatel poursuit son maillage en Afrique de l'Ouest. Dans un communiqué daté de Banjul le 7 décembre 2026, l'opérateur sénégalais et Monty Mobile ont..."
+ },
+ {
+  "id": "980787e5b1aa",
+  "titre": "Lyndiane : un chauffeur découvre un bébé sur sa véranda, une enquête ouverte",
+  "lien": "https://senego.com/lyndiane-un-chauffeur-decouvre-un-bebe-sur-sa-veranda-une-enquete-ouverte_2032537.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-07T22:41:42+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un nourrisson de sexe masculin a été découvert sain et sauf, le 4 décembre, devant le domicile d’un chauffeur du quartier Lyndiane, à Ziguinchor. Sur instruction du procureur, le bébé a été confié à l’Action éducative en milieu ouvert (AEMO), tandis qu’une enquête est ouverte pour élucider les…",
+  "categories": [
+   "Actualités",
+   "Société",
+   "Vedette",
+   "Bébé",
+   "Chauffeur"
+  ]
+ },
+ {
+  "id": "265093969758",
+  "titre": "Mondial U17 : l’Espagne remonte deux buts et élimine l’Argentine aux tirs au but",
+  "lien": "https://senego.com/mondial-u17-lespagne-remonte-deux-buts-et-elimine-largentine-aux-tirs-au-but_2032539.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-07T22:38:55+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Menée de deux buts par l’Argentine, l’Espagne a égalisé dans les dix dernières minutes avant de gagner 4-3 aux tirs au but. Elle affrontera le Sénégal en demi-finale.",
+  "categories": [
+   "Football",
+   "Sports",
+   "argentine",
+   "Espagne",
+   "Holmes Junior"
+  ]
+ },
+ {
+  "id": "27a2ab1cc52f",
+  "titre": "Rapatriement de migrants sénégalais : 18 compatriotes attendus à l’AIBD ce lundi, 280 autres arrivent demain mardi",
+  "lien": "https://www.rewmi.com/rapatriement-de-migrants-senegalais-18-compatriotes-attendus-a-laibd-ce-lundi-280-autres-arrivent-demain-mardi/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-07T22:36:23+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans un communiqué publié ce lundi, le ministère de l’Intégration africaine, des Affaires étrangères et des Sénégalais de l’Extérieur a fait le point sur ces opérations de retour volontaire, organisées par voies aérienne et terrestre. Selon le département ministériel, les 280 compatriotes ayant…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "59424405ba23",
+  "titre": "Coupe du monde U17 : L’Espagne élimine l’Argentine et défiera le Sénégal en demi-finales",
+  "lien": "https://www.rewmi.com/coupe-du-monde-u17-lespagne-elimine-largentine-et-defiera-le-senegal-en-demi-finales/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-07T22:34:01+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le carré d’as de la Coupe du monde U17 est désormais connu. Après les qualifications de la France, de l’Italie et du Sénégal, l’Espagne a complété le tableau des demi-finales en éliminant l’Argentine (2-2, 4-3 aux tirs au but). Pourtant, l’Argentine semblait avoir fait le plus dur en prenant une…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "151ff81ceb51",
+  "titre": "Réélection d’Adama Barrow en Gambie : Bassirou Diomaye Faye lui adresse ses félicitations",
+  "lien": "https://www.pressafrik.com/Reelection-d-Adama-Barrow-en-Gambie-Bassirou-Diomaye-Faye-lui-adresse-ses-felicitations_a315712.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-07T22:32:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République du Sénégal, Bassirou Diomaye Faye, a adressé ses félicitations à so... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "eae37dab03a9",
+  "titre": "Kédougou : Deux militaires du 34e bataillon d’infanterie retrouvés morts dans la Falémé",
+  "lien": "https://www.rewmi.com/kedougou-deux-militaires-du-34e-bataillon-dinfanterie-retrouves-morts-dans-la-faleme/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-07T22:32:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Deux militaires du 34e bataillon d’infanterie de Kédougou ont perdu la vie dans des circonstances qui restent à élucider. Leurs corps sans vie ont été repêchés ce dimanche 6 décembre dans les eaux de la Falémé, à hauteur de Moussala, localité où leur unité est déployée. « Déclarés absents de leur…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "7f7870d0a060",
+  "titre": "Vatican : le sapin de Noël décoré par des enfants atteints de cancer",
+  "lien": "http://fr.africanews.com/2026/12/07/vatican-le-sapin-de-noel-decore-par-des-enfants-atteints-de-cancer/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-07T22:27:13+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des milliers de personnes se sont rassemblées place Saint-Pierre lundi 7 décembre 2026 pour l'illumination du gigantesque sapin de Noël du Vatican et la présentation de sa crèche traditionnelle. Des enfants hospitalisés et des détenus ont aidé aux décorations."
+ },
+ {
+  "id": "5e8411db0140",
+  "titre": "Présidentielle 2027 en France : David Lisnard crée la surprise dans les sondages",
+  "lien": "https://www.leral.net/Presidentielle-2027-en-France-David-Lisnard-cree-la-surprise-dans-les-sondages_a412656.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-07T22:24:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À un peu plus de quatre mois du premier tour de la présidentielle française, le maire de Cannes s’impose progressivement dan...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "bc7ccb041e62",
+  "titre": "En images : la Nasa dévoile les premiers clichés de son télescope Roman, qui cartographie le cosmos",
+  "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261207-en-images-la-nasa-d%C3%A9voile-les-premiers-clich%C3%A9s-de-son-t%C3%A9lescope-roman-qui-cartographie-le-cosmos",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-07T22:19:32+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Nasa a publié lundi les premières images spectaculaires capturées par son nouveau télescope spatial Nancy Grace Roman, destiné à réaliser une cartographie du cosmos avec l'ambition de découvrir des milliers d'exoplanètes et des dizaines de milliers de supernovas.",
+  "categories": [
+   "Éco/Tech"
+  ]
+ },
+ {
+  "id": "b7b4fb7df539",
+  "titre": "Le GLAD frappe à Ngor : près de 150 g de cocaïne saisis, un individu interpellé et placé en garde à vue",
+  "lien": "https://www.pressafrik.com/Le-GLAD-frappe-a-Ngor-pres-de-150-g-de-cocaine-saisis-un-individu-interpelle-et-place-en-garde-a-vue_a315711.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-07T22:17:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Groupe de lutte anti-drogue (GLAD) a mené le vendredi 4 décembre 2026, une opération dan... www.pressafrik.com",
   "categories": [
    "Société"
+  ]
+ },
+ {
+  "id": "55a01ba726ca",
+  "titre": "Séga Mbodji : le coach a mobilisé les Lionceaux après l’expulsion",
+  "lien": "https://senego.com/sega-mbodji-le-coach-a-mobilise-les-lionceaux-apres-lexpulsion_2032536.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-07T22:09:52+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après le quart de finale contre le Mali, Séga Mbodji met en avant le discours du coach et la solidarité des Lionceaux, tout en privilégiant le titre collectif.",
+  "categories": [
+   "Football",
+   "Sénégal",
+   "Sports",
+   "cheikh dieng",
+   "lionceaux"
+  ]
+ },
+ {
+  "id": "740172852624",
+  "titre": "Bagarre entre Siteu et Sa Thiès : Gris Bordeaux met en garde contre la fuite des sponsors",
+  "lien": "https://www.leral.net/Bagarre-entre-Siteu-et-Sa-Thies-Gris-Bordeaux-met-en-garde-contre-la-fuite-des-sponsors_a412655.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-07T21:59:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après les incidents survenus lors du face-à-face entre Siteu et Sa Thiès, le président des lutteurs en activité dénonce le...",
+  "categories": [
+   "Lutte"
+  ]
+ },
+ {
+  "id": "0c210e262f55",
+  "titre": "L’empire Bolloré, du papier à la culture en passant par les médias et l’édition",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261207-l-empire-bollor%C3%A9-du-papier-%C3%A0-la-culture-en-passant-par-les-m%C3%A9dias-et-l-%C3%A9dition",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-07T21:56:27+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En 1822, personne n’aurait pu imaginer le destin des papeteries d’Odet, spécialisées dans les papiers ultra-fins. Quand Vincent Bolloré en prend la direction en 1981, il s’intéresse à la logistique et aux transports. Le groupe est présent dans 42 ports africains. Le Breton rachète ensuite des…",
+  "categories": [
+   "Info éco"
   ]
  },
  {
@@ -94,6 +472,22 @@
   "extrait": "Deux militaires du 34e bataillon d’infanterie ont été retrouvés morts à Moussala, dans la région de Kédougou. L’armée évoque un...",
   "categories": [
    "Actualités"
+  ]
+ },
+ {
+  "id": "1d418b7a6389",
+  "titre": "Documents déclassifiés, nouveau rapport : quelles révélations sur l’assassinat de JFK ?",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261207-documents-d%C3%A9classifi%C3%A9s-nouveau-rapport-quelles-r%C3%A9v%C3%A9lations-sur-l-assassinat-de-jfk",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-07T21:51:02+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Il est présenté comme une révolution dans l'enquête sur l'assassinat du président américain John Fitzgerald Kennedy ? Un tout nouveau rapport vient d'être produit par des élus américains, dirigés par une proche de Donald Trump, Anna Paulina Luna. Sur X, elle assure avoir découvert que deux impacts…",
+  "categories": [
+   "Info ou intox"
   ]
  },
  {
@@ -663,19 +1057,6 @@
   ]
  },
  {
-  "id": "9a4138ee83fc",
-  "titre": "Rapatriement de migrants sénégalais : 18 compatriotes attendus à l’AIBD ce lundi, 280 autres arrivent demain mardi",
-  "lien": "https://www.seneweb.com/fr/news/Actualites/rapatriement-de-migrants-senegalais-18-compatriotes-attendus-a-laibd-ce-lundi-280-autres-arrivent-demain-mardi_n_999005822.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-07T20:56:48+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dans un communiqué publié ce lundi, le ministère de l’Intégration africaine, des Affaires étrangères et des Sénégalais de l’Extérieur a fait le point sur ces..."
- },
- {
   "id": "c9d86ec1b69b",
   "titre": "Le FC Barcelone répond à José Mourinho",
   "lien": "https://www.seneweb.com/fr/news/Actualites/le-fc-barcelone-repond-a-jose-mourinho_n_999005821.html",
@@ -1243,19 +1624,6 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Les greffiers veulent en finir avec l'inégalité numérique Farid Akele Mon, 12/07/2026 - 19:20"
- },
- {
-  "id": "cdbe581613aa",
-  "titre": "Coupe du monde U17 : L’Espagne élimine l’Argentine et défiera le Sénégal en demi-finales",
-  "lien": "https://www.seneweb.com/fr/news/Sport/coupe-du-monde-u17-lespagne-elimine-largentine-et-defiera-le-senegal-en-demi-finales_n_999005815.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-07T19:19:42+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le carré d'as de la Coupe du monde U17 est désormais connu. Après les qualifications de la France, de l’Italie et du Sénégal, l’Espagne a complété le tableau des..."
  },
  {
   "id": "8a02f6546438",
@@ -75755,579 +76123,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Entrée en vigueur lundi à 19 heures, la fermeture de cette frontière durera six mois. L’Estonie a annoncé sa décision il y a deux semaines, après une attaque de sabotage présumé contre une entreprise de défense estonienne que Tallinn impute à Moscou."
- },
- {
-  "id": "e4056de03516",
-  "titre": "Amadou Ba : « Dieu a fait que je n'ai aucune responsabilité en matière de finances dans la gestion entre 2019 et 2024 »",
-  "lien": "https://www.pressafrik.com/Amadou-Ba-Dieu-a-fait-que-je-n-ai-aucune-responsabilite-en-matiere-de-finances-dans-la-gestion-entre-2019-et-2024_a315335.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-30T23:04:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’ancien Premier ministre Amadou Ba a exigé la communication intégrale des rapports d’audit de l... www.pressafrik.com",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "5e03c3785604",
-  "titre": "Kenya: À Moyale, mères et enfants confrontés à une situation sanitaire difficile[2/3]",
-  "lien": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261130-kenya-%C3%A0-moyale-m%C3%A8res-et-enfants-confront%C3%A9s-%C3%A0-une-situation-sanitaire-difficile-2-3",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-30T23:02:46+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Cette ville du nord du Kenya, frontalière de l’Éthiopie, Moyale, est devenue un véritable refuge depuis qu’un nouveau conflit entre les communautés oromo et somali a débuté fin octobre de l’autre côté de la frontière. Plus de 700 000 personnes ont été déplacées en Éthiopie, et plus de 80 000 autres…",
-  "categories": [
-   "Reportage Afrique"
-  ]
- },
- {
-  "id": "a257426e6441",
-  "titre": "Après sa défaite- Balla Gaye 2 brise le silence !",
-  "lien": "https://www.igfm.sn/apres-sa-defaite-balla-gaye-2-brise-le-silence",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-11-30T23:02:33+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "95b9879df450",
-  "titre": "Canal+ mise stratégiquement sur la formation d'étudiants en Afrique du Sud",
-  "lien": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261130-canal-mise-strat%C3%A9giquement-sur-la-formation-d-%C3%A9tudiants-en-afrique-du-sud",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-30T23:01:46+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En Afrique du Sud, Canal+ vient d’inaugurer une nouvelle académie qui devrait former jusqu’à 1 000 étudiants sud-africains aux métiers de l’audiovisuel la première année. L’ouverture de cette école dans le nord de Johannesburg marque une nouvelle étape dans la stratégie d'ancrage sur le continent…",
-  "categories": [
-   "Afrique économie"
-  ]
- },
- {
-  "id": "5b96b641dbee",
-  "titre": "Dette publique : Amadou Ba rejette toute responsabilité personnelle dans les écarts budgétaires de 2024",
-  "lien": "https://www.xibaaru.sn/dette-publique-amadou-ba-rejette-toute-responsabilite-personnelle-dans-les-ecarts-budgetaires-de-2024/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-11-30T23:00:10+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Interpellé sur les écarts entre les chiffres officiels du budget 2024 et ceux relevés par la Cour des comptes, l’ancien Premier ministre Amadou Ba affirme n’avoir pas été informé des engagements financiers…",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "ca5ad6e05d6c",
-  "titre": "TGI de Kaffrine: 2 ans de prison dont 6 mois ferme pour détention d’arme blanche",
-  "lien": "https://senego.com/tgi-de-kaffrine-2-ans-de-prison-dont-6-mois-ferme-pour-detention-darme-blanche_2029961.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-30T23:00:03+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La Chambre criminelle du tribunal de grande instance (TGI) de Kaffrine a relaxé A. K. Ba des chefs d’incendie volontaire et d’ivresse publique manifeste, après l’incendie d’un « daara » à Darou Khadim en juin 2025. Le jeune homme de 27 ans a toutefois été condamné à deux ans d’emprisonnement, dont…",
-  "categories": [
-   "Actualités",
-   "Justice",
-   "Kaffrine",
-   "Prison"
-  ]
- },
- {
-  "id": "5b071981fc36",
-  "titre": "Touba : Modou Ndongo meurt en voulant sauver un coéquipier lors d'un débouchage de caniveaux",
-  "lien": "https://www.seneweb.com/fr/news/Societe/touba-modou-ndongo-meurt-en-voulant-sauver-un-coequipier-lors-dun-debouchage-de-caniveaux_n_999005151.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-30T22:58:58+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'association Touba Ca Kanam a annoncé, dans un communiqué daté du 30 novembre 2026, le décès accidentel de l'un de ses membres, Modou Ndongo."
- },
- {
-  "id": "1e9b52d0f07e",
-  "titre": "Bargny : Un faux médecin déféré au Parquet pour l'amputation du gland d'un enfant lors d'une circoncision",
-  "lien": "https://www.igfm.sn/bargny-un-faux-medecin-defere-au-parquet-pour-l-amputation-du-gland-d-un-enfant-lors-d-une-circoncision",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-11-30T22:57:26+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "c8c6b3ab7c77",
-  "titre": "Décret sur la LFR : Amadou Ba rejoint Bassirou Diomaye Faye sur la nécessité d’adopter le texte",
-  "lien": "https://www.senenews.com/actualites/decret-sur-la-lfr-amadou-ba-rejoint-bassirou-diomaye-faye-sur-la-necessite-dadopter-le-texte_608201.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-11-30T22:55:38+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au lendemain de l'entretien du chef de l'État sur la RTS et ITV, l'ancien Premier ministre Amadou Ba juge « obligatoire » l'adoption de la loi de finances rectificative et estime qu'un consensus était possible. L'ancien Premier ministre Amadou Ba, leader de Nouvelle Responsabilité, s'est exprimé…",
-  "categories": [
-   "Politique",
-   "Sénégal - Actualités",
-   "Amadou Ba"
-  ]
- },
- {
-  "id": "a0b5b5dc0b32",
-  "titre": "Amadou Ba : « Quand une parole n’est pas utile, le silence est meilleur »",
-  "lien": "https://www.pressafrik.com/Amadou-Ba-Quand-une-parole-n-est-pas-utile-le-silence-est-meilleur_a315334.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-30T22:55:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’ancien Premier ministre Amadou Ba a défini sa conception d’une opposition républicain... www.pressafrik.com",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "507c09549ce8",
-  "titre": "« Le Sénégal ne peut plus attendre » : Amadou Ba plaide pour un dialogue autour des urgences nationales",
-  "lien": "https://www.seneweb.com/fr/news/Politique/le-senegal-ne-peut-plus-attendre-amadou-ba-plaide-pour-un-dialogue-autour-des-urgences-nationales_n_999005150.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-30T22:54:05+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Alors que les tensions politiques et économiques persistent, l’ancien Premier ministre Amadou Ba appelle la classe politique à dépasser les clivages partisans pour bâtir un..."
- },
- {
-  "id": "1e67c6ef10fc",
-  "titre": "Dakar : un présumé escroc aux tissus « Getzner » déféré au parquet après un piège bien rodé à Liberté 6",
-  "lien": "https://www.igfm.sn/dakar-un-presume-escroc-aux-tissus-getzner-defere-au-parquet-apres-un-piege-bien-rode-a-liberte-6",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-11-30T22:51:57+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "3df071fea7fe",
-  "titre": "Diomaye Faye lance la formalisation de l’orpaillage : 35 000 artisans déjà enrôlés",
-  "lien": "https://senego.com/diomaye-faye-lance-la-formalisation-de-lorpaillage-35-000-artisans-deja-enroles_2029968.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-30T22:50:06+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Saraya, Bassirou Diomaye Faye a lancé un programme de formalisation des orpailleurs. Près de 35 000 artisans miniers sont déjà enrôlés sur huit sites.",
-  "categories": [
-   "Administration",
-   "Économie",
-   "Sénégal",
-   "Bassirou diomaye Faye",
-   "cartes biométriques"
-  ]
- },
- {
-  "id": "7431e9046227",
-  "titre": "Dissolution de l’Assemblée : Thierno Bocoum conteste les explications du président Faye",
-  "lien": "https://senego.com/dissolution-de-lassemblee-thierno-bocoum-conteste-les-explications-du-president-faye_2029966.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-30T22:49:58+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après l’interview de Bassirou Diomaye Faye, Thierno Bocoum conteste ses explications sur les pouvoirs et la dissolution de l’Assemblée nationale.",
-  "categories": [
-   "Assemblée nationale",
-   "Politique",
-   "Sénégal",
-   "AGIR-Les Leaders",
-   "Bassirou diomaye Faye"
-  ]
- },
- {
-  "id": "dacd977c7af1",
-  "titre": "Dette publique au Sénégal : Amadou Ba a exigé un examen détaillé des contrats de prêt pour clore la polémique",
-  "lien": "https://www.pressafrik.com/Dette-publique-au-Senegal-Amadou-Ba-a-exige-un-examen-detaille-des-contrats-de-pret-pour-clore-la-polemique_a315333.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-11-30T22:47:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’ancien Premier ministre Amadou Ba a exigé un audit précis de chaque contrat de prêt pou... www.pressafrik.com",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "e3da274c9319",
-  "titre": "[ Contribution] On ne vote pas contre la dette, on la négocie ( Par DJIBY SY)",
-  "lien": "https://www.dakaractu.com/Contribution-On-ne-vote-pas-contre-la-dette-on-la-negocie-Par-DJIBY-SY_a278735.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-30T22:47:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un budget non adopté ne paralyse pas l’État et ne fait payer aucun créancier. Il gèle des mesures nouvelles, fragilise le financement de tout le reste, et son coût grandit chaque mois. Rien ne s’arrêtera le 1er janvier 2027. Les salaires seront versés, les écoles et les hôpitaux resteront ouverts,…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "df130927dd84",
-  "titre": "Massacre de Thiaroye : 2 905 soldats identifiés, 1 145 reliés à leur village",
-  "lien": "https://senego.com/massacre-de-thiaroye-2-905-soldats-identifies-1-145-relies-a-leur-village_2029964.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-30T22:43:04+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À l’occasion du 82e anniversaire du massacre de Thiaroye, les recherches ont permis d’identifier 2 905 soldats africains. Parmi eux, 1 145 sont rattachés à leur village d’origine.",
-  "categories": [
-   "Afrique",
-   "Évènement",
-   "Sénégal",
-   "Société",
-   "Bassirou diomaye Faye"
-  ]
- },
- {
-  "id": "3a2f49888e9d",
-  "titre": "Massacre de Thiaroye : Armelle Mabon appuie l’aide internationale pour identifier les corps",
-  "lien": "https://senego.com/massacre-de-thiaroye-armelle-mabon-appuie-laide-internationale-pour-identifier-les-corps_2029962.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-30T22:42:58+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Armelle Mabon soutient le recours à des experts internationaux pour rechercher les fosses communes et identifier les corps des victimes du massacre de Thiaroye.",
-  "categories": [
-   "Culture",
-   "Sénégal",
-   "Société",
-   "archives",
-   "Armelle Mabon"
-  ]
- },
- {
-  "id": "0debeb5f4246",
-  "titre": "En Iran, une blogueuse condamnée à mort pour le partage d'une photo d'impact de missile",
-  "lien": "https://www.france24.com/fr/moyen-orient/20261130-iran-blogueuse-iranienne-condamnee-a-mort-partage-photo-missile",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-30T22:35:29+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Sevda Ebrahimi, une blogueuse iranienne de 32 ans, a été condamnée à mort pour avoir envoyé à des médias iraniens basés à l'étranger une image, prise de loin, du site d'impact d'un missile ayant frappé sa région.",
-  "categories": [
-   "Moyen-Orient"
-  ]
- },
- {
-  "id": "f8da87b2a5ef",
-  "titre": "ENQUÊTE I Thiaroye 44 : Fosses communes et archives manquantes : les dernières zones d’ombre",
-  "lien": "https://lesoleil.sn/actualites/arts-et-culture/enquete-i-thiaroye-44-fosses-communes-et-archives-manquantes-les-dernieres-zones-dombre/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-11-30T22:35:15+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Où se trouvent les fosses communes des victimes du massacre de Thiaroye ? Pourquoi le motif de la sanction infligée au lieutenant-colonel Le Berre reste-t-il inaccessible ? Et que contiennent les archives de la mission française effectuée à Dakar en 2010 ? Pour Armelle Mabon, ces questions doivent…",
-  "categories": [
-   "Arts et culture",
-   "Société / Fait divers",
-   "tirailleurs sénégalais"
-  ]
- },
- {
-  "id": "6f86bc58d024",
-  "titre": "Salinisation des terres : Le Sénégal accueille des experts mondiaux pour la recherche de solutions",
-  "lien": "https://www.dakaractu.com/Salinisation-des-terres-Le-Senegal-accueille-des-experts-mondiaux-pour-la-recherche-de-solutions_a278734.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-30T22:35:00+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Du 30 novembre au 2 décembre 2026, l’Université Cheikh Anta Diop de Dakar accueille la 5ème réunion de l’International Network on Salt-Affected Soils (INSAS) .Un rendez-vous placé sous l’égide du partenariat mondial sur les sols de la FAO, qui place le Sénégal au cœur de la lutte contre la…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "f30ebdbbedd0",
-  "titre": "Coopération Sénégal-Gambie : 24 agents pénitentiaires formés aux techniques de sécurité et de maintien de l'ordre",
-  "lien": "https://www.dakaractu.com/Cooperation-Senegal-Gambie-24-agents-penitentiaires-formes-aux-techniques-de-securite-et-de-maintien-de-l-ordre_a278733.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-30T22:33:00+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'École nationale d'administration pénitentiaire (ENAP) a clôturé une formation au profit d'un peloton d'agents pénitentiaires gambiens, au terme d'un stage de maintien de l'ordre en milieu carcéral et de techniques d'intervention et de sécurité. Présidant la cérémonie de remise des diplômes au nom…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "9ec51e096f84",
-  "titre": "LUNDI FEU À DAHLA / une nouvelle pirogue de 67 personnes arrive à Dahla, près de 2 000 émigrants en une semaine",
-  "lien": "https://www.dakaractu.com/LUNDI-FEU-A-DAHLA-une-nouvelle-pirogue-de-67-personnes-arrive-a-Dahla-pres-de-2-000-emigrants-en-une-semaine_a278732.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-11-30T22:30:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Une nouvelle embarcation en provenance de Saint-Louis, au Sénégal, est arrivée cette nuit à Dahla, transportant 67 Sénégalais, dont 14 femmes. Au moment où ces lignes sont écrites , les migrants n’ont même pas encore commencé à descendre de la pirogue. Cette arrivée intervient quelques heures…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "85377169b966",
-  "titre": "Oulampane : le ministère annonce des mesures après le décès de l’ancien maire Sagar Coly",
-  "lien": "https://senego.com/oulampane-le-ministere-annonce-des-mesures-apres-le-deces-de-lancien-maire-sagar-coly_2029960.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-30T22:29:59+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après le décès de Sagar Coly, le ministère de l’Urbanisme annonce des mesures pour maintenir le fonctionnement de la municipalité et du service public communal.",
-  "categories": [
-   "Administration",
-   "Bignona",
-   "Communiqués",
-   "Sénégal",
-   "Collectivités territoriales"
-  ]
- },
- {
-  "id": "997434271656",
-  "titre": "Alarmphone alerte sur un bateau de plus de 170 personnes sans nouvelles depuis 7 jours",
-  "lien": "https://senego.com/alarmphone-alerte-sur-un-bateau-de-plus-de-170-personnes-sans-nouvelles-depuis-7-jours_2029958.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-30T22:29:55+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Alarmphone signale un bateau en détresse potentielle avec plus de 170 personnes à bord, parties du Sénégal depuis une semaine. L’organisation demande des recherches.",
-  "categories": [
-   "Drame",
-   "Sénégal",
-   "Société",
-   "Alarmphone",
-   "bateau en détresse"
-  ]
- },
- {
-  "id": "6d44356c7219",
-  "titre": "Amadou Ba justifie près de deux ans de silence par la retenue politique",
-  "lien": "https://senego.com/amadou-ba-justifie-pres-de-deux-ans-de-silence-par-la-retenue-politique_2029956.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-30T22:29:50+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après près de deux ans de discrétion, Amadou Ba explique avoir choisi le silence par responsabilité et estime que la parole publique doit être utile.",
-  "categories": [
-   "Politique",
-   "Sénégal",
-   "amadou Ba",
-   "Nouvelle responsabilité",
-   "politique sénégalaise"
-  ]
- },
- {
-  "id": "df50c847a484",
-  "titre": "Sénégal : le président n'écarte pas une dissolution de l'Assemblée nationale",
-  "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261130-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-n-%C3%A9carte-pas-une-dissolution-de-l-assembl%C3%A9e-nationale",
-  "source": "France 24 Afrique",
-  "site_source": "https://www.france24.com/fr/afrique/",
-  "date": "2026-11-30T22:22:28+00:00",
-  "rubrique": "Politique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président sénégalais Bassirou Diomaye Faye n'a pas exclu de dissoudre l'Assemblée nationale, alors que le pays, surendetté, se trouve dans une impasse politique. Le Sénégal vit au rythme d'un conflit ouvert entre le chef de l'Etat et son ancien allié, Ousmane Sonko, président de l'Assemblée…",
-  "categories": [
-   "Journal de l'Afrique"
-  ]
- },
- {
-  "id": "32ef778d7d25",
-  "titre": "Amadou Ba : « Pourquoi je suis resté silencieux malgré tout ce qui s’est passé »",
-  "lien": "https://www.senenews.com/actualites/amadou-ba-pourquoi-je-suis-reste-silencieux-malgre-tout-ce-qui-sest-passe_608197.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-11-30T22:22:25+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après près de deux ans de discrétion depuis l'alternance de mars 2024, l'ancien Premier ministre Amadou Ba sort de sa réserve. Le leader de Nouvelle Responsabilité présente ce silence comme un choix assumé de responsabilité et de retenue. Pour lui, la parole publique ne doit pas être systématique.…",
-  "categories": [
-   "Politique",
-   "Sénégal - Actualités",
-   "Amadou Ba"
-  ]
- },
- {
-  "id": "4ef69d6f44b7",
-  "titre": "Situation du pays : Amadou Bâ : \"Il est temps que chacun se détermine",
-  "lien": "https://www.igfm.sn/situation-du-pays-amadou-ba-il-est-temps-que-chacun-se-determine",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-11-30T22:22:06+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "d9c62de0ed6c",
-  "titre": "Sarkozy en appel : 5 ans ferme, mais toujours libre. Pourquoi ?",
-  "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261130-sarkozy-en-appel-5-ans-ferme-mais-toujours-libre-pourquoi",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-11-30T22:17:56+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Cour d’appel de Paris a rendu ses décisions dans l’affaire libyenne. Nicolas Sarkozy a été condamné à cinq ans de prison ferme et a été reconnu coupable « d’association de malfaiteurs ». Ses proches aussi ont aussi été reconnus coupables avec des peines de prison ferme ou avec sursis. La Cour…",
-  "categories": [
-   "Les clés de l'info"
-  ]
- },
- {
-  "id": "cfeab62055c4",
-  "titre": "Casamance : Amy Collé Badji rejoint le parti Kiiraay et affiche son soutien à Yankhoba Diémé",
-  "lien": "https://emedia.sn/casamance-amy-colle-badji-rejoint-le-parti-kiiraay-et-affiche-son-soutien-a-yankhoba-dieme/",
-  "source": "Emedia",
-  "site_source": "https://emedia.sn",
-  "date": "2026-11-30T22:14:15+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La scène politique en Casamance enregistre un nouveau ralliement. À l’occasion d’un meeting organisé à Tenghory, dans le département de Bignona, Amy Collé Badji a officiellement annoncé son adhésion au parti Kiiraay Les Patriotes républicains, une formation politique qui s’inscrit dans la dynamique…",
-  "categories": [
-   "A L'INSTANT",
-   "ACTUALITÉS",
-   "UNE",
-   "Amy Collé Badji",
-   "Bignona"
-  ]
- },
- {
-  "id": "78cb71e6b262",
-  "titre": "Comment Lafarge aurait barré la route de Dangote à Dakar",
-  "lien": "https://www.seneplus.com/article/comment-lafarge-aurait-barre-la-route-de-dangote-dakar",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-11-30T22:10:39+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Comment Lafarge aurait barré la route de Dangote à Dakar Farid Akele Mon, 11/30/2026 - 22:10"
- },
- {
-  "id": "19ac0e00f315",
-  "titre": "Agriculture : les ICS annoncent une hausse de 20 % des rendements grâce au programme PICSA",
-  "lien": "https://senego.com/agriculture-les-ics-annoncent-une-hausse-de-20-des-rendements-grace-au-programme-picsa_2029951.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-30T22:10:15+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Les Industries chimiques du Sénégal (ICS) ont organisé, lundi 30 novembre à Thiès, un atelier de partage et d’échange consacré aux résultats du Programme des ICS pour le soutien à l’agriculture au Sénégal (PICSA). Cette rencontre a réuni les services techniques de l’État, les institutions de…",
-  "categories": [
-   "Agriculture"
-  ]
- },
- {
-  "id": "b72d0ff19ba0",
-  "titre": "Transition énergétique& Transport : Dakar accueille le 1er Sommet africain pour la mobilité verte",
-  "lien": "https://www.igfm.sn/transition-energetique-transport-dakar-accueille-le-1er-sommet-africain-pour-la-mobilite-verte",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-11-30T22:06:57+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "fa9b8a1e690f",
-  "titre": "Après deux ans de réserve : Amadou Ba explique son choix du silence et fixe ses conditions de prise de parole",
-  "lien": "https://www.seneweb.com/fr/news/Politique/apres-deux-ans-de-reserve-amadou-ba-explique-son-choix-du-silence-et-fixe-ses-conditions-de-prise-de-parole_n_999005146.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-11-30T22:06:26+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après près de deux ans de mutisme politique depuis l’alternance de mars 2024, l’ancien Premier ministre Amadou Ba sort enfin de sa réserve. Dans un entretien spécial accordé à..."
  }
 ]
