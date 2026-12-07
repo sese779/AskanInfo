@@ -1,5 +1,73 @@
 [
  {
+  "id": "ac684c981b56",
+  "titre": "Nigeria: l'insécurité au plus haut dans le pays à un peu plus d'un mois des élections générales",
+  "lien": "https://www.rfi.fr/fr/afrique/20261207-nigeria-l-ins%C3%A9curit%C3%A9-au-plus-haut-dans-le-pays-%C3%A0-un-peu-plus-d-un-mois-des-%C3%A9lections-g%C3%A9n%C3%A9rales",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-07T03:52:40+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que la liste des violences inter-communautaires et des attaques de groupes armés ne cessent de s'allonger au fur et à mesure que les élections prévues le 16 janvier prochain se rapprochent, la question de l'insécurité devrait représenter, avec la situation économique du pays, l'un des…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "1a76d61b1847",
+  "titre": "Bénin: où en est la procédure judiciaire, un an après la tentative de putsch à Cotonou?",
+  "lien": "https://www.rfi.fr/fr/afrique/20261207-b%C3%A9nin-o%C3%B9-en-est-la-proc%C3%A9dure-judiciaire-un-an-apr%C3%A8s-la-tentative-de-putsch-%C3%A0-cotonou",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-07T03:52:01+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que l'enquête sur le coup d'État déjoué du 7 décembre 2025 au Bénin se poursuit et qu'environ 80 personnes ont été interpellées dans ce dossier, le militaire considéré comme le cerveau du putsch, le lieutenant-colonel Pascal Tigri, est toujours en fuite.",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "6578ee7e69e6",
+  "titre": "L'affaissement des grandes villes côtières africaines renforce leur exposition aux risques d'inondations et de submersion",
+  "lien": "https://www.rfi.fr/fr/afrique/20261207-l-affaissement-des-grandes-villes-c%C3%B4ti%C3%A8res-africaines-renforce-leur-exposition-aux-risques-d-inondations-et-de-submersion",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-07T03:51:27+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Lié à la tectonique des plaques et aux pressions subies par la croûte terrestre, le phénomène est aussi le résultat de l'activité humaine, affirme une étude qui vient de paraître dans la revue scientifique américaine Science Advances. Conjugué à la hausse du niveau des mers provoquée par le…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "5bfaee6f89e1",
+  "titre": "399 migrants rapatriés de Mauritanie à Bargny, dont 125 originaires de la commune",
+  "lien": "https://senego.com/399-migrants-rapatries-de-mauritanie-a-bargny-dont-125-originaires-de-la-commune_2032193.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-07T03:31:52+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Du 3 au 4 décembre, 399 personnes ont été convoyées de Mauritanie à Bargny. Le bilan du drame en mer reste à établir, tandis que chômage et précarité alimentent les départs.",
+  "categories": [
+   "Afrique",
+   "Drame",
+   "Sénégal",
+   "Société",
+   "Bargny"
+  ]
+ },
+ {
   "id": "f1a579412f44",
   "titre": "Caraïbes : une nouvelle frappe de l’armée américaine sur un bateau tue deux personnes, présentées comme des narcotrafiquants",
   "lien": "https://www.lemonde.fr/international/article/2026/12/07/caraibes-une-nouvelle-frappe-de-l-armee-americaine-sur-un-bateau-tue-deux-personnes-presentees-comme-des-narcotrafiquants_6818992_3210.html",
@@ -11,6 +79,22 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Washington mène, depuis septembre 2025, une campagne militaire dans le Pacifique et les Caraïbes, contre des navires décrits comme participant à des activités de trafic de drogue alimentant les Etats-Unis."
+ },
+ {
+  "id": "5244d67771a0",
+  "titre": "La Malaisie démarre une nouvelle vague de renvoi de migrants vers la Birmanie",
+  "lien": "https://www.france24.com/fr/asie-pacifique/20261207-la-malaisie-d%C3%A9marre-une-nouvelle-vague-de-renvoi-de-migrants-vers-la-birmanie",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-07T02:23:32+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Quelque 1 450 migrants birmans en Malaisie doivent être renvoyés lundi par bateau dans leur pays. Le gouvernement malaisien prévoit de renvoyer plus de 6 800 migrants en décembre au total. Alors que les ONG s'inquiètent, la Malaisie assure qu'aucun réfugié ni demandeur d'asile ne figure parmi les…",
+  "categories": [
+   "Asie-Pacifique"
+  ]
  },
  {
   "id": "fe614b803bd3",
@@ -75398,108 +75482,6 @@
    "Sénégal",
    "lundi 30 novembre 2026",
    "revue de presse sénégalaise"
-  ]
- },
- {
-  "id": "fdedf17a0f25",
-  "titre": "Dmitri Mouratov, une des dernières voix libres de la Russie anti-Poutine",
-  "lien": "https://www.lemonde.fr/podcasts/article/2026/11/30/dmitri-mouratov-une-des-dernieres-voix-libres-de-la-russie-anti-poutine_6816585_5463015.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-11-30T04:00:18+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "« Novaïa Gazeta », le média indépendant russe créé après la chute de l’URSS, a été contraint à la fermeture le 9 novembre. Dans ce podcast, son fondateur Dmitri Mouratov revient sur son combat pour la paix et la libération des prisonniers politiques russes, tandis que Benjamin Quénelle, journaliste…"
- },
- {
-  "id": "762b3da87b3d",
-  "titre": "Diomaye défend la légalité du décret sur la LFR et renvoie ses contestataires en justice",
-  "lien": "https://senego.com/diomaye-defend-la-legalite-du-decret-sur-la-lfr-et-renvoie-ses-contestataires-en-justice_2029577.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-30T03:48:31+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après le rejet de la LFR par les députés, Bassirou Diomaye Faye défend la validité de son décret et invite ses contestataires à saisir la justice.",
-  "categories": [
-   "Assemblée nationale",
-   "Politique",
-   "Sénégal",
-   "Bassirou diomaye Faye",
-   "Decret"
-  ]
- },
- {
-  "id": "6e7995b49772",
-  "titre": "Samba Sy réclame une présentation sans filtre des réalités du Sénégal oriental",
-  "lien": "https://senego.com/samba-sy-reclame-une-presentation-sans-filtre-des-realites-du-senegal-oriental_2029575.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-30T03:48:27+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Samba Sy plaide pour que le président découvre les difficultés du Sénégal oriental sans filtre. Il alerte aussi sur la pauvreté, les tensions minières et l’accès des jeunes à l’éducation.",
-  "categories": [
-   "Économie",
-   "Éducation",
-   "Politique",
-   "Sénégal",
-   "éducation"
-  ]
- },
- {
-  "id": "0f80544b0cc7",
-  "titre": "Angola: l’opposition en ordre dispersée à l’approche des élections de 2027",
-  "lien": "https://www.rfi.fr/fr/afrique/20261130-angola-l-opposition-en-ordre-dispers%C3%A9e-%C3%A0-l-approche-des-%C3%A9lections-de-2027",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-11-30T03:39:55+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En Angola, l’Unita et le FNLA, deux forces historiques de l’opposition, ont réalisé en fin de semaine des congrès pour aborder leur plan d’action pour 2027. En août se déroulera un double scrutin, présidentiel et législatif : l’opposition réussira-t-elle à détrôner l’historique MPLA, détenteur du…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "12e70d8f852f",
-  "titre": "Ebola en République démocratique du Congo : l’épidémie fait plus de 6 000 morts",
-  "lien": "https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html",
-  "source": "Le Monde Afrique",
-  "site_source": "https://www.lemonde.fr/afrique/",
-  "date": "2026-11-30T03:14:50+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les essais de deux vaccins expérimentaux doivent commencer lundi dans l’est du pays, dans un climat de défiance vis-à-vis des hôpitaux et d’insécurité persistante causée par des groupes armés."
- },
- {
-  "id": "539b534bfbaf",
-  "titre": "Arachide au Sénégal : la SONACOS vise 250 000 tonnes face aux exportateurs",
-  "lien": "https://senego.com/arachide-au-senegal-la-sonacos-vise-250-000-tonnes-face-aux-exportateurs_2029569.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-11-30T03:13:59+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La SONACOS vise 250 000 tonnes d’arachides en 2026/2027, alors que la récolte attendue recule de 14,2 % et que les exportateurs reviennent sur le marché.",
-  "categories": [
-   "Agriculture",
-   "Économie",
-   "Sénégal",
-   "Arachide",
-   "collecte"
   ]
  }
 ]
