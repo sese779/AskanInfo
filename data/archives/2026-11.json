@@ -1,5 +1,84 @@
 [
  {
+  "id": "a04c698d33a9",
+  "titre": "Diomaye Faye annonce une concertation sur les locales, avec le couplage en discussion",
+  "lien": "https://senego.com/diomaye-faye-annonce-une-concertation-sur-les-locales-avec-le-couplage-en-discussion_2029554.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T01:48:47+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Bassirou Diomaye Faye a demandé au ministre de l’Intérieur de réunir partis et société civile pour discuter de la date et des modalités des élections locales.",
+  "categories": [
+   "Élections",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "Code électoral"
+  ]
+ },
+ {
+  "id": "499a8dc1876d",
+  "titre": "Après la victoire de la droite en Espagne, Ndiawar Seck appelle à la solidarité",
+  "lien": "https://senego.com/apres-la-victoire-de-la-droite-en-espagne-ndiawar-seck-appelle-a-la-solidarite_2029552.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T01:48:43+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après la victoire de la droite et la progression de l’extrême droite en Espagne, Ndiawar Seck appelle les Sénégalais à s’unir et à renforcer l’entraide.",
+  "categories": [
+   "Actualités",
+   "Diaspora",
+   "Société",
+   "diaspora sénégalaise",
+   "entraide"
+  ]
+ },
+ {
+  "id": "0cfbaeee8114",
+  "titre": "Cisjordanie : Israël ouvre deux enquêtes après des attaques de journalistes étrangers par des colons",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/30/cisjordanie-israel-ouvre-deux-enquetes-apres-des-attaques-de-journalistes-etrangers-par-des-colons_6816451_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-30T01:44:56+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dimanche, deux Allemands et une Espagnole ont été agressés par des colons israéliens dans la vallée du Jourdain. Les violences de ce genre contre des reporters se sont multipliées ces derniers mois."
+ },
+ {
+  "id": "c25f312f9bad",
+  "titre": "Mauritanie : Kodda Sall libéré après sa convocation par la cybercriminalité",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-mauritanie-kodda-sall-lib%C3%A9r%C3%A9-apr%C3%A8s-sa-convocation-par-la-cybercriminalit%C3%A9",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T01:11:16+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Mauritanie, la convocation de Kodda Sall, le créateur de contenus le plus suivi du pays, par les services de lutte contre la cybercriminalité a provoqué une vague d'indignation. Il avait été convoqué par les autorités après avoir publié une vidéo sur les réseaux sociaux appelant à ne pas…"
+ },
+ {
+  "id": "3ff35925e208",
+  "titre": "Madagascar : des paysans se mobilisent pour défendre leurs rizières",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-madagascar-des-paysans-se-mobilisent-pour-d%C3%A9fendre-leurs-rizi%C3%A8res",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T01:08:51+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À Madagascar, environ 300 paysans ont manifesté ce samedi à Laniera, à quelques dizaines de kilomètres de la capitale. Ils accusent des groupes privés de s'être approprié leurs rizières pour les recouvrir de terre et les rendre constructibles. Le conflit dure depuis 2013."
+ },
+ {
   "id": "9909c06562f4",
   "titre": "Mali : Alger dénonce l'\"alliance\" du FLA et du Jnim",
   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-mali-alger-d%C3%A9nonce-l-alliance-du-fla-et-du-jnim",
