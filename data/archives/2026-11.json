@@ -1,5 +1,84 @@
 [
  {
+  "id": "c85092427ebd",
+  "titre": "Raffinerie Dangote : ce qu’il faut retenir de cette entrée en Bourse de tous les records",
+  "lien": "https://www.jeuneafrique.com/1866879/economie-entreprises/raffinerie-dangote-ce-quil-faut-retenir-de-cette-entree-en-bourse-de-tous-les-records/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-30T17:58:15+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sursouscrite à 271 %, l’IPO de la raffinerie Dangote va donner lieu au remboursement de 2 milliards de dollars. Pour promouvoir un actionnariat populaire, le groupe a privilégié les petits porteurs au détriment des grands institutionnels."
+ },
+ {
+  "id": "fc33836f7aef",
+  "titre": "Mali, Burkina Faso, Niger : que valent (vraiment) les armées sahéliennes ?",
+  "lien": "https://www.jeuneafrique.com/1866198/politique/mali-burkina-faso-niger-que-valent-vraiment-les-armees-saheliennes/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-30T17:58:09+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les militaires au pouvoir au sein de l’Alliance des États du Sahel (AES) ont fait de la refonte de leurs armées une priorité absolue. Décryptage d’une montée en puissance aux résultats disparates face à la menace terroriste."
+ },
+ {
+  "id": "5c743f8344dd",
+  "titre": "À Touba, Ibrahima Fall annonce 15 postes médicaux et 25 camions-citernes",
+  "lien": "https://senego.com/a-touba-ibrahima-fall-annonce-15-postes-medicaux-et-25-camions-citernes_2029889.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T17:57:22+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Pour le Magal de Kazu Rajab, prévu le 5 ou le 6 janvier 2027, le gouverneur de Diourbel annonce 15 postes médicaux avancés et 25 camions-citernes à Touba.",
+  "categories": [
+   "Diourbel",
+   "Religion",
+   "Santé",
+   "Sénégal",
+   "Approvisionnement en eau"
+  ]
+ },
+ {
+  "id": "27a83ec1802a",
+  "titre": "Le Maroc qualifié en huitièmes après son 4-1 contre le Chili, le Mozambique et la Côte d’Ivoire sortis",
+  "lien": "https://senego.com/le-maroc-qualifie-en-huitiemes-apres-son-4-1-contre-le-chili-le-mozambique-et-la-cote-divoire-sortis_2029887.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T17:57:15+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Maroc a validé sa qualification pour les huitièmes du Mondial U17 en dominant le Chili 4-1. Le Mozambique et la Côte d’Ivoire ont été éliminés.",
+  "categories": [
+   "Afrique",
+   "Football",
+   "Sports",
+   "Chili",
+   "Côte d'Ivoire"
+  ]
+ },
+ {
+  "id": "44c56cfc1cca",
+  "titre": "Coupe du monde U17 : le Maroc qualifié, la Côte d’Ivoire reste à quai",
+  "lien": "https://www.seneweb.com/fr/news/Sport/coupe-du-monde-u17-le-maroc-qualifie-la-cote-divoire-reste-a-quai_n_999005123.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T17:54:28+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Maroc est la première sélection africaine à décrocher son billet pour les huitièmes de finale de la Coupe du monde U17 Qatar 2026"
+ },
+ {
   "id": "b15918beac0c",
   "titre": "Niger : des sociétés chinoises sanctionnées pour non-respect des engagements [Africanews Today]",
   "lien": "http://fr.africanews.com/2026/11/30/niger-des-societes-chinoises-sanctionnees-pour-non-respect-des-engagements-africanews-toda/",
