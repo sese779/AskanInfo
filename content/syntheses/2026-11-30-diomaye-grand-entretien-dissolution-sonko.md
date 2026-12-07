@@ -6,6 +6,7 @@ chapo: >-
   Interrogé dimanche soir par la RTS et iTV, le chef de l'État a abordé une
   éventuelle dissolution de l'Assemblée, son décret budgétaire contesté, sa
   relation avec Ousmane Sonko et la vie chère.
+date: 2026-11-30T08:55
 rubrique: Politique
 sources:
   - nom: Dakaractu
