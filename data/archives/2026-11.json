@@ -1,5 +1,593 @@
 [
  {
+  "id": "b2e89879c39e",
+  "titre": "En Turquie, les lendemains amers de la COP31 sur le climat, l’opposition dénonce « un fiasco complet »",
+  "lien": "https://www.lemonde.fr/planete/article/2026/11/30/en-turquie-les-lendemains-amers-de-la-cop31-sur-le-climat-l-opposition-denonce-un-fiasco-complet_6816629_3244.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-30T11:45:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une semaine après la fin de la conférence internationale sur le climat d’Antalya, qui s’est conclue sans accord, les critiques d’ONG turques et de partis d’opposition se multiplient contre le gouvernement. Le coût de l’événement est aussi pointé du doigt."
+ },
+ {
+  "id": "b78ca63c541b",
+  "titre": "Abass Ndao : le collectif conteste le limogeage de Demba Diédhiou après deux ans de bilan",
+  "lien": "https://senego.com/abass-ndao-le-collectif-conteste-le-limogeage-de-demba-diedhiou-apres-deux-ans-de-bilan_2029755.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T11:42:24+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l’Hôpital Abass Ndao, un collectif du personnel et des usagers conteste le départ de Demba Diédhiou et met en avant les résultats revendiqués en deux ans.",
+  "categories": [
+   "Dakar",
+   "Santé",
+   "Sénégal",
+   "Société",
+   "Demba Diédhiou"
+  ]
+ },
+ {
+  "id": "6caff24f3db3",
+  "titre": "Diomaye solde les comptes",
+  "lien": "https://www.seneplus.com/article/diomaye-solde-les-comptes",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-30T11:40:53+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Diomaye solde les comptes Daouda Toumbou Mon, 11/30/2026 - 11:40"
+ },
+ {
+  "id": "5a2a4d862cf5",
+  "titre": "​Tour international de cyclisme de la Casamance : des difficultés financières menacent l’organisation",
+  "lien": "https://www.pressafrik.com/​Tour-international-de-cyclisme-de-la-Casamance-des-difficultes-financieres-menacent-l-organisation_a315307.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-30T11:40:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le comité d’organisation de la sixième édition du Tour international de cyclisme de la Casamanc... www.pressafrik.com",
+  "categories": [
+   "Sport"
+  ]
+ },
+ {
+  "id": "38e2d2d1e662",
+  "titre": "Gaza : Israël autorise un premier déploiement de la Force internationale de stabilisation",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-gaza-isra%C3%ABl-autorise-un-premier-d%C3%A9ploiement-de-la-force-internationale-de-stabilisation",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T11:35:50+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministère israélien des Affaires étrangères a annoncé dimanche qu'Israël avait décidé d'autoriser un \"premier déploiement pilote\" de la Force internationale de stabilisation (ISF) chargée de préparer l'après-guerre dans la bande de Gaza aux termes du plan de Donald Trump."
+ },
+ {
+  "id": "e7ea0b3d6c6f",
+  "titre": "Semences certifiées : le Sénégal et ses partenaires régionaux veulent accélérer la cadence…",
+  "lien": "https://senego.com/semences-certifiees-le-senegal-et-ses-partenaires-regionaux-veulent-accelerer-la-cadence_2029739.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T11:35:42+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La 11e session ordinaire du Comité régional des semences et plants de l’Afrique de l’Ouest et du Sahel (CRSPAOS) s’est ouverte ce lundi 30 novembre à Dakar. À cette occasion, le ministre sénégalais de l’Agriculture, Cheikh Oumar Ba, a rappelé qu’il ne peut y avoir de souveraineté alimentaire sans…",
+  "categories": [
+   "Économie",
+   "Cadence",
+   "semences certifiées",
+   "Sénégal"
+  ]
+ },
+ {
+  "id": "92c3aabb4389",
+  "titre": "Moussa Thiaré appelle à faire de l’inclusion des personnes handicapées un droit quotidien",
+  "lien": "https://senego.com/moussa-thiare-appelle-a-faire-de-linclusion-des-personnes-handicapees-un-droit-quotidien_2029749.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T11:35:09+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l’approche de la Semaine nationale des personnes handicapées, Moussa Thiaré appelle à inscrire l’inclusion dans la vie quotidienne. Un bilan 2025-2026 est prévu.",
+  "categories": [
+   "Évènement",
+   "Sénégal",
+   "Société",
+   "handicap",
+   "Inclusion"
+  ]
+ },
+ {
+  "id": "2f298622e2ad",
+  "titre": "L'Estonie ferme sa frontière avec la Russie sur fond de tensions croissantes",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-l-estonie-ferme-sa-fronti%C3%A8re-avec-la-russie-sur-fond-de-tensions-croissantes",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T11:34:39+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Estonie laisse passer lundi les derniers voyageurs vers la Russie avant la fermeture de sa frontière orientale, décidée après le démantèlement d'une tentative présumée de sabotage imputé à Moscou."
+ },
+ {
+  "id": "05b1a1ada87e",
+  "titre": "Doro Gaye sort du silence : « Je n’ai aucun lien avec les rumeurs sur Macky Sall »",
+  "lien": "https://www.senenews.com/actualites/doro-gaye-sort-du-silence-je-nai-aucun-lien-avec-les-rumeurs-sur-macky-sall_608134.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-30T11:34:22+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Depuis Paris, le 28 novembre 2026, l'homme d'affaires Doro Gaye a démenti toute implication dans les rumeurs autour d'un enregistrement attribué à l'ancien président sénégalais Macky Sall. Dans un communiqué, il affirme n'avoir aucun lien avec cette affaire et demande que son nom ne soit plus…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Doro Gaye"
+  ]
+ },
+ {
+  "id": "9be707d2d84e",
+  "titre": "Emploi, souveraineté alimentaire, engagement : Auchan Sénégal ouvre le dialogue sur les enjeux de demain",
+  "lien": "https://www.seneweb.com/fr/news/Societe/emploi-souverainete-alimentaire-engagement-auchan-senegal-ouvre-le-dialogue-sur-les-enjeux-de-demain_n_999005084.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T11:32:47+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Du 18 au 20 novembre 2026, c’est plus de 2 000 participants qui ont pris part à la deuxième édition du Salon des Métiers et des Associations d'Auchan Sénégal, organisée à Auchan Hyper Mermoz."
+ },
+ {
+  "id": "839f8a4c59e8",
+  "titre": "L’équipe-type des Africains d’Europe : Sénégal et Maroc dos à dos, mais derrière la Côte d’Ivoire au terme d’un week-end fou",
+  "lien": "https://www.afrik-foot.com/lequipe-type-des-africains-deurope-senegal-et-maroc-dos-a-dos-mais-derriere-la-cote-divoire-au-terme-dun-week-end-fou",
+  "source": "Afrik-Foot",
+  "site_source": "https://www.afrik-foot.com",
+  "date": "2026-11-30T11:31:25+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au terme d’un week-end prolifique et marqué par un quintuplé, un triplé et un triplé de passes décisives, le Maroc et le Sénégal sont au coude à coude dans l’équipe-type des Africains d’Europe. Mais c’est la Côte d’Ivoire qui est en tête à l’issue de ce week-end dans ce onze basé sur les notes…",
+  "categories": [
+   "News",
+   "Maroc",
+   "Burkina Faso",
+   "Côte d'Ivoire",
+   "Lens"
+  ]
+ },
+ {
+  "id": "707c0bf80cfb",
+  "titre": "CAN Beach Soccer 2026 : le Maroc annonce la couleur et veut détrôner le Sénégal",
+  "lien": "https://lesoleil.sn/actualites/sports/can-beach-soccer-2026-le-maroc-annonce-la-couleur-et-veut-detroner-le-senegal/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-30T11:30:10+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Maroc a réussi son entrée en lice à la CAN de Beach soccer, battant le Malawi 5-3. L’un des artisans de ce succès, Driss Ghannam, en a d’ailleurs profité pour lancer un message : ils sont venus pour détrôner le Sénégal. Le Sénégal est l’équipe à battre à la CAN de Beach Soccer 2026 […]",
+  "categories": [
+   "Sports",
+   "CAN Beach soccer",
+   "Maroc",
+   "Sénégal"
+  ]
+ },
+ {
+  "id": "8919e8cb2ca4",
+  "titre": "Sénégal oriental : Bassirou Diomaye Faye repart « confiant » après quatre jours d’immersion",
+  "lien": "https://www.seneweb.com/fr/news/Politique/senegal-oriental-bassirou-diomaye-faye-repart-confiant-apres-quatre-jours-dimmersion_n_999005083.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T11:29:51+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au terme d’une tournée intense de quatre jours menée de Boto à Bakel, le chef de l’État, Bassirou Diomaye Faye, a dressé un bilan très optimiste de son immersion dans le Sénégal oriental."
+ },
+ {
+  "id": "b1b1eec23281",
+  "titre": "Sagar Coly : les obsèques reportées au 1er décembre à la demande de son épouse en Espagne",
+  "lien": "https://senego.com/sagar-coly-les-obseques-reportees-au-1er-decembre-a-la-demande-de-son-epouse-en-espagne_2029746.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T11:28:29+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les obsèques du maire d’Oulampane, Sagar Coly, sont décalées au 1er décembre à la demande de son épouse, qui réside en Espagne et souhaite assister à la cérémonie.",
+  "categories": [
+   "Bignona",
+   "Faits Divers",
+   "Sénégal",
+   "Dialankine",
+   "Oulampane"
+  ]
+ },
+ {
+  "id": "31988db2c7a8",
+  "titre": "GIABA, Ouverture de la 32e réunion du Comité ministériel",
+  "lien": "https://www.seneplus.com/article/giaba-ouverture-de-la-32e-reunion-du-comite-ministeriel",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-30T11:28:15+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "GIABA, Ouverture de la 32e réunion du Comité ministériel Daouda Toumbou Mon, 11/30/2026 - 11:28"
+ },
+ {
+  "id": "2299da4b8547",
+  "titre": "Unesco : les arguments du Maroc face au dossier algérien sur le zellige",
+  "lien": "https://www.jeuneafrique.com/1866637/politique/unesco-les-arguments-du-maroc-face-au-dossier-algerien-sur-le-zellige/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-11-30T11:27:21+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La 21e session du Comité intergouvernemental de l’Unesco s’apprête à examiner le dossier algérien consacré au zellige. Rabat conteste la présentation de cette candidature, défend les spécificités d’un savoir-faire profondément ancré dans ses villes et ses communautés artisanales, et pointe les…"
+ },
+ {
+  "id": "75e1807f41f8",
+  "titre": "Cour suprême : L'arrêt n°74 annule partiellement la décision de l'ARCOP sur les plateformes AFITECH et PAYMETRUST",
+  "lien": "https://www.dakaractu.com/Cour-supreme-L-arret-n-74-annule-partiellement-la-decision-de-l-ARCOP-sur-les-plateformes-AFITECH-et-PAYMETRUST_a278716.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-30T11:26:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Depuis 2025, la LONASE fait fonctionner deux plateformes de centralisation des jeux. La première est opérée par AFITECH, en vertu d'une convention conclue en 2020. La seconde a été confiée à PAYMETRUST sans appel à la concurrence. Saisie du dossier, l'ARCOP avait tranché le 27 août 2025 par sa…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "7f34486b6792",
+  "titre": "Mettre les homosexuels et les drogués en prison ne réglera rien ! (Par Souleymane Jules Diop)",
+  "lien": "https://www.leral.net/Mettre-les-homosexuels-et-les-drogues-en-prison-ne-reglera-rien--Par-Souleymane-Jules-Diop_a412385.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-30T11:24:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "4f08d9e73744",
+  "titre": "L'eurodéputée française Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme",
+  "lien": "https://www.seneweb.com/fr/news/International/leurodeputee-francaise-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_n_999005082.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T11:22:04+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'eurodéputée de la gauche radicale française Rima Hassan a été condamnée lundi à Paris à six mois d'emprisonnement avec sursis pour apologie du terrorisme pour un tweet, supprimé depuis, citant l'un…"
+ },
+ {
+  "id": "0dfa84276828",
+  "titre": "Reptiles, manque d’eau, toilettes insalubres, 50 000 FCFA… GMS sort la liste noire du LSED de Diourbel",
+  "lien": "https://senego.com/reptiles-manque-deau-toilettes-insalubres-50-000-fcfa-gms-sort-la-liste-noire-du-lsed-de-diourbel_2029738.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T11:21:41+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Lycée scientifique d’excellence de Diourbel (LSED) est au cœur d’une interpellation parlementaire. Dans une question écrite adressée au Gouvernement et reçue à l’Assemblée nationale le 13 novembre 2026, le député Guy Marius Sagna alerte sur la dégradation des conditions de vie et d’études des…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "Guy Marius Sagna",
+   "LSED"
+  ]
+ },
+ {
+  "id": "ee3086c38ce9",
+  "titre": "Cap-Skirring : une exposition rend hommage à Seyni Awa Camara et fait dialoguer les générations d’artistes",
+  "lien": "https://www.dakaractu.com/Cap-Skirring-une-exposition-rend-hommage-a-Seyni-Awa-Camara-et-fait-dialoguer-les-generations-d-artistes_a278715.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-30T11:21:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un hommage à une grande figure de la sculpture contemporaine sénégalaise. L’espace d’exposition du fonds de dotation Bac’ART, au domaine Adouna Bi, à Cap-Skirring, accueille depuis le 19 novembre 2026 l’exposition « Une conversation rêvée ». Inaugurée officiellement ce 28 novembre, elle met en…",
+  "categories": [
+   "People & Sports"
+  ]
+ },
+ {
+  "id": "bed8c4bdf731",
+  "titre": "Arachide : Le kilogramme fixé à 305 FCFA, le CNIA renforce le contrôle de la collecte",
+  "lien": "https://senego.com/arachide-le-kilogramme-fixe-a-305-fcfa-le-cnia-renforce-le-controle-de-la-collecte_2029741.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T11:20:50+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le prix du kilogramme d’arachide en coque criblée est fixé à 305 FCFA minimum pour la campagne de commercialisation 2026-2027. Cette décision, arrêtée conjointement par les ministères en charge de l’Agriculture et du Commerce, vise à garantir un revenu minimal aux producteurs et à mieux encadrer…",
+  "categories": [
+   "Actualités",
+   "Agriculture",
+   "Économie",
+   "Général",
+   "Sénégal"
+  ]
+ },
+ {
+  "id": "5b61c0debf25",
+  "titre": "Commerce en Afrique de l’Ouest : la BAD investit 10 millions d’euros pour fluidifier le passage aux frontières",
+  "lien": "https://www.seneweb.com/fr/news/Economie/commerce-en-afrique-de-louest-la-bad-investit-10-millions-deuros-pour-fluidifier-le-passage-aux-frontieres_n_999005081.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T11:20:05+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que l’Afrique de l’Ouest multiplie les investissements dans les routes, les ports et les infrastructures ferroviaires, le franchissement des frontières demeure l’un des principaux freins au comm…"
+ },
+ {
+  "id": "552110b7ae1c",
+  "titre": "Bounkiling : un appel à la solidarité pour achever quatre salles de classe au lycée d’excellence",
+  "lien": "https://www.seneweb.com/fr/news/Actualites/bounkiling-un-appel-a-la-solidarite-pour-achever-quatre-salles-de-classe-au-lycee-dexcellence_n_999005080.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T11:17:09+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le lycée d’excellence de Bounkiling lance un appel à la solidarité pour achever la toiture et les travaux de finition de quatre salles de classe dont le gros œuvre a été réalisé grâce aux moyens propres de l’établissement."
+ },
+ {
+  "id": "48315de8c87a",
+  "titre": "Financement libyen : jugé en appel, Nicolas Sarkozy pourrait retourner en prison",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-financement-libyen-jug%C3%A9-en-appel-nicolas-sarkozy-pourrait-retourner-en-prison",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T11:16:51+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'ancien président ⁠français Nicolas Sarkozy connaîtra ​ce lundi la décision de la Cour d'appel de Paris dans ​l'affaire du financement de sa campagne présidentielle par des fonds libyen, pour laquelle il a été emprisonné à la fin de l'année dernière."
+ },
+ {
+  "id": "45ae666fde6b",
+  "titre": "VDN 3 : Un chauffeur de Yango tente de violer une cliente de 17 ans",
+  "lien": "https://kewoulo.info/vdn-3-un-chauffeur-de-yango-tente-de-violer-une-cliente-de-17-ans/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-11-30T11:15:44+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un chauffeur de taxi Yango, âgé de 29 ans, est en garde à vue au commissariat de Malika. Selon Libération, il est soupçonné de « tentative de viol…",
+  "categories": [
+   "A LA UNE",
+   "Buzz Web",
+   "Faits divers & Insolites",
+   "Featured",
+   "Société"
+  ]
+ },
+ {
+  "id": "5ac4c3c5e6bd",
+  "titre": "​Bargny : un homme qui circoncisait des enfants depuis plus de vingt ans sans diplôme arrêté après la mutilation d’un petit garçon",
+  "lien": "https://www.pressafrik.com/​Bargny-un-homme-qui-circoncisait-des-enfants-depuis-plus-de-vingt-ans-sans-diplome-arrete-apres-la-mutilation-d-un_a315306.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-30T11:14:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La police a arrêté le 17 novembre Pascal Ndiaye, âgé de 49 ans et domicilié à Bargny Ngouy Daga. I... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "8b3bf0753046",
+  "titre": "Espagne : Pedro Sanchez démissionne de la tête du Parti socialiste après sa défaite aux législatives",
+  "lien": "https://www.seneweb.com/fr/news/International/espagne-pedro-sanchez-demissionne-de-la-tete-du-parti-socialiste-apres-sa-defaite-aux-legislatives_n_999005079.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T11:13:47+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Espagne: Pedro Sanchez démissionne de la tête du Parti socialiste après sa défaite aux législatives"
+ },
+ {
+  "id": "e7d72aca01ae",
+  "titre": "Campagne « novembre bleu »: la Sen-Pna mobilise sur les cancers masculins",
+  "lien": "https://lesoleil.sn/actualites/sante/campagne-novembre-bleu-la-sen-pna-mobilise-sur-les-cancers-masculins/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-30T11:13:45+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La prévention du cancer de la prostate et la lutte contre les médicaments illicites étaient au cœur de la randonnée bleue organisée, hier, dimanche 29 novembre, par l’Amicale des travailleurs de la Pharmacie nationale d’approvisionnement (Sen Pna). Une mobilisation placée sous le signe de la…",
+  "categories": [
+   "Santé"
+  ]
+ },
+ {
+  "id": "99476fecc536",
+  "titre": "Espagne : la droite obtient la majorité absolue avec l'extrême droite, aux portes du pouvoir",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-espagne-la-droite-obtient-la-majorit%C3%A9-absolue-avec-l-extr%C3%AAme-droite-aux-portes-du-pouvoir",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T11:11:08+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La droite conservatrice a remporté dimanche les législatives en Espagne devant les socialistes de Pedro Sanchez et se prépare à gouverner avec le soutien de l'extrême droite, une première depuis la fin de la dictature il y a un demi-siècle."
+ },
+ {
+  "id": "ba39022db0ff",
+  "titre": "​VDN3 : Un chauffeur Yango arrêté pour tentative de viol sur une mineure de 17 ans",
+  "lien": "https://www.pressafrik.com/​VDN3-Un-chauffeur-Yango-arrete-pour-tentative-de-viol-sur-une-mineure-de-17-ans_a315305.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-30T11:11:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un chauffeur de taxi Yango, identifié comme Abibou Ndiaye, âgé de 29 ans, a été placé en garde... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "f70be703f793",
+  "titre": "Football : Neymar franchit la barre des 500 buts en carrière (vidéo)",
+  "lien": "https://www.seneweb.com/fr/news/Sport/football-neymar-franchit-la-barre-des-500-buts-en-carriere-video_n_999005078.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T11:10:31+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Neymar a atteint la barre symbolique des 500 buts en carrière professionnelle en signant un doublé lors de la victoire de Santos face à Vitória (3-2), dimanche, dans le championnat brésilien."
+ },
+ {
+  "id": "69082f5d5d1d",
+  "titre": "Ismaila Diallo critique la Fondation Sénégal Solidaire au nom des droits sociaux",
+  "lien": "https://senego.com/ismaila-diallo-critique-la-fondation-senegal-solidaire-au-nom-des-droits-sociaux_2029740.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T11:10:07+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le député Pastef Ismaila Diallo oppose la solidarité nationale à la charité présidentielle après les propos de Bassirou Diomaye Faye sur la Fondation Sénégal Solidaire.",
+  "categories": [
+   "Assemblée nationale",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "Fondation Sénégal Solidaire"
+  ]
+ },
+ {
+  "id": "3e15d202a985",
+  "titre": "VDN 3 : une passagère de 17 ans se jette d'un taxi Yango pour échapper à son chauffeurf",
+  "lien": "https://www.leral.net/VDN-3-une-passagere-de-17-ans-se-jette-d-un-taxi-Yango-pour-echapper-a-son-chauffeurf_a412384.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-30T11:10:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un chauffeur Yango de 29 ans a été placé en garde à vue au commissariat de Malika. Il est soupçonné d'avoir tenté d'agresse...",
+  "categories": [
+   "Fait divers"
+  ]
+ },
+ {
+  "id": "34d98d144861",
+  "titre": "Électrification rurale: le Pudc raccorde 23 villages au réseau électrique",
+  "lien": "https://lesoleil.sn/societe/electrification-rurale-le-pudc-raccorde-23-villages-au-reseau-electrique/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-11-30T11:09:56+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au terme d’une tournée effectuée du 23 au 27 novembre dans cinq régions du pays, le Programme d’urgence de développement communautaire (PUDC) a mis en service des ouvrages d’électrification dans 23 villages répartis entre dix communes et sept départements. Plusieurs hameaux ont également bénéficié…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "fbcac0ac3040",
+  "titre": "Dissolution : l’appel aux urnes face à la peur du verdict populaire",
+  "lien": "https://kewoulo.info/dissolution-lappel-aux-urnes-face-a-la-peur-du-verdict-populaire/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-11-30T11:09:03+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le 2 décembre approche. Au Sénégal, les calculatrices politiques chauffent, les états-majors s’agitent et les députés scrutent l’horizon comme des candidats devant un jury. La dissolution de l’Assemblée…",
+  "categories": [
+   "Featured",
+   "POLITIQUE",
+   "appel",
+   "dissolution",
+   "face"
+  ]
+ },
+ {
+  "id": "0d2e0799e8d8",
+  "titre": "Bargny, Rufisque : quand aller aux toilettes devient une épreuve quotidienne (1/2)",
+  "lien": "https://www.seneweb.com/fr/news/Dossier/bargny-rufisque-quand-aller-aux-toilettes-devient-une-epreuve-quotidienne-12_n_999005077.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T11:07:01+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "De la plage de Gouye Gui Tefess à Bargny aux concessions de Rufisque, l’accès à des toilettes dignes reste un défi quotidien pour de nombreuses familles."
+ },
+ {
   "id": "a3e2a5dcface",
   "titre": "Affaire Didier Badji et Fulbert Sambou : une marche à Dakar pour réclamer la vérité",
   "lien": "https://www.xibaaru.sn/affaire-didier-badji-et-fulbert-sambou-une-marche-a-dakar-pour-reclamer-la-verite/",
