@@ -1,5 +1,695 @@
 [
  {
+  "id": "a3e2a5dcface",
+  "titre": "Affaire Didier Badji et Fulbert Sambou : une marche à Dakar pour réclamer la vérité",
+  "lien": "https://www.xibaaru.sn/affaire-didier-badji-et-fulbert-sambou-une-marche-a-dakar-pour-reclamer-la-verite/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-11-30T11:00:54+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Plusieurs centaines de personnes ont battu le pavé à Dakar, ce dimanche 29 novembre 2026, pour exiger des avancées dans les dossiers de la disparition de l’adjudant-chef Didier Badji et du décès…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "2a133ab0dff8",
+  "titre": "« La chance a tourné » : le migrant arrêté par l'ICE aux États-Unis quelques jours après avoir gagné à la loterie",
+  "lien": "https://www.bbc.com/afrique/articles/cmx2rpklzxydo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-11-30T10:58:48+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ariel Velásquez avait acheté, la semaine dernière, un billet de loterie instantanée dans la ville de Boston."
+ },
+ {
+  "id": "7cc8df956ee8",
+  "titre": "Assemblée nationale, gouvernance, crise institutionnelle : la CDS dénonce une dérive et tire la sonnette d'alarme",
+  "lien": "https://www.leral.net/Assemblee-nationale-gouvernance-crise-institutionnelle-la-CDS-denonce-une-derive-et-tire-la-sonnette-d-alarme_a412383.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-30T10:58:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "DÉCLARATION : &nbsp...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "a031e6056c9a",
+  "titre": "Comment la Corée du Nord tente d’affirmer son statut de « puissance nucléaire »",
+  "lien": "https://www.lemonde.fr/international/article/2026/11/30/comment-la-coree-du-nord-tente-d-affirmer-son-statut-de-puissance-nucleaire_6816626_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-30T10:56:26+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Mercredi 25 novembre, six jours après l’échec d’une rencontre entre Donald Trump et Kim Jong-un, le leader nord-coréen a médiatisé sa visite de plusieurs sites nucléaires militaires. Une tournée rare, où il a confirmé son intention de se doter d’armes nucléaires tactiques."
+ },
+ {
+  "id": "268d533c5a81",
+  "titre": "Trafic d'êtres humains : de plus en plus de jeunes filles visées via internet, selon l'ONU",
+  "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261130-trafic-d-%C3%AAtres-humains-de-plus-en-plus-de-jeunes-filles-vis%C3%A9es-via-internet-selon-l-onu",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-11-30T10:52:57+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Selon un rapport de l'ONU publié lundi, la proportion de filles mineures parmi les victimes d'exploitation sexuelle n'a cessé d'augmenter ces dernières années. D'après l'Office des Nations unies contre la drogue et le crime, les réseaux de trafic d'êtres humains recourent de plus en plus aux…",
+  "categories": [
+   "Éco/Tech"
+  ]
+ },
+ {
+  "id": "e1b521631650",
+  "titre": "Irak : sept jihadistes français dont Adrien Guihal condamnés à perpétuité",
+  "lien": "https://www.senenews.com/justice/irak-sept-nouveaux-jihadistes-francais-condamnes-a-la-perpetuite-dont-adrien-guihal_608128.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-30T10:52:46+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La justice irakienne a condamné lundi sept djihadistes français à la réclusion à perpétuité pour leur appartenance au groupe Etat islamique (EI), dans le cadre de poursuites contre des milliers de ressortissants étrangers. Parmi eux figure Adrien Guihal, \"voix\" de la revendication de l'attentat de…",
+  "categories": [
+   "Justice",
+   "International",
+   "Irak"
+  ]
+ },
+ {
+  "id": "72f1bf149e7b",
+  "titre": "Véhicule, trahison et secrets : Amir Abo raconte ses relations tumultueuses avec Ousmane Sonko",
+  "lien": "https://www.leral.net/Vehicule-trahison-et-secrets-Amir-Abo-raconte-ses-relations-tumultueuses-avec-Ousmane-Sonko_a412382.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-11-30T10:51:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "c6ee46d49771",
+  "titre": "JOJ 2026 terminés : Et, Diomaye prépare déjà le prochain grand rendez-vous",
+  "lien": "https://senego.com/joj-2026-termines-et-diomaye-prepare-deja-le-prochain-grand-rendez-vous_2029719.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T10:49:10+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, dans un entretien accordé à la RTS et à ITV, à Tambacounda, au terme de sa tournée économique au Sénégal oriental, affiche sa fierté après l’organisation des Jeux olympiques de la jeunesse (JOJ) Dakar 2026. Au-delà de la réussite…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Sports",
+   "diomaye faye",
+   "héritage"
+  ]
+ },
+ {
+  "id": "809cb8ba4ddb",
+  "titre": "Diomaye inaugure la route reliant Kidira à Bakel",
+  "lien": "https://www.seneplus.com/article/diomaye-inaugure-la-route-reliant-kidira-bakel",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-11-30T10:49:02+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Diomaye inaugure la route reliant Kidira à Bakel Paap Seen Mon, 11/30/2026 - 10:49"
+ },
+ {
+  "id": "42327561513f",
+  "titre": "Sénégal : le président continue à défendre son décret sur la loi de finances",
+  "lien": "http://fr.africanews.com/2026/11/30/senegal-le-president-continue-a-defendre-son-decret-sur-la-loi-de-finances/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-30T10:49:02+00:00",
+  "rubrique": "Politique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que l’Assemblée nationale sénégalaise a rejeté le décret présidentiel portant la mise en oeuvre de la loi de finances rectificative, Bassirou Diomaye Faye a déclaré que la résolution adoptée par les députés ne pouvait pas remettre en cause la validité juridique du décret."
+ },
+ {
+  "id": "4e116b5075d9",
+  "titre": "Haïti : le nouvel ultimatum de Nayib Bukele aux gangs",
+  "lien": "http://fr.africanews.com/2026/11/30/haiti-le-nouvel-ultimatum-de-nayib-bukele-aux-gangs/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-11-30T10:48:08+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dimanche, le président salvadorien leur a ordonné de libérer sains et saufs quatre techniciens militaires salvadoriens, disparus depuis le 18 octobre"
+ },
+ {
+  "id": "a72c78b0751e",
+  "titre": "Diomaye Faye repart confiant après quatre jours dans le Sénégal oriental",
+  "lien": "https://senego.com/diomaye-faye-repart-confiant-apres-quatre-jours-dans-le-senegal-oriental_2029734.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T10:46:44+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après quatre jours dans le Sénégal oriental, Bassirou Diomaye Faye exprime sa confiance et remercie les populations de Kédougou et de Tambacounda pour leur accueil.",
+  "categories": [
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "Kédougou"
+  ]
+ },
+ {
+  "id": "bffee8753ced",
+  "titre": "La fin d’une parenthèse humaniste en Espagne : les migrants sénégalais risquent de payer le prix d’une Europe qui bascule à droite (Boubacar SEYE)",
+  "lien": "https://www.senenews.com/actualites/contribution-chronique/la-fin-dune-parenthese-humaniste-en-espagne-les-migrants-senegalais-risquent-de-payer-le-prix-dune-europe-qui-bascule-a-droite-boubacar-seye_608131.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-30T10:40:31+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Il y a des défaites électorales qui dépassent les frontières d'un pays. Celle que vient de subir Pedro Sánchez en Espagne marque un tournant politique majeur dont les conséquences pourraient se faire sentir bien au-delà de Madrid. Les résultats provisoires du scrutin du 29 novembre donnent une…",
+  "categories": [
+   "Contributions",
+   "Politique",
+   "Sénégal - Actualités",
+   "Société",
+   "Boubacar Sèye"
+  ]
+ },
+ {
+  "id": "c498572f82fe",
+  "titre": "Ada Fass bat Balla Gaye 2 et devient le premier lutteur à vaincre Eumeu Sène et Balla Gaye 2",
+  "lien": "https://www.senenews.com/actualites/sport/lamb-sport/ada-fass-decrypte-son-exploit-face-a-balla-gaye-2-je-lai-battu-grace-a-ma_608120.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-30T10:40:06+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Vainqueur de Balla Gaye 2 ce dimanche à l'arène nationale, Ada Fass est revenue sur cet exploit. Cette quinzième victoire en carrière marque un tournant dans l'arène, puisqu'il devient le premier lutteur à battre à la fois Eumeu Sène et Balla Gaye 2. Sur le plateau de Lutte TV, le lutteur de Fass…",
+  "categories": [
+   "Lamb",
+   "Sénégal - Actualités",
+   "BALLA GAYE 2"
+  ]
+ },
+ {
+  "id": "2da00d5fa772",
+  "titre": "Semences : à Dakar, Cheikh Oumar Ba lie souveraineté alimentaire et maîtrise régionale",
+  "lien": "https://senego.com/semences-a-dakar-cheikh-oumar-ba-lie-souverainete-alimentaire-et-maitrise-regionale_2029731.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T10:40:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Ouverte à Dakar, la session régionale des semences réunit les acteurs ouest-africains autour de l’application des règles communes et de la souveraineté semencière.",
+  "categories": [
+   "Afrique",
+   "Agriculture",
+   "Économie",
+   "Sénégal",
+   "CEDEAO"
+  ]
+ },
+ {
+  "id": "b3ace699e3a4",
+  "titre": "«Le Niger ne nous laissera pas revenir»: dans l'ouest du Tchad, le fatalisme de communautés arabes poussées à l'exode",
+  "lien": "https://www.rfi.fr/fr/afrique/20261130-le-niger-ne-nous-laissera-pas-revenir-dans-l-ouest-du-tchad-le-fatalisme-de-communaut%C3%A9s-arabes-pouss%C3%A9es-%C3%A0-l-exode",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-11-30T10:39:02+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Depuis plusieurs semaines, des communautés arabes du sud-est nigérien sont chassées par les forces de défense et de sécurité du Niger dans la violence. Plus d'un millier d’entre eux ont déjà franchi la frontière entre les deux pays. Niamey leur a laissé jusqu’au 31 décembre pour quitter le Niger et…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "6c0ac84f64c4",
+  "titre": "A l’Unesco, l’Algérie et le Maroc se disputent la paternité du zellige",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/11/30/a-l-unesco-l-algerie-et-le-maroc-se-disputent-la-paternite-du-zellige_6816621_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-11-30T10:38:48+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Organisation des Nations unies pour l’éducation, la science et la culture doit examiner, à partir de lundi 30 novembre, le dossier déposé par Alger revendiquant « l’art d’ornementation » des carreaux colorés en céramique. Rabat y voit une tentative d’appropriation culturelle."
+ },
+ {
+  "id": "ff0816cf1012",
+  "titre": "​Tournée économique : « Le Sénégal oriental m'a montré le visage d'une Nation qui a foi en elle-même », Diomaye Faye",
+  "lien": "https://www.pressafrik.com/​Tournee-economique-Le-Senegal-oriental-m-a-montre-le-visage-d-une-Nation-qui-a-foi-en-elle-meme--Diomaye-Faye_a315304.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-30T10:37:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a achevé, dimanche 29 novembre 2026, s... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "aad04247b757",
+  "titre": "Métiers de la petite enfance sur les 1 000 premiers jours",
+  "lien": "https://www.enqueteplus.com/content/m%C3%A9tiers-de-la-petite-enfance-sur-les-1-000-premiers-jours",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-11-30T10:30:07+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Métiers de la petite enfance sur les 1 000 premiers jours Le premier centre de formation aux métiers de la petite enfance au Sénégal a été lancé avant-hier. Selon la fondatrice de l'Institut Académique des Bébés (IAB), qui en est l'initiatrice, il s'agit du premier centre de formation qui forme des…"
+ },
+ {
+  "id": "0fe9eaf8b35c",
+  "titre": "EN DIRECT, guerre en Ukraine : sous les bombardements russes la population subit coupures d’électricité et températures négatives",
+  "lien": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-sous-les-bombardements-russes-la-population-subit-coupures-d-electricite-et-temperatures-negatives_6816226_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-11-30T10:28:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans la nuit de dimanche à lundi, 22 sites ont été touchés par les drones russes qui ont échappé à la défense aérienne ukrainienne. Selon la compagnie d’énergie Ukrenergo, ces bombardements sont à l’origine de pannes électriques dans neuf régions d’Ukraine."
+ },
+ {
+  "id": "31040041a742",
+  "titre": "CSU Sama Gox : la SEN-CSU a lancé l’enrôlement de proximité aux Parcelles Assainies",
+  "lien": "https://senego.com/csu-sama-gox-la-sen-csu-a-lance-lenrolement-de-proximite-aux-parcelles-assainies_2029729.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T10:27:17+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’initiative CSU Sama Gox a été lancée aux Parcelles Assainies pour rapprocher la couverture maladie universelle des quartiers et enrôler les habitants sur place.",
+  "categories": [
+   "Dakar",
+   "Santé",
+   "Sénégal",
+   "Couverture maladie universelle",
+   "CSU Sama Gox"
+  ]
+ },
+ {
+  "id": "ade1c426de35",
+  "titre": "Une touriste russe de 42 ans tuée par un hippopotame en Afrique du Sud",
+  "lien": "https://www.senenews.com/actualites/societe/afrique-du-sud-une-touriste-russe-tuee-par-un-hippopotame_608126.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-30T10:26:59+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une touriste russe russe est décédée après avoir été attaquée par un hippopotame dans un lodge de brousse en Afrique du Sud , ont indiqué les autorités chargées de la faune sauvage. La femme âgée de 42 ans a été attaquée samedi vers minuit, dans le parc de la zone humide d’iSimangaliso, près de la…",
+  "categories": [
+   "International",
+   "Société",
+   "afrique du sud"
+  ]
+ },
+ {
+  "id": "2ccda7d2e2f9",
+  "titre": "Avis de vente de biens immobiliers",
+  "lien": "https://www.seneweb.com/fr/news/Communique/avis-de-vente-de-biens-immobiliers-4_n_999005076.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T10:25:10+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Avis de vente de biens immobiliers"
+ },
+ {
+  "id": "250a5318526c",
+  "titre": "Sima en état de grâce, Brest à l'honneur : l'équipe type de la 12e journée de Ligue 1",
+  "lien": "https://www.lequipe.fr/Football/Actualites/Sima-en-etat-de-grace-brest-a-l-honneur-l-equipe-type-de-la-12e-journee-de-ligue-1/1747433#at_medium=RSS_feeds",
+  "source": "L'Équipe",
+  "site_source": "https://www.lequipe.fr",
+  "date": "2026-11-30T10:23:46+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Touché par la grâce et auteur d'un quintuplé irréel samedi après-midi sur la pelouse d'Angers (5-2), le Lensois Abdallah Sima prend fort logiquement place dans notre équipe type de la 12e journée de Ligue 1. Fort de son succès sur le Paris FC (1-0), Brest place trois de ses joueurs dans notre onze.",
+  "categories": [
+   "Foot, Ligue 1"
+  ]
+ },
+ {
+  "id": "5ef2bd04a390",
+  "titre": "​Bambali (Sédhiou) : un Mouvement Solidaire de la Jeunesse lancé pour accompagner le développement communal",
+  "lien": "https://www.pressafrik.com/​Bambali-Sedhiou-un-Mouvement-Solidaire-de-la-Jeunesse-lance-pour-accompagner-le-developpement-communal_a315303.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-30T10:23:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La jeunesse de Bambali entend prendre une part active à la gestion des affaires publiques et a... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "fdd766593de2",
+  "titre": "Législatives en Espagne : Horizon Sans Frontières craint un durcissement migratoire contre les Sénégalais",
+  "lien": "https://www.rewmi.com/legislatives-en-espagne-horizon-sans-frontieres-craint-un-durcissement-migratoire-contre-les-senegalais/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-11-30T10:21:13+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La percée de la droite et de l’extrême droite en Espagne pourrait avoir de lourdes répercussions sur la situation des migrants sénégalais. C’est l’analyse de Boubacar Sèye, président d’Horizon Sans Frontières (HSF), qui réagit aux résultats provisoires des élections législatives espagnoles de ce…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "659e33247c32",
+  "titre": "Faits divers-Diourbel : Six mois ferme pour un « passeur » qui livrait ses clients à la police gambienne",
+  "lien": "https://kewoulo.info/faits-divers-diourbel-six-mois-ferme-pour-un-passeur-qui-livrait-ses-clients-a-la-police-gambienne/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-11-30T10:21:11+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Faits divers-Diourbel : Six mois ferme pour un « passeur » qui livrait ses clients à la police gambienne",
+  "categories": [
+   "A LA UNE",
+   "Enquête",
+   "Faits divers & Insolites",
+   "Société",
+   "Diourbel"
+  ]
+ },
+ {
+  "id": "1b62eb91b19c",
+  "titre": "Burkina : Le capitaine Traoré relance les activités de la mine polymétallique de Perkoa",
+  "lien": "https://www.seneweb.com/fr/news/Afrique/burkina-le-capitaine-traore-relance-les-activites-de-la-mine-polymetallique-de-perkoa_n_999005075.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T10:21:06+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président du Faso, le capitaine Ibrahim Traoré était le vendredi 27 novembre 2026 à Perkoa dans le centre-ouest du pays, pour relancer les opérations de la mine polymétallique qui s’y trouve."
+ },
+ {
+  "id": "d3ecb17278d4",
+  "titre": "Dans Natt-Bi, la caisse de tontine est volée et les soupçons pèsent sur le quartier",
+  "lien": "https://senego.com/dans-natt-bi-la-caisse-de-tontine-est-volee-et-les-soupcons-pesent-sur-le-quartier_2029727.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T10:20:19+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La bande-annonce de Natt-Bi met en scène le vol de la caisse de tontine du quartier, alors que chacune semble avoir quelque chose à cacher.",
+  "categories": [
+   "Culture",
+   "Divertissement",
+   "evenprod",
+   "Natt Bi",
+   "série sénégalaise"
+  ]
+ },
+ {
+  "id": "2e0b2a84bdb8",
+  "titre": "Transferts d’argent : le prélèvement de 0,5 % est supprimé",
+  "lien": "https://senego.com/transferts-dargent-le-prelevement-de-05-est-supprime_2029725.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T10:20:15+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La réforme fiscale supprime le droit de timbre de 1 % sur certains paiements en espèces et le prélèvement de 0,5 % sur les transferts d’argent et paiements marchands.",
+  "categories": [
+   "Économie",
+   "Sénégal",
+   "Fiscalité",
+   "ménages",
+   "monnaie électronique"
+  ]
+ },
+ {
+  "id": "aa40e5755ca2",
+  "titre": "Faux départs vers l’Espagne : six mois ferme pour un escroc installé en Gambie",
+  "lien": "https://senego.com/faux-departs-vers-lespagne-six-mois-ferme-pour-un-escroc-installe-en-gambie_2029723.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T10:20:09+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un quinquagénaire récidiviste a écopé de six mois ferme à Diourbel. Il promettait l’Espagne à des migrants avant de les dénoncer à la police gambienne.",
+  "categories": [
+   "Diourbel",
+   "Faits Divers",
+   "Justice",
+   "Sénégal",
+   "Emigration clandestine"
+  ]
+ },
+ {
+  "id": "94f05b270f29",
+  "titre": "Niger: Plus de 300 journalistes africains réclament la libération de leur confrère Moussa Kaka",
+  "lien": "https://www.senenews.com/actualites/societe/niger-plus-de-300-journalistes-africains-reclament-la-liberation-de-leur-confrere-moussa-kaka_608123.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-30T10:20:02+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les autorités nigériennes doivent faire \"toute la lumière\" sur le sort du journaliste Moussa Kaka, détenu au secret depuis trois mois, a réclamé lundi une coalition regroupant plus de 340 organisations de défense de la liberté de la presse et de reporters africains. Le Niger est dirigé depuis 2023…",
+  "categories": [
+   "International",
+   "Société",
+   "niger"
+  ]
+ },
+ {
+  "id": "db5335b7d7bf",
+  "titre": "Dossier AFITECH-LONASE : Ce que change la décision de la Cour suprême sur la surveillance des recettes des jeux",
+  "lien": "https://www.seneweb.com/fr/news/Justice/dossier-afitech-lonase-ce-que-change-la-decision-de-la-cour-supreme-sur-la-surveillance-des-recettes-des-jeux_n_999005074.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T10:19:39+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 12 novembre 2026, la première chambre administrative de la Cour suprême a rendu l’arrêt n° 74."
+ },
+ {
+  "id": "83929d9cdb97",
+  "titre": "VDN 3 : le chauffeur de Yango armé de couteau tente de violer une cliente de 17 ans, il ne savait pas qu’il était observé",
+  "lien": "https://www.rewmi.com/vdn-3-le-chauffeur-de-yango-arme-de-couteau-tente-de-violer-une-cliente-de-17-ans-il-ne-savait-pas-quil-etait-observe/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-11-30T10:19:08+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un chauffeur de taxi Yango, âgé de 29 ans, est en garde à vue au commissariat de Malika. Selon Libération, il est soupçonné de « tentative de viol » sur une passagère de 17 ans. Les faits se sont déroulés dans la nuit du 28 au 29 novembre sur la VDN 3, près du rond-point … Cet article VDN 3 : le…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "a28a074724bb",
+  "titre": "Fiscalité : bonne nouvelle pour les ménages",
+  "lien": "https://www.rewmi.com/fiscalite-bonne-nouvelle-pour-les-menages/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-11-30T10:16:06+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Vous ne payez que le prix du médicament, il n’y a plus de taxe. » Cette déclaration de Papa Mamadou Ndiaye, Inspecteur principal des Impôts et des Domaines, résume la bonne nouvelle de la LFR 2026 pour les ménages : plusieurs prélèvements qui alourdissaient les dépenses courantes sont supprimés.…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "f8cd621812f9",
+  "titre": "Fiscalité : le gouvernement allège la pression sur les ménages",
+  "lien": "https://kewoulo.info/fiscalite-le-gouvernement-allege-la-pression-sur-les-menages/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-11-30T10:15:11+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "« Vous ne payez que le prix du médicament, il n’y a plus de taxe. » Cette déclaration de Papa Mamadou Ndiaye, Inspecteur principal des Impôts et des…",
+  "categories": [
+   "économie",
+   "Featured",
+   "POLITIQUE",
+   "Société",
+   "allège"
+  ]
+ },
+ {
+  "id": "f687ef515140",
+  "titre": "Des ministres du Yémen, de Russie, d’Iran, d’Arabie saoudite et du Rwanda participeront au MSGBC 2026",
+  "lien": "https://www.seneweb.com/fr/news/Diplomatie/des-ministres-du-yemen-de-russie-diran-darabie-saoudite-et-du-rwanda-participeront-au-msgbc-2026_n_999005073.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T10:14:50+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des hauts responsables de cinq pays prendront part au sommet de Dakar, renforçant la coopération interrégionale dans les domaines des hydrocarbures, du développement gazier et des infrastructures élec…"
+ },
+ {
+  "id": "51dea09cefff",
+  "titre": "Mbour : dénoncé par son demi-frère, un sexagénaire arrêté pour culture de chanvre indien",
+  "lien": "https://www.pressafrik.com/Mbour-denonce-par-son-demi-frere-un-sexagenaire-arrete-pour-culture-de-chanvre-indien_a315302.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-11-30T10:14:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dénoncé par son demi-frère, Mamadou M. Cissé, un sexagénaire qui cultivait du chanvre indien a... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "6ce4b6f1ee75",
+  "titre": "Mort d’un adolescent sénégalais à Dortmund, ses frères invités au départ volontaire",
+  "lien": "https://www.dakaractu.com/Mort-d-un-adolescent-senegalais-a-Dortmund-ses-freres-invites-au-depart-volontaire_a278713.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-11-30T10:12:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Venus en Allemagne comme parties civiles après la mort de leur frère de 16 ans, Sidy et Lassana Dramé doivent quitter le pays avant le 8 janvier 2027. Après les acquittements, leur demande de prolongation de séjour s’est heurtée à plusieurs refus. Le 8 août 2022, dans le quartier de la Nordstadt, à…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "e139d1b7e452",
+  "titre": "Dissolution : les pressés de l’urne et les angoissés du suffrage",
+  "lien": "https://www.seneweb.com/fr/news/Chronique/dissolution-les-presses-de-lurne-et-les-angoisses-du-suffrage_n_999005072.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-11-30T10:11:47+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 2 décembre approche. Au Sénégal, les calculatrices politiques chauffent, les états-majors s’agitent et les députés scrutent l’horizon comme des candidats devant un jury."
+ },
+ {
+  "id": "1b622e658a80",
+  "titre": "Législatives gagnées par la Droite : Les migrants du Sénégal sont arrivés au pire moment en Espagne",
+  "lien": "https://www.senenews.com/premium/legislatives-gagnees-par-la-droite-les-migrants-du-senegal-sont-arrives-au-pire-moment-en-espagne_608122.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-11-30T10:07:15+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'élection de la droite en Espagne, désormais engagée dans une politique migratoire plus restrictive, coïncide avec l'afflux massif de migrants sénégalais, renforçant les préoccupations quant à l'avenir de ces derniers face à des frontières de plus en plus hermétiques. Article SeneNews Premium —…",
+  "categories": [
+   "Articles Premium",
+   "Sénégal - Actualités",
+   "Société",
+   "espagne",
+   "migrants"
+  ]
+ },
+ {
+  "id": "1d6facdf2b6c",
+  "titre": "« Il est essentiel de savoir décrypté les nuances, les non-dits et les manipulations »: Waly Diouf après la sortie de Diomaye…",
+  "lien": "https://senego.com/il-est-essentiel-de-savoir-decrypte-les-nuances-les-non-dit-et-les-manipulation-waly-diouf-apres-la-sortie-de-diomaye_2029704.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-11-30T10:07:05+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Waly Diouf Bodian est sorti de son silence à la suite de la déclaration du président de la République, qui a indiqué ne pas être pressé de dissoudre l’Assemblée nationale. Dans une publication, il invite à la vigilance et estime qu’il ne faut pas se fier uniquement aux déclarations de l’adversaire…",
+  "categories": [
+   "Politique",
+   "diomaye",
+   "Waly Diouf"
+  ]
+ },
+ {
   "id": "02b6f999f4f6",
   "titre": "Thiès : les filles représentent 65,08 % des élèves orientés dans les séries scientifiques",
   "lien": "https://www.pressafrik.com/Thies-les-filles-representent-6508-des-eleves-orientes-dans-les-series-scientifiques_a315301.html",
