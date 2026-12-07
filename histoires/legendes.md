@@ -149,7 +149,7 @@ Sources : Wikipédia, Encyclopædia Britannica, Larousse, Vie publique Sénégal
 Photo : Présence Congolaise (domaine public, Wikimedia Commons).
 Voix de synthèse.
 
-#Senghor #Sénégal #Histoire #Négritude #Poésie #AskanHistoires #AskanInfo
+#Senghor #Sénégal #Histoire #LittératureAfricaine #Poésie #AskanHistoires #AskanInfo
 ```
 
 ## Senghor (2/3) : vingt ans à la tête du Sénégal
