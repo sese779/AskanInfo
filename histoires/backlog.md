@@ -12,6 +12,7 @@ Légende : ✅ fait · ⚠️ sujet sensible (victimes, chiffres débattus, reli
 - ✅ Omar Blondin Diop (Sénégal) ⚠️
 - ✅ Léopold Sédar Senghor (Sénégal)
 - ✅ Thomas Sankara (Burkina Faso)
+- ✅ Patrice Lumumba (RDC)
 
 ## Sénégal
 - Lat Dior, le damel du Cayor contre le chemin de fer
@@ -45,7 +46,6 @@ Légende : ✅ fait · ⚠️ sujet sensible (victimes, chiffres débattus, reli
 - La guerre du Biafra ⚠️
 
 ## Afrique centrale et australe
-- Patrice Lumumba ⚠️
 - Ruben Um Nyobè et la guerre au Cameroun ⚠️
 - La reine Nzinga (Angola)
 - Kimpa Vita (Kongo)
@@ -77,7 +77,7 @@ ce qui s'est passé ensuite. Règles propres à cette série :
 - ✅ Thomas Sankara face à Mitterrand, Ouagadougou, 17 novembre 1986
 - Thomas Sankara à l'ONU, 4 octobre 1984
 - Thomas Sankara sur la dette, Addis-Abeba, 29 juillet 1987
-- Patrice Lumumba, Léopoldville, 30 juin 1960 (jour de l'indépendance du Congo)
+- ✅ Patrice Lumumba, Léopoldville, 30 juin 1960 (jour de l'indépendance du Congo)
 - Sékou Touré face à de Gaulle, Conakry, 25 août 1958 (« la pauvreté dans la liberté »)
 - Kwame Nkrumah, indépendance du Ghana, 6 mars 1957
 - Kwame Nkrumah, « L'Afrique doit s'unir », Addis-Abeba, mai 1963

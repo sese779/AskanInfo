@@ -1,0 +1,31 @@
+titre: "Grands discours : Patrice Lumumba, 30 juin 1960"
+serie: "Grands discours"
+partie: "Patrice Lumumba"
+sources:
+  - "Camer.be, discours du 30 juin 1960 (texte issu des archives de la Société générale de Belgique)"
+  - "Burkina24, « Patrice Lumumba : il était une fois le 30 juin 1960 » (texte du discours)"
+  - "Loidici.biz, « Discours de Patrice Lumumba lors de la proclamation de l'indépendance du Congo belge »"
+  - "Contretemps, « Mémoire de Lumumba » ; ACP, « Le discours de Lumumba du 30 juin 1960 : mythes, réalités et postérité »"
+  - "Wikipédia, « Patrice Lumumba »"
+plans:
+  - grand: "Le discours qui a défié le roi des Belges."
+    haut: "Grands discours · Patrice Lumumba"
+    photo: lumumba-1960
+    voix: "Trente juin 1960. Le discours qui a défié le roi des Belges. Voici le discours de Patrice Lumumba."
+    sans_sous_titres: true
+  - date: "30 juin 1960"
+    voix: "Léopoldville, l'actuelle Kinshasa. Le Congo belge devient indépendant. Le roi Baudouin est venu pour la cérémonie. Il salue l'œuvre de la Belgique au Congo."
+  - photo: lumumba-officiel
+    voix: "Le président Joseph Kasa-Vubu lui répond avec courtoisie. Puis le jeune Premier ministre, Patrice Lumumba, trente-quatre ans, prend la parole."
+  - grand: "« Combattants de l'indépendance aujourd'hui victorieux »"
+    voix: "Il s'adresse d'abord à son peuple : Congolais et Congolaises, combattants de l'indépendance aujourd'hui victorieux."
+    sans_sous_titres: true
+  - voix: "Cette indépendance, dit-il, nul Congolais digne de ce nom ne pourra jamais oublier que c'est par la lutte qu'elle a été conquise."
+  - grand: "« parce que nous étions des nègres »"
+    voix: "Puis il rappelle ce qu'a été la colonisation : nous avons connu les ironies, les insultes, les coups que nous devions subir matin, midi et soir, parce que nous étions des nègres."
+    sans_sous_titres: true
+  - voix: "Nous avons connu que nos terres furent spoliées, au nom de textes prétendument légaux, qui ne faisaient que reconnaître le droit du plus fort."
+  - photo: lumumba-couleur
+    voix: "Pour les Congolais, c'est un moment historique. Pour les Belges présents, un affront. Le soir même, au banquet, Lumumba tient des propos plus conciliants."
+  - date: "17 janv. 1961"
+    voix: "Moins de sept mois plus tard, il est assassiné au Katanga. Son discours, lui, est resté l'un des plus célèbres de l'histoire africaine. C'était Askan Histoires. Abonnez-vous pour ne pas manquer le prochain grand discours."

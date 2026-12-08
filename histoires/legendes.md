@@ -237,3 +237,61 @@ Voix de synthèse.
 
 #ThomasSankara #Mitterrand #BurkinaFaso #Afrique #Histoire #AskanHistoires #AskanInfo
 ```
+
+---
+
+## Patrice Lumumba (1/3) : l'employé des postes devenu Premier ministre
+
+**Titre YouTube :** Patrice Lumumba, du bureau de poste au pouvoir (1/3) | Askan Histoires
+
+```
+Né en 1925 dans un village du Congo belge, employé des postes, fondateur du Mouvement national congolais, emprisonné puis libéré pour négocier l'indépendance : l'ascension de Patrice Lumumba. Partie 1/3
+
+Sources : Wikipédia, Encyclopædia Universalis, Britannica, Al Jazeera, Ludo De Witte.
+Photos (Wikimedia Commons) : Harry Pot, Anefo (CC BY 4.0, CC BY-SA 3.0 NL) ; gouvernement du Congo (domaine public).
+Voix de synthèse.
+
+#PatriceLumumba #Congo #RDC #Afrique #Histoire #Indépendance #AskanHistoires #AskanInfo
+```
+
+## Patrice Lumumba (2/3) : l'indépendance et la crise
+
+**Titre YouTube :** Lumumba : 80 jours au pouvoir (2/3) | Askan Histoires
+
+```
+Le discours du 30 juin 1960, la révolte de l'armée, la sécession du Katanga, la CIA, le coup de Mobutu : les quelques semaines où Lumumba a gouverné le Congo. Partie 2/3
+
+Sources : Wikipédia, Burkina24, Camer.be, Encyclopædia Universalis, Britannica.
+Photos (Wikimedia Commons) : Harry Pot, Anefo (CC0, CC BY-SA 3.0 NL).
+Voix de synthèse.
+
+#PatriceLumumba #Congo #RDC #Katanga #Afrique #Histoire #AskanHistoires #AskanInfo
+```
+
+## Patrice Lumumba (3/3) : l'assassinat et la dent
+
+**Titre YouTube :** L'assassinat de Patrice Lumumba et la dent rendue en 2022 (3/3) | Askan Histoires
+
+```
+17 janvier 1961 : Lumumba est fusillé au Katanga, son corps dissous dans l'acide. En 2022, la Belgique rend à sa famille le seul reste de son corps : une dent. Partie 3/3
+
+Sources : Wikipédia (commission d'enquête parlementaire belge, 2001), Slate, Al Jazeera, NBC News, CBS News, Justice Info.
+Photos (Wikimedia Commons) : domaine public ; Kevin R.A. Verboven (CC BY-SA 4.0).
+Voix de synthèse.
+
+#PatriceLumumba #Congo #RDC #Belgique #Afrique #Histoire #AskanHistoires #AskanInfo
+```
+
+## Grands discours : Patrice Lumumba, 30 juin 1960
+
+**Titre YouTube :** Le discours de Patrice Lumumba, 30 juin 1960 | Grands discours | Askan Histoires
+
+```
+30 juin 1960, Léopoldville. Devant le roi des Belges, le Premier ministre Patrice Lumumba dénonce la colonisation : « Nous avons connu les ironies, les insultes, les coups… parce que nous étions des nègres. » Un des plus grands discours de l'histoire africaine. Extraits lus par une voix de synthèse.
+
+Sources : texte du discours (Camer.be, Burkina24, Loidici, Contretemps, ACP), Wikipédia.
+Photos (Wikimedia Commons) : Harry Pot, Anefo (CC BY 4.0, CC BY-SA 3.0 NL) ; gouvernement du Congo (domaine public).
+Voix de synthèse.
+
+#PatriceLumumba #GrandsDiscours #Congo #RDC #Afrique #Histoire #AskanHistoires #AskanInfo
+```

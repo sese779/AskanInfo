@@ -1,0 +1,34 @@
+titre: "Patrice Lumumba (3/3) : l'assassinat et la dent"
+serie: "Patrice Lumumba"
+partie: 3
+sources:
+  - "Wikipédia, « Patrice Lumumba » (dont les conclusions de la commission d'enquête parlementaire belge de 2001)"
+  - "Slate, « La dent de Patrice Lumumba peut-elle réconcilier la Belgique et la RDC ? » (2022)"
+  - "Al Jazeera, « Belgium hands over DR Congo independence hero's tooth to family » (20 juin 2022) et « DRC buries murdered independence hero Lumumba's remains » (30 juin 2022)"
+  - "NBC News et CBS News (juin 2022)"
+  - "Justice Info, « Dent de Lumumba : une restitution en attendant la vérité »"
+plans:
+  - grand: "Il ne reste de lui qu'une dent."
+    haut: "Patrice Lumumba · partie 3 sur 3"
+    photo: lumumba-officiel
+    voix: "De Patrice Lumumba, il ne reste qu'une dent. Voici la dernière partie de son histoire."
+    sans_sous_titres: true
+  - date: "27 nov. 1960"
+    voix: "Le 27 novembre 1960, Lumumba s'échappe de sa résidence et tente de rejoindre ses partisans à Stanleyville."
+  - haut: "Après son arrestation, décembre 1960"
+    photo: lumumba-arrete
+    voix: "Le 1er décembre, il est rattrapé et arrêté par les soldats de Mobutu."
+  - voix: "Il est enfermé dans un camp militaire, à Thysville. Le 17 janvier 1961, il est transféré par avion au Katanga, avec deux de ses proches, Maurice Mpolo et Joseph Okito."
+  - date: "17 janv. 1961"
+    voix: "Livrés aux autorités katangaises, ils sont maltraités, puis fusillés le soir même, par des soldats placés sous le commandement d'un officier belge."
+  - voix: "Pour effacer toute trace, les corps sont découpés et dissous dans l'acide. Un policier belge garde pourtant une dent de Lumumba."
+  - date: "2001 · 2002"
+    voix: "En 2001, une commission d'enquête du Parlement belge reconnaît la responsabilité morale de la Belgique. En 2002, le gouvernement belge présente ses excuses."
+  - haut: "Bruxelles, 20 juin 2022"
+    photo: lumumba-bruxelles-2022
+    voix: "Le 20 juin 2022, la Belgique remet la dent à la famille de Lumumba. C'est le seul reste de son corps."
+  - date: "30 juin 2022"
+    voix: "Le 30 juin 2022, jour anniversaire de l'indépendance, elle est inhumée dans un mausolée à Kinshasa, soixante-deux ans après son discours."
+  - grand: "Abonnez-vous pour la prochaine histoire"
+    voix: "C'était Askan Histoires. Abonnez-vous pour ne pas manquer la prochaine histoire."
+    sans_sous_titres: true
