@@ -1,5 +1,100 @@
 [
  {
+  "id": "51def7a46760",
+  "titre": "EN DIRECT, guerre en Ukraine : l’Italie et l’Allemagne appellent Kiev à éviter une extension du conflit",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-italie-et-l-allemagne-appellent-kiev-a-eviter-une-extension-du-conflit_6816226_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T05:01:52+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Ce serait une erreur de porter [le conflit] en Méditerranée », a déclaré, lundi, la présidente du conseil italien, Giorgia Meloni, après des frappes ukrainiennes contre des cibles russes en Méditerranée et en mer Baltique."
+ },
+ {
+  "id": "fa26f6165dc5",
+  "titre": "Comment Jensen Huang est devenu indispensable à Donald Trump",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/01/comment-jensen-huang-est-devenu-indispensable-a-donald-trump_6817012_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T04:45:10+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au cœur d’un retentissant scandale, l’emblématique patron de Nvidia est un des grands soutiens du président des Etats-Unis, qui l’a imposé de nouveau à la tête de son groupe, onze jours après qu’il a dû démissionner le 12 novembre. Il doit s’expliquer devant le Congrès à partir de mardi sur ses…"
+ },
+ {
+  "id": "916a81b403ba",
+  "titre": "Comores: vive émotion après le décès du philosophe Ismaïl Ibouroi",
+  "lien": "https://www.rfi.fr/fr/afrique/20261201-comores-vive-%C3%A9motion-apr%C3%A8s-le-d%C3%A9c%C3%A8s-du-philosophe-isma%C3%AFl-ibouroi",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-01T04:44:44+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Aux Comores, les obsèques d’Ismaïl Ibouroi sont prévues ce mardi à Foumbouni, sa ville natale située au sud de la Grande Comore. Décédé dimanche à Moroni, cet enseignant, philosophe et écrivain, avait fondé l’école Muigni Baraka, une référence au niveau national, et enseignait à l’université des…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "495394ddd40d",
+  "titre": "Découvrez les Unes des journaux sénégalais du mardi 1er décembre 2026",
+  "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-mardi-1er-decembre-2026_2029999.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T04:35:22+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Découvrez les Unes des journaux sénégalais du mardi 1er décembre 2026",
+  "categories": [
+   "Actualités",
+   "Revue de presse",
+   "Sénégal",
+   "mardi 1er décembre 2026",
+   "revue de presse sénégalaise"
+  ]
+ },
+ {
+  "id": "73d2cb06bfef",
+  "titre": "Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec l’aide de l’IA",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T04:25:26+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La ministre des affaires étrangères a notamment fait état d’une « faille de cybersécurité » portant atteinte au portail de contrôle des licences d’exportations d’armes."
+ },
+ {
+  "id": "550d691aba79",
+  "titre": "Diomaye Faye entretient le flou électoral, suscitant un soupçon de dérobade chez Pastef",
+  "lien": "https://senego.com/diomaye-faye-entretient-le-flou-electoral-suscitant-un-soupcon-de-derobade-chez-pastef_2030011.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T04:08:14+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Lors d’un entretien avec la RTS et eMédia, Bassirou Diomaye Faye est resté vague sur les élections locales et d’éventuelles législatives anticipées.",
+  "categories": [
+   "Élections",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "calendrier électoral"
+  ]
+ },
+ {
   "id": "1ba52088ee45",
   "titre": "Amadou Ba a présenté à Bassirou Diomaye Faye quatre priorités pour le Sénégal",
   "lien": "https://senego.com/amadou-ba-a-presente-a-bassirou-diomaye-faye-quatre-priorites-pour-le-senegal_2030009.html",
