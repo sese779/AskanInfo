@@ -1,5 +1,653 @@
 [
  {
+  "id": "6a35c28ddb70",
+  "titre": "Est de la RDC: le CICR alerte sur les conséquences humanitaires des combats dans le Sud-Kivu",
+  "lien": "https://www.rfi.fr/fr/afrique/20261201-est-de-la-rdc-le-cicr-alerte-sur-les-cons%C3%A9quences-humanitaires-des-combats-dans-le-sud-kivu",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-01T15:05:46+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Sud-Kivu, les affrontements se poursuivent entre le nouveau groupe politico-militaire (FRN) de l'ancien président Joseph Kabila, soutenu par le Rwanda, et l’armée congolaise et ses alliés. Le FRN est entré le 29 novembre dans la localité de Luvungi, à environ 65 km au nord d’Uvira, provoquant…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "501abbcd144b",
+  "titre": "Patrimoine de l’État : la Commission d’enquête met au jour de sérieuses failles dans la gestion foncière autour de l’aéroport militaire",
+  "lien": "https://www.pressafrik.com/Patrimoine-de-l-Etat-la-Commission-d-enquete-met-au-jour-de-serieuses-failles-dans-la-gestion-fonciere-autour-de-l_a315368.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-01T15:03:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Commission d’enquête parlementaire sur le patrimoine bâti de l’État relève de grave... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "5e72400c909d",
+  "titre": "Niger : l'armée endeuillée par une série d'attaques jihadistes",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-niger-l-arm%C3%A9e-endeuill%C3%A9e-par-une-s%C3%A9rie-d-attaques-jihadistes",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T15:02:22+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'armée nigérienne est en deuil après plusieurs attaques meurtrières sur différents théâtres d'opération. Des dizaines de soldats ont perdu la vie ces derniers jours. Pourtant, malgré des succès récemment enregistrés dans la lutte contre le terrorisme, le Niger fait face à une recrudescence des…"
+ },
+ {
+  "id": "5f9796e30871",
+  "titre": "Soudan du Sud : le pays se prépare à ses premières élections depuis 2011",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-soudan-du-sud-le-pays-se-pr%C3%A9pare-%C3%A0-ses-premi%C3%A8res-%C3%A9lections-depuis-2011",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T15:01:39+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Soudan du Sud, le recensement électoral s'est achevé ce week-end en vue des premières élections présidentielle et législatives depuis l'indépendance du pays, il y a 15 ans. L'État entend tout mettre en œuvre pour que le scrutin puisse se tenir le 11 février prochain. Mais, pour de nombreux…"
+ },
+ {
+  "id": "feff0e39108a",
+  "titre": "PASTEF reporte son Téra-Meeting : les activités reprogrammées aux 12 et 13 décembre",
+  "lien": "https://www.xibaaru.sn/pastef-reporte-son-tera-meeting-les-activites-reprogrammees-aux-12-et-13-decembre/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-01T15:00:15+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Bureau politique de PASTEF-Les Patriotes a annoncé le report de ses activités, dont son Téra-Meeting initialement prévu les 4, 5 et 6 décembre 2026. Les manifestations sont désormais reprogrammées aux 12…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "e01f88c3bb00",
+  "titre": "VIH : les préjugés persistent malgré les progrès médicaux",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-vih-les-pr%C3%A9jug%C3%A9s-persistent-malgr%C3%A9-les-progr%C3%A8s-m%C3%A9dicaux",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T15:00:07+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Découvert aux États-Unis en 1981, le sida continue de susciter de nombreuses craintes, près de 45 ans après son apparition. En France, les personnes vivant avec le VIH restent confrontées aux préjugés, à la discrimination et parfois à l'isolement. Un nouveau rapport alerte sur la persistance de la…"
+ },
+ {
+  "id": "fd38551a74e0",
+  "titre": "Thiaroye 44 : Mbacké célèbre le massacre sous le signe de la vérité historique",
+  "lien": "https://lesoleil.sn/regions/actualites-regionales-quotidiennes/thiaroye-44-mbacke-celebre-le-massacre-sous-le-signe-de-la-verite-historique/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-01T14:59:11+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour la première fois, la commémoration du massacre de Thiaroye a été décentralisée dans les 46 départements du Sénégal. À Mbacké, le 82ᵉ anniversaire de cet événement tragique a été célébré, ce mardi 1ᵉʳ décembre 2026, sous la présidence du préfet Khadim Hann. Une leçon d’histoire a notamment été…",
+  "categories": [
+   "Actualités régionales quotidiennes",
+   "82e commémoration de Thiaroye 44",
+   "commémoration du massacre de Thiaroye",
+   "commémoration Thiaroye 44",
+   "Mbacké"
+  ]
+ },
+ {
+  "id": "024fc10b3e4d",
+  "titre": "Mondial U17 : le Sénégal domine l’Australie et file en huitièmes de finale",
+  "lien": "https://www.pressafrik.com/Mondial-U17-le-Senegal-domine-l-Australie-et-file-en-huitiemes-de-finale_a315365.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-01T14:58:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’équipe nationale masculine U17 du Sénégal s’est qualifiée mardi pour les huitièmes de finale d... www.pressafrik.com",
+  "categories": [
+   "Sport"
+  ]
+ },
+ {
+  "id": "d353eebb7d43",
+  "titre": "Oulampane : l’ancien maire Sagar Coly inhumé dans son village natal",
+  "lien": "https://senego.com/oulampane-lancien-maire-sagar-coly-inhume-dans-son-village-natal_2030247.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T14:57:50+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’ancien maire de la commune d’Oulampane, Sagar Coly, a été conduit à sa dernière demeure ce mardi. Après la levée du corps, sa dépouille a pris la direction de Dialankine, son village natal, où il a été inhumé. La cérémonie funéraire s’est déroulée en présence de plusieurs responsables du parti…",
+  "categories": [
+   "Faits Divers",
+   "Inhumation",
+   "Oulampane",
+   "Sagar Coly"
+  ]
+ },
+ {
+  "id": "15485ccc646a",
+  "titre": "Coupe du monde U17 : le Sénégal et le Mali filent en huitièmes !",
+  "lien": "https://www.afrik-foot.com/coupe-du-monde-u17-le-senegal-et-le-mali-filent-en-huitiemes",
+  "source": "Afrik-Foot",
+  "site_source": "https://www.afrik-foot.com",
+  "date": "2026-12-01T14:57:44+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Afrique continue d’être représentée à la Coupe du monde U17 au Qatar. Au lendemain de la qualification du Maroc, le Sénégal et le Mali ont également validé leur billet pour les huitièmes de finale ce mardi, en disposant respectivement de l’Australie (2-0) et de la République dominicaine (4-1).…",
+  "categories": [
+   "News",
+   "Mali",
+   "Sénégal"
+  ]
+ },
+ {
+  "id": "72de63d1a8f5",
+  "titre": "La rupture amoureuse déclenche une guerre de gangs : Le meurtrier de Baye Saliou Faye enfin arrêté",
+  "lien": "https://www.senenews.com/actualites/la-rupture-amoureuse-declenche-une-guerre-de-gangs-le-meurtrier-de-baye-saliou-faye-enfin-arrete_608290.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-01T14:54:30+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La cavale de I. Niang a pris fin à Kébémer. Soupçonné d'avoir mortellement poignardé Saliou Faye dans la nuit du jeudi 26 novembre 2026 à la Cité Icotaf 3 de Pikine, il a été interpellé alors qu'il tentait de quitter le pays pour se rendre en Mauritanie. Il a été présenté au parquet après avoir été…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "guerre de gangs",
+   "rupture amoureuse",
+   "Saliou Faye"
+  ]
+ },
+ {
+  "id": "2338fa4e997d",
+  "titre": "La victoire de la droite en Espagne risque-t-elle de dégrader la relation avec le Maroc ?",
+  "lien": "https://www.jeuneafrique.com/1867181/politique/espagne-la-victoire-de-la-droite-risque-t-elle-de-degrader-la-relation-avec-le-maroc/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-01T14:53:36+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La relation avec le Maroc est un thème récurrent des campagnes électorales espagnoles et celle des dernières législatives n’a pas échappé à la règle. La victoire de la droite va-t-elle entraîner un raidissement ? La vraie-fausse polémique lancée en fin de campagne autour d’Abdellatif Hammouchi, le…"
+ },
+ {
+  "id": "b29efbaa1cc6",
+  "titre": "​Politique: PASTEF reporte son Téra-Meeting aux 12 et 13 décembre en raison des « circonstances douloureuses » du pays",
+  "lien": "https://www.pressafrik.com/​Politique-PASTEF-reporte-son-Tera-Meeting-aux-12-et-13-decembre-en-raison-des-circonstances-douloureuses-du-pays_a315364.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-01T14:52:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Bureau politique de PASTEF Les Patriotes a annoncé le repor... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "77e6da4a7ad5",
+  "titre": "Traitement de la dette sénégalaise : Les rendez-vous manqués de novembre et les enjeux cruciaux de décembre",
+  "lien": "https://www.seneweb.com/fr/news/Economie/traitement-de-la-dette-senegalaise-les-rendez-vous-manques-de-novembre-et-les-enjeux-cruciaux-de-decembre_n_999005204.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T14:44:21+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal est en pleine opération de traitement de sa dette publique"
+ },
+ {
+  "id": "90d98301abd8",
+  "titre": "Mondial U17 : Les Lionceaux font plier l’Australie et décrochent leur billet pour les huitièmes",
+  "lien": "https://senego.com/mondial-u17-les-lionceaux-font-plier-laustralie-et-decrochent-leur-billet-pour-les-huitiemes_2030246.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T14:41:30+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Sénégal poursuit son parcours à la Coupe du monde U17. Les Lionceaux ont décroché leur qualification pour les huitièmes de finale après une victoire convaincante (2-0) face à l’Australie. Une rencontre marquée par les réalisations de Sega Fall Mbodj et Ibrahima Dione, mais aussi par la…",
+  "categories": [
+   "Actualités",
+   "Football",
+   "Sénégal",
+   "sport",
+   "Vedette"
+  ]
+ },
+ {
+  "id": "575e623ab71a",
+  "titre": "Pastef : Changement de programme pour le téra-meeting de Ousmane Sonko à Thiès",
+  "lien": "https://www.senenews.com/actualites/pastef-changement-de-programme-pour-le-tera-meeting-de-ousmane-sonko-a-thies_608288.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-01T14:39:43+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le PASTEF-Les Patriotes revoit son calendrier politique en raison des drames migratoires qui endeuillent le Sénégal. Initialement prévues les 4, 5 et 6 décembre 2026, les activités du parti, dont le Téra-Meeting, sont reportées aux 12 et 13 décembre. L'annonce a été faite ce mardi 1er décembre par…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Pastef"
+  ]
+ },
+ {
+  "id": "e9f8b727745f",
+  "titre": "Dip Doundou Guiss, du quartier dakarois de Grand-Yoff aux disques d'or",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261201-dip-doundou-guiss-du-quartier-dakarois-de-grand-yoff-aux-disques-d-or",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T14:39:12+00:00",
+  "rubrique": "Actualité",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Révélé en 2012 avec le single \"Hors Norme\" avant un premier album, \"TLK\" – qui a comptabilisé plus de 7 000 écoutes en une semaine –, Dip Doundou Guiss est le rappeur de tous les records. Depuis quinze ans, son rap raconte le quotidien, les espoirs et les difficultés de la jeunesse de son pays, le…",
+  "categories": [
+   "À l'Affiche !"
+  ]
+ },
+ {
+  "id": "3b97cbbd65c0",
+  "titre": "Les 14 athlètes français interpellés au Chili pour avoir prétendument profané un site archéologique",
+  "lien": "https://www.bbc.com/afrique/articles/crlyex5ll9llo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-01T14:38:28+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "On estime que le Géant de Tarapacá, situé dans une zone protégée du désert d'Atacama, a entre 600 et 1 000 ans."
+ },
+ {
+  "id": "966c428c618a",
+  "titre": "Thiaroye : le préfet de Saint-Louis défend une mémoire panafricaine et réclame justice",
+  "lien": "https://senego.com/thiaroye-le-prefet-de-saint-louis-defend-une-memoire-panafricaine-et-reclame-justice_2030251.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T14:32:34+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Saint-Louis, le préfet Maurice Latyr Dione a appelé à faire justice aux tirailleurs de Thiaroye et rappelé que les victimes étaient africaines, pas seulement sénégalaises.",
+  "categories": [
+   "Éducation",
+   "Sénégal",
+   "Société",
+   "Commémoration",
+   "Maurice Latyr Dione"
+  ]
+ },
+ {
+  "id": "13751926481d",
+  "titre": "Mondial U17 : le Sénégal élimine l’Australie grâce à Sega Fall Mbodji et Ibrahima Dione",
+  "lien": "https://senego.com/mondial-u17-le-senegal-elimine-laustralie-grace-a-sega-fall-mbodji-et-ibrahima-dione_2030249.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T14:32:29+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Vainqueur de l’Australie 2-0, le Sénégal rejoint les huitièmes du Mondial U17. Sega Fall Mbodji et Ibrahima Dione ont marqué après la pause.",
+  "categories": [
+   "Football",
+   "Sénégal",
+   "Sports",
+   "Australie",
+   "Ibrahima Dione"
+  ]
+ },
+ {
+  "id": "a65b12cbd3ff",
+  "titre": "DAFCON 2026 : Les Lions sourds réussissent leur entrée en battant le Cameroun (2-0)",
+  "lien": "https://wiwsport.com/2026/12/01/dafcon-2026-les-lions-sourds-reussissent-leur-entree-en-battant-le-cameroun-2-0/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-01T14:31:08+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Les Lions sourds du Sénégal ont parfaitement lancé leur campagne à la Coupe d’Afrique des Nations de football des sourds (DAFCON 2026). Opposés au Cameroun ce mardi à Addis-Abeba, les hommes d’Abdoul Salam Mbaye se sont imposés sur le score de 2-0. Champions d’Afrique en titre, les…",
+  "categories": [
+   "Equipe nationale Football",
+   "Gaindés Football"
+  ]
+ },
+ {
+  "id": "ccf400dcff09",
+  "titre": "Chine : Kim Jong-un à Pékin pour une visite d'État historique",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-chine-kim-jong-un-%C3%A0-p%C3%A9kin-pour-une-visite-d-%C3%A9tat-historique",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T14:29:35+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Kim Jong-un est arrivé ce 1er décembre à Pékin pour sa première visite d'État en Chine. À deux semaines du sommet du G20 aux États-Unis, ce déplacement vise, selon des analystes, à consolider les liens entre Pékin et Pyongyang et à renforcer la position diplomatique de la Corée du Nord en vue d'une…"
+ },
+ {
+  "id": "190a73dd6126",
+  "titre": "Soudan du Sud : fin du recensement pour les premières élections du pays",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-soudan-du-sud-fin-du-recensement-pour-les-premi%C3%A8res-%C3%A9lections-du-pays",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-01T14:29:05+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "🇸🇸 Au Soudan du Sud, le recensement électoral est terminé en vue des premières élections présidentielles et législatives depuis l’indépendance du pays. Le scrutin est prévu le 11 février, mais des observateurs doutent que les conditions soient réunies pour garantir une élection crédible."
+ },
+ {
+  "id": "79992822fa34",
+  "titre": "Coumba.ai : l’assistant vocal 100% sénégalais qui parle plus de 80 langues",
+  "lien": "https://www.seneweb.com/fr/news/Video/coumbaai-lassistant-vocal-100-senegalais-qui-parle-plus-de-80-langues_n_999005203.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T14:27:58+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Mamadou Diaw Bâ est un développeur et publiciste de formation, fondateur de Up Grade Agency"
+ },
+ {
+  "id": "cf02437f4d0c",
+  "titre": "Se cacher pour apprendre : en Afghanistan, l'école clandestine pour filles",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/focus/20261201-se-cacher-pour-apprendre-en-afghanistan-l-%C3%A9cole-clandestine-pour-filles",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T14:26:32+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En septembre 2021, les Taliban fermaient les portes des collèges et lycées aux adolescentes afghanes. En 2022, les nouvelles autorités suspendaient l'accès des femmes aux universités. Cinq ans plus tard, l'Afghanistan reste le seul pays au monde où l'enseignement secondaire et supérieur est…",
+  "categories": [
+   "Focus"
+  ]
+ },
+ {
+  "id": "2b2351baa915",
+  "titre": "Cultures africaines: les rendez-vous incontournables en décembre 2026",
+  "lien": "https://www.rfi.fr/fr/afrique/20261201-cultures-africaines-les-rendez-vous-incontournables-en-d%C3%A9cembre-2026",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-01T14:26:30+00:00",
+  "rubrique": "Culture",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Expositions, festivals de cinéma, théâtre, danse, photographie, mode et humour : en décembre 2026, les cultures africaines et afrodescendantes se déploient sur plusieurs continents. De Dakar à Johannesburg, de Cotonou à New York, en passant par Paris, Bruxelles et Tunis, artistes et institutions…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "c09c7a98277b",
+  "titre": "Mondial U17 : C’est terminé pour le 16e finale entre le Sénégal et l’Australie",
+  "lien": "https://www.senenews.com/actualites/mondial-u17-cest-termine-pour-le-16e-finale-entre-le-senegal-et-laustralie_608286.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-01T14:24:09+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les Lionceaux se sont imposés ce mardi 1er décembre face à l'Australie, en seizièmes de finale de la Coupe du monde U17 au Qatar. Muets en première période, ils ont fait la différence en seconde grâce à Sega Fall Mbodji (68e) et Ibrahima Dione (74e). Le Sénégal, champion d'Afrique en titre de la…",
+  "categories": [
+   "Sénégal - Actualités",
+   "australie",
+   "Senegal"
+  ]
+ },
+ {
+  "id": "bdd5ce09d62e",
+  "titre": "Biennale de Bamako : au Mali, la photographie africaine réinvente ses récits",
+  "lien": "http://fr.africanews.com/2026/12/01/mali-les-rencontres-la-biennale-de-photo-tient-sa-15e-edition-bamako/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-01T14:23:38+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Mali, les \"Rencontres de Bamako\", plus ancienne biennale de photographie du continent africain, célèbrent leur 15e édition. Sous le thème \"Refabulation(s)\", 49 artistes de 26 pays explorent la mémoire, les traditions et les récits africains."
+ },
+ {
+  "id": "9ee01a2625ba",
+  "titre": "Présidentielle 2027 : la cheffe des Écologistes Marine Tondelier s’allie à Mélenchon",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-pr%C3%A9sidentielle-2027-la-cheffe-des-%C3%A9cologistes-marine-tondelier-s-allie-%C3%A0-m%C3%A9lenchon",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T14:23:03+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La secrétaire nationale des Écologistes Marine Tondelier s'est félicitée lundi soir d'avoir trouvé un \"accord de coalition autour de la candidature de Jean-Luc Mélenchon\". Elle a expliqué que le texte serait soumis au vote des adhérents, qui se prononceront entre le 10 et le 13 décembre."
+ },
+ {
+  "id": "3c21cda23331",
+  "titre": "Mondial U17 : Les Lionceaux écartent l’Australie (0-2) et retrouvent les huitièmes de finale",
+  "lien": "https://wiwsport.com/2026/12/01/mondial-u17-les-lionceaux-ecartent-laustralie-0-2-et-retrouvent-les-huitiemes-de-finale/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-01T14:22:19+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Le Sénégal poursuit son parcours à la Coupe du monde U17. Opposés à l’Australie ce mardi en seizièmes de finale, les Lionceaux se sont imposés sur le score de 0-2. Sega Fall Mbodji et Ibrahima Dione ont fait la différence en seconde période. Les protégés de Lamine Sané retrouveront…",
+  "categories": [
+   "Coupe du monde",
+   "Equipe nationale Football",
+   "Football",
+   "U-17"
+  ]
+ },
+ {
+  "id": "af8c9e6d65a9",
+  "titre": "PASTEF reporte son Téra-Meeting aux 12 et 13 décembre 2026",
+  "lien": "https://www.leral.net/PASTEF-reporte-son-Tera-Meeting-aux-12-et-13-decembre-2026_a412411.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-01T14:19:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "PASTEF-Les Patriotes annonce le report de son Téra-Meeting, initialement prévu les 4, 5 et 6 décembre 2026, en raison de...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "e887a03a42b5",
+  "titre": "Actes contre nature présumés : Après le caporal C. M., un capitaine arrêté par la BR selon Seneweb",
+  "lien": "https://www.rewmi.com/actes-contre-nature-presumes-apres-le-caporal-c-m-un-capitaine-arrete-par-la-br-selon-seneweb/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-01T14:17:47+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le cadre de l’exécution d’une délégation judiciaire du juge d’instruction du 1er cabinet du tribunal de grande instance de Pikine-Guédiawaye, les éléments de la BR de Keur Massar ont déféré, hier, six présumés homosexuels, dont le moniteur de sport Mouhamed Thiam. Ils ont fait l’objet d’un…",
+  "categories": [
+   "Rewmi.com",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "8a1cccc25021",
+  "titre": "Hervé Moritz, adjoint au maire : « Nous agissons auprès des entreprises et commerces strasbourgeois pour favoriser ces jobs étudiants » (2/2)",
+  "lien": "https://www.seneweb.com/fr/news/Entretien/herve-moritz-adjoint-au-maire-nous-agissons-aupres-des-entreprises-et-commerces-strasbourgeois-pour-favoriser-ces-jobs-etudiants-22_n_999005202.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T14:17:46+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans la chaleur du salon municipal, l’adjoint au maire de Strasbourg en charge des relations internationales, Hervé Moritz, nous reçoit avec un léger retard"
+ },
+ {
+  "id": "2e5e7d37ede2",
+  "titre": "Les Émirats arabes unis au cœur du trafic d'or en Afrique, selon SWISSAID",
+  "lien": "http://fr.africanews.com/2026/12/01/trafic-dor-en-afrique-les-emirats-arabes-unis-au-coeur-des-circuits-selon-swissaid/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-01T14:16:38+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le commerce illégal de l'or africain alimente les circuits d'approvisionnement des Émirats arabes unis, selon un rapport de l'organisation suisse SWISSAID publié en novembre."
+ },
+ {
+  "id": "2b8cf655517e",
+  "titre": "Dakar Football 2026 : Mamadou Niang retrouve ses souvenirs d’enfance sur les terrains de quartier",
+  "lien": "https://wiwsport.com/2026/12/01/dakar-football-2026-mamadou-niang-retrouve-ses-souvenirs-denfance-sur-les-terrains-de-quartier/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-01T14:12:25+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Pour Mamadou Niang, cette journée de Dakar Football 2026 avait une saveur particulière. Habitué à prendre part à des initiatives en faveur d’associations, l’ancien international sénégalais a apprécié de vivre cette expérience au Sénégal, auprès des jeunes de son pays. « Ce n’est pas…",
+  "categories": [
+   "Football"
+  ]
+ },
+ {
+  "id": "1f08b93d1bf5",
+  "titre": "CAN de beach soccer : l’Angola retrouve le Maroc dans la course aux demi-finales",
+  "lien": "https://senego.com/can-de-beach-soccer-langola-retrouve-le-maroc-dans-la-course-aux-demi-finales_2030243.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T14:11:46+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Saly, le Sénégal a battu le Ghana 4-2 lors de la première journée. L’Angola et le Maroc, eux aussi vainqueurs, doivent se retrouver pour la suite du groupe B.",
+  "categories": [
+   "Afrique",
+   "Autres sports",
+   "Sénégal",
+   "Sports",
+   "Angola"
+  ]
+ },
+ {
+  "id": "0694e6307673",
+  "titre": "Logements de l’ASECNA : Mame Boye Diao dit n’avoir pas été informé de leur gestion",
+  "lien": "https://senego.com/logements-de-lasecna-mame-boye-diao-dit-navoir-pas-ete-informe-de-leur-gestion_2030241.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T14:11:40+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Auditionné par la Commission d’enquête parlementaire, Mame Boye Diao dit n’avoir pas été informé de la gestion des logements liés à l’ASECNA et s’interroge sur leur propriété.",
+  "categories": [
+   "Administration",
+   "Assemblée nationale",
+   "Politique",
+   "Sénégal",
+   "asecna"
+  ]
+ },
+ {
+  "id": "aa98cd10faa0",
+  "titre": "16e de finale : Ibrahima Dione double la mise pour les Lionceaux du Sénégal (vidéo)",
+  "lien": "https://www.senenews.com/actualites/16e-de-finale-ibrahima-dione-double-la-mise-pour-les-lionceaux-du-senegal-video_608283.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-01T14:10:39+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal a marqué un deuxième but face à l'Australie en seizième de finale de la Coupe du monde U17. Ibrahima Dione, passeur sur le premier but, s'est offert la réussite par un exploit personnel, six minutes après l'ouverture de Sega Fall Mbodji. L’exploit individuel d'Ibrahima Dione, le 3e but…",
+  "categories": [
+   "Football",
+   "Sénégal - Actualités",
+   "SeneNews Sport",
+   "SeneNews TV",
+   "Ibrahima Dione"
+  ]
+ },
+ {
+  "id": "f213279ca848",
+  "titre": "Drames de l'émigration : Pastef reporte son Téra-Meeting aux 12 et 13 décembre",
+  "lien": "http://www.ndarinfo.com/Drames-de-l-emigration-Pastef-reporte-son-Tera-Meeting-aux-12-et-13-decembre_a47391.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-01T14:10:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pastef-Les Patriotes reporte aux 12 et 13 décembre ses activités prévues du 4 au 6 décembre, dont son Téra-Meeting, en raison de...",
+  "categories": [
+   "Actualité nationale"
+  ]
+ },
+ {
+  "id": "781666be29a8",
+  "titre": "MASSACRE DE THIAROYE : BASSIROU DIOMAYE FAYE RÉAFFIRME L’EXIGENCE DE VÉRITÉ ET LA PORTÉE PANAFRICAINE DU DEVOIR",
+  "lien": "https://www.rewmi.com/massacre-de-thiaroye-bassirou-diomaye-faye-reaffirme-lexigence-de-verite-et-la-portee-panafricaine-du-devoir/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-01T14:08:46+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l’occasion de la commémoration du 82e anniversaire du massacre de Thiaroye, le Président de la République, Bassirou Diomaye Faye, a réaffirmé la volonté du Sénégal de poursuivre le travail de vérité sur cette tragédie coloniale. Dans son discours prononcé au cimetière national de Thiaroye, le…",
+  "categories": [
+   "Rewmi.com",
+   "GRANDE UNE"
+  ]
+ },
+ {
   "id": "7f2aecd89b75",
   "titre": "Obsèques de Sagar Coly : Les maires de la région de Ziguinchor saluent un élu « exemplaire »",
   "lien": "https://www.seneweb.com/fr/news/Necrologie/obseques-de-sagar-coly-les-maires-de-la-region-de-ziguinchor-saluent-un-elu-exemplaire_n_999005201.html",

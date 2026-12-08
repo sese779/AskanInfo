@@ -1,5 +1,149 @@
 [
  {
+  "id": "284ba65ba6dc",
+  "titre": "RDC – André Mbata : « Si la limitation des mandats présidentiels est modifiée, ce sera la décision du peuple »",
+  "lien": "https://www.jeuneafrique.com/1869126/politique/rdc-andre-mbata-si-la-limitation-des-mandats-presidentiels-est-modifiee-ce-sera-la-decision-du-peuple/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-08T15:36:35+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le secrétaire permanent de l’Union sacrée de la nation, la coalition du président Tshisekedi, a lancé une pétition pour le changement de la Constitution. Il en explique les objectifs auprès de Jeune Afrique."
+ },
+ {
+  "id": "81ed2dd972d6",
+  "titre": "En Syrie, les zones d’ombre du Fonds souverain de l’après-Assad, entre fortunes de l’ancien régime et bouis-bouis de sandwich shawarma",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/08/en-syrie-les-zones-d-ombre-du-fonds-souverain-de-l-apres-assad-entre-fortunes-de-l-ancien-regime-et-bouis-bouis-de-sandwich-shawarma_6819500_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-08T15:00:08+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Créé pour valoriser le patrimoine de l’Etat et les avoirs confisqués aux anciens protégés de Bachar Al-Assad, le fonds est devenu un acteur central de la reconstruction du pays. L’opacité de sa gestion fait toutefois craindre la reconstitution de réseaux clientélistes."
+ },
+ {
+  "id": "2f6688bbc986",
+  "titre": "Santé : l’hôpital Matlaboul Fawzeyni de Touba adopte le dossier patient informatisé (DPI)",
+  "lien": "https://lesoleil.sn/regions/actualites-regionales-quotidiennes/sante-lhopital-matlaboul-fawzeyni-de-touba-adopte-le-dossier-patient-informatise-dpi/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-08T14:57:35+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’hôpital Matlaboul Fawzeyni de Touba franchit une nouvelle étape dans sa modernisation avec l’acquisition du dossier patient informatisé (DPI). Une équipe de la Cellule de la carte sanitaire et sociale, de la santé digitale et de l’Observatoire de la santé (CSSDOS) a présenté, lundi 7 décembre, ce…",
+  "categories": [
+   "Actualités régionales quotidiennes",
+   "hôpital Matlaboul Fawzeyni de Touba"
+  ]
+ },
+ {
+  "id": "64dd18ddda03",
+  "titre": "Awa Ndiaye pointe le contraste entre 22 % de femmes et 80 % d’hommes aux postes de direction",
+  "lien": "https://senego.com/awa-ndiaye-pointe-le-contraste-entre-22-de-femmes-et-80-dhommes-aux-postes-de-direction_2032771.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T14:53:46+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Awa Ndiaye indique que les femmes représentent 22 % des fonctionnaires. Elle relève aussi des avancées en santé et en éducation, alors que les postes de direction restent majoritairement occupés par des hommes.",
+  "categories": [
+   "Administration",
+   "Femme",
+   "Sénégal",
+   "Société",
+   "awa ndiaye"
+  ]
+ },
+ {
+  "id": "c64e0f8ae90c",
+  "titre": "Abu Dhabi: Diomaye et António Guterres échangent sur \"le leadership\" du Sénégal et \"les défis du multilatéralisme\"",
+  "lien": "https://www.pressafrik.com/Abu-Dhabi-Diomaye-et-Antonio-Guterres-echangent-sur-le-leadership-du-Senegal-et-les-defis-du-multilateralisme_a315736.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-08T14:51:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le prolongement de l'ouverture de la Conférence des Nations Unies sur l'Eau, le chef d’Eta... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "314122e05757",
+  "titre": "Syrie : deuxième anniversaire de la chute de la dynastie Assad",
+  "lien": "http://fr.africanews.com/2026/12/08/syrie-deuxieme-anniversaire-de-la-chute-de-la-dynastie-assad/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-08T14:49:34+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien président syrien Bachar el-Assad est en exil en Russie depuis sa chute en 2024."
+ },
+ {
+  "id": "0a77d5123584",
+  "titre": "Ils reforment l’Europe, nous enterrons nos fils (Boubacar Seye, Horizon sans frontière)",
+  "lien": "https://www.senenews.com/actualites/contribution-chronique/ils-reforment-leurope-nous-enterrons-nos-fils-boubacar-seye-horizon-sans-frontiere_608929.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-08T14:43:45+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dimanche, à Rome, Marine Le Pen a parlé d'une alliance entre la France, l'Italie et l'Espagne pour « réformer » l'Europe. J'ai lu ses déclarations le soir même, après une journée passée au téléphone avec des familles de Yoff qui attendent toujours des nouvelles d'une pirogue partie le 9 novembre.…",
+  "categories": [
+   "Contributions",
+   "Politique",
+   "Sénégal - Actualités",
+   "Société",
+   "bateau"
+  ]
+ },
+ {
+  "id": "2716d04025b7",
+  "titre": "Reflets : un gagne-pain digne vaut mieux qu’une pirogue",
+  "lien": "https://lesoleil.sn/le-decodeur/billet/reflets-un-gagne-pain-digne-vaut-mieux-quune-pirogue/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-08T14:40:38+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans un pays où le chômage distribue plus de désillusions que les entreprises ne signent de contrats, avoir un travail et s’y tenir relève du miracle national. Les pèlerins devraient presque y faire. Pourtant, certains boudent un petit salaire, un métier « pas assez prestigieux » ou une activité…",
+  "categories": [
+   "Billet"
+  ]
+ },
+ {
+  "id": "1c023598f3a6",
+  "titre": "États-Unis : la députée Alexandria Ocasio-Cortez annonce sa candidature au Sénat en 2028",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261208-%C3%A9tats-unis-la-d%C3%A9put%C3%A9e-alexandria-ocasio-cortez-annonce-sa-candidature-au-s%C3%A9nat-en-2028",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T14:40:25+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Figure majeure de la gauche américaine, ancienne serveuse devenue députée, Alexandria Ocasio-Cortez a annoncé mardi sa candidature pour un poste au Sénat en 2028. Elle met ainsi fin à des rumeurs qui lui prêtaient une ambition présidentielle dès cette année-là.",
+  "categories": [
+   "Amériques"
+  ]
+ },
+ {
   "id": "79be509821b0",
   "titre": "L’Algérie formule une 10e demande d’extradition de l’influenceur Amir DZ, réfugié en France",
   "lien": "https://www.jeuneafrique.com/1869078/politique/lalgerie-formule-une-10e-demande-dextradition-de-linfluenceur-amir-dz-refugie-en-france/",
@@ -11,6 +155,342 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Alors que le youtubeur a obtenu, en 2022, le statut de réfugié politique, Alger ne désarme pas. Et l’accuse, cette fois, d’être impliqué dans les incendies qui ont ravagé une partie du pays durant l’été 2026."
+ },
+ {
+  "id": "272c352003b4",
+  "titre": "Manon Fleury, une cheffe étoilée engagée et un combat au féminin",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261208-manon-fleury-une-cheffe-%C3%A9toil%C3%A9e-engag%C3%A9e-et-un-combat-au-f%C3%A9minin",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T14:38:51+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ancienne championne d’escrime devenue cheffe étoilée, Manon Fleury a troqué le sabre pour les couteaux de cuisine, sans rien perdre de son esprit combatif. À 35 ans, à la tête de Datil, son restaurant parisien récompensé d’une étoile au Guide Michelin, elle défend une gastronomie engagée,…",
+  "categories": [
+   "À l'Affiche !"
+  ]
+ },
+ {
+  "id": "f0a3f30b23a6",
+  "titre": "MEDIA’TICS : Au-delà du drame, une responsabilité médiatique",
+  "lien": "https://lesoleil.sn/le-decodeur/chronique/mediatics-au-dela-du-drame-une-responsabilite-mediatique/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-08T14:37:06+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La presse a-t-elle couvert le drame de l’émigration clandestine ? Oui. A-t-elle été à la hauteur de la gravité de la situation ? Manifestement, non. À ce niveau, il convient d’être précis : notre critique concerne la presse dans son ensemble, tous statuts confondus, publique comme privée. Tout a…",
+  "categories": [
+   "Chronique"
+  ]
+ },
+ {
+  "id": "3a7ca502b710",
+  "titre": "Echos de l’Eco : Zones minières, le paradoxe de la pauvreté",
+  "lien": "https://lesoleil.sn/le-decodeur/echos-de-leco-zones-minieres-le-paradoxe-de-la-pauvrete/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-08T14:33:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye a, durant sa tournée économique à Kédougou et Tambacounda, du 26 au 29 novembre, beaucoup insisté sur un point : les retombées sociales des mines doivent d’abord et surtout profiter aux populations locales. « Le développement minier n’a de sens…",
+  "categories": [
+   "Le Décodeur"
+  ]
+ },
+ {
+  "id": "2a42cbe2bda4",
+  "titre": "​DGID : les syndicats annoncent une grève générale de quatre jours contre la scission de la direction",
+  "lien": "https://www.pressafrik.com/​DGID-les-syndicats-annoncent-une-greve-generale-de-quatre-jours-contre-la-scission-de-la-direction_a315735.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-08T14:29:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les syndicats de la Direction générale des impôts et des domaines (DGID) ont lancé un mouvement d... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "df4a751ed8a0",
+  "titre": "CRISE DE L'EMPLOI DES JEUNES ET UN AVENIR AU SÉNÉGAL : “Agir ici et maintenant” ou subir la révolte",
+  "lien": "https://www.enqueteplus.com/content/crise-de-lemploi-des-jeunes-et-un-avenir-au-s%C3%A9n%C3%A9gal-%E2%80%9Cagir-ici-et-maintenant%E2%80%9D-ou-subir-la",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-08T14:28:27+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "CRISE DE L'EMPLOI DES JEUNES ET UN AVENIR AU SÉNÉGAL “Agir ici et maintenant” ou subir la révolte À Dakar, ils sont des milliers chaque année à grossir les rangs des diplômés sans perspective. Dans les régions, des terroirs regorgent de potentiels inexploités. Entre les deux, un verrou : des…"
+ },
+ {
+  "id": "5ac6bb2f58e2",
+  "titre": "Etats-Unis : Alexandria Ocasio-Cortez annonce sa candidature au Sénat en 2028",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-08T14:26:28+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Actuel sénateur de New York, Chuck Schumer, âgé de 76 ans, a annoncé qu’il ne se représenterait pas dans deux ans."
+ },
+ {
+  "id": "6f3239d64263",
+  "titre": "Au Sénégal, Déthié Fall lance le programme PRISC pour inclure la société civile",
+  "lien": "https://senego.com/au-senegal-dethie-fall-lance-le-programme-prisc-pour-inclure-la-societe-civile_2032769.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T14:23:29+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Déthié Fall a lancé le PRISC avec l’Union européenne et la PFANE. Le programme veut renforcer la place de la société civile dans les projets du Global Gateway.",
+  "categories": [
+   "Diplomatie",
+   "Économie",
+   "Sénégal",
+   "Société",
+   "Déthié Fall"
+  ]
+ },
+ {
+  "id": "171e194765e9",
+  "titre": "Afghanistan : une cible bombardée par le Pakistan après l'attaque meurtrière contre une mine",
+  "lien": "https://www.france24.com/fr/asie-pacifique/20261208-afghanistan-une-cible-bombard%C3%A9e-par-le-pakistan-apr%C3%A8s-l-attaque-meurtri%C3%A8re-contre-une-mine",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T14:22:59+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Mardi, l'Afghanistan a accusé le Pakistan d'avoir tué trois membres de ses forces de sécurité dans une frappe sur la province de Nimroz, dans le sud-ouest du pays. Islamabad a confirmé que ce bombardement ciblait des personnes impliquées dans la récente attaque meurtrière contre une mine sur son…",
+  "categories": [
+   "Asie-Pacifique"
+  ]
+ },
+ {
+  "id": "84af2792c07f",
+  "titre": "Le champion du monde anglais mobilisé pour la crise oubliée du Cameroun",
+  "lien": "https://www.bbc.com/afrique/articles/cqly4rdy6pgzo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-08T14:22:18+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Danny Namaso a remporté la Coupe du monde des moins de 17 ans avec l'Angleterre, mais il joue désormais pour le Cameroun et utilise sa notoriété pour promouvoir le football des jeunes dans une région du pays en proie au conflit."
+ },
+ {
+  "id": "4317f4d9c8bf",
+  "titre": "UCAD : Un agent déféré pour harcèlement sexuel sur une collègue",
+  "lien": "https://www.senenews.com/actualites/ucad-un-agent-defere-pour-harcelement-sexuel-sur-une-collegue_608927.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-08T14:21:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les éléments du commissariat d'arrondissement de Point-E ont déféré ce lundi Abdou Khadre Ndong, 42 ans, au parquet de Dakar pour des faits présumés de harcèlement sexuel. Chef de secteur à la cellule de sécurité du Rectorat de l'Université Cheikh Anta Diop de Dakar (UCAD), il est accusé par une…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "ucad"
+  ]
+ },
+ {
+  "id": "54af5caacb2a",
+  "titre": "Abou Dabi : des dirigeants mondiaux réunis à la Conférence des Nations unies sur l’eau 2026",
+  "lien": "http://fr.africanews.com/2026/12/08/abou-dabi-des-dirigeants-mondiaux-reunis-a-la-conference-des-nations-unies-sur-leau-2026/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-08T14:19:18+00:00",
+  "rubrique": "Actualité",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "urant cet événement organisé en partenariat avec le Sénégal, les défis liés à l’eau seront abordés afin d’accélérer les actions qui visent à garantir l’accès universel à l’eau et à l’assainissement."
+ },
+ {
+  "id": "0343f8d7e5b9",
+  "titre": "Syrie : en banlieue de Damas, des destructions encore trop présentes",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261208-syrie-reconstruction-se-fait-attendre-deux-ans-apr%C3%A8s-fin-guerre-civile-assad-damas",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T14:16:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Deux ans jour pour jour après la chute du régime de Bachar al-Assad, notre correspondante en Syrie, Dana Alboz, s'est rendue dans plusieurs quartiers de la banlieue de Damas. Ici, les habitants tentent de reconstruire leurs logements par leurs propres moyens. D’autres ne sont toujours pas revenus,…",
+  "categories": [
+   "Moyen-Orient"
+  ]
+ },
+ {
+  "id": "b6c34d27dacd",
+  "titre": "Diamniadio : AMCO fabrique des compteurs électriques, crée des emplois et mise sur le savoir-faire sénégalais",
+  "lien": "https://senego.com/diamniadio-amco-fabrique-des-compteurs-electriques-cree-des-emplois-et-mise-sur-le-savoir-faire-senegalais_2032766.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T14:15:54+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À travers son usine de Diamniadio, African Metering Company (AMCO) contribue au développement de l’industrie sénégalaise du comptage électrique. Production locale, création d’emplois, transfert de compétences et ambitions régionales sont au cœur de cette initiative industrielle portée par SENELEC…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "AMCO",
+   "compteurs électriques"
+  ]
+ },
+ {
+  "id": "b45a88d5dd42",
+  "titre": "Conférence de l’ONU sur l’eau, Diomaye plaide pour un accès prioritaire aux populations mal desservies",
+  "lien": "https://www.seneplus.com/article/conference-de-lonu-sur-leau-diomaye-plaide-pour-un-acces-prioritaire-aux-populations-mal",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-08T14:15:42+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Conférence de l’ONU sur l’eau, Diomaye plaide pour un accès prioritaire aux populations mal desservies Alioune Diatta Tue, 12/08/2026 - 14:15"
+ },
+ {
+  "id": "c62f53c36317",
+  "titre": "L’élection d’Ulrich Siegmund, candidat du parti d’extrême droite AfD, premier ministre-président d’un Land depuis 1945",
+  "lien": "https://www.lemonde.fr/international/video/2026/12/08/l-election-d-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-premier-ministre-president-d-un-land-depuis-1945_6819492_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-08T14:13:50+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au deuxième tour de vote, le candidat du parti d’extrême droite allemand a obtenu 44 votes, après avoir échoué de justesse au premier tour."
+ },
+ {
+  "id": "86fdb2465285",
+  "titre": "Sommet États-Unis-Afrique à Maurice, quels enjeux face à l’influence chinoise ?",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-sommet-%C3%A9tats-unis-afrique-%C3%A0-maurice-quels-enjeux-face-%C3%A0-l-influence-chinoise",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T14:12:34+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le sommet États-Unis-Afrique s’ouvre à Maurice avec, au cœur des discussions, les partenariats économiques et les promesses d’investissements. Mais que peut réellement gagner l’Afrique de ce rapprochement avec Washington alors que la Chine y occupe déjà une place majeure ? Analyse des enjeux avec…"
+ },
+ {
+  "id": "52a80de131c4",
+  "titre": "LUTTE - RECRUDESCENCE DE LA VIOLENCE : La Fédération suspend les face-à-face",
+  "lien": "https://www.enqueteplus.com/content/lutte-recrudescence-de-la-violence-la-f%C3%A9d%C3%A9ration-suspend-les-face-%C3%A0-face",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-08T14:10:56+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "LUTTE - RECRUDESCENCE DE LA VIOLENCE La Fédération suspend les face-à-face La Fédération sénégalaise de lutte a frappé fort. Dans une circulaire datée du 7 décembre 2026, elle suspend, avec effet immédiat et sans exception, toutes les cérémonies de face-à-face promotionnels. Une mesure préventive…"
+ },
+ {
+  "id": "653fe51eeb25",
+  "titre": "Derrière l'image : une directive européenne pour protéger les coursiers",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-derri%C3%A8re-l-image-une-directive-europ%C3%A9enne-pour-prot%C3%A9ger-les-coursiers",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T14:10:20+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Précarité, temps de travail excessif, épuisement : partout en Europe, les livreurs à vélo travaillant pour des plateformes comme Uber Eats, Deliveroo ou Glovo restent particulièrement vulnérables. Une directive européenne doit mieux encadrer leurs conditions de travail et renforcer leur protection…"
+ },
+ {
+  "id": "2b3b68b30d50",
+  "titre": "Au Gabon, le parti d’Oligui Nguema consolide sa place avant les prochaines élections",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-au-gabon-le-parti-d-oligui-nguema-consolide-sa-place-avant-les-prochaines-%C3%A9lections",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T14:07:49+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Union démocratique des bâtisseurs, le parti du président Brice Clotaire Oligui Nguema, a achevé son premier congrès au Gabon. Le chef de l’État a annoncé une vaste campagne d’adhésion à partir du début de l’année 2027, après l’absorption ou la fusion d’une dizaine de formations politiques en…"
+ },
+ {
+  "id": "cb144f1a24bc",
+  "titre": "En Côte d’Ivoire, 29 \"brouteurs\" interpellés avec l’appui du FBI",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-en-c%C3%B4te-d-ivoire-29-brouteurs-interpell%C3%A9s-avec-l-appui-du-fbi",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T14:06:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Côte d’Ivoire, les autorités poursuivent leur lutte contre les \"brouteurs\", ces auteurs présumés d’arnaques en ligne. À Abobo, 17 personnes ont récemment été interpellées dans une enquête visant un réseau présumé de cybercriminalité et de chantage aux contenus intimes. Depuis le mois d’août, au…"
+ },
+ {
+  "id": "abf5ae0edd91",
+  "titre": "En France, la flambée des prix met les restaurateurs sous pression",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-en-france-la-flamb%C3%A9e-des-prix-met-les-restaurateurs-sous-pression",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T14:04:29+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Hausse du coût des matières premières, baisse du pouvoir d’achat et fréquentation en recul : les restaurateurs français traversent une période difficile. Selon les chiffres présentés dans l’enquête du magazine \"C’est en France\", 25 restaurants fermeraient chaque jour et six Français sur dix disent…"
+ },
+ {
+  "id": "7c6b26f82921",
+  "titre": "Galien Africa entend consolider son autonomie et son ancrage africain",
+  "lien": "https://www.seneplus.com/article/galien-africa-entend-consolider-son-autonomie-et-son-ancrage-africain",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-08T14:03:06+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Galien Africa entend consolider son autonomie et son ancrage africain Alioune Diatta Tue, 12/08/2026 - 14:03"
+ },
+ {
+  "id": "eb85acb89380",
+  "titre": "Budget de la Sécurité sociale : Lecornu se prépare à engager le gouvernement avec le 49.3",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-budget-de-la-s%C3%A9curit%C3%A9-sociale-lecornu-se-pr%C3%A9pare-%C3%A0-engager-le-gouvernement-avec-le-49-3",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T14:02:21+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Faute d'accord en commission mixte paritaire, le gouvernement se prépare à recourir à l'article 49.3 pour faire adopter le budget de la Sécurité sociale sans vote. Au total, sept recours au 49.3 pourraient être nécessaires pour adopter les deux budgets, celui de l'État et celui de la Sécurité…"
  },
  {
   "id": "4e34bd63e36d",
@@ -31,6 +511,32 @@
    "armée",
    "Falémé"
   ]
+ },
+ {
+  "id": "0a1d41e4a751",
+  "titre": "Syrie : quel bilan pour la reconstruction économique et sociale ?",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-syrie-quel-bilan-pour-la-reconstruction-%C3%A9conomique-et-sociale",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T14:00:22+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Deux ans après la chute du régime de Bachar al-Assad, la Syrie reste confrontée à une reconstruction économique et sociale particulièrement difficile. Les attentes suscitées par le changement de pouvoir ont-elles commencé à se concrétiser ? Quel bilan dresser de la situation du pays, entre…"
+ },
+ {
+  "id": "20e0195c75a7",
+  "titre": "Lutte contre l’émigration irrégulière",
+  "lien": "https://www.enqueteplus.com/content/lutte-contre-l%E2%80%99%C3%A9migration-irr%C3%A9guli%C3%A8re",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-08T13:58:13+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Lutte contre l’émigration irrégulière Une pirogue transportant 99 personnes a échoué sur la plage de Somone, dans la nuit du 3 au 4 décembre. Les passagers, de nationalités sénégalaise, gambienne et malienne, ont été interpellés par la brigade de Somone, avec l’appui de celle de Ngaparou. La…"
  },
  {
   "id": "4eee2f003839",
@@ -80,6 +586,22 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Forum Galien : Ibrahima Sy plaide pour une meilleure intégration de la santé mentale dans les soins primaires Alioune Diatta Tue, 12/08/2026 - 13:51"
+ },
+ {
+  "id": "c541bf6a4bf8",
+  "titre": "Accident de Sindia : le bilan officiel s'élève à onze morts et quatre blessés",
+  "lien": "http://www.ndarinfo.com/Accident-de-Sindia-le-bilan-officiel-s-eleve-a-onze-morts-et-quatre-blesses_a47466.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-08T13:51:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le bilan de l'accident survenu lundi 7 décembre 2026 sur l'autoroute, à hauteur de Sindia, s'établit à onze morts et quatre blessés...",
+  "categories": [
+   "Société"
+  ]
  },
  {
   "id": "03de0bcc8761",
@@ -75581,654 +76103,6 @@
    "82ᵉ anniversaire du massacre de Thiaroye",
    "commémoration Thiaroye 44",
    "Commémoration Thiaroye 44 à Fatick"
-  ]
- },
- {
-  "id": "6a35c28ddb70",
-  "titre": "Est de la RDC: le CICR alerte sur les conséquences humanitaires des combats dans le Sud-Kivu",
-  "lien": "https://www.rfi.fr/fr/afrique/20261201-est-de-la-rdc-le-cicr-alerte-sur-les-cons%C3%A9quences-humanitaires-des-combats-dans-le-sud-kivu",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-01T15:05:46+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au Sud-Kivu, les affrontements se poursuivent entre le nouveau groupe politico-militaire (FRN) de l'ancien président Joseph Kabila, soutenu par le Rwanda, et l’armée congolaise et ses alliés. Le FRN est entré le 29 novembre dans la localité de Luvungi, à environ 65 km au nord d’Uvira, provoquant…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "501abbcd144b",
-  "titre": "Patrimoine de l’État : la Commission d’enquête met au jour de sérieuses failles dans la gestion foncière autour de l’aéroport militaire",
-  "lien": "https://www.pressafrik.com/Patrimoine-de-l-Etat-la-Commission-d-enquete-met-au-jour-de-serieuses-failles-dans-la-gestion-fonciere-autour-de-l_a315368.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-01T15:03:00+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Commission d’enquête parlementaire sur le patrimoine bâti de l’État relève de grave... www.pressafrik.com",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "5e72400c909d",
-  "titre": "Niger : l'armée endeuillée par une série d'attaques jihadistes",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-niger-l-arm%C3%A9e-endeuill%C3%A9e-par-une-s%C3%A9rie-d-attaques-jihadistes",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-01T15:02:22+00:00",
-  "rubrique": "Afrique",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'armée nigérienne est en deuil après plusieurs attaques meurtrières sur différents théâtres d'opération. Des dizaines de soldats ont perdu la vie ces derniers jours. Pourtant, malgré des succès récemment enregistrés dans la lutte contre le terrorisme, le Niger fait face à une recrudescence des…"
- },
- {
-  "id": "5f9796e30871",
-  "titre": "Soudan du Sud : le pays se prépare à ses premières élections depuis 2011",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-soudan-du-sud-le-pays-se-pr%C3%A9pare-%C3%A0-ses-premi%C3%A8res-%C3%A9lections-depuis-2011",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-01T15:01:39+00:00",
-  "rubrique": "Afrique",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au Soudan du Sud, le recensement électoral s'est achevé ce week-end en vue des premières élections présidentielle et législatives depuis l'indépendance du pays, il y a 15 ans. L'État entend tout mettre en œuvre pour que le scrutin puisse se tenir le 11 février prochain. Mais, pour de nombreux…"
- },
- {
-  "id": "feff0e39108a",
-  "titre": "PASTEF reporte son Téra-Meeting : les activités reprogrammées aux 12 et 13 décembre",
-  "lien": "https://www.xibaaru.sn/pastef-reporte-son-tera-meeting-les-activites-reprogrammees-aux-12-et-13-decembre/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-12-01T15:00:15+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Bureau politique de PASTEF-Les Patriotes a annoncé le report de ses activités, dont son Téra-Meeting initialement prévu les 4, 5 et 6 décembre 2026. Les manifestations sont désormais reprogrammées aux 12…",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "e01f88c3bb00",
-  "titre": "VIH : les préjugés persistent malgré les progrès médicaux",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-vih-les-pr%C3%A9jug%C3%A9s-persistent-malgr%C3%A9-les-progr%C3%A8s-m%C3%A9dicaux",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-01T15:00:07+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Découvert aux États-Unis en 1981, le sida continue de susciter de nombreuses craintes, près de 45 ans après son apparition. En France, les personnes vivant avec le VIH restent confrontées aux préjugés, à la discrimination et parfois à l'isolement. Un nouveau rapport alerte sur la persistance de la…"
- },
- {
-  "id": "fd38551a74e0",
-  "titre": "Thiaroye 44 : Mbacké célèbre le massacre sous le signe de la vérité historique",
-  "lien": "https://lesoleil.sn/regions/actualites-regionales-quotidiennes/thiaroye-44-mbacke-celebre-le-massacre-sous-le-signe-de-la-verite-historique/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-01T14:59:11+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Pour la première fois, la commémoration du massacre de Thiaroye a été décentralisée dans les 46 départements du Sénégal. À Mbacké, le 82ᵉ anniversaire de cet événement tragique a été célébré, ce mardi 1ᵉʳ décembre 2026, sous la présidence du préfet Khadim Hann. Une leçon d’histoire a notamment été…",
-  "categories": [
-   "Actualités régionales quotidiennes",
-   "82e commémoration de Thiaroye 44",
-   "commémoration du massacre de Thiaroye",
-   "commémoration Thiaroye 44",
-   "Mbacké"
-  ]
- },
- {
-  "id": "024fc10b3e4d",
-  "titre": "Mondial U17 : le Sénégal domine l’Australie et file en huitièmes de finale",
-  "lien": "https://www.pressafrik.com/Mondial-U17-le-Senegal-domine-l-Australie-et-file-en-huitiemes-de-finale_a315365.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-01T14:58:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’équipe nationale masculine U17 du Sénégal s’est qualifiée mardi pour les huitièmes de finale d... www.pressafrik.com",
-  "categories": [
-   "Sport"
-  ]
- },
- {
-  "id": "d353eebb7d43",
-  "titre": "Oulampane : l’ancien maire Sagar Coly inhumé dans son village natal",
-  "lien": "https://senego.com/oulampane-lancien-maire-sagar-coly-inhume-dans-son-village-natal_2030247.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-01T14:57:50+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "L’ancien maire de la commune d’Oulampane, Sagar Coly, a été conduit à sa dernière demeure ce mardi. Après la levée du corps, sa dépouille a pris la direction de Dialankine, son village natal, où il a été inhumé. La cérémonie funéraire s’est déroulée en présence de plusieurs responsables du parti…",
-  "categories": [
-   "Faits Divers",
-   "Inhumation",
-   "Oulampane",
-   "Sagar Coly"
-  ]
- },
- {
-  "id": "15485ccc646a",
-  "titre": "Coupe du monde U17 : le Sénégal et le Mali filent en huitièmes !",
-  "lien": "https://www.afrik-foot.com/coupe-du-monde-u17-le-senegal-et-le-mali-filent-en-huitiemes",
-  "source": "Afrik-Foot",
-  "site_source": "https://www.afrik-foot.com",
-  "date": "2026-12-01T14:57:44+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’Afrique continue d’être représentée à la Coupe du monde U17 au Qatar. Au lendemain de la qualification du Maroc, le Sénégal et le Mali ont également validé leur billet pour les huitièmes de finale ce mardi, en disposant respectivement de l’Australie (2-0) et de la République dominicaine (4-1).…",
-  "categories": [
-   "News",
-   "Mali",
-   "Sénégal"
-  ]
- },
- {
-  "id": "72de63d1a8f5",
-  "titre": "La rupture amoureuse déclenche une guerre de gangs : Le meurtrier de Baye Saliou Faye enfin arrêté",
-  "lien": "https://www.senenews.com/actualites/la-rupture-amoureuse-declenche-une-guerre-de-gangs-le-meurtrier-de-baye-saliou-faye-enfin-arrete_608290.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-01T14:54:30+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La cavale de I. Niang a pris fin à Kébémer. Soupçonné d'avoir mortellement poignardé Saliou Faye dans la nuit du jeudi 26 novembre 2026 à la Cité Icotaf 3 de Pikine, il a été interpellé alors qu'il tentait de quitter le pays pour se rendre en Mauritanie. Il a été présenté au parquet après avoir été…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "guerre de gangs",
-   "rupture amoureuse",
-   "Saliou Faye"
-  ]
- },
- {
-  "id": "2338fa4e997d",
-  "titre": "La victoire de la droite en Espagne risque-t-elle de dégrader la relation avec le Maroc ?",
-  "lien": "https://www.jeuneafrique.com/1867181/politique/espagne-la-victoire-de-la-droite-risque-t-elle-de-degrader-la-relation-avec-le-maroc/",
-  "source": "Jeune Afrique",
-  "site_source": "https://www.jeuneafrique.com",
-  "date": "2026-12-01T14:53:36+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La relation avec le Maroc est un thème récurrent des campagnes électorales espagnoles et celle des dernières législatives n’a pas échappé à la règle. La victoire de la droite va-t-elle entraîner un raidissement ? La vraie-fausse polémique lancée en fin de campagne autour d’Abdellatif Hammouchi, le…"
- },
- {
-  "id": "b29efbaa1cc6",
-  "titre": "​Politique: PASTEF reporte son Téra-Meeting aux 12 et 13 décembre en raison des « circonstances douloureuses » du pays",
-  "lien": "https://www.pressafrik.com/​Politique-PASTEF-reporte-son-Tera-Meeting-aux-12-et-13-decembre-en-raison-des-circonstances-douloureuses-du-pays_a315364.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-01T14:52:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Bureau politique de PASTEF Les Patriotes a annoncé le repor... www.pressafrik.com",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "77e6da4a7ad5",
-  "titre": "Traitement de la dette sénégalaise : Les rendez-vous manqués de novembre et les enjeux cruciaux de décembre",
-  "lien": "https://www.seneweb.com/fr/news/Economie/traitement-de-la-dette-senegalaise-les-rendez-vous-manques-de-novembre-et-les-enjeux-cruciaux-de-decembre_n_999005204.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T14:44:21+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Sénégal est en pleine opération de traitement de sa dette publique"
- },
- {
-  "id": "90d98301abd8",
-  "titre": "Mondial U17 : Les Lionceaux font plier l’Australie et décrochent leur billet pour les huitièmes",
-  "lien": "https://senego.com/mondial-u17-les-lionceaux-font-plier-laustralie-et-decrochent-leur-billet-pour-les-huitiemes_2030246.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-01T14:41:30+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Sénégal poursuit son parcours à la Coupe du monde U17. Les Lionceaux ont décroché leur qualification pour les huitièmes de finale après une victoire convaincante (2-0) face à l’Australie. Une rencontre marquée par les réalisations de Sega Fall Mbodj et Ibrahima Dione, mais aussi par la…",
-  "categories": [
-   "Actualités",
-   "Football",
-   "Sénégal",
-   "sport",
-   "Vedette"
-  ]
- },
- {
-  "id": "575e623ab71a",
-  "titre": "Pastef : Changement de programme pour le téra-meeting de Ousmane Sonko à Thiès",
-  "lien": "https://www.senenews.com/actualites/pastef-changement-de-programme-pour-le-tera-meeting-de-ousmane-sonko-a-thies_608288.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-01T14:39:43+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le PASTEF-Les Patriotes revoit son calendrier politique en raison des drames migratoires qui endeuillent le Sénégal. Initialement prévues les 4, 5 et 6 décembre 2026, les activités du parti, dont le Téra-Meeting, sont reportées aux 12 et 13 décembre. L'annonce a été faite ce mardi 1er décembre par…",
-  "categories": [
-   "Politique",
-   "Sénégal - Actualités",
-   "Pastef"
-  ]
- },
- {
-  "id": "e9f8b727745f",
-  "titre": "Dip Doundou Guiss, du quartier dakarois de Grand-Yoff aux disques d'or",
-  "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261201-dip-doundou-guiss-du-quartier-dakarois-de-grand-yoff-aux-disques-d-or",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-01T14:39:12+00:00",
-  "rubrique": "Actualité",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Révélé en 2012 avec le single \"Hors Norme\" avant un premier album, \"TLK\" – qui a comptabilisé plus de 7 000 écoutes en une semaine –, Dip Doundou Guiss est le rappeur de tous les records. Depuis quinze ans, son rap raconte le quotidien, les espoirs et les difficultés de la jeunesse de son pays, le…",
-  "categories": [
-   "À l'Affiche !"
-  ]
- },
- {
-  "id": "3b97cbbd65c0",
-  "titre": "Les 14 athlètes français interpellés au Chili pour avoir prétendument profané un site archéologique",
-  "lien": "https://www.bbc.com/afrique/articles/crlyex5ll9llo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Afrique",
-  "site_source": "https://www.bbc.com/afrique",
-  "date": "2026-12-01T14:38:28+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "On estime que le Géant de Tarapacá, situé dans une zone protégée du désert d'Atacama, a entre 600 et 1 000 ans."
- },
- {
-  "id": "966c428c618a",
-  "titre": "Thiaroye : le préfet de Saint-Louis défend une mémoire panafricaine et réclame justice",
-  "lien": "https://senego.com/thiaroye-le-prefet-de-saint-louis-defend-une-memoire-panafricaine-et-reclame-justice_2030251.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-01T14:32:34+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Saint-Louis, le préfet Maurice Latyr Dione a appelé à faire justice aux tirailleurs de Thiaroye et rappelé que les victimes étaient africaines, pas seulement sénégalaises.",
-  "categories": [
-   "Éducation",
-   "Sénégal",
-   "Société",
-   "Commémoration",
-   "Maurice Latyr Dione"
-  ]
- },
- {
-  "id": "13751926481d",
-  "titre": "Mondial U17 : le Sénégal élimine l’Australie grâce à Sega Fall Mbodji et Ibrahima Dione",
-  "lien": "https://senego.com/mondial-u17-le-senegal-elimine-laustralie-grace-a-sega-fall-mbodji-et-ibrahima-dione_2030249.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-01T14:32:29+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Vainqueur de l’Australie 2-0, le Sénégal rejoint les huitièmes du Mondial U17. Sega Fall Mbodji et Ibrahima Dione ont marqué après la pause.",
-  "categories": [
-   "Football",
-   "Sénégal",
-   "Sports",
-   "Australie",
-   "Ibrahima Dione"
-  ]
- },
- {
-  "id": "a65b12cbd3ff",
-  "titre": "DAFCON 2026 : Les Lions sourds réussissent leur entrée en battant le Cameroun (2-0)",
-  "lien": "https://wiwsport.com/2026/12/01/dafcon-2026-les-lions-sourds-reussissent-leur-entree-en-battant-le-cameroun-2-0/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-12-01T14:31:08+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Les Lions sourds du Sénégal ont parfaitement lancé leur campagne à la Coupe d’Afrique des Nations de football des sourds (DAFCON 2026). Opposés au Cameroun ce mardi à Addis-Abeba, les hommes d’Abdoul Salam Mbaye se sont imposés sur le score de 2-0. Champions d’Afrique en titre, les…",
-  "categories": [
-   "Equipe nationale Football",
-   "Gaindés Football"
-  ]
- },
- {
-  "id": "ccf400dcff09",
-  "titre": "Chine : Kim Jong-un à Pékin pour une visite d'État historique",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-chine-kim-jong-un-%C3%A0-p%C3%A9kin-pour-une-visite-d-%C3%A9tat-historique",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-01T14:29:35+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Kim Jong-un est arrivé ce 1er décembre à Pékin pour sa première visite d'État en Chine. À deux semaines du sommet du G20 aux États-Unis, ce déplacement vise, selon des analystes, à consolider les liens entre Pékin et Pyongyang et à renforcer la position diplomatique de la Corée du Nord en vue d'une…"
- },
- {
-  "id": "190a73dd6126",
-  "titre": "Soudan du Sud : fin du recensement pour les premières élections du pays",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-soudan-du-sud-fin-du-recensement-pour-les-premi%C3%A8res-%C3%A9lections-du-pays",
-  "source": "France 24 Afrique",
-  "site_source": "https://www.france24.com/fr/afrique/",
-  "date": "2026-12-01T14:29:05+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "🇸🇸 Au Soudan du Sud, le recensement électoral est terminé en vue des premières élections présidentielles et législatives depuis l’indépendance du pays. Le scrutin est prévu le 11 février, mais des observateurs doutent que les conditions soient réunies pour garantir une élection crédible."
- },
- {
-  "id": "79992822fa34",
-  "titre": "Coumba.ai : l’assistant vocal 100% sénégalais qui parle plus de 80 langues",
-  "lien": "https://www.seneweb.com/fr/news/Video/coumbaai-lassistant-vocal-100-senegalais-qui-parle-plus-de-80-langues_n_999005203.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T14:27:58+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Mamadou Diaw Bâ est un développeur et publiciste de formation, fondateur de Up Grade Agency"
- },
- {
-  "id": "cf02437f4d0c",
-  "titre": "Se cacher pour apprendre : en Afghanistan, l'école clandestine pour filles",
-  "lien": "https://www.france24.com/fr/%C3%A9missions/focus/20261201-se-cacher-pour-apprendre-en-afghanistan-l-%C3%A9cole-clandestine-pour-filles",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-01T14:26:32+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En septembre 2021, les Taliban fermaient les portes des collèges et lycées aux adolescentes afghanes. En 2022, les nouvelles autorités suspendaient l'accès des femmes aux universités. Cinq ans plus tard, l'Afghanistan reste le seul pays au monde où l'enseignement secondaire et supérieur est…",
-  "categories": [
-   "Focus"
-  ]
- },
- {
-  "id": "2b2351baa915",
-  "titre": "Cultures africaines: les rendez-vous incontournables en décembre 2026",
-  "lien": "https://www.rfi.fr/fr/afrique/20261201-cultures-africaines-les-rendez-vous-incontournables-en-d%C3%A9cembre-2026",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-01T14:26:30+00:00",
-  "rubrique": "Culture",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Expositions, festivals de cinéma, théâtre, danse, photographie, mode et humour : en décembre 2026, les cultures africaines et afrodescendantes se déploient sur plusieurs continents. De Dakar à Johannesburg, de Cotonou à New York, en passant par Paris, Bruxelles et Tunis, artistes et institutions…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "c09c7a98277b",
-  "titre": "Mondial U17 : C’est terminé pour le 16e finale entre le Sénégal et l’Australie",
-  "lien": "https://www.senenews.com/actualites/mondial-u17-cest-termine-pour-le-16e-finale-entre-le-senegal-et-laustralie_608286.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-01T14:24:09+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les Lionceaux se sont imposés ce mardi 1er décembre face à l'Australie, en seizièmes de finale de la Coupe du monde U17 au Qatar. Muets en première période, ils ont fait la différence en seconde grâce à Sega Fall Mbodji (68e) et Ibrahima Dione (74e). Le Sénégal, champion d'Afrique en titre de la…",
-  "categories": [
-   "Sénégal - Actualités",
-   "australie",
-   "Senegal"
-  ]
- },
- {
-  "id": "bdd5ce09d62e",
-  "titre": "Biennale de Bamako : au Mali, la photographie africaine réinvente ses récits",
-  "lien": "http://fr.africanews.com/2026/12/01/mali-les-rencontres-la-biennale-de-photo-tient-sa-15e-edition-bamako/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-01T14:23:38+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au Mali, les \"Rencontres de Bamako\", plus ancienne biennale de photographie du continent africain, célèbrent leur 15e édition. Sous le thème \"Refabulation(s)\", 49 artistes de 26 pays explorent la mémoire, les traditions et les récits africains."
- },
- {
-  "id": "9ee01a2625ba",
-  "titre": "Présidentielle 2027 : la cheffe des Écologistes Marine Tondelier s’allie à Mélenchon",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-pr%C3%A9sidentielle-2027-la-cheffe-des-%C3%A9cologistes-marine-tondelier-s-allie-%C3%A0-m%C3%A9lenchon",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-01T14:23:03+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La secrétaire nationale des Écologistes Marine Tondelier s'est félicitée lundi soir d'avoir trouvé un \"accord de coalition autour de la candidature de Jean-Luc Mélenchon\". Elle a expliqué que le texte serait soumis au vote des adhérents, qui se prononceront entre le 10 et le 13 décembre."
- },
- {
-  "id": "3c21cda23331",
-  "titre": "Mondial U17 : Les Lionceaux écartent l’Australie (0-2) et retrouvent les huitièmes de finale",
-  "lien": "https://wiwsport.com/2026/12/01/mondial-u17-les-lionceaux-ecartent-laustralie-0-2-et-retrouvent-les-huitiemes-de-finale/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-12-01T14:22:19+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Le Sénégal poursuit son parcours à la Coupe du monde U17. Opposés à l’Australie ce mardi en seizièmes de finale, les Lionceaux se sont imposés sur le score de 0-2. Sega Fall Mbodji et Ibrahima Dione ont fait la différence en seconde période. Les protégés de Lamine Sané retrouveront…",
-  "categories": [
-   "Coupe du monde",
-   "Equipe nationale Football",
-   "Football",
-   "U-17"
-  ]
- },
- {
-  "id": "af8c9e6d65a9",
-  "titre": "PASTEF reporte son Téra-Meeting aux 12 et 13 décembre 2026",
-  "lien": "https://www.leral.net/PASTEF-reporte-son-Tera-Meeting-aux-12-et-13-decembre-2026_a412411.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-01T14:19:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "PASTEF-Les Patriotes annonce le report de son Téra-Meeting, initialement prévu les 4, 5 et 6 décembre 2026, en raison de...",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "e887a03a42b5",
-  "titre": "Actes contre nature présumés : Après le caporal C. M., un capitaine arrêté par la BR selon Seneweb",
-  "lien": "https://www.rewmi.com/actes-contre-nature-presumes-apres-le-caporal-c-m-un-capitaine-arrete-par-la-br-selon-seneweb/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-12-01T14:17:47+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dans le cadre de l’exécution d’une délégation judiciaire du juge d’instruction du 1er cabinet du tribunal de grande instance de Pikine-Guédiawaye, les éléments de la BR de Keur Massar ont déféré, hier, six présumés homosexuels, dont le moniteur de sport Mouhamed Thiam. Ils ont fait l’objet d’un…",
-  "categories": [
-   "Rewmi.com",
-   "GRANDE UNE"
-  ]
- },
- {
-  "id": "8a1cccc25021",
-  "titre": "Hervé Moritz, adjoint au maire : « Nous agissons auprès des entreprises et commerces strasbourgeois pour favoriser ces jobs étudiants » (2/2)",
-  "lien": "https://www.seneweb.com/fr/news/Entretien/herve-moritz-adjoint-au-maire-nous-agissons-aupres-des-entreprises-et-commerces-strasbourgeois-pour-favoriser-ces-jobs-etudiants-22_n_999005202.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T14:17:46+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dans la chaleur du salon municipal, l’adjoint au maire de Strasbourg en charge des relations internationales, Hervé Moritz, nous reçoit avec un léger retard"
- },
- {
-  "id": "2e5e7d37ede2",
-  "titre": "Les Émirats arabes unis au cœur du trafic d'or en Afrique, selon SWISSAID",
-  "lien": "http://fr.africanews.com/2026/12/01/trafic-dor-en-afrique-les-emirats-arabes-unis-au-coeur-des-circuits-selon-swissaid/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-01T14:16:38+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le commerce illégal de l'or africain alimente les circuits d'approvisionnement des Émirats arabes unis, selon un rapport de l'organisation suisse SWISSAID publié en novembre."
- },
- {
-  "id": "2b8cf655517e",
-  "titre": "Dakar Football 2026 : Mamadou Niang retrouve ses souvenirs d’enfance sur les terrains de quartier",
-  "lien": "https://wiwsport.com/2026/12/01/dakar-football-2026-mamadou-niang-retrouve-ses-souvenirs-denfance-sur-les-terrains-de-quartier/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-12-01T14:12:25+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Pour Mamadou Niang, cette journée de Dakar Football 2026 avait une saveur particulière. Habitué à prendre part à des initiatives en faveur d’associations, l’ancien international sénégalais a apprécié de vivre cette expérience au Sénégal, auprès des jeunes de son pays. « Ce n’est pas…",
-  "categories": [
-   "Football"
-  ]
- },
- {
-  "id": "1f08b93d1bf5",
-  "titre": "CAN de beach soccer : l’Angola retrouve le Maroc dans la course aux demi-finales",
-  "lien": "https://senego.com/can-de-beach-soccer-langola-retrouve-le-maroc-dans-la-course-aux-demi-finales_2030243.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-01T14:11:46+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Saly, le Sénégal a battu le Ghana 4-2 lors de la première journée. L’Angola et le Maroc, eux aussi vainqueurs, doivent se retrouver pour la suite du groupe B.",
-  "categories": [
-   "Afrique",
-   "Autres sports",
-   "Sénégal",
-   "Sports",
-   "Angola"
-  ]
- },
- {
-  "id": "0694e6307673",
-  "titre": "Logements de l’ASECNA : Mame Boye Diao dit n’avoir pas été informé de leur gestion",
-  "lien": "https://senego.com/logements-de-lasecna-mame-boye-diao-dit-navoir-pas-ete-informe-de-leur-gestion_2030241.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-01T14:11:40+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Auditionné par la Commission d’enquête parlementaire, Mame Boye Diao dit n’avoir pas été informé de la gestion des logements liés à l’ASECNA et s’interroge sur leur propriété.",
-  "categories": [
-   "Administration",
-   "Assemblée nationale",
-   "Politique",
-   "Sénégal",
-   "asecna"
-  ]
- },
- {
-  "id": "aa98cd10faa0",
-  "titre": "16e de finale : Ibrahima Dione double la mise pour les Lionceaux du Sénégal (vidéo)",
-  "lien": "https://www.senenews.com/actualites/16e-de-finale-ibrahima-dione-double-la-mise-pour-les-lionceaux-du-senegal-video_608283.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-01T14:10:39+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Sénégal a marqué un deuxième but face à l'Australie en seizième de finale de la Coupe du monde U17. Ibrahima Dione, passeur sur le premier but, s'est offert la réussite par un exploit personnel, six minutes après l'ouverture de Sega Fall Mbodji. L’exploit individuel d'Ibrahima Dione, le 3e but…",
-  "categories": [
-   "Football",
-   "Sénégal - Actualités",
-   "SeneNews Sport",
-   "SeneNews TV",
-   "Ibrahima Dione"
-  ]
- },
- {
-  "id": "f213279ca848",
-  "titre": "Drames de l'émigration : Pastef reporte son Téra-Meeting aux 12 et 13 décembre",
-  "lien": "http://www.ndarinfo.com/Drames-de-l-emigration-Pastef-reporte-son-Tera-Meeting-aux-12-et-13-decembre_a47391.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-01T14:10:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Pastef-Les Patriotes reporte aux 12 et 13 décembre ses activités prévues du 4 au 6 décembre, dont son Téra-Meeting, en raison de...",
-  "categories": [
-   "Actualité nationale"
-  ]
- },
- {
-  "id": "781666be29a8",
-  "titre": "MASSACRE DE THIAROYE : BASSIROU DIOMAYE FAYE RÉAFFIRME L’EXIGENCE DE VÉRITÉ ET LA PORTÉE PANAFRICAINE DU DEVOIR",
-  "lien": "https://www.rewmi.com/massacre-de-thiaroye-bassirou-diomaye-faye-reaffirme-lexigence-de-verite-et-la-portee-panafricaine-du-devoir/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-12-01T14:08:46+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À l’occasion de la commémoration du 82e anniversaire du massacre de Thiaroye, le Président de la République, Bassirou Diomaye Faye, a réaffirmé la volonté du Sénégal de poursuivre le travail de vérité sur cette tragédie coloniale. Dans son discours prononcé au cimetière national de Thiaroye, le…",
-  "categories": [
-   "Rewmi.com",
-   "GRANDE UNE"
   ]
  }
 ]
