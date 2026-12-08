@@ -1,5 +1,54 @@
 [
  {
+  "id": "f8cdf7a8893a",
+  "titre": "L’actrice Akima dénonce le détournement de son visage par l’IA",
+  "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/08/l-actrice-akima-denonce-le-detournement-de-son-visage-par-l-ia_6819322_4500055.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-08T04:00:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Colombienne accuse le photographe Mauricio Sierra d’avoir créé, sans son autorisation et à des fins commerciales, des personnages générés par l’IA à partir de son visage. Elle pointe aussi la présence de stéréotypes racistes et une appropriation culturelle."
+ },
+ {
+  "id": "38facc564ca9",
+  "titre": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
+  "lien": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T03:48:26+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président américain Donald Trump, confronté à la menace d’une paralysie budgétaire faute d’accord au Congrès sur le financement de l’administration fédérale d’ici vendredi, a encore brandi lundi la menace d’une réduction de l’aide à l’Ukraine. Suivez notre direct.",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "943566309c67",
+  "titre": "Abou Dembel Sow mise sur la transparence pour présider La Linguère",
+  "lien": "https://senego.com/abou-dembel-sow-mise-sur-la-transparence-pour-presider-la-linguere_2032575.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T03:26:38+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Candidat à la présidence de La Linguère, Abou Dembel Sow met en avant la transparence, la participation des membres et le soutien de figures du club.",
+  "categories": [
+   "Football",
+   "Sénégal",
+   "Sports",
+   "Abou Dembel Sow",
+   "Baba Aïdara"
+  ]
+ },
+ {
   "id": "0fbadc7b77bd",
   "titre": "Dak’Art 2026 : les femmes artistes racontent héritages familiaux et mémoire diasporique",
   "lien": "https://senego.com/dakart-2026-les-femmes-artistes-racontent-heritages-familiaux-et-memoire-diasporique_2032573.html",
@@ -20,6 +69,22 @@
   ]
  },
  {
+  "id": "32e6cdb22a55",
+  "titre": "Madagascar: les leaders étudiants de la Gen Z réclament la dissolution de l'Assemblée nationale",
+  "lien": "https://www.rfi.fr/fr/afrique/20261208-madagascar-les-leaders-%C3%A9tudiants-de-la-gen-z-r%C3%A9clament-la-dissolution-de-l-assembl%C3%A9e-nationale",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-08T02:00:33+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À Madagascar, les leaders étudiants du mouvement de la Gen Z mettent la pression sur le chef de l'État. Dans une vidéo publiée sur Facebook, ils demandent au colonel Michaël Randrianirina de dissoudre l'Assemblée nationale. En cause : le changement de présidence à l'Assemblée, fin novembre. Pour…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
   "id": "f25cbf90bee0",
   "titre": "A Trinité-et-Tobago, le long feuilleton de la dépénalisation de l’homosexualité",
   "lien": "https://www.lemonde.fr/international/article/2026/12/08/a-trinite-et-tobago-le-long-feuilleton-de-la-depenalisation-de-l-homosexualite_6819289_3210.html",
@@ -31,6 +96,22 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "La plus haute instance de cette ancienne colonie britannique vient de donner définitivement gain de cause à Jason Jones, un militant LGBT qui avait saisi la justice en 2017."
+ },
+ {
+  "id": "da3b68f6653a",
+  "titre": "Procès Bolloré: un premier jour «mouvementé», la défense plaide la nullité de la procédure",
+  "lien": "https://www.rfi.fr/fr/france/20261208-proc%C3%A8s-bollor%C3%A9-apr%C3%A8s-un-d%C3%A9marrage-mouvement%C3%A9-la-d%C3%A9fense-plaide-la-nullit%C3%A9-de-la-proc%C3%A9dure",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-08T01:42:23+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le procès des affaires africaines de Vincent Bolloré et de deux anciens cadres de son groupe s'est ouvert ce lundi 7 décembre 2026 à Paris. Le milliardaire ultraconservateur comparait jusqu'au 17 décembre pour des soupçons de « corruption d'agent public », en l'occurence l'ancien président togolais…",
+  "categories": [
+   "France"
+  ]
  },
  {
   "id": "cef0a5d4e41f",
@@ -75769,51 +75850,5 @@
    "Bassirou diomaye Faye",
    "calendrier électoral"
   ]
- },
- {
-  "id": "1ba52088ee45",
-  "titre": "Amadou Ba a présenté à Bassirou Diomaye Faye quatre priorités pour le Sénégal",
-  "lien": "https://senego.com/amadou-ba-a-presente-a-bassirou-diomaye-faye-quatre-priorites-pour-le-senegal_2030009.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-01T03:56:11+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Amadou Ba affirme avoir proposé à Bassirou Diomaye Faye une concertation autour du budget, de la dette, de l’emploi et de l’agriculture, sans marchandage politique.",
-  "categories": [
-   "Économie",
-   "Politique",
-   "Sénégal",
-   "amadou Ba",
-   "Bassirou diomaye Faye"
-  ]
- },
- {
-  "id": "69b899153287",
-  "titre": "La Police nationale franchit la barre du million d'abonnés sur ses plateformes numériques",
-  "lien": "https://www.seneweb.com/fr/news/Societe/la-police-nationale-franchit-la-barre-du-million-dabonnes-sur-ses-plateformes-numeriques_n_999005160.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T03:15:29+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Police nationale du Sénégal compte désormais plus d'un million d'abonnés sur l'ensemble de ses plateformes numériques."
- },
- {
-  "id": "4144d6f3418f",
-  "titre": "Intercepté à la frontière sénégalo-bissau-guinéenne avec du crack : un motocycliste tente de corrompre des policiers",
-  "lien": "https://www.seneweb.com/fr/news/Societe/intercepte-a-la-frontiere-senegalo-bissau-guineenne-avec-du-crack-un-motocycliste-tente-de-corrompre-des-policiers_n_999005159.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T03:11:17+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le samedi 28 novembre 2026, le secteur frontalier (SF) de Ziguinchor a interpellé, à Mpack, un conducteur de moto Jakarta de nationalité sénégalaise."
  }
 ]
