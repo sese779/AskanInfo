@@ -1,5 +1,107 @@
 [
  {
+  "id": "cef0a5d4e41f",
+  "titre": "Intelligence artificielle : des élus californiens proposent des lois pour freiner l’auto-amélioration de la technologie",
+  "lien": "https://www.lemonde.fr/pixels/article/2026/12/08/intelligence-artificielle-des-elus-californiens-proposent-des-lois-pour-freiner-l-auto-amelioration-de-la-technologie_6819256_4408996.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-08T00:59:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le texte du sénateur démocrate Josh Becker prévoit notamment de plafonner la puissance de calcul consacrée aux IA qui conçoivent elles-mêmes leurs successeurs. La démarche se heurte de front à la Maison Blanche qui refuse toute régulation fédérale."
+ },
+ {
+  "id": "42d92bffcb1e",
+  "titre": "Maroc-Sénégal : la visite de l’amiral Oumar Wade sur fond de défis au Sahel",
+  "lien": "https://senego.com/maroc-senegal-la-visite-de-lamiral-oumar-wade-sur-fond-de-defis-au-sahel_2032562.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T00:54:32+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Rabat, le général Mohammed Berrid a reçu l’amiral Oumar Wade. La visite intervient alors que les défis sécuritaires au Sahel et l’avenir de la MINURSO sont évoqués.",
+  "categories": [
+   "Afrique",
+   "Défense",
+   "Diplomatie",
+   "Sénégal",
+   "coopération militaire"
+  ]
+ },
+ {
+  "id": "01a2310df4ce",
+  "titre": "RDC : 18 zones sans nouveau cas d’Ebola depuis 42 jours, une première dans l’épidémie",
+  "lien": "https://senego.com/rdc-18-zones-sans-nouveau-cas-debola-depuis-42-jours-une-premiere-dans-lepidemie_2032560.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T00:48:21+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "En RDC, 18 zones de santé n’ont signalé aucun nouveau cas d’Ebola depuis 42 jours. Le Dr Richard Fotsing appelle à rester vigilant face aux défis sécuritaires.",
+  "categories": [
+   "Actualités",
+   "Afrique",
+   "Santé",
+   "Ebola",
+   "Ituri"
+  ]
+ },
+ {
+  "id": "311cf864c924",
+  "titre": "Ebola en RDC: malgré sa progression, l'épidémie maîtrisée dans certaines localités",
+  "lien": "https://www.rfi.fr/fr/afrique/20261208-ebola-en-rdc-malgr%C3%A9-sa-progression-l-%C3%A9pid%C3%A9mie-ma%C3%AEtris%C3%A9e-dans-certaines-localit%C3%A9s",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-08T00:42:07+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En République démocratique du Congo, l’épidémie d’Ebola Bundibugyo continue de se propager. Mais dans certaines zones de santé, celle-ci semble pourtant sous contrôle, selon les derniers chiffres officiels. Le ministère de la Santé affirme que 18 zones de santé (sur les 69 touchées par l’épidémie)…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "4b735bb4199f",
+  "titre": "Sept migrants sautent à la mer à Gran Canaria, deux corps récupérés et un rescapé",
+  "lien": "https://senego.com/sept-migrants-sautent-a-la-mer-a-gran-canaria-deux-corps-recuperes-et-un-rescape_2032558.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T00:12:38+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au large de Gran Canaria, sept occupants d’un pneumatique se sont jetés à l’eau. Un migrant a été retrouvé vivant et deux corps ont été récupérés.",
+  "categories": [
+   "Afrique",
+   "Drame",
+   "Société",
+   "canaries",
+   "Gran Canaria"
+  ]
+ },
+ {
+  "id": "92998d708d21",
+  "titre": "Au Royaume-Uni, l’interdiction des réseaux sociaux aux moins de 16 ans prendra effet en mai 2027",
+  "lien": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-08T00:10:24+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La mesure avait été annoncée en juin par Keir Starmer, le prédécesseur d’Andy Burnham à la tête du gouvernement britannique, à l’issue d’une consultation nationale. Près de neuf parents répondants sur dix s’étaient alors déclarés favorables à cette interdiction, selon Downing Street."
+ },
+ {
   "id": "c5a18bf715e8",
   "titre": "Somalie: de violents combats dans le Sud-Ouest, l'ancien président déchu revendique le contrôle d'une grande ville",
   "lien": "https://www.rfi.fr/fr/afrique/20261207-somalie-de-violents-combats-dans-le-sud-ouest-l-ancien-pr%C3%A9sident-d%C3%A9chu-revendique-le-contr%C3%B4le-d-une-grande-ville",
@@ -75918,135 +76020,5 @@
   "categories": [
    "Asie-Pacifique"
   ]
- },
- {
-  "id": "eed86fb24b84",
-  "titre": "L’État au-dessus des querelles",
-  "lien": "https://www.seneplus.com/article/letat-au-dessus-des-querelles",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-01T01:04:29+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’État au-dessus des querelles Alioune Diatta Tue, 12/01/2026 - 01:04"
- },
- {
-  "id": "3067d7b31ce5",
-  "titre": "Etats-Unis : l’exécution par peloton militaire de Nidal Hasan suspendue par un juge fédéral",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/01/etats-unis-l-execution-par-peloton-militaire-de-nidal-hasan-suspendue-par-un-juge-federal_6816781_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-01T00:40:23+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Cet ancien psychiatre de l’armée américaine devait être exécuté jeudi au Texas, dans la base militaire dans laquelle il avait tué 13 personnes en 2009. Ce musulman, qui disait protester contre les interventions militaires américaines en Afghanistan et en Irak, a jusqu’au 1er juin pour contester sa…"
- },
- {
-  "id": "0a119d7fe6d3",
-  "titre": "Combat Balla Gaye 2 - Ada Fass : neuf interpellations par la police et des jets de pierres au bilan sécuritaire",
-  "lien": "https://www.seneweb.com/fr/news/Actualites/combat-balla-gaye-2-ada-fass-neuf-interpellations-par-la-police-et-des-jets-de-pierres-au-bilan-securitaire_n_999005158.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T00:33:11+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le gala de lutte organisé le dimanche 29.11.2026 à l'Arène nationale s'est globalement déroulé dans de bonnes conditions, malgré quelques incidents isolés…"
- },
- {
-  "id": "1adcf6de2816",
-  "titre": "Touba : un membre de Touba Ça Kanam meurt en portant secours à un collègue",
-  "lien": "https://www.pressafrik.com/Touba-un-membre-de-Touba-Ca-Kanam-meurt-en-portant-secours-a-un-collegue_a315336.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-01T00:33:00+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’association Touba Ça Kanam est en deuil. Modou Ndongo, membre décrit comme « actif et dévoué... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "f7ab1a7e746c",
-  "titre": "VDN 3 : un piéton de 48 ans meurt percuté par une camionnette, le conducteur arrêté",
-  "lien": "https://www.seneweb.com/fr/news/Societe/vdn-3-un-pieton-de-48-ans-meurt-percute-par-une-camionnette-le-conducteur-arrete_n_999005157.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T00:24:37+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un piéton de 48 ans a été mortellement fauché par une camionnette, le lundi 30.11.2026, alors qu'il tentait de traverser la VDN 3."
- },
- {
-  "id": "6cd5bfa867a2",
-  "titre": "Baïla Sakho décisif contre Oslo, Jamono freiné après trois victoires",
-  "lien": "https://senego.com/baila-sakho-decisif-contre-oslo-jamono-freine-apres-trois-victoires_2029985.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-01T00:23:04+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Baïla Sakho inscrit son premier but de la saison et donne la victoire à l’AS Douanes contre Oslo. Jamono, leader avec 17 points, concède le nul face à Teranga.",
-  "categories": [
-   "Football",
-   "Sénégal",
-   "Sports",
-   "\"Jamono\"",
-   "As Douanes"
-  ]
- },
- {
-  "id": "9548b0ccc933",
-  "titre": "Primaire du centre et de la droite : \"les divergences demeurent\", déplore Gérard Larcher",
-  "lien": "https://www.france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-01T00:17:26+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Gérard Larcher a réunit lundi soir les quatre prétendants à l'Élysée du centre et de la droite Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de trouver une solution qui permettrait de présenter une candidature unique. Mais le président du Sénat a regretté que les…",
-  "categories": [
-   "France"
-  ]
- },
- {
-  "id": "f9cf6c745d18",
-  "titre": "Présidentielle 2027 : Emmanuel Macron appelle Donald Trump à ne pas « s’ingérer » dans l’élection",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/01/presidentielle-2027-emmanuel-macron-appelle-donald-trump-de-ne-pas-s-ingerer-dans-l-election_6816748_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-01T00:14:58+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président français a fait valoir, auprès du média américain « Politico », qu’il ne s’était « jamais ingéré dans la politique américaine »."
- },
- {
-  "id": "94f6ad4ca3f7",
-  "titre": "Drame à la cité Isra 01: un enfant de 13 ans décède après une chute du 3e étage",
-  "lien": "https://www.seneweb.com/fr/news/Societe/drame-a-la-cite-isra-01-un-enfant-de-13-ans-decede-apres-une-chute-du-3e-etage_n_999005156.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T00:13:16+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un enfant de 13 ans est mort, le dimanche 29 novembre dernier , à l'hôpital général Idrissa Pouye de Grand Yoff, cinq jours après être tombé du 3e étage d'un immeuble de la cité Isra 01."
  }
 ]
