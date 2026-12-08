@@ -60,3 +60,35 @@ Légende : ✅ fait · ⚠️ sujet sensible (victimes, chiffres débattus, reli
 - Les Mau Mau et Dedan Kimathi (Kenya) ⚠️
 - Wangari Maathai, la femme qui plantait des arbres
 - Le génocide des Tutsi au Rwanda (1994) ⚠️ très grande prudence
+
+## Série « Grands discours » (Afrique, puis le monde)
+
+Format : une vidéo par discours (1 min 30 à 2 min) : le contexte, 3 ou 4 extraits lus et affichés,
+ce qui s'est passé ensuite. Règles propres à cette série :
+- Extraits **mot pour mot** d'une transcription sérieuse (archives officielles, recueils), courts et
+  attribués ; une traduction est signalée comme telle (« traduction »).
+- Voix de synthèse d'AskanInfo uniquement, présentée comme telle : **jamais d'imitation ni de
+  clonage de la voix** de l'orateur.
+- L'enregistrement original (son, image) seulement s'il est libre de droits (domaine public,
+  licence libre) ou si le propriétaire en a les droits.
+- Certains textes restent protégés (ex. Martin Luther King, Mandela) : citations courtes seulement.
+
+### Afrique
+- ✅ Thomas Sankara face à Mitterrand, Ouagadougou, 17 novembre 1986
+- Thomas Sankara à l'ONU, 4 octobre 1984
+- Thomas Sankara sur la dette, Addis-Abeba, 29 juillet 1987
+- Patrice Lumumba, Léopoldville, 30 juin 1960 (jour de l'indépendance du Congo)
+- Sékou Touré face à de Gaulle, Conakry, 25 août 1958 (« la pauvreté dans la liberté »)
+- Kwame Nkrumah, indépendance du Ghana, 6 mars 1957
+- Kwame Nkrumah, « L'Afrique doit s'unir », Addis-Abeba, mai 1963
+- Haïlé Sélassié à l'ONU, 1963 (repris par Bob Marley dans « War »)
+- Nelson Mandela au procès de Rivonia, 20 avril 1964
+- Nelson Mandela à sa libération, 11 février 1990, et à son investiture, 10 mai 1994
+- Mamadou Dia, « les voies africaines du socialisme », Dakar, 8 décembre 1962 (si le texte est trouvable)
+- Léopold Sédar Senghor, réception à l'Académie française, 29 mars 1984
+- Julius Nyerere / Barthélemy Boganda / Wangari Maathai (Nobel 2004)
+
+### Monde (plus tard)
+- Charles de Gaulle, appel du 18 juin 1940
+- Martin Luther King, « I have a dream », 28 août 1963 (texte protégé : extraits courts)
+- Malcolm X ; Gandhi ; John F. Kennedy à Berlin (1963) ; Winston Churchill (1940)
