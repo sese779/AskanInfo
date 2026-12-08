@@ -1,5 +1,642 @@
 [
  {
+  "id": "03a94130dce9",
+  "titre": "Massacre de Thiaroye : Guirassy annonce l’intégration de cet épisode historique dans les programmes scolaires",
+  "lien": "https://www.xibaaru.sn/massacre-de-thiaroye-guirassy-annonce-lintegration-de-cet-episode-historique-dans-les-programmes-scolaires/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-01T16:00:45+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Sénégal entend renforcer la transmission de l’histoire du massacre de Thiaroye aux jeunes générations. Le ministre de l’Éducation nationale, Moustapha Mamba Guirassy, a annoncé l’intégration de cet événement dans les programmes…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "9bd7c49a13ae",
+  "titre": "En Belgique, Google contraint d’arrêter le chantier d’un data center construit malgré un refus de permis",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/01/en-belgique-google-contraint-d-arreter-le-chantier-d-un-data-center-construit-malgre-un-refus-de-permis_6817242_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T16:00:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le litige porte sur une modification du permis initial demandée par le géant américain. Alertée par un collectif de riverains et par Greenpeace, la région wallonne a ordonné au groupe de cesser les travaux."
+ },
+ {
+  "id": "68f9972faf01",
+  "titre": "Dette cachée : Amadou Ba dénonce un usage abusif du terme et s'inquiète pour la note du Sénégal",
+  "lien": "https://www.leral.net/amadou-ba-dette-cachee-notation/",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-01T16:00:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Amadou Ba estime que l'expression « dette cachée » est employée à la légère et brouille le débat. L'ancien ministre des Finance...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "9f847f017680",
+  "titre": "Baba Camara : \"Nous voulons aller le plus loin possible\"",
+  "lien": "https://www.seneweb.com/fr/news/Video/baba-camara-nous-voulons-aller-le-plus-loin-possible_n_999005211.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T15:59:12+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Baba Camara : :\"Nous voulons aller le plus loin possible\"."
+ },
+ {
+  "id": "5c042d14df98",
+  "titre": "Chine : première visite d'État du dirigeant nord-coréen Kim Jong-un",
+  "lien": "http://fr.africanews.com/2026/12/01/chine-premiere-visite-detat-du-dirigeant-nord-coreen-kim-jong-un/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-01T15:58:51+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Kim devrait principalement viser à consolider ses liens avec son principal soutien économique et à mettre en avant son influence régionale grandissante."
+ },
+ {
+  "id": "f8d80acc1698",
+  "titre": "Auchan-Plateau : un homme déféré au procureur pour vol à l’étalage",
+  "lien": "https://senego.com/auchan-plateau-un-homme-defere-au-procureur-pour-vol-a-letalage_2030280.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T15:58:05+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "P. M. Mbengue a été déféré devant le procureur de Dakar après un vol à l’étalage à Auchan-Plateau. Les policiers l’avaient reçu après son interpellation.",
+  "categories": [
+   "Dakar",
+   "Faits Divers",
+   "Justice",
+   "Auchan-Plateau",
+   "P. M. Mbengue"
+  ]
+ },
+ {
+  "id": "fb6dceb94dde",
+  "titre": "Dip Doundou Guiss partage sa vision de la musique sénégalaise sur France 24",
+  "lien": "https://senego.com/dip-doundou-guiss-partage-sa-vision-de-la-musique-senegalaise-sur-france-24_2030278.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T15:58:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Invité de France 24, Dip Doundou Guiss revient sur son parcours, sa carrière et ses ambitions, tout en partageant sa vision de la musique sénégalaise.",
+  "categories": [
+   "Culture",
+   "People",
+   "Sénégal",
+   "dip doundou guiss",
+   "France 24"
+  ]
+ },
+ {
+  "id": "3ae51704e4a4",
+  "titre": "Médinatoul Salam : Sokhna Aïda Diallo veut sortir 2 000 jeunes et femmes du chômage",
+  "lien": "https://senego.com/medinatoul-salam-sokhna-aida-diallo-veut-sortir-2-000-jeunes-et-femmes-du-chomage_2030132.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T15:54:59+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un programme de formation professionnelle et d’insertion économique dénommé « Yeesal » a été officiellement lancé à Médinatoul Salam, dans la commune de Malicounda. Initié par Sokhna Aïda Diallo, ce projet ambitionne d’accompagner 2 000 jeunes et femmes âgés de 18 à 35 ans. La phase pilote prévoit…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "aida diallo",
+   "insertion économique"
+  ]
+ },
+ {
+  "id": "5afc3a23cddb",
+  "titre": "Thiolom Fall : un charretier fauché à mort, le chauffard prend la fuit…",
+  "lien": "https://senego.com/thiolom-fall-un-charretier-fauche-a-mort-le-chauffard-prend-la-fuit_2030262.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T15:53:30+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un grave accident de la circulation a coûté la vie à un jeune homme qui conduisait une charrette, ce samedi 28 novembre 2026, aux environs de 17 heures, à Massar Diop, dans la commune de Thiolom Fall, département de Kébémer. Selon KEB’S FM, la victime circulait sur la route menant à Kébémer…",
+  "categories": [
+   "Actualités",
+   "Société",
+   "accident",
+   "charretier",
+   "Thiolom Fall"
+  ]
+ },
+ {
+  "id": "6d93b86a565b",
+  "titre": "Auchan-Plateau : Les caméras ne laissent rien passer, un voleur de cannette pris en flagrant délit de vol",
+  "lien": "https://www.senenews.com/actualites/auchan-plateau-les-cameras-ne-laissent-rien-passer-un-voleur-de-cannette-pris-en-flagrant-delit-de-vol_608293.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-01T15:47:19+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le jeune P. M. Mbengue voulait s'offrir quelques cannettes sans passer par la caisse. Mais à Auchan-Plateau, en face de l'Hôtel de Ville de Dakar, les caméras de surveillance ne trinquent pas avec les voleurs : elles enregistrent. Selon les informations de Seneweb, il a été pris en flagrant délit…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Auchan-Plateau"
+  ]
+ },
+ {
+  "id": "ffbb6360c4e9",
+  "titre": "Le Président Diomaye Faye appelle à intégrer le massacre de Thiaroye dans le patrimoine mémoriel de l’Afrique",
+  "lien": "https://lesoleil.sn/actualites/le-president-diomaye-faye-appelle-a-integrer-le-massacre-de-thiaroye-dans-le-patrimoine-memoriel-de-lafrique/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-01T15:46:36+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, souhaite faire de Thiaroye un lieu de mémoire partagé par l’ensemble des peuples ouest-africains. Lors de la cérémonie de célébration de la Journée des tirailleurs sénégalais et de commémoration du 82e anniversaire du massacre de Thiaroye, le…",
+  "categories": [
+   "Actualités",
+   "Société"
+  ]
+ },
+ {
+  "id": "da9f6137380d",
+  "titre": "En Inde, la chambre basse adopte une réforme électorale controversée voulue par Narendra Modi",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/01/en-inde-la-chambre-basse-adopte-une-reforme-electorale-controversee-voulue-par-narendra-modi_6817238_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T15:45:31+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La chambre basse du Parlement a voté en faveur d’une réforme constitutionnelle qui ouvre la voie à une modification de la carte électorale. Les opposants à cette législation redoutent que le redécoupage fasse la part belle au Bharatiya Janata Party (BJP), le parti du premier ministre."
+ },
+ {
+  "id": "0e6422cc05d9",
+  "titre": "Tensions au sein du syndicalisme enseignant : le CUSEMS clarifie sa position sur le G7",
+  "lien": "https://www.seneweb.com/fr/news/Education/tensions-au-sein-du-syndicalisme-enseignant-le-cusems-clarifie-sa-position-sur-le-g7_n_999005210.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T15:44:49+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Cadre unitaire syndical des enseignants du moyen et du secondaire (CUSEMS) est au cœur d’une controverse autour de sa représentation et de son positionnement syndical"
+ },
+ {
+  "id": "944843a6ad14",
+  "titre": "Des milliers de personnes fuient vers le Burundi face à l'avancée des rebelles menés par Kabila en République démocratique du Congo",
+  "lien": "https://www.bbc.com/afrique/articles/cx30gjnpqr49o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-01T15:43:01+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Il s'agit de l'avancée la plus significative depuis la nomination de l'ancien président Joseph Kabila à la tête de la nouvelle alliance rebelle."
+ },
+ {
+  "id": "1ba333431f92",
+  "titre": "VIH:« La science est là, mais les choix politiques bloquent l’accès», dénonce Winnie Byanyima",
+  "lien": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261201-vih-la-science-est-l%C3%A0-mais-les-choix-politiques-bloquent-l-acc%C3%A8s-d%C3%A9nonce-winnie-byanyima",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-01T15:40:41+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les moyens de prévenir le VIH progressent, mais les centres de prévention ferment faute d’argent. En cette Journée mondiale de lutte contre le sida, Winnie Byanyima dénonce les choix politiques et la « cupidité des entreprises » qui freinent l’accès aux soins. À quelques semaines de son départ, la…",
+  "categories": [
+   "Invité Afrique Midi"
+  ]
+ },
+ {
+  "id": "1537e80a8c44",
+  "titre": "Oulampane : Sagar Coly inhumé à Dialankine en présence d’autorités et de responsables politiques",
+  "lien": "https://www.senenews.com/actualites/oulampane-le-maire-sagar-coly-conduit-a-sa-derniere-demeure_608291.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-01T15:40:26+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'ancien maire de la commune d'Oulampane, Sagar Coly, a été conduit à sa dernière demeure ce mardi. Après la levée du corps, sa dépouille a pris la direction de Dialankine, son village natal, où il a été inhumé. La cérémonie funéraire s'est déroulée en présence de plusieurs responsables du parti…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Sagar Coly"
+  ]
+ },
+ {
+  "id": "1612f6a36251",
+  "titre": "82 ans après le massacre de Thiaroye, Diomaye Faye réaffirme le devoir de vérité et de mémoire",
+  "lien": "https://www.leral.net/82-ans-apres-le-massacre-de-Thiaroye-Diomaye-Faye-reaffirme-le-devoir-de-verite-et-de-memoire_a412412.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-01T15:40:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l’occasion de la Journée nationale des Tirailleurs sénégalais et de la commémoration du 82e anniversaire du massacre d...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "cc04d7cd2715",
+  "titre": "Mamadou Niang sur le Ballon d’Or Africain de l’année : « J’ai une petite déception ; Ismaïla Sarr méritait largement de figurer parmi les 5 finalistes »",
+  "lien": "https://wiwsport.com/2026/12/01/mamadou-niang-sur-le-ballon-dor-africain-de-lannee-jai-une-petite-deception-ismaila-sarr-meritait-largement-de-figurer-parmi-les-5-finalistes/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-01T15:39:40+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Présent au Sénégal pour un match de gala initié par l’Association For Hope, Mamadou Niang a évoqué, au micro de Wiwsport, la prochaine cérémonie des CAF Awards ce mercredi 2 décembre, et donné son avis sur les chances du Sénégal de remporter le titre de Meilleur football africain de…",
+  "categories": [
+   "Gaindés Football"
+  ]
+ },
+ {
+  "id": "fadd6b94a48b",
+  "titre": "CAN BEACH SOCCER - DEUXIÈME JOURNÉE : Le Sénégal à l’assaut de l’Ouganda",
+  "lien": "https://www.enqueteplus.com/content/can-beach-soccer-deuxi%C3%A8me-journ%C3%A9e-le-s%C3%A9n%C3%A9gal-%C3%A0-l%E2%80%99assaut-de-l%E2%80%99ouganda",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-01T15:39:10+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "CAN BEACH SOCCER - DEUXIÈME JOURNÉE Le Sénégal à l’assaut de l’Ouganda L’équipe du Sénégal de beach soccer sera opposée à celle de l’Ouganda, ce mardi (12h30), lors de la deuxième journée de la poule A de la Coupe d’Afrique des nations (CAN) 2026, à Saly. Les Lions visent un deuxième succès…"
+ },
+ {
+  "id": "c47adb0a0c55",
+  "titre": "Amadou Ba critique les taxes du PRES et estime qu’elles peuvent freiner l’économie",
+  "lien": "https://senego.com/amadou-ba-critique-les-taxes-du-pres-et-estime-quelles-peuvent-freiner-leconomie_2030273.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T15:38:59+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’ancien Premier ministre Amadou Ba conteste les mesures fiscales du PRES, doute de son efficacité et appelle à une baisse de l’impôt sur les revenus ainsi qu’à une hausse des salaires.",
+  "categories": [
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "amadou Ba",
+   "Fiscalité"
+  ]
+ },
+ {
+  "id": "32835797a13b",
+  "titre": "CAN Beach Soccer : Le Maroc décroche son billet pour les demi-finales",
+  "lien": "https://www.seneweb.com/fr/news/Sport/can-beach-soccer-le-maroc-decroche-son-billet-pour-les-demi-finales_n_999005209.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T15:38:17+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Maroc poursuit son parcours sans faute à la CAN de Beach soccer"
+ },
+ {
+  "id": "bca894681c64",
+  "titre": "20 ans de France 24 : nos journalistes racontent la guerre à Gaza",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-20-ans-de-france-24-nos-journalistes-racontent-la-guerre-%C3%A0-gaza",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-01T15:37:47+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "\"La vie des gens peut basculer très très vite.” Le 7 octobre 2023, l'attaque du Hamas en Israël fait des centaines de victimes et déclenche une guerre dévastatrice dans la bande de Gaza. Pour les médias internationaux, couvrir ce conflit représente un défi inédit, avec un accès au territoire très…"
+ },
+ {
+  "id": "460709a49fcb",
+  "titre": "Devoir de mémoire- Le Sénégal commémore le 82e anniversaire du massacre de Thiaroye",
+  "lien": "https://www.igfm.sn/devoir-de-memoire-le-senegal-commemore-le-82e-anniversaire-du-massacre-de-thiaroye",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-01T15:36:24+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "a8f69065e817",
+  "titre": "Mondial U17 : Ibrahima Dione « Vampire » élu homme du match face à l’Australie",
+  "lien": "https://wiwsport.com/2026/12/01/mondial-u17-ibrahima-dione-vampire-elu-homme-du-match-face-a-laustralie/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-01T15:33:27+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Ibrahima Dione continue de se distinguer dans cette Coupe du monde U17. L’attaquant sénégalais a été désigné homme du match après la victoire des Lionceaux face à l’Australie (2-0), en seizièmes de finale. Malgré quelques occasions mal négociées en première période, l’attaquant des…",
+  "categories": [
+   "Coupe du monde",
+   "Equipe nationale Football",
+   "Football",
+   "Gaindés Football",
+   "U-17"
+  ]
+ },
+ {
+  "id": "c264e5146122",
+  "titre": "Diomaye Faye réclame l’ouverture des archives françaises",
+  "lien": "https://www.seneplus.com/article/diomaye-faye-reclame-louverture-des-archives-francaises",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-01T15:32:43+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Diomaye Faye réclame l’ouverture des archives françaises Paap Seen Tue, 12/01/2026 - 15:32"
+ },
+ {
+  "id": "539470e508c7",
+  "titre": "Paris : une place « Thiaroye 1944 » en hommage aux tirailleurs africains",
+  "lien": "http://www.ndarinfo.com/Paris-une-place-Thiaroye-1944-en-hommage-aux-tirailleurs-africains_a47392.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-01T15:31:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Conseil de Paris a adopté en octobre un vœu pour baptiser une place de la capitale française « Thiaroye 1944 », en hommage au...",
+  "categories": [
+   "Actualité nationale"
+  ]
+ },
+ {
+  "id": "381be7a913a1",
+  "titre": "Nvidia : le PDG explique ses relations avec la Chine devant le Congrès",
+  "lien": "http://fr.africanews.com/2026/12/01/nvidia-le-pdg-explique-ses-relations-avec-la-chine-devant-le-congres/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-01T15:28:54+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le patron de Nvidia est entendu devant le Congrès américain ce mardi pour expliquer quelles sont ses relations avec la Chine."
+ },
+ {
+  "id": "697d5eeaf68a",
+  "titre": "Kaolack- Emploi des jeunes- 15 établissements privés s'engagent auprès du Conseil départemental",
+  "lien": "https://www.igfm.sn/kaolack-emploi-des-jeunes-15-etablissements-prives-s-engagent-aupres-du-conseil-departemental",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-01T15:28:36+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "56359cb6d032",
+  "titre": "« Il incarne cette hauteur de vue...» : Pape Alé Niang prend la défense du Président Diomaye Faye",
+  "lien": "https://www.seneweb.com/fr/news/Actualites/il-incarne-cette-hauteur-de-vue-pape-ale-niang-prend-la-defense-du-president-diomaye-faye_n_999005208.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T15:28:30+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La dernière sortie médiatique du président de la République continue de susciter des réactions"
+ },
+ {
+  "id": "1c0238de18c4",
+  "titre": "Thiaroye 44 : Devant Diomaye Faye, le guide du Musée revient sur les zones d’ombre du massacre et évoque des centaines de victimes",
+  "lien": "https://senego.com/thiaroye-44-devant-diomaye-faye-le-guide-du-musee-revient-sur-les-zones-dombre-du-massacre-et-evoque-des-centaines-de-victimes_2030221.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T15:28:21+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après son discours à l’occasion du 82e anniversaire du massacre de Thiaroye, ce mardi le président de la République, Bassirou Diomaye Faye, a effectué une visite guidée du musée du cimetière militaire de Thiaroye consacré à cette tragédie historique. Accompagné notamment du président de l’Assemblée…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Sénégal",
+   "Société",
+   "Musée militaire"
+  ]
+ },
+ {
+  "id": "fd1210e47a72",
+  "titre": "Financement libyen: Nicolas Sarkozy «est l'unique bénéficiaire de l'association de malfaiteurs»",
+  "lien": "https://www.dakaractu.com/Financement-libyen-Nicolas-Sarkozy-est-l-unique-beneficiaire-de-l-association-de-malfaiteurs_a278758.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-01T15:28:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien président français Nicolas Sarkozy a été condamné, lundi 30 novembre, par la cour d'appel de Paris, à 5 ans de prison ferme pour association de malfaiteurs dans l’affaire du financement libyen de sa campagne présidentielle de 2007. Il s’est pourvu en cassation, ce qui suspend sa peine et…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "ea004b296ac8",
+  "titre": "Dépistage des cancers: le district sanitaire de Touba doté d’un appareil de mammographie",
+  "lien": "https://lesoleil.sn/actualites/sante/depistage-des-cancers-le-district-sanitaire-de-touba-dote-dun-appareil-de-mammographie/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-01T15:26:10+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Société africaine de raffinage (SAR), à travers sa fondation, a offert un appareil de mammographie au district sanitaire de Touba. La cérémonie de remise de cet équipement s’est tenue le lundi 30 novembre 2026, au centre de santé de Darou Khoudoss, en présence des autorités administratives et…",
+  "categories": [
+   "Actualités régionales quotidiennes",
+   "Santé",
+   "appareil de mammographie",
+   "centre de santé de Darou Khoudoss",
+   "district sanitaire de Touba"
+  ]
+ },
+ {
+  "id": "87c72cbc1bc3",
+  "titre": "Biennale de Dakar - Eiffage Sénégal expose 200 œuvres ayant voyagé dans 4 pays",
+  "lien": "https://www.igfm.sn/biennale-de-dakar-eiffage-senegal-expose-200-oeuvres-ayant-voyage-dans-4-pays",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-01T15:25:03+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "9d3ddcd57752",
+  "titre": "Froid industriel / Formations, normes et cadre réglementaire: Le pari du BMN pour réduire l'empreinte énergétique des entreprises",
+  "lien": "https://www.dakaractu.com/Froid-industriel-Formations-normes-et-cadre-reglementaire-Le-pari-du-BMN-pour-reduire-l-empreinte-energetique-des_a278757.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-01T15:25:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Bureau de mise à niveau des entreprises (BMN) a lancé, ce mardi 1er décembre 2026 à Dakar, une série de formations consacrée à l'optimisation des systèmes de refroidissement et de réfrigération en milieu industriel. Sa directrice, Fatou Dyana Ba, y voit une réponse à une double exigence : «…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "8b293ad9e90d",
+  "titre": "Éthiopie : des milliers de fidèles prient pour la paix lors de la fête de Sainte-Marie-de-Sion",
+  "lien": "http://fr.africanews.com/2026/12/01/ethiopie-des-milliers-de-fideles-prient-pour-la-paix-lors-de-la-fete-de-sainte-marie-de-si/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-01T15:22:37+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des chrétiens orthodoxes éthiopiens se sont rassemblés dans la ville historique d'Axoum pour célébrer la fête annuelle de Sainte-Marie-de-Sion. La cérémonie a lieu alors que le pays est de nouveau confronté à une recrudescence des conflits dans le Tigré, région instable de l'extrême nord."
+ },
+ {
+  "id": "38e7a55963ce",
+  "titre": "Auchan-Plateau : Sa soif de bière le conduit devant le procureur",
+  "lien": "https://www.seneweb.com/fr/news/Societe/auchan-plateau-sa-soif-de-biere-le-conduit-devant-le-procureur_n_999005207.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T15:19:45+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le jeune P. M. Mbengue voulait s’offrir quelques cannettes sans passer par la caisse"
+ },
+ {
+  "id": "4cb3d56b00dd",
+  "titre": "Tragédies de l’émigration clandestine : Pastef reporte son Téra-Meeting",
+  "lien": "https://senego.com/tragedies-de-lemigration-clandestine-pastef-reporte-son-tera-meeting_2030258.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T15:17:18+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Téra-Meeting de Pastef, initialement prévu les 4, 5 et 6 décembre 2026, est reporté aux 12 et 13 décembre. L’annonce a été faite par le Bureau politique national du parti, dans un communiqué publié ce 1er décembre, évoquant les circonstances douloureuses que traverse le pays. Le parti informe…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "émigration clandestine",
+   "Pastef",
+   "Téra-Meeting"
+  ]
+ },
+ {
+  "id": "a48298b4a778",
+  "titre": "À Touba, un adolescent de 16 ans tente de se noyer pour éviter le daara",
+  "lien": "https://senego.com/a-touba-un-adolescent-de-16-ans-tente-de-se-noyer-pour-eviter-le-daara_2030265.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T15:13:56+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Touba, un adolescent de 16 ans a tenté de se noyer dans une bassine alors qu’il refusait de rejoindre le daara choisi par son père. Il reste en observation à l’hôpital.",
+  "categories": [
+   "Éducation",
+   "Faits Divers",
+   "Sénégal",
+   "Société",
+   "adolescent"
+  ]
+ },
+ {
+  "id": "4196491ed5db",
+  "titre": "Cameroun: une nièce du président et membre de son parti l’interpelle sur «ce que la population pense tout bas»",
+  "lien": "https://www.rfi.fr/fr/afrique/20261201-cameroun-une-ni%C3%A8ce-du-pr%C3%A9sident-et-membre-de-son-parti-l-interpelle-sur-ce-que-la-population-pense-tout-bas",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-01T15:09:54+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Cameroun, c’est une sortie qui ne passe pas inaperçue, avec la lettre ouverte d'une nièce du chef de l’État. Cathy Meba, fille du petit frère de Paul Biya et également membre du parti présidentiel ainsi que conseillère régionale de la région Sud, s'érige comme porte-parole des doléances des…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "57de1bec2b5c",
+  "titre": "Commémoration Thiaroye 44 à Fatick : la culture comme moyen de dénonciation d’une trahison odieuse",
+  "lien": "https://lesoleil.sn/regions/actualites-regionales-quotidiennes/commemoration-thiaroye-44-a-fatick-la-culture-comme-moyen-de-denonciation-dune-trahison-odieuse/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-01T15:08:41+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À travers des chants et des déclarations, la culture a activement participé à la célébration du 82ᵉ anniversaire du massacre de Thiaroye survenu en 1944. Hier, des actrices issues du Centre culturel régional de Fatick ont entonné des chansons et prononcé des discours poignants pour dénoncer la…",
+  "categories": [
+   "Actualités régionales quotidiennes",
+   "82ᵉ anniversaire du massacre de Thiaroye",
+   "commémoration Thiaroye 44",
+   "Commémoration Thiaroye 44 à Fatick"
+  ]
+ },
+ {
   "id": "6a35c28ddb70",
   "titre": "Est de la RDC: le CICR alerte sur les conséquences humanitaires des combats dans le Sud-Kivu",
   "lien": "https://www.rfi.fr/fr/afrique/20261201-est-de-la-rdc-le-cicr-alerte-sur-les-cons%C3%A9quences-humanitaires-des-combats-dans-le-sud-kivu",
