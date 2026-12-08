@@ -1,5 +1,18 @@
 [
  {
+  "id": "2e29324426fe",
+  "titre": "Lagos, Joburg, Kinshasa… Qui sont les rois du business de la sécurité privée ?",
+  "lien": "https://www.jeuneafrique.com/1861887/economie-entreprises/lagos-joburg-kinshasa-qui-sont-les-rois-du-business-de-la-securite-privee/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-08T18:32:50+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Face aux défaillances des forces de l’ordre, les sociétés privées de sécurité prospèrent sur le continent. Si les géants mondiaux du secteur, dont G4S, tiennent leur position, ils font face à une concurrence croissante de la part d’opérateurs locaux aux profils parfois très politisés."
+ },
+ {
   "id": "23286004eec3",
   "titre": "Akdital, Laprophan, Sothema… Les champions marocains de la santé changent d’échelle",
   "lien": "https://www.jeuneafrique.com/1869256/economie-entreprises/akdital-laprophan-sothema-les-champions-marocains-de-la-sante-changent-dechelle/",
@@ -11,6 +24,19 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Portée par l’élargissement de l’assurance maladie obligatoire, la santé privée marocaine attire les investissements et accélère son développement. Les leaders de la filière étendent désormais leurs réseaux à l’international."
+ },
+ {
+  "id": "b637c3efc04d",
+  "titre": "Un sanctuaire italien se dit prêt à accueillir les quatre derniers dauphins du Marineland d’Antibes, qui juge le projet « non viable »",
+  "lien": "https://www.lemonde.fr/planete/article/2026/12/08/un-sanctuaire-italien-se-dit-pret-a-accueillir-les-quatre-derniers-dauphins-du-marineland-d-antibes-qui-juge-le-projet-non-viable_6819532_3244.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-08T17:52:29+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le San Paolo Dolphin Refuge, établi à 4 kilomètres au large de Tarente, dans les Pouilles, propose plusieurs bassins naturels et un laboratoire flottant. Le transfert des dauphins, initialement prévu dans un parc espagnol à Valence, est toujours en attente d’autorisation."
  },
  {
   "id": "2e7c16551005",
@@ -75632,34 +75658,5 @@
   "categories": [
    "Société"
   ]
- },
- {
-  "id": "ed05e59a7890",
-  "titre": "Michael Caine, icône oscarisée du cinéma britannique, est mort à l'âge de 93 ans",
-  "lien": "https://www.france24.com/fr/culture/20261201-michael-caine-ic%C3%B4ne-oscaris%C3%A9e-cin%C3%A9ma-britannique-est-mort-93-ans",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-01T17:55:22+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'acteur britannique Michael Caine, doublement oscarisé pour ses rôles dans \"Hannah et ses sœurs\" et \"L'Œuvre de Dieu, la Part du diable\", est mort mardi à Londres à l'âge de 93 ans, a annoncé sa famille au média américain spécialisé Deadline.",
-  "categories": [
-   "Culture"
-  ]
- },
- {
-  "id": "7b2bf238e21e",
-  "titre": "Le MOHEBS au Sénégal, entre ambition pédagogique et impréparation institutionnelle",
-  "lien": "https://www.seneplus.com/article/le-mohebs-au-senegal-entre-ambition-pedagogique-et-impreparation-institutionnelle",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-01T17:52:21+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le MOHEBS au Sénégal, entre ambition pédagogique et impréparation institutionnelle Paap Seen Tue, 12/01/2026 - 17:52"
  }
 ]
