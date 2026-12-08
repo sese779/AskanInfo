@@ -1,5 +1,87 @@
 [
  {
+  "id": "305d3676ce68",
+  "titre": "Elections législatives espagnoles : « Avec Vox, l’Espagne s’engage dans une régression mémorielle »",
+  "lien": "https://www.lemonde.fr/idees/article/2026/12/01/elections-legislatives-espagnoles-avec-vox-l-espagne-s-engage-dans-une-regression-memorielle_6817111_3232.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T05:30:06+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La perspective d’une entrée de l’extrême droite au gouvernement espagnol représente une menace pour le travail de mémoire sur le franquisme, alerte l’historienne Agnès Delage, dans un entretien au « Monde »."
+ },
+ {
+  "id": "e5bb777d8751",
+  "titre": "Amadou Ba estime que Diomaye devait agir pour garantir les salaires et le service de la dette",
+  "lien": "https://senego.com/amadou-ba-estime-que-diomaye-devait-agir-pour-garantir-les-salaires-et-le-service-de-la-dette_2030060.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T05:23:40+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Amadou Ba estime que Bassirou Diomaye Faye devait mettre en œuvre la LFR rejetée pour assurer le paiement des salaires, le service de la dette et la continuité de l’État.",
+  "categories": [
+   "Assemblée nationale",
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "amadou Ba"
+  ]
+ },
+ {
+  "id": "8a420b01a25a",
+  "titre": "En Espagne, Santiago Abascal, l’artisan du retour de l’extrême droite aux portes du pouvoir",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/01/en-espagne-santiago-abascal-l-artisan-du-retour-de-l-extreme-droite-aux-portes-du-pouvoir_6817078_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T05:22:45+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ancien membre du Parti populaire, le président de Vox, qui a obtenu 16 % des voix aux législatives de dimanche, a bâti sa carrière sur le rejet des nationalismes basque et catalan avant de recentrer son discours sur l’immigration. Depuis 2024, il préside à Bruxelles le groupe Patriotes pour…"
+ },
+ {
+  "id": "7208dccd9a43",
+  "titre": "Tanzanie: après un an et demi de suspension, le réseau social X est de nouveau accessible",
+  "lien": "https://www.rfi.fr/fr/afrique/20261201-tanzanie-apr%C3%A8s-un-an-et-demi-de-suspension-le-r%C3%A9seau-social-x-est-de-nouveau-accessible",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-01T05:16:23+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après un an et demi, X, l’ancien Twitter, est à nouveau accessible en Tanzanie. La Haute Cour de justice a jugé son interdiction anticonstitutionnelle permettant aux utilisateurs tanzaniens de retrouver le réseau social sans avoir besoin de VPN.",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "8825f2e5d22e",
+  "titre": "Thiaroye : les fouilles révèlent des balles et des éléments d’uniforme",
+  "lien": "https://senego.com/thiaroye-les-fouilles-revelent-des-balles-et-des-elements-duniforme_2030058.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T05:10:59+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Thiaroye, les premières fouilles de sept tombes ont livré des balles, des boutons et des éléments d’uniforme, tandis que le nombre de victimes reste incertain.",
+  "categories": [
+   "Culture",
+   "Sénégal",
+   "Société",
+   "fouilles archéologiques",
+   "livre blanc"
+  ]
+ },
+ {
   "id": "51def7a46760",
   "titre": "EN DIRECT, guerre en Ukraine : l’Italie et l’Allemagne appellent Kiev à éviter une extension du conflit",
   "lien": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-italie-et-l-allemagne-appellent-kiev-a-eviter-une-extension-du-conflit_6816226_3210.html",
