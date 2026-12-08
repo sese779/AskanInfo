@@ -1,5 +1,132 @@
 [
  {
+  "id": "6d743ff464b0",
+  "titre": "Sénégal : les ressorts du défi migratoire (Par Pr Ahmadou Aly Mbaye)",
+  "lien": "https://www.seneweb.com/fr/news/Contribution/senegal-les-ressorts-du-defi-migratoire-par-pr-ahmadou-aly-mbaye_n_999005226.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-01T18:03:04+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Sénégal, la crise migratoire constitue l’une des manifestations les plus préoccupantes des déséquilibres économiques et sociaux du pays"
+ },
+ {
+  "id": "a229b0064933",
+  "titre": "Malick Gakou répond à Amadou Ba et réclame la publication des rapports",
+  "lien": "https://senego.com/malick-gakou-repond-a-amadou-ba-et-reclame-la-publication-des-rapports_2030337.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T18:01:43+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après les propos d’Amadou Ba sur le budget, Malick Gakou dénonce une légèreté dans la gestion des intérêts des Sénégalais et réclame la publication des rapports.",
+  "categories": [
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "amadou Ba",
+   "dette cachée"
+  ]
+ },
+ {
+  "id": "a43e121cc42c",
+  "titre": "Djidiack Kital annonce une régulation des cliniques et pharmacies ouvertes sans qualification à Touba",
+  "lien": "https://senego.com/djidiack-kital-annonce-une-regulation-des-cliniques-et-pharmacies-ouvertes-sans-qualification-a-touba_2030335.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-01T18:01:39+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Touba, le sous-préfet de Ndame annonce des mesures pour encadrer l’ouverture des officines et des structures de soins privées par des non-professionnels.",
+  "categories": [
+   "Diourbel",
+   "Santé",
+   "Sénégal",
+   "diabete",
+   "Djidiack Kital"
+  ]
+ },
+ {
+  "id": "6a9bde3264fd",
+  "titre": "Louga : La Senelec sensibilise les professionnels des médias",
+  "lien": "https://lesoleil.sn/actualites/arts-et-culture/louga-la-senelec-sensibilise-les-professionnels-des-medias/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-01T18:00:58+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les acteurs de la presse locale de Louga, regroupant notamment les journalistes correspondants, les animateurs de radios communautaires et les créateurs de contenus, ont pris part, ce lundi, à un atelier de sensibilisation et de partage organisé par la Société nationale d’électricité du Sénégal…",
+  "categories": [
+   "Arts et culture"
+  ]
+ },
+ {
+  "id": "ed0c73da1b9c",
+  "titre": "Irene Montero, la cheffe de Podemos, grande perdante des élections en Espagne",
+  "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/01/irene-montero-la-cheffe-de-podemos-grande-perdante-des-elections-en-espagne_6817272_4500055.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T18:00:26+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Elle ou il s’est fait remarquer. » Coup de projecteur sur une femme ou un homme qui a marqué l’actualité. Cette semaine, la députée, secrétaire du parti de la gauche radicale, qui a obtenu moins de 1 % des voix et annoncé son retrait de la vie politique."
+ },
+ {
+  "id": "e2de3317ae72",
+  "titre": "Mbour : 91 candidats à l’émigration irrégulière interceptés à Pointe-Sarène",
+  "lien": "https://www.xibaaru.sn/mbour-91-candidats-a-lemigration-irreguliere-interceptes-a-pointe-sarene/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-01T18:00:18+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La Gendarmerie nationale a intercepté 91 candidats à l’émigration irrégulière dans la nuit du 28 au 29 novembre 2026, au niveau de la plage André Ziat, à Pointe-Sarène Thiamass, dans le département…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "b390fb9d419c",
+  "titre": "Gaza, laboratoire d’un monde sans droit",
+  "lien": "https://www.lemonde.fr/idees/article/2026/12/01/gaza-laboratoire-d-un-monde-sans-droit_6817269_3232.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-01T18:00:07+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans son nouvel essai, « L’Etrange Aveuglement », l’historien Jean-Pierre Filiu explore comment le droit international est piétiné depuis le « déni d’humanité » qui a été imposé à l’étroite bande de terre palestinienne après le 7 octobre 2023."
+ },
+ {
+  "id": "b15ad208c3d2",
+  "titre": "Trafic de migrants à Yoff : deux organisateurs présumés présentés au procureur de Dakar",
+  "lien": "https://www.pressafrik.com/Trafic-de-migrants-a-Yoff-deux-organisateurs-presumes-presentes-au-procureur-de-Dakar_a315378.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-01T18:00:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les éléments de la brigade de gendarmerie de la Foire ont présenté au procureur de la République d... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
   "id": "ed05e59a7890",
   "titre": "Michael Caine, icône oscarisée du cinéma britannique, est mort à l'âge de 93 ans",
   "lien": "https://www.france24.com/fr/culture/20261201-michael-caine-ic%C3%B4ne-oscaris%C3%A9e-cin%C3%A9ma-britannique-est-mort-93-ans",
