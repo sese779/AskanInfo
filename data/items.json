@@ -1,5 +1,102 @@
 [
  {
+  "id": "ed5c9dacde75",
+  "titre": "En Chine, la métamorphose de Shenzhen, destination préférée des Hongkongais",
+  "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/09/en-chine-la-metamorphose-de-shenzhen-destination-preferee-des-hongkongais_6819721_4500055.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-09T04:00:28+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plusieurs milliers de Hongkongais se rendent chaque jour dans la mégalopole chinoise pour faire leurs courses, se faire masser ou se perdre dans ses malls gigantesques, ses parcs et ses musées. Longtemps dédaignée, la zone économique spéciale est devenue très populaire dans l’ancienne colonie…"
+ },
+ {
+  "id": "72eb4eca8a2f",
+  "titre": "La RDC défend l'avancement du processus de neutralisation des FDLR",
+  "lien": "https://www.rfi.fr/fr/afrique/20261209-la-rdc-d%C3%A9fend-l-avancement-du-processus-de-neutralisation-des-fdlr",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-09T03:38:50+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un an après la signature de l’accord de Washington entre Kinshasa et Kigali, la RDC affirme accélérer le processus de neutralisation des FDLR, ces rebelles hutus rwandais dont certains sont accusés d’avoir participé au génocide de 1994 au Rwanda.",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "e1b0eed0151c",
+  "titre": "SONACOS : son directeur général lance la campagne d’arachide dans trois régions",
+  "lien": "https://senego.com/sonacos-son-directeur-general-lance-la-campagne-darachide-dans-trois-regions_2032945.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-09T03:34:36+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Cheikh Tidiane Guèye se rendra à Louga, Diourbel et Kaolack pour marquer le démarrage de la campagne 2026-2027 et réceptionner les premiers camions d’arachide.",
+  "categories": [
+   "Agriculture",
+   "Économie",
+   "Sénégal",
+   "Arachide",
+   "Cheikh Tidiane Guèye"
+  ]
+ },
+ {
+  "id": "a56eb7cea65d",
+  "titre": "Guinée: l'ancien ministre de la Défense Mohamed Diané libéré après plus de quatre ans de prison",
+  "lien": "https://www.rfi.fr/fr/afrique/20261209-guin%C3%A9e-l-ancien-ministre-de-la-d%C3%A9fense-mohamed-dian%C3%A9-lib%C3%A9r%C3%A9-apr%C3%A8s-plus-de-quatre-ans-de-prison",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-09T03:30:34+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Guinée, l'ancien ministre de la Défense Mohamed Diané a recouvré la liberté après plus de quatre ans de détention. Condamné en octobre dernier à quatre ans et huit mois de prison pour enrichissement illicite et blanchiment de capitaux, il a bénéficié de sa remise en liberté.",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "ced906184972",
+  "titre": "Madagascar: l'ancien président Andry Rajoelina visé pas un nouveau mandat d'arrêt international",
+  "lien": "https://www.rfi.fr/fr/afrique/20261209-madagascar-l-ancien-pr%C3%A9sident-andry-rajoelina-vis%C3%A9-pas-un-nouveau-mandat-d-arr%C3%AAt-international",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-09T03:29:56+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À Madagascar, le Pôle anti-corruption d’Antananarivo a annoncé mardi 8 décembre avoir requis de nouveaux mandats d’arrêt internationaux contre quatre dignitaires du régime déchu, dont l’ancien président Andry Rajoelina et l’ancien Premier ministre Christian Ntsay.",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "8fc80d094467",
+  "titre": "L'Éthiopie de nouveau accusée d'être une base arrière pour les paramilitaires FSR",
+  "lien": "https://www.rfi.fr/fr/afrique/20261209-l-%C3%A9thiopie-de-nouveau-accus%C3%A9e-d-%C3%AAtre-une-base-arri%C3%A8re-pour-les-paramilitaires-fsr",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-09T03:12:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plusieurs sources font état de mouvements militaires dans la région Amhara, à la frontière du Soudan, qui pourraient servir à soutenir les Forces de soutien rapide du général Hemedti, en guerre contre l'armée soudanaise.",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
   "id": "c2046f83e981",
   "titre": "La démocrate Nancy Pelosi, figure emblématique de la politique américaine depuis quatre décennies, fait ses adieux au Congrès",
   "lien": "https://www.lemonde.fr/international/article/2026/12/09/la-democrate-nancy-pelosi-figure-emblematique-de-la-politique-americaine-depuis-quatre-decennies-fait-ses-adieux-au-congres_6819685_3210.html",
@@ -75472,79 +75569,5 @@
    "mercredi 02 décembre 2026",
    "revue de presse sénégalaise"
   ]
- },
- {
-  "id": "b3110838d936",
-  "titre": "En direct : des médias houthis font état de frappes saoudiennes sur plusieurs villes du Yémen",
-  "lien": "https://www.france24.com/fr/moyen-orient/20261202-en-direct-moyen-orient-yemen-houthis-frappes-arabie-saoudite-iran-liban",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-02T04:00:21+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Des médias houthis ont fait état mercredi matin de frappes saoudiennes contre plusieurs villes contrôlées par ce mouvement pro-iranien, dont la capitale Sanaa et le port stratégique d'Hodeida sur la mer Rouge. Suivez notre direct.",
-  "categories": [
-   "Moyen-Orient"
-  ]
- },
- {
-  "id": "8f14324aeaf8",
-  "titre": "Au Liban, les tensions s’accentuent après la décision du gouvernement de porter l’affaire des explosifs du Hezbollah devant une justice d’exception",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/02/au-liban-les-tensions-s-accentuent-apres-la-decision-du-gouvernement-de-porter-l-affaire-des-explosifs-du-hezbollah-devant-une-justice-d-exception_6817475_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-02T03:58:34+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Des partisans du groupe pro-iranien ont manifesté et bloqué des routes pour protester contre la décision de porter devant le Conseil de justice les personnes arrêtées après la saisie d’une demi-tonne d’explosifs appartenant au Hezbollah, en octobre."
- },
- {
-  "id": "142c9e17a18b",
-  "titre": "La justice suisse alourdit en appel la peine de l'ex-ministre gambien Ousman Sonko pour crimes contre l'humanité",
-  "lien": "https://www.rfi.fr/fr/afrique/20261202-la-justice-suisse-alourdit-en-appel-la-peine-de-l-ex-ministre-gambien-ousman-sonko-pour-crimes-contre-l-humanit%C3%A9",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-02T03:46:16+00:00",
-  "rubrique": "Politique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La peine d’Ousman Sonko a été alourdie par la justice. Depuis près de 10 ans (2017), le ministre de l'Intérieur de l'ex-chef d'État Yahya Jammeh est poursuivi en Suisse pour des crimes contre l'humanité commis durant le régime du président déchu. Lors de son procès en appel mardi 1er décembre,…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "1e5c23ead4de",
-  "titre": "Audition de Jensen Huang au Congrès : le patron de Nvidia jugé \"très naïf\" et peu transparent",
-  "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261202-audition-jensen-huang-congres-patron-de-nvidia-juge-tres-naif-peu-transparent",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-02T03:46:13+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Des poids lourds du Congrès ont fait part de leurs impressions, mardi soir, à l'issue de l'audition à huis-clos du patron de Nvidia au Capitole. Le président de la commission des Affaires étrangères de la Chambre des représentants, Brian Mast, a dénoncé l'\"aveuglement très volontaire\" de Jensen…",
-  "categories": [
-   "Éco/Tech"
-  ]
- },
- {
-  "id": "a02980b98051",
-  "titre": "Chili : le site archéologique où sont entrés illégalement des sportifs français a été altéré, selon le gouvernement",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/02/chili-le-site-archeologique-ou-sont-entres-illegalement-des-sportifs-francais-a-ete-altere-selon-le-gouvernement_6817442_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-02T03:08:06+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Une inspection du site, qui abrite notamment le célèbre Géant de Tarapaca, dans le désert d’Atacama, a révélé des traces de passage humain dans des zones interdites d’accès, a annoncé le ministre de la culture chilien."
  }
 ]

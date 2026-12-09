@@ -1,5 +1,79 @@
 [
  {
+  "id": "b3110838d936",
+  "titre": "En direct : des médias houthis font état de frappes saoudiennes sur plusieurs villes du Yémen",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261202-en-direct-moyen-orient-yemen-houthis-frappes-arabie-saoudite-iran-liban",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-02T04:00:21+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des médias houthis ont fait état mercredi matin de frappes saoudiennes contre plusieurs villes contrôlées par ce mouvement pro-iranien, dont la capitale Sanaa et le port stratégique d'Hodeida sur la mer Rouge. Suivez notre direct.",
+  "categories": [
+   "Moyen-Orient"
+  ]
+ },
+ {
+  "id": "8f14324aeaf8",
+  "titre": "Au Liban, les tensions s’accentuent après la décision du gouvernement de porter l’affaire des explosifs du Hezbollah devant une justice d’exception",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/02/au-liban-les-tensions-s-accentuent-apres-la-decision-du-gouvernement-de-porter-l-affaire-des-explosifs-du-hezbollah-devant-une-justice-d-exception_6817475_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-02T03:58:34+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des partisans du groupe pro-iranien ont manifesté et bloqué des routes pour protester contre la décision de porter devant le Conseil de justice les personnes arrêtées après la saisie d’une demi-tonne d’explosifs appartenant au Hezbollah, en octobre."
+ },
+ {
+  "id": "142c9e17a18b",
+  "titre": "La justice suisse alourdit en appel la peine de l'ex-ministre gambien Ousman Sonko pour crimes contre l'humanité",
+  "lien": "https://www.rfi.fr/fr/afrique/20261202-la-justice-suisse-alourdit-en-appel-la-peine-de-l-ex-ministre-gambien-ousman-sonko-pour-crimes-contre-l-humanit%C3%A9",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-02T03:46:16+00:00",
+  "rubrique": "Politique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La peine d’Ousman Sonko a été alourdie par la justice. Depuis près de 10 ans (2017), le ministre de l'Intérieur de l'ex-chef d'État Yahya Jammeh est poursuivi en Suisse pour des crimes contre l'humanité commis durant le régime du président déchu. Lors de son procès en appel mardi 1er décembre,…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "1e5c23ead4de",
+  "titre": "Audition de Jensen Huang au Congrès : le patron de Nvidia jugé \"très naïf\" et peu transparent",
+  "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261202-audition-jensen-huang-congres-patron-de-nvidia-juge-tres-naif-peu-transparent",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-02T03:46:13+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des poids lourds du Congrès ont fait part de leurs impressions, mardi soir, à l'issue de l'audition à huis-clos du patron de Nvidia au Capitole. Le président de la commission des Affaires étrangères de la Chambre des représentants, Brian Mast, a dénoncé l'\"aveuglement très volontaire\" de Jensen…",
+  "categories": [
+   "Éco/Tech"
+  ]
+ },
+ {
+  "id": "a02980b98051",
+  "titre": "Chili : le site archéologique où sont entrés illégalement des sportifs français a été altéré, selon le gouvernement",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/02/chili-le-site-archeologique-ou-sont-entres-illegalement-des-sportifs-francais-a-ete-altere-selon-le-gouvernement_6817442_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-02T03:08:06+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une inspection du site, qui abrite notamment le célèbre Géant de Tarapaca, dans le désert d’Atacama, a révélé des traces de passage humain dans des zones interdites d’accès, a annoncé le ministre de la culture chilien."
+ },
+ {
   "id": "1802866bc96a",
   "titre": "En Turquie, Nur Artiran, guide spirituelle et écrivaine, défend un islam qui dérange les plus radicaux",
   "lien": "https://www.lemonde.fr/international/article/2026/12/02/en-turquie-nur-artiran-guide-spirituelle-et-ecrivaine-defend-un-islam-qui-derange-les-plus-radicaux_6817441_3210.html",
