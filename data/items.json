@@ -1,5 +1,18 @@
 [
  {
+  "id": "c2046f83e981",
+  "titre": "La démocrate Nancy Pelosi, figure emblématique de la politique américaine depuis quatre décennies, fait ses adieux au Congrès",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/09/la-democrate-nancy-pelosi-figure-emblematique-de-la-politique-americaine-depuis-quatre-decennies-fait-ses-adieux-au-congres_6819685_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-09T02:28:18+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le départ de l’élue californienne de 86 ans, première femme à avoir dirigé la Chambre des représentants, sera effectif début janvier 2027."
+ },
+ {
   "id": "0682a8222b39",
   "titre": "Pour la première fois, la Scala de Milan présente « Otello », l’opéra de Verdi, sans « blackface »",
   "lien": "https://www.lemonde.fr/international/article/2026/12/09/pour-la-premiere-fois-la-scala-de-milan-presente-otello-l-opera-de-verdi-sans-blackface_6819655_3210.html",
@@ -1245,6 +1258,22 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Le maire de Dakar, Abass Fall, vient d’être nommé vice-président de l’Association internationale des maires francophones (AIMF), à l’occasion d’une rencontre de..."
+ },
+ {
+  "id": "cf87a4f9b0c2",
+  "titre": "La banquise arctique à son plus bas niveau en hiver, pointe un rapport du NOAA ciblé par Trump",
+  "lien": "https://www.france24.com/fr/plan%C3%A8te/20261208-la-banquise-arctique-%C3%A0-son-plus-bas-niveau-en-hiver-pointe-un-rapport-du-noaa-cibl%C3%A9-par-trump",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T21:43:32+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Malgré le retrait du soutien fédéral au rapport sur l'état de l'Arctique produit par l'Agence américaine d'observation océanique et atmosphérique (NOAA), il a pu être réalisé sous la supervision de l'Union américaine de géophysique. Il révèle, mardi, que la banquise en Arctique a connu son pire…",
+  "categories": [
+   "Environnement"
+  ]
  },
  {
   "id": "fc7640b26905",
@@ -75517,18 +75546,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Une inspection du site, qui abrite notamment le célèbre Géant de Tarapaca, dans le désert d’Atacama, a révélé des traces de passage humain dans des zones interdites d’accès, a annoncé le ministre de la culture chilien."
- },
- {
-  "id": "1802866bc96a",
-  "titre": "En Turquie, Nur Artiran, guide spirituelle et écrivaine, défend un islam qui dérange les plus radicaux",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/02/en-turquie-nur-artiran-guide-spirituelle-et-ecrivaine-defend-un-islam-qui-derange-les-plus-radicaux_6817441_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-02T03:00:11+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Première femme à la tête d’une confrérie soufie, veine mystique de l’islam, elle œuvre pour la paix et aborde des questions aussi sensibles que le statut de la femme, le port du voile ou la difficile adaptation des musulmans à la modernité, loin des cercles islamo-nationalistes au pouvoir à Ankara."
  }
 ]
