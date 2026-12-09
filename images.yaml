@@ -210,3 +210,12 @@ images:
     credit: AN
     source: "Photo : fb"
     actif: true
+  - mots_cles:
+      - "Maire de Dakar "
+      - maire de Dakar
+      - Abass Fall
+    secours_rubrique: Politique
+    image: /static/images/img_2_1796842186261.jpg
+    type: photo
+    credit: "Photo : fb"
+    actif: true
