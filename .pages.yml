@@ -182,7 +182,7 @@ content:
     path: images.yaml
     fields:
       - name: images
-        label: "Images (affichées quand le titre contient un des mots-clés ; uniquement des images libres ou autorisées)"
+        label: "Images (affichées quand le titre de l'article contient un des mots-clés — le chapô et le texte ne comptent pas ; uniquement des images libres ou autorisées)"
         type: object
         list: true
         fields:

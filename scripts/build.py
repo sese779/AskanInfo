@@ -414,7 +414,7 @@ def main():
         preparer_photo(r, ROOT, OUT)
     for c in a_la_une:
         preparer_photo(c["photo"], ROOT, OUT)
-        c["illustration"] = c["photo"] or image_pour([c["titre"], c["chapo"]], regles, c["rubrique"])
+        c["illustration"] = c["photo"] or image_pour([c["titre"]], regles, c["rubrique"])
     items.sort(key=lambda i: i["date"], reverse=True)
     recents = items[:400]
     maintenant = parse_date(recents[0]["date"]) if recents else datetime.now(timezone.utc)
