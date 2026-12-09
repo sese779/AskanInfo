@@ -1,5 +1,44 @@
 [
  {
+  "id": "0682a8222b39",
+  "titre": "Pour la première fois, la Scala de Milan présente « Otello », l’opéra de Verdi, sans « blackface »",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/09/pour-la-premiere-fois-la-scala-de-milan-presente-otello-l-opera-de-verdi-sans-blackface_6819655_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-09T02:00:04+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Venue des Etats-Unis, cette pratique théâtrale, désormais identifiée comme raciste, consistait à grimer des acteurs blancs lorsqu’ils interprétaient des personnages à la peau noire. Mais la question ne semble pas encore close en Italie où le racisme colonial sévit."
+ },
+ {
+  "id": "f5e26222f972",
+  "titre": "OpenAI accusée d’avoir laissé ChatGPT aider la suspecte de la tuerie de Tumbler Ridge, au Canada, malgré des alertes",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/09/openai-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-de-la-tuerie-de-tumbler-ridge-au-canada-malgre-des-alertes_6819654_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-09T01:38:23+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En dépit de refus initiaux, le chatbot d’IA générative a continué d’interagir avec Jesse Van Rootselaar, selon des échanges de messages cités dans une plainte contre l’entreprise californienne."
+ },
+ {
+  "id": "695658674b4d",
+  "titre": "Les houthistes ciblent la tour Kingdom Center, au cœur de Riyad, après des frappes saoudiennes meurtrières au Yémen",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-09T01:17:20+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ce gratte-ciel emblématique de 99 étages a été touché, tôt mercredi, par un projectile sur sa partie basse. Cette attaque constitue une nouvelle escalade alors que les houthistes ont fait état de six morts au Yémen dans des frappes attribuées à l’Arabie saoudite."
+ },
+ {
   "id": "49bb2fc9821d",
   "titre": "Jeunesse : le Plan Diomaye coordonnera les dispositifs publics à partir de 2027",
   "lien": "https://senego.com/jeunesse-le-plan-diomaye-coordonnera-les-dispositifs-publics-a-partir-de-2027_2032938.html",
@@ -75491,106 +75530,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Première femme à la tête d’une confrérie soufie, veine mystique de l’islam, elle œuvre pour la paix et aborde des questions aussi sensibles que le statut de la femme, le port du voile ou la difficile adaptation des musulmans à la modernité, loin des cercles islamo-nationalistes au pouvoir à Ankara."
- },
- {
-  "id": "1f955e55d8a6",
-  "titre": "Drame de Bargny : Macky Sall brise le silence et prend une décision forte pour…",
-  "lien": "https://senego.com/drame-de-bargny-macky-sall-brise-le-silence-et-prend-une-decision-forte-pour_2030484.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-02T02:00:31+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "L’ancien président de la République du Sénégal, Macky Sall, a réagi au drame survenu à Bargny, marqué par des pertes en vies humaines. Dans un message publié sur son compte officiel X (anciennement Twitter), il a exprimé sa compassion et présenté ses condoléances aux familles endeuillées. « À la…",
-  "categories": [
-   "Actualités",
-   "Société"
-  ]
- },
- {
-  "id": "8e90c8998144",
-  "titre": "Espagne: après la victoire de la droite aux législatives, quel avenir pour les relations avec le Maroc?",
-  "lien": "https://www.rfi.fr/fr/afrique/20261202-espagne-apr%C3%A8s-la-victoire-de-la-droite-aux-l%C3%A9gislatives-quel-avenir-pour-les-relations-avec-le-maroc",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-02T01:56:33+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Deux jours après la victoire du Parti Populaire, classé à droite, lors des dernières élections législatives en Espagne, le sujet des relations diplomatiques avec le Maroc a animé le débat politique. Les prises de positions du PP, et surtout de Vox, sont plus radicales, notamment sur la question de…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "c7bd4b6c4402",
-  "titre": "Un navire marchand russe aurait sombré au large de l'Égypte",
-  "lien": "https://www.rfi.fr/fr/monde/20261202-un-navire-marchand-russe-aurait-sombr%C3%A9-au-large-de-l-%C3%A9gypte",
-  "source": "RFI Monde",
-  "site_source": "https://www.rfi.fr/fr/monde/",
-  "date": "2026-12-02T01:55:38+00:00",
-  "rubrique": "Afrique",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Selon l’agence Reuters s'appuyant sur plusieurs sources, un cargo commercial russe a été visé en mer Méditerranée le 11 novembre dernier à 180 km au large des côtes égyptiennes, soit une dizaine de jours avant l’attaque de Benghazi qui a visé deux navires russes.",
-  "categories": [
-   "Monde"
-  ]
- },
- {
-  "id": "fd213d6e46ea",
-  "titre": "«Les rebelles n’ont pas reculé»: des combats signalés au nord d'Uvira, à l'est de la RDC",
-  "lien": "https://www.rfi.fr/fr/afrique/20261202-les-rebelles-n-ont-pas-recul%C3%A9-des-combats-signal%C3%A9s-au-nord-d-uvira-%C3%A0-l-est-de-la-rdc",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-02T01:53:34+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En République démocratique du Congo, la situation était encore tendue mardi 1er décembre à Uvira, dans l’est du pays. Après la prise dimanche soir de la localité de Luvungi - a environ 60 km au nord d’Uvira - par le FRN, anciennement AFC-M23, groupe armé dirigé par l'ancien président Joseph Kabila,…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "f5f9136a072e",
-  "titre": "La présidente du Venezuela annonce des grâces politiques et veut renégocier la dette extérieure",
-  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261202-la-pr%C3%A9sidente-du-venezuela-annonce-des-gr%C3%A2ces-politiques-et-veut-ren%C3%A9gocier-la-dette-ext%C3%A9rieure",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-02T01:31:33+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Delcy Rodriguez, la présidente par intérim du Venezuela, a annoncé mardi des grâces de prisonniers politiques, au lendemain de la publication du programme de gouvernement de l'opposante Maria Corina Machado. La dirigeante a par ailleurs dit vouloir trouver un accord à l'amiable avec les créanciers…",
-  "categories": [
-   "Amériques"
-  ]
- },
- {
-  "id": "055063f85417",
-  "titre": "CAN de beach soccer : Ninou Diatta appelle les Lions à la vigilance",
-  "lien": "https://senego.com/can-de-beach-soccer-ninou-diatta-appelle-les-lions-a-la-vigilance_2030483.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-02T01:24:23+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Saly, Ninou Diatta appelle les Lions à ne pas sous-estimer leurs adversaires malgré les huit titres continentaux du Sénégal. Le double buteur reconnaît aussi son impatience.",
-  "categories": [
-   "Autres sports",
-   "Sénégal",
-   "Sports",
-   "Beach Soccer",
-   "Lions du Sénégal"
-  ]
  }
 ]
