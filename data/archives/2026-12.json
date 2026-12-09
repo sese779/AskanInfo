@@ -1,5 +1,805 @@
 [
  {
+  "id": "bc8b1d137210",
+  "titre": "Espagne : Pedro Sanchez rattrapé par une enquête sur le Parti socialiste",
+  "lien": "https://www.senenews.com/actualites/politique/espagne-pedro-sanchez-rattrape-par-une-enquete-sur-le-parti-socialiste_608417.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-02T15:02:54+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Trois jours après sa défaite aux législatives, le Premier ministre espagnol sortant Pedro Sanchez est rattrapé par les affaires: la garde civile appelle mercredi à enquêter sur son \"rôle pertinent\" dans une présumée officine interférant dans les dossiers judiciaires visant ses proches. Au cœur de…",
+  "categories": [
+   "International",
+   "Politique",
+   "pedro sanchez"
+  ]
+ },
+ {
+  "id": "cbd034ce292e",
+  "titre": "Îles Canaries : 134 migrants dont des Sénégalais secourus après 12 jours de traversée depuis la Guinée-Bissau",
+  "lien": "https://www.seneweb.com/fr/news/Societe/iles-canaries-134-migrants-dont-des-senegalais-secourus-apres-12-jours-de-traversee-depuis-la-guinee-bissau_n_999005327.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-02T15:02:50+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une pirogue transportant 134 migrants subsahariens a été secourue, ce mercredi 2 décembre 2026, au large de l'île d'El Hierro, dans l'archipel espagnol des Canaries."
+ },
+ {
+  "id": "67fb9f0330c0",
+  "titre": "Drame migratoire : Le directeur des Sénégalais de l’extérieur détaille les mesures de rapatriement des migrants bloqués",
+  "lien": "https://senego.com/drame-migratoire-le-directeur-des-senegalais-de-lexterieur-detaille-les-mesures-de-rapatriement-des-migrants-bloques_2030691.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-02T15:02:22+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après le drame survenu à Bargny, qui a remis au premier plan la question de l’émigration irrégulière, le directeur des Sénégalais de l’extérieur, Abdou Karim Cissé, a été interpellé sur les dispositions prises par les autorités pour venir en aide aux compatriotes bloqués en Mauritanie et au Maroc.…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Abdou Karim Cissé",
+   "migrants sénégalais",
+   "rapareiement"
+  ]
+ },
+ {
+  "id": "e5ae831a6be1",
+  "titre": "Fuite présumée de documents militaires : L’État-major sénégalais ouvre une enquête",
+  "lien": "https://lesoleil.sn/actualites/fuite-presumee-de-documents-militaires-letat-major-senegalais-ouvre-une-enquete/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-02T15:00:39+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’État-major général des Armées sénégalaises a annoncé l’ouverture d’une enquête pour faire la lumière sur une fuite présumée de documents relatifs à la coopération militaire entre le Sénégal et la France. Dans un communiqué de presse daté du 2 décembre 2026, signé de la Direction de l’information…",
+  "categories": [
+   "Actualités",
+   "Société"
+  ]
+ },
+ {
+  "id": "314b4a4e406c",
+  "titre": "Drame de l’émigration : Le président Diomaye brise le silence !",
+  "lien": "https://www.xibaaru.sn/drame-de-lemigration-le-president-diomaye-brise-le-silence/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-02T15:00:37+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a réagi mercredi au drame survenu au large des côtes mauritaniennes, où une pirogue partie notamment de Bargny a chaviré avec des centaines de…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "94383ac9e4f8",
+  "titre": "CAF Awards : \"Sadio Mané, l’absence qui interroge\" (Abdoulaye Thiam)",
+  "lien": "https://www.seneweb.com/fr/news/Actualites/caf-awards-sadio-mane-labsence-qui-interroge-abdoulaye-thiam_n_999005326.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-02T14:59:41+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le double Ballon d’or africain, Sadio Mané, pourrait manquer la cérémonie des Caf Awards 2026, prévue ce mercredi soir à Lagos, au Nigeria."
+ },
+ {
+  "id": "48811cb2648e",
+  "titre": "Mermoz : Tecno investit plus de 50 000 dollars dans un nouveau terrain de mini-foot",
+  "lien": "https://www.leral.net/Mermoz-Tecno-investit-plus-de-50-000-dollars-dans-un-nouveau-terrain-de-mini-foot_a412447.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-02T14:59:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les jeunes de Mermoz bénéficieront bientôt d’un nouvel espace dédié au sport et aux loisirs. La marque de téléphonie Tecno...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "dfe68c454426",
+  "titre": "\"Du fioul dans les artères\", de Pierre Le Gall : un amour gay sublimé dans le monde des routiers",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261202-du-fioul-dans-les-art%C3%A8res-de-pierre-le-gall-un-amour-gay-sublim%C3%A9-dans-le-monde-des-routiers",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-02T14:57:37+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pierre Le Gall, réalisateur du film \"Du fioul dans les artères\", est notre invité. Son film, découvert lors du dernier Festival de Cannes, est une belle histoire d'amour entre deux chauffeurs routiers dont l'un est interprété par Alexis Manenti. \"La génération des cinéastes dont je fais partie peut…",
+  "categories": [
+   "À l'Affiche !"
+  ]
+ },
+ {
+  "id": "93a0d8e02c18",
+  "titre": "Six sachets de « souss » chez un bijoutier de Thiès : l’affaire mise en délibéré",
+  "lien": "https://senego.com/six-sachets-de-souss-chez-un-bijoutier-de-thies-laffaire-mise-en-delibere_2030695.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-02T14:54:06+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Thiès, un bijoutier de 35 ans est poursuivi après la disparition d’une bague confiée pour nettoyage et fonte. Six sachets de drogue ont été découverts lors de son interpellation.",
+  "categories": [
+   "Faits Divers",
+   "Justice",
+   "Sénégal",
+   "bague",
+   "bijoutier"
+  ]
+ },
+ {
+  "id": "348b11317f8f",
+  "titre": "Drame de Bargny : KIRAAAY met en garde contre la récupération politique et appelle à la responsabilité collective",
+  "lien": "https://senego.com/drame-de-bargny-kiraaay-met-en-garde-contre-la-recuperation-politique-et-appelle-a-la-responsabilite-collective_2030690.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-02T14:53:30+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Parti KIRAAAY Les Patriotes Républicains est sorti de son silence après le drame survenu à Bargny. Dans un communiqué publié ce mercredi 2 décembre 2026, la formation politique exprime sa profonde tristesse face à cette tragédie, tout en mettant en garde contre les tentatives de politisation et…",
+  "categories": [
+   "Actualités",
+   "Drame",
+   "Faits Divers",
+   "Politique",
+   "Drame de Bargny"
+  ]
+ },
+ {
+  "id": "d2bcaee3b90c",
+  "titre": "Tivaouane : Un jakartaman soupçonné d'avoir livré son client à deux agresseurs pour lui voler 500 000 F CFA",
+  "lien": "https://www.seneweb.com/fr/news/Justice/tivaouane-un-jakartaman-soupconne-davoir-livre-son-client-a-deux-agresseurs-pour-lui-voler-500-000-f-cfa_n_999005325.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-02T14:53:16+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "A. Sow et S. Ka, deux conducteurs de motos-Jakarta, ainsi que B. Mboup, marchand ambulant, ont comparu devant le tribunal des flagrants délits de..."
+ },
+ {
+  "id": "3e8d2b0be7f8",
+  "titre": "Le chanteur ougandais Jose Chameleone, «icône africaine», s'est éteint à 47 ans",
+  "lien": "https://www.rfi.fr/fr/culture/20261202-le-chanteur-ougandais-jose-chameleone-ic%C3%B4ne-africaine-s-est-%C3%A9teint-%C3%A0-47-ans",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-02T14:52:29+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Jose Chameleone est mort ce mardi 1ᵉʳ décembre à l'âge de 47 ans. Cette figure incontournable de la scène est-africaine s'est effondrée après une conférence de presse lors de laquelle il avait évoqué son dernier concert, prévu quelques jours plus tard pour annoncer sa retraite et célébrer 25 ans de…",
+  "categories": [
+   "Culture"
+  ]
+ },
+ {
+  "id": "68929a97e7fb",
+  "titre": "Les applications qui dénudent les personnes sont désormais interdites dans toute l’Union européenne",
+  "lien": "https://www.lemonde.fr/pixels/article/2026/12/02/les-applications-qui-denudent-les-personnes-sont-desormais-interdites-dans-toute-l-union-europeenne_6817567_4408996.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-02T14:52:16+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Désormais, de tels systèmes d’IA, ainsi que les applications qui les intégreraient, ne peuvent plus « être mis sur le marché, mis en service ou utilisés dans l’UE », a souligné la Commission dans un communiqué."
+ },
+ {
+  "id": "6d70457cb4cd",
+  "titre": "Drames de l’émigration : Diomaye Faye brise le silence et s’adresse aux jeunes tentés par la mer",
+  "lien": "https://www.rewmi.com/drames-de-lemigration-diomaye-faye-brise-le-silence-et-sadresse-aux-jeunes-tentes-par-la-mer/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-02T14:49:23+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Depuis quelque temps, de nombreuses pirogues quittent les côtes sénégalaises en direction de l’étranger. À leur bord, des centaines de personnes, notamment des jeunes, mais aussi de très jeunes enfants, prennent le risque de traverser l’océan. Plusieurs d’entre eux ne sont jamais revenus. Le…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "4da58170bc24",
+  "titre": "UCAD : les amicales d’étudiants retrouvent leur liberté d’action",
+  "lien": "https://kewoulo.info/ucad-les-amicales-detudiants-retrouvent-leur-liberte-daction/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-02T14:49:22+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La suspension des amicales d’étudiants à l’Ucad a été levée par le conseil académique lors de sa séance de ce mardi 2 décembre. L’information a été donnée par…",
+  "categories": [
+   "Education",
+   "Featured",
+   "Société",
+   "action",
+   "amicales"
+  ]
+ },
+ {
+  "id": "ec43b5f71c26",
+  "titre": "« J’étais encore une enfant, mais ils m’ont forcée à coucher avec un homme » : L’île où des filles sont forcées de porter des enfants et réduites en « esclavage »",
+  "lien": "https://www.bbc.com/afrique/articles/cr20v5092l2no?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-02T14:49:06+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sur l'île indonésienne de Sumba, de nombreuses personnes subissent des sévices horribles en raison d'un système de croyances ancestral qui fait que certaines sont traitées comme de simples possessions des riches."
+ },
+ {
+  "id": "3b8c6f18b67e",
+  "titre": "Drame migratoire de Bargny : Les chiffres et révélations de l'OIM",
+  "lien": "https://www.seneweb.com/fr/news/Societe/drame-migratoire-de-bargny-les-chiffres-et-revelations-de-loim_n_999005324.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-02T14:48:05+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Organisation internationale pour les migrations (OIM) a exprimé ce mercredi 2 décembre 2026 sa vive inquiétude face à un nouveau..."
+ },
+ {
+  "id": "3598ab04cc20",
+  "titre": "CAN Handball 2026 : Les Lionnes s’inclinent face à la Guinée (18-35) et manquent leur entrée en lice",
+  "lien": "https://wiwsport.com/2026/12/02/can-handball-2026-les-lionnes-sinclinent-face-a-la-guinee-18-35-et-manquent-leur-entree-en-lice/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-02T14:45:35+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Le Sénégal a manqué son entrée en lice à la 27e édition de la Coupe d’Afrique des Nations féminine de handball. Opposées à la Guinée ce mercredi à la salle omnisports de Hammamet, en Tunisie, les Lionnes se sont lourdement inclinées (18-35) face à une sélection guinéenne qui a…",
+  "categories": [
+   "Handball"
+  ]
+ },
+ {
+  "id": "51a9257b50a6",
+  "titre": "Naufrage de migrants à Bargny : Le président Diomaye Faye promet des mesures pour l’emploi des jeunes",
+  "lien": "https://senego.com/naufrage-de-migrants-a-bargny-le-president-diomaye-faye-promet-des-mesures-pour-lemploi-des-jeunes_2030659.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-02T14:44:44+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a exprimé sa compassion à la population de Bargny, endeuillée par le naufrage d’une pirogue de migrants ayant fait plus de 200 morts, selon les estimations. En marge du forum MSGBC Oil, Gas & Power, qu’il a présidé ce mercredi 2 décembre 2026 au…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Bargny",
+   "diomaye faye",
+   "Migrants"
+  ]
+ },
+ {
+  "id": "af1ac4e88ffb",
+  "titre": "Ouganda : le chanteur Jose Chameleone est mort à 47 ans",
+  "lien": "http://fr.africanews.com/2026/12/02/ouganda-le-chanteur-jose-chameleone-est-mort-a-47-ans/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-02T14:44:29+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le monde de la musique africaine est en deuil. Le chanteur ougandais Jose Chameleone, de son vrai nom Joseph Mayanja, est décédé dans la nuit du mardi 1er décembre à l'hôpital St Francis de Nsambya, à Kampala. Il avait 47 ans."
+ },
+ {
+  "id": "b953e44eab49",
+  "titre": "CAF Awards 2026 : Le coach d’Al-Nassr confirme la présence de Sadio Mané au Nigeria",
+  "lien": "https://www.rewmi.com/caf-awards-2026-le-coach-dal-nassr-confirme-la-presence-de-sadio-mane-au-nigeria/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-02T14:41:48+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le suspense autour de la présence de Sadio Mané aux CAF Awards 2026 semble désormais levé. L’international sénégalais se trouve actuellement au Nigeria pour prendre part à la cérémonie de récompenses des meilleurs acteurs du football africain ce mercredi. Une présence qui intervient alors que…",
+  "categories": [
+   "Rewmi.com",
+   "UNE"
+  ]
+ },
+ {
+  "id": "ad3830aa3d38",
+  "titre": "Après 10 mois de silence, l’UCAD prend une décision inattendue",
+  "lien": "https://www.senenews.com/actualites/apres-10-mois-de-silence-lucad-prend-une-decision-inattendue_608415.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-02T14:41:48+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La suspension des amicales d'étudiants à l'Université Cheikh Anta Diop (UCAD) de Dakar a été levée par le conseil académique lors de sa séance de ce mardi 2 décembre. L'information a été donnéee par l'université à travers un communiqué, précisant que les amicales suspendues assureront une…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "ucad"
+  ]
+ },
+ {
+  "id": "5fc4095a6d8d",
+  "titre": "UCAD : levée de la suspension des amicales d’étudiants",
+  "lien": "https://www.rewmi.com/ucad-levee-de-la-suspension-des-amicales-detudiants/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-02T14:40:19+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La suspension des amicales d’étudiants à l’Ucad a été levée par le conseil académique lors de sa séance de ce mardi 2 décembre. L’information a été donnée par l’université à travers un communiqué. « Mandat a été donné aux amicales précédemment suspendues d’assurer une transition de deux mois avant…",
+  "categories": [
+   "Actualité"
+  ]
+ },
+ {
+  "id": "1096653128ed",
+  "titre": "Les Émirats arabes unis se retirent du processus de paix au Soudan",
+  "lien": "http://fr.africanews.com/2026/12/02/les-emirats-arabes-unis-se-retirent-du-processus-de-paix-au-soudan/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-02T14:39:31+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le pays a claqué la porte du '' Qad '' , groupe qui tente de sortir le Soudan de l'impasse sur fond de nouvelle stratégie diplomatique."
+ },
+ {
+  "id": "a2e84a4f3b09",
+  "titre": "Les Chroniques du Doyen – Abdoulaye Seydou Sow, au-dessus de la mêlée (par Majib Sène)",
+  "lien": "https://www.seneweb.com/fr/news/Sport/les-chroniques-du-doyen-abdoulaye-seydou-sow-au-dessus-de-la-melee-par-majib-sene_n_999005323.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-02T14:38:55+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La chance du Sénégal, c’est d’avoir dans son landerneau des femmes et des hommes d’une envergure exceptionnelle."
+ },
+ {
+  "id": "10c900c00910",
+  "titre": "​Fuite présumée de documents militaires : l'armée sénégalaise dément les accusations de RFI",
+  "lien": "https://www.pressafrik.com/​Fuite-presumee-de-documents-militaires-l-armee-senegalaise-dement-les-accusations-de-RFI_a315428.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-02T14:38:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'État-major général des Armées sénégalaises a démenti les informations de Radio Franc... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "315d600a8e2d",
+  "titre": "Fuite de documents militaires : l’Armée réagit aux révélations de RFI",
+  "lien": "https://kewoulo.info/fuite-de-documents-militaires-larmee-reagit-aux-revelations-de-rfi/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-02T14:37:48+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dans un communiqué daté de ce mercredi 2 décembre 2026, l’État-major général des Armées réfute avec fermeté les informations de RFI selon lesquelles un militaire sénégalais aurait transmis…",
+  "categories": [
+   "Featured",
+   "Justice",
+   "armée",
+   "documents",
+   "fuite"
+  ]
+ },
+ {
+  "id": "66c95bc49ece",
+  "titre": "Fuite de documents militaires : l’armée sénégalaise enquête sans accuser de militaire",
+  "lien": "https://senego.com/fuite-de-documents-militaires-larmee-senegalaise-enquete-sans-accuser-de-militaire_2030686.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-02T14:36:10+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’État-major sénégalais enquête sur l’origine de documents attribués au ministère français des Armées et indique qu’aucun élément ne permet d’impliquer un militaire.",
+  "categories": [
+   "Actualités",
+   "Défense",
+   "Diplomatie",
+   "Sénégal",
+   "armée sénégalaise"
+  ]
+ },
+ {
+  "id": "65b6e731c5aa",
+  "titre": "Mourad Adjal au Sénégal : un accord intergouvernemental sur l’énergie doit être signé",
+  "lien": "https://senego.com/mourad-adjal-au-senegal-un-accord-intergouvernemental-sur-lenergie-doit-etre-signe_2030684.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-02T14:36:04+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "En visite de travail au Sénégal, le ministre algérien Mourad Adjal doit participer à la signature annoncée d’un accord énergétique entre les deux pays.",
+  "categories": [
+   "Afrique",
+   "Diplomatie",
+   "Énergie",
+   "Sénégal",
+   "El Hadji Abdourahmane Diouf"
+  ]
+ },
+ {
+  "id": "0522d3b1168f",
+  "titre": "« Je vous parle en père » : Le président Bassirou Diomaye Faye réagit à la tragédie de Bargny",
+  "lien": "https://www.senenews.com/actualites/je-vous-parle-en-pere-le-president-bassirou-diomaye-faye-reagit-a-la-tragedie-de-bargny_608409.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-02T14:33:24+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au lendemain du naufrage de pirogues parties de Bargny, le chef de l’État Bassirou Diomaye Faye a pris la parole avec gravité, évoquant un deuil que la nation porte tout entière. « Je vous parle en chef d’État et je vous parle en père », a-t-il déclaré lors de l’ouverture du Sommet MSGBC Oil, Gas &…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "bargny",
+   "Bassirou Diomaye Faye"
+  ]
+ },
+ {
+  "id": "859432465330",
+  "titre": "Fuite présumée de documents militaires : l’armée sénégalaise ouvre une enquête et écarte toute mise en cause d’un de ses éléments",
+  "lien": "https://emedia.sn/fuite-presumee-de-documents-militaires-larmee-senegalaise-ouvre-une-enquete-et-ecarte-toute-mise-en-cause-dun-de-ses-elements/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-02T14:32:09+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’État-major général des Armées du Sénégal a réagi aux informations relayées par Radio France Internationale (RFI) concernant la publication, sur les réseaux sociaux, de documents attribués au ministère français des Armées et portant sur la coopération militaire entre la France et le Sénégal. Selon…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "armée sénégalaise",
+   "documents"
+  ]
+ },
+ {
+  "id": "7f27218f50e1",
+  "titre": "La difficile route vers l’indépendance de Bougainville",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/02/la-difficile-route-vers-l-independance-de-bougainville_6817560_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-02T14:30:12+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’île de 350 000 habitants, en Papouasie-Nouvelle-Guinée, avait voté pour l’indépendance en 2019, mais le Parlement national a refusé, mercredi, de ratifier le résultat de ce référendum."
+ },
+ {
+  "id": "34c9d7a9d9ea",
+  "titre": "Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les « attaques physiques » et les « cybermenaces » contre les infrastructures",
+  "lien": "https://www.lemonde.fr/economie/article/2026/12/02/nous-devons-mieux-proteger-nos-infrastructures-contre-les-attaques-physiques-mais-aussi-contre-les-cybermenaces-alerte-le-commissaire-europeen-a-l-energie-dan-jorgensen_6817562_3234.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-02T14:30:10+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le commissaire chargé de l’énergie, le Danois Dan Jorgensen, a présenté une proposition de règlement, mercredi, et en explique les grandes lignes au « Monde ». Les Etats membres de l’Union européenne auraient notamment la liberté de gérer leurs stocks de gaz."
+ },
+ {
+  "id": "066d70b604ae",
+  "titre": "Applications de dénudement : l’UE interdit leur utilisation et demande des comptes aux géants tech",
+  "lien": "https://www.senenews.com/actualites/economie/telecommunications/les-applications-qui-denudent-les-personnes-desormais-interdites-dans-lue_608413.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-02T14:29:43+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les intelligences artificielles et applications permettant de \"dénuder\" des personnes sans leur consentement sont interdites depuis mercredi dans toute l'Union européenne, qui est intervenue auprès des géants de la tech pour s'assurer que cette mesure soit pleinement respectée. Cette initiative…",
+  "categories": [
+   "Télécommunications",
+   "International",
+   "UE"
+  ]
+ },
+ {
+  "id": "47e90fee0838",
+  "titre": "Neymar sur Mbappé : « C’est l’une de mes plus grandes tristesses en matière d’amitié »",
+  "lien": "https://www.seneweb.com/fr/news/Sport/neymar-sur-mbappe-cest-lune-de-mes-plus-grandes-tristesses-en-matiere-damitie_n_999005321.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-02T14:27:48+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Lors de son récent passage dans l’émission de télé brésilienne \"Os donos da bola\" (Les maîtres du ballon), Neymar est revenu sur la fin de son..."
+ },
+ {
+  "id": "8ddc0aa0abf8",
+  "titre": "Raffineries d'alumine en Guinée: une rentabilité incertaine",
+  "lien": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261202-raffineries-d-alumine-en-guin%C3%A9e-une-rentabilit%C3%A9-incertaine",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-02T14:27:04+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Guinée veut transformer localement ses minerais. Le pays mise sur trois projets de raffineries d'alumine pour valoriser sa bauxite, dont il est le premier producteur mondial. Mais entre investissements lourds, coûts énergétiques élevés et baisse des cours, la rentabilité de ces projets reste…",
+  "categories": [
+   "Afrique économie"
+  ]
+ },
+ {
+  "id": "3d534bf21727",
+  "titre": "​UCAD de Dakar: le Conseil académique lève, après neuf mois, la suspension des amicales d’étudiants",
+  "lien": "https://www.pressafrik.com/​UCAD-de-Dakar-le-Conseil-academique-leve-apres-neuf-mois-la-suspension-des-amicales-d-etudiants_a315427.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-02T14:26:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Conseil académique de l’Université Cheikh Anta Diop (UCAD) de Dakar a décidé, ce mercredi, d... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "6e4433313ae7",
+  "titre": "UCAD : le Conseil académique lève la suspension, deux mois de transition avant février 2027",
+  "lien": "https://senego.com/ucad-le-conseil-academique-leve-la-suspension-deux-mois-de-transition-avant-fevrier-2027_2030682.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-02T14:23:11+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Conseil académique de l’UCAD lève la suspension des amicales étudiantes. Elles assureront une transition de deux mois avant les renouvellements prévus dès février 2027.",
+  "categories": [
+   "Dakar",
+   "Éducation",
+   "Sénégal",
+   "Alioune Badara Kandji",
+   "amicales étudiantes"
+  ]
+ },
+ {
+  "id": "2ee4e7d0a626",
+  "titre": "Fuite présumée de documents militaires : l'Armée sénégalaise dément et ouvre une enquête",
+  "lien": "https://www.leral.net/Fuite-presumee-de-documents-militaires-l-Armee-senegalaise-dement-et-ouvre-une-enquete_a412448.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-02T14:23:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Face aux informations relayées par RFI faisant état d'une supposée fuite de documents confidentiels liés à la coopératio...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "ebfd380edd3d",
+  "titre": "EN DIRECT, guerre en Ukraine : une attaque de drones russes sur Kiev fait 4 morts et 17 blessés",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-une-attaque-de-drones-russes-sur-kiev-fait-quatre-morts-et-17-blesses_6816226_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-02T14:22:30+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cette frappe intervient après le bombardement d’une gare routière du centre de Kharkiv, qui a fait 6 morts et 13 blessés. Volodymyr Zelensky a réclamé davantage de moyens de défense antiaérienne."
+ },
+ {
+  "id": "dc47c7836d16",
+  "titre": "Bargny : Les rescapés du naufrage d'une pirogue attendus ce mercredi",
+  "lien": "https://www.seneweb.com/fr/news/Societe/bargny-les-rescapes-du-naufrage-dune-pirogue-attendus-ce-mercredi_n_999005319.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-02T14:21:16+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les rescapés du naufrage de la pirogue partie de Bargny avec 314 personnes à bord sont attendus ce mercredi 2 décembre au Sénégal."
+ },
+ {
+  "id": "b0b8c8efce1e",
+  "titre": "Ziguinchor : quatre personnes arrêtées après des vols de moto et de chèvre",
+  "lien": "https://senego.com/ziguinchor-quatre-personnes-arretees-apres-des-vols-de-moto-et-de-chevre_2030679.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-02T14:16:22+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Quatre personnes ont été interpellées à Lindiane et Boucotte après le vol d’une moto et d’une chèvre. Les motos utilisées ont été saisies.",
+  "categories": [
+   "Faits Divers",
+   "Justice",
+   "Sénégal",
+   "Boucotte",
+   "Lindiane"
+  ]
+ },
+ {
+  "id": "cbaf47811802",
+  "titre": "Amy Mara Dieye engage une concertation sur la sécurité des pirogues",
+  "lien": "https://senego.com/amy-mara-dieye-engage-une-concertation-sur-la-securite-des-pirogues_2030678.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-02T14:16:17+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après le naufrage au large de Nouadhibou, la ministre Amy Mara Dieye annonce des échanges avec la pêche artisanale pour renforcer la prévention des risques en mer.",
+  "categories": [
+   "Communiqués",
+   "Drame",
+   "Sénégal",
+   "Société",
+   "Amy Mara Dieye"
+  ]
+ },
+ {
+  "id": "8740b50849e0",
+  "titre": "Bargny : le président Diomaye Faye refuse de considérer les décès comme une fatalité.",
+  "lien": "https://kewoulo.info/bargny-le-president-diomaye-faye-refuse-de-considerer-les-deces-comme-une-fatalite/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-02T14:14:34+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président Bassirou Diomaye Faye a ouvert son discours au Forum MSGBC, ce mercredi 2 décembre, par une note de tristesse. Il a profité de cette tribune pour…",
+  "categories": [
+   "Featured",
+   "POLITIQUE",
+   "Société",
+   "Bargny",
+   "comme"
+  ]
+ },
+ {
+  "id": "4a3f7481a7f5",
+  "titre": "​Thiaroye: un devoir de mémoire célébré dans les écoles d’Ourossogui",
+  "lien": "https://www.pressafrik.com/​Thiaroye-un-devoir-de-memoire-celebre-dans-les-ecoles-d-Ourossogui_a315426.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-02T14:13:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l’occasion du 82e anniversaire du massacre de Thiaroye, les autorités administratives e... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "133d3b0203dc",
+  "titre": "Sabodala-Massawa : un contrat de près de 200 milliards FCFA confié à AUMS pour la production souterraine",
+  "lien": "https://www.pressafrik.com/Sabodala-Massawa-un-contrat-de-pres-de-200-milliards-FCFA-confie-a-AUMS-pour-la-production-souterraine_a315425.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-02T14:13:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une filiale d'Endeavour Mining a accordé à African Undergroun... www.pressafrik.com",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "54cedf735e27",
+  "titre": "INFO WIWSPORT : Sadio Mané renonce finalement à assister à la cérémonie des CAF Awards",
+  "lien": "https://wiwsport.com/2026/12/02/info-wiwsport-sadio-mane-renonce-finalement-a-assister-a-la-ceremonie-des-caf-awards/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-02T14:11:04+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - INFO WIWSPORT | Alors qu’il est l’un des favoris du Ballon d’Or Africain 2026, Sadio Mané a finalement décidé de ne pas aller à la cérémonie, presque convaincu qu’il ne sera pas récompensé comme cela lui aurait été sifflé il y a quelques jours. Sauf très improbable retournement de…",
+  "categories": [
+   "Gaindés Football"
+  ]
+ },
+ {
+  "id": "24258e0d69de",
+  "titre": "BASSIROU DIOMAYE DIAKHAR FAYE (PRÉSIDENT DE LA REPUBLIQUE) “L’histoire de Thiaroye doit être écrite par l’Afrique, avec l’Afrique et pour l’Afrique”",
+  "lien": "https://www.enqueteplus.com/content/bassirou-diomaye-diakhar-faye-pr%C3%A9sident-de-la-republique-%E2%80%9Cl%E2%80%99histoire-de-thiaroye-doit-%C3%AAtre",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-02T14:06:31+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "BASSIROU DIOMAYE DIAKHAR FAYE (PRÉSIDENT DE LA REPUBLIQUE) “L’histoire de Thiaroye doit être écrite par l’Afrique, avec l’Afrique et pour l’Afrique” 82 ans après le massacre de Thiaroye, le Sénégal entend franchir une nouvelle étape dans la réhabilitation des tirailleurs africains. Entre recherches…"
+ },
+ {
+  "id": "28defbd2eb94",
+  "titre": "Hubs de retour des migrants irréguliers : Les vérités de la députée européenne, Fabienne Keller",
+  "lien": "https://www.seneweb.com/fr/news/International/hubs-de-retour-des-migrants-irreguliers-les-verites-de-la-deputee-europeenne-fabienne-keller_n_999005317.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-02T14:06:30+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La création de hubs de retour pour les migrants en situation irrégulière suscite des divergences au sein de l’Union européenne."
+ },
+ {
   "id": "abcb75502b5f",
   "titre": "Féminicides au Sénégal : vers une loi spécifique portée par Me Moussa Sarr ?",
   "lien": "https://kewoulo.info/feminicides-au-senegal-vers-une-loi-specifique-portee-par-me-moussa-sarr/",
