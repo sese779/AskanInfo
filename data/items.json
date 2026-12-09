@@ -1,5 +1,420 @@
 [
  {
+  "id": "6f1295f9f46f",
+  "titre": "Sénégal, les entreprises extractives déclarent plus de 10,8 milliards FCFA de dépenses sociales",
+  "lien": "https://www.seneplus.com/article/senegal-les-entreprises-extractives-declarent-plus-de-108-milliards-fcfa-de-depenses",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-08T23:54:52+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sénégal, les entreprises extractives déclarent plus de 10,8 milliards FCFA de dépenses sociales Alioune Diatta Tue, 12/08/2026 - 23:54"
+ },
+ {
+  "id": "81b9631c7dce",
+  "titre": "Mansour Faye veut tirer un capital politique de ses mois de détention",
+  "lien": "https://www.seneplus.com/article/mansour-faye-veut-tirer-un-capital-politique-de-ses-mois-de-detention",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-08T23:54:19+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Mansour Faye veut tirer un capital politique de ses mois de détention Farid Akele Tue, 12/08/2026 - 23:54"
+ },
+ {
+  "id": "d3babdf2cd5d",
+  "titre": "L'Afghanistan dit avoir lancé des frappes aériennes de représailles sur le Pakistan",
+  "lien": "https://www.france24.com/fr/asie-pacifique/20261208-afghanistan-lance-frappes-aeriennes-sur-pakistan-defense-represailles-renseignements",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T23:52:24+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministère afghan de la Défense a annoncé mercredi avoir mené des frappes aériennes contre le Pakistan, \"en représailles au bombardement brutal de la province afghane de Nimroz\". L'attaque a ciblé un site lié aux services de renseignement pakistanais et des installations militaires, faisant…",
+  "categories": [
+   "Asie-Pacifique"
+  ]
+ },
+ {
+  "id": "b121e28b2682",
+  "titre": "« Des débris de verre dans nos assiettes »: les étudiants de l’Université de Thiès décrètent 48 h de grève",
+  "lien": "https://senego.com/des-debris-de-verre-dans-nos-assiettes-les-etudiants-de-luniversite-de-thies-decretent-48-h-de-greve_2032926.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T23:52:04+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les étudiants de l’Université Iba Der Thiam de Thiès (UIDT) observent une grève de 48 heures pour dénoncer « la mauvaise qualité des repas servis dans les restaurants universitaires ». Ils réclament le départ immédiat du responsable de la restauration. Selon Baye Modou Dieng, président de la…",
+  "categories": [
+   "Éducation",
+   "Société",
+   "Vedette"
+  ]
+ },
+ {
+  "id": "514edf0b7b5d",
+  "titre": "Le Sénégal, témoin d'une Françafrique en pleine mutation",
+  "lien": "https://www.seneplus.com/article/le-senegal-temoin-dune-francafrique-en-pleine-mutation",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-08T23:50:58+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal, témoin d'une Françafrique en pleine mutation Farid Akele Tue, 12/08/2026 - 23:50"
+ },
+ {
+  "id": "e52d98f5dfa8",
+  "titre": "Le mil et le sorgho enrichis en micronutriments pour lutter contre les carences",
+  "lien": "https://www.seneplus.com/article/le-mil-et-le-sorgho-enrichis-en-micronutriments-pour-lutter-contre-les-carences",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-08T23:50:47+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le mil et le sorgho enrichis en micronutriments pour lutter contre les carences Alioune Diatta Tue, 12/08/2026 - 23:50"
+ },
+ {
+  "id": "e9870c8eff37",
+  "titre": "Affaire Nvidia : l’inculpation aux Etats-Unis d’un Chinois lié à Megaspeed précise les contours du trafic de puces vers la Chine",
+  "lien": "https://www.lemonde.fr/economie/article/2026/12/09/affaire-nvidia-l-inculpation-aux-etats-unis-d-un-chinois-lie-a-megaspeed-precise-les-contours-du-trafic-de-puces-vers-la-chine_6819586_3234.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-08T23:44:34+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministère de la justice soupçonne un entrepreneur d’avoir participé à un système de contrebande utilisant la société singapourienne, par laquelle le PDG du géant des microprocesseurs, Jensen Huang, est mis en cause dans un scandale d’adultère et d’espionnage."
+ },
+ {
+  "id": "20707e7e1e7e",
+  "titre": "Après les JOJ, l'Afrique doit faire de l'événementiel une industrie",
+  "lien": "https://www.seneplus.com/article/apres-les-joj-lafrique-doit-faire-de-levenementiel-une-industrie",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-08T23:38:35+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après les JOJ, l'Afrique doit faire de l'événementiel une industrie Farid Akele Tue, 12/08/2026 - 23:38"
+ },
+ {
+  "id": "c6c194232ed7",
+  "titre": "L’Afghanistan annonce avoir mené des frappes de représailles « meurtrières » au Pakistan",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/09/l-afghanistan-annonce-avoir-mene-des-frappes-de-represailles-meurtrieres-au-pakistan_6819561_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-08T23:38:18+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’opération aérienne menée par Kaboul survient au lendemain d’un bombardement pakistanais sur le sol afghan."
+ },
+ {
+  "id": "8be750a2ea13",
+  "titre": "Mbacké : Un projet avicole tourne à l'escroquerie aux faux billets de banque",
+  "lien": "https://www.igfm.sn/mbacke-un-projet-avicole-tourne-a-l-escroquerie-aux-faux-billets-de-banque",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-08T23:36:14+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "f71fc8f6538a",
+  "titre": "Hypo Ngary n’est plus : La lutte sénégalaise perd l’une de ses voix connues",
+  "lien": "https://www.igfm.sn/hypo-ngary-n-est-plus-la-lutte-senegalaise-perd-l-une-de-ses-voix-connues",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-08T23:33:33+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "b803079be7bc",
+  "titre": "L’État africain face à la République",
+  "lien": "https://www.seneplus.com/article/letat-africain-face-la-republique-0",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-08T23:26:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’État africain face à la République Farid Akele Tue, 12/08/2026 - 23:26"
+ },
+ {
+  "id": "0d59771ab5f2",
+  "titre": "Mariage : la fin du devoir conjugal ?",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261208-mariage-la-fin-du-devoir-conjugal",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T23:24:27+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 26 novembre dernier, députés et sénateurs se sont accordés sur un texte de compromis en commission mixte paritaire sur le devoir conjugal. Ils doivent désormais définitivement voter le texte. L'examen à l'Assemblée nationale est prévu ce mercredi 9 décembre. Le texte va modifier l'article 215 du…",
+  "categories": [
+   "Les clés de l'info"
+  ]
+ },
+ {
+  "id": "bf5b86acd9d4",
+  "titre": "Budget fédéral américain : Trump brandit la menace d’un retrait militaire de plusieurs régions du monde",
+  "lien": "https://www.leral.net/Budget-federal-americain-Trump-brandit-la-menace-d-un-retrait-militaire-de-plusieurs-regions-du-monde_a412700.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-08T23:23:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Alors que Washington peine à trouver un accord sur le financement de l’administration fédérale, le président américain agite l...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "bf746bce885c",
+  "titre": "Moyen-Orient en direct : la colère du Hezbollah éclate dans la rue au Liban",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261208-moyen-orient-en-direct-colere-hezbollah-rue-liban-paralysie-greve-generale-arabie-saoudite-yemen-houthis-iran-israel",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T23:22:09+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les partisans du Hezbollah sont appelés à faire une grève générale et à manifester mercredi à travers le Liban, après que le président libanais eut promis de poursuivre la procédure judiciaire concernant des explosifs saisis. Mardi soir, certains ont brûlé des pneus et affronté la police dans les…",
+  "categories": [
+   "Moyen-Orient"
+  ]
+ },
+ {
+  "id": "86f4cbce9af1",
+  "titre": "Abass Fall élu vice-président de l’Association internationale des maires francophones",
+  "lien": "https://lesoleil.sn/international/abass-fall-elu-vice-president-de-lassociation-internationale-des-maires-francophones/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-08T23:20:29+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Abass Fall, maire de Dakar, est désormais vice-président de l’Association internationale des maires francophones (AIMF). Le Bureau de l’organisation l’a désigné lors d’une réunion tenue en marge de l’Assemblée générale. Dakar retrouve ainsi une place qu’elle a déjà occupée. En 2018, à Lille, Soham…",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "6b909e2a0540",
+  "titre": "Affaire Abdoulaye Thiam – Aïsha Faty : la Cour d’appel reporte l’audience au 21 décembre",
+  "lien": "https://www.leral.net/Affaire-Abdoulaye-Thiam-Aisha-Faty-la-Cour-d-appel-reporte-l-audience-au-21-decembre_a412699.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-08T23:19:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La procédure en appel dans le dossier de diffusion présumée d’images contraires aux bonnes mœurs connaît un nouveau renvoi...",
+  "categories": [
+   "People"
+  ]
+ },
+ {
+  "id": "76d025376de2",
+  "titre": "Diamaguène : une tentative de vol de moto vire à une violente agression",
+  "lien": "https://www.leral.net/Diamaguene-une-tentative-de-vol-de-moto-vire-a-une-violente-agression_a412698.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-08T23:18:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un motocycliste affirme avoir été violemment attaqué dans le quartier de Lansar. Le suspect, âgé de 23 ans, a été interpellé pa...",
+  "categories": [
+   "Fait divers"
+  ]
+ },
+ {
+  "id": "dc82d7c25382",
+  "titre": "VIH : Le CNLS veut faire des médias des alliés contre la stigmatisation",
+  "lien": "https://www.igfm.sn/vih-le-cnls-veut-faire-des-medias-des-allies-contre-la-stigmatisation",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-08T23:17:33+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "68b94f3f7a7e",
+  "titre": "\"Le Jour Où Diomaye A Décidé De...\": Analyse Sur Le Revirement Spectaculaire...",
+  "lien": "https://www.seneweb.com/fr/news/Video/le-jour-ou-diomaye-a-decide-de-analyse-sur-le-revirement-spectaculaire_n_999005924.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-08T23:13:18+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "\"Le Jour Où Diomaye A Décidé De...\": Analyse XXXL Sur Le Revirement Spectaculaire..."
+ },
+ {
+  "id": "566248207fc2",
+  "titre": "Abu Dhabi : Bassirou Diomaye Faye rend visite à Cheikh Abdallah bin Bayyah",
+  "lien": "https://senego.com/abu-dhabi-bassirou-diomaye-faye-rend-visite-a-cheikh-abdallah-bin-bayyah_2032920.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T23:12:34+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au terme d’une journée consacrée à la Conférence des Nations Unies sur l’Eau et à plusieurs audiences, le président de la République, Bassirou Diomaye Diakhar Faye, a rendu visite, en début de soirée à Abu Dhabi, à Cheikh Abdallah bin Bayyah, président du Conseil des fatwas des Émirats arabes unis…",
+  "categories": [
+   "Actualités",
+   "International",
+   "Politique",
+   "Religion",
+   "Abu Dhabi"
+  ]
+ },
+ {
+  "id": "f256632a25c7",
+  "titre": "Coopération francophone : Abass Fall intègre la direction de l’AIMF",
+  "lien": "https://www.leral.net/Cooperation-francophone-Abass-Fall-integre-la-direction-de-l-AIMF_a412697.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-08T23:12:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le maire de Dakar a été nommé vice-président de l’Association internationale des maires francophones lors d’une rencontr...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "6347890699a6",
+  "titre": "États-Unis: en cas de «shutdown», Donald Trump menace de retirer des troupes américaines d'Europe et d'Asie",
+  "lien": "https://www.seneweb.com/fr/news/International/etats-unis-en-cas-de-shutdown-donald-trump-menace-de-retirer-des-troupes-americaines-deurope-et-dasie_n_999005923.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-08T23:10:50+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Aux États-Unis, le gouvernement aura-t-il un budget à Noël ? Le Congrès a jusqu’au vendredi 11 décembre pour trouver un accord sur le financement de..."
+ },
+ {
+  "id": "9e9c2b385017",
+  "titre": "Thiès : trois personnes visées après l’effondrement meurtrier d’un immeuble construit sans autorisation complète",
+  "lien": "https://www.leral.net/Thies-trois-personnes-visees-apres-l-effondrement-meurtrier-d-un-immeuble-construit-sans-autorisation-complete_a412695.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-08T23:07:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’enquête sur l’effondrement d’un bâtiment en construction au quartier Sud Stade met en évidence plusieurs irrégularité...",
+  "categories": [
+   "Fait divers"
+  ]
+ },
+ {
+  "id": "e08a1b85d203",
+  "titre": "Au Ghana, de nouveaux billets pour une nouvelle manière de raconter l'histoire nationale",
+  "lien": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261208-au-ghana-de-nouveaux-billets-pour-une-nouvelle-mani%C3%A8re-de-raconter-l-histoire-nationale",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-08T23:03:42+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "C'est une nouvelle série de billets pour le cedi ghanéen. Dénommée « Heritage », cette série, en circulation depuis le 1ᵉʳ décembre, a fait disparaître des billets les Big Six, les pères de l'indépendance, au profit de huit nouvelles personnalités. Cette série provoque déjà des polémiques.",
+  "categories": [
+   "Reportage Afrique"
+  ]
+ },
+ {
+  "id": "c880320504c7",
+  "titre": "La Tunisie tire les leçons des coupures d'électricité de l'été et prépare 2027",
+  "lien": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261208-la-tunisie-tire-les-le%C3%A7ons-des-coupures-d-%C3%A9lectricit%C3%A9-de-l-%C3%A9t%C3%A9-et-pr%C3%A9pare-2027",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-08T23:02:42+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Tunisie, après un été rythmé par les coupures d'électricité, les industriels ont démarré un dialogue avec les autorités pour tenter d'anticiper au mieux l'été 2027. Selon une étude réalisée par le Conseil des chambres mixtes auprès de 325 entreprises, la majorité d'entre elles ont connu des…",
+  "categories": [
+   "Afrique économie"
+  ]
+ },
+ {
+  "id": "5826ce7479cc",
+  "titre": "«Nous avons toujours été des nomades», souligne l'artiste anglo-nigérian Yinka Shonibare",
+  "lien": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261208-nous-avons-toujours-%C3%A9t%C3%A9-des-nomades-souligne-l-artiste-anglo-nig%C3%A9rian-yinka-shonibare",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-08T23:01:42+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Il est considéré comme une star en Angleterre, comme une référence au Nigeria, et il fait désormais partie des collections permanentes du musée du quai Branly. Le plasticien anglo-nigérian Yinka Shonibare a accepté de vendre au musée parisien l'une de ses œuvres les plus emblématiques, « Refugee…",
+  "categories": [
+   "Invité culture"
+  ]
+ },
+ {
+  "id": "e303a2f6514c",
+  "titre": "Tragédie de Bargny : Ndiassane appelle au recueillement et décrète deux jours de prières",
+  "lien": "https://www.leral.net/Tragedie-de-Bargny-Ndiassane-appelle-au-recueillement-et-decrete-deux-jours-de-prieres_a412694.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-08T23:01:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Profondément affecté par le drame survenu au large de Bargny, le khalife général des Khadres de Ndiassane invite les Sénégalai...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
   "id": "370d42b5db80",
   "titre": "Bassirou Diomaye Faye et António Guterres, les dessous d’une audience au sommet",
   "lien": "https://www.senenews.com/actualites/bassirou-diomaye-faye-et-antonio-guterres-les-dessous-dune-audience-au-sommet_608953.html",
@@ -16,6 +431,22 @@
    "Sénégal - Actualités",
    "Diomaye",
    "Guterres"
+  ]
+ },
+ {
+  "id": "9ff478eb8732",
+  "titre": "AIMF : le maire de Dakar, Abass Fall, élu vice-président à Casablanca",
+  "lien": "https://www.xibaaru.sn/aimf-le-maire-de-dakar-abass-fall-elu-vice-president-a-casablanca/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-08T23:00:07+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le maire de Dakar, Abass Fall, a été élu vice-président de l’Association internationale des maires francophones (AIMF), ce mardi 8 décembre 2026, à Casablanca, au Maroc. Son élection est intervenue lors de…",
+  "categories": [
+   "Politique"
   ]
  },
  {
@@ -172,6 +603,19 @@
    "Gambie",
    "Reinhard Lopotka"
   ]
+ },
+ {
+  "id": "1ec1e6a1b45a",
+  "titre": "Le trafic de drogue en Afrique de l’Ouest : une menace pour la paix et la sécurité",
+  "lien": "http://fr.africanews.com/2026/12/08/le-trafic-de-drogue-en-afrique-de-louest-une-menace-pour-la-paix-et-la-securite/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-08T22:42:52+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ce trafic constitue une source de revenus pour les groupes armés dans certaines parties du Sahel, favorise la corruption et affaiblit les institutions gouvernementales."
  },
  {
   "id": "b1ed4df179a7",
@@ -431,6 +875,22 @@
   ]
  },
  {
+  "id": "60f77e4f02f2",
+  "titre": "Ligue des champions : le PSG en petite forme à Aston Villa, le Barça gagne le choc contre City",
+  "lien": "https://www.france24.com/fr/sports/20261208-ligue-des-champions-le-psg-en-petite-forme-%C3%A0-aston-villa-le-bar%C3%A7a-gagne-le-choc-contre-city",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T22:13:35+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1). De son côté, le Bayern Munich a sombré contre le Slavia Prague (3-5) quand la…",
+  "categories": [
+   "Sports"
+  ]
+ },
+ {
   "id": "b8a184ace07f",
   "titre": "Conférence des Nations Unies sur l’eau : El Malick Ndiaye représente Ousmane Sonko à Abou Dhabi",
   "lien": "https://kewoulo.info/conference-des-nations-unies-sur-leau-el-malick-ndiaye-represente-ousmane-sonko-a-abou-dhabi/",
@@ -562,6 +1022,22 @@
    "Sénégal - Actualités",
    "SeneNews Sport",
    "sadio mané"
+  ]
+ },
+ {
+  "id": "ae2fbcbfb3a2",
+  "titre": "Décès d’Hypo Ngary : la ministre Djirèye Clotilde Coly rend hommage à une voix emblématique de l’arène",
+  "lien": "https://www.xibaaru.sn/deces-dhypo-ngary-la-ministre-djireye-clotilde-coly-rend-hommage-a-une-voix-emblematique-de-larene/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-08T22:00:34+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La disparition de Ndiaga Diongue, plus connu sous le nom d’Hypo Ngary, continue de susciter des réactions dans le monde de la lutte sénégalaise. La ministre de la Jeunesse et des Sports,…",
+  "categories": [
+   "Sports"
   ]
  },
  {
@@ -942,6 +1418,22 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Steven Cheung quittera ses fonctions au début de l’année prochaine pour rejoindre le secteur privé. Sous son impulsion, l’administration a adopté une stratégie de communication agressive, émaillée de provocations et très au fait des réseaux sociaux."
+ },
+ {
+  "id": "5f5803b4e309",
+  "titre": "Abu Dhabi : Diomaye reçoit le vice-président de la Banque mondiale",
+  "lien": "https://www.xibaaru.sn/abu-dhabi-diomaye-recoit-le-vice-president-de-la-banque-mondiale/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-08T21:00:59+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République, Bassirou Diomaye Diakhar Faye, a reçu en audience ce mardi à Abu Dhabi le vice-président de la Banque mondiale, Ousmane Diagana. Au cours de cette rencontre, le…",
+  "categories": [
+   "Politique"
+  ]
  },
  {
   "id": "da1b40fb3468",
@@ -4427,22 +4919,6 @@
   "extrait": "Dans le prolongement de l'ouverture de la Conférence des Nations Unies sur l'Eau, le chef d’Eta... www.pressafrik.com",
   "categories": [
    "Politique"
-  ]
- },
- {
-  "id": "39988c1695b0",
-  "titre": "Hypo Ngary n’est plus : La lutte sénégalaise perd l’une de ses voix connues",
-  "lien": "https://www.leral.net/Hypo-Ngary-n-est-plus-La-lutte-senegalaise-perd-l-une-de-ses-voix-connues_a412686.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-08T14:51:00+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le monde de la lutte sénégalaise est en deuil après l’annonce du décès de Hypo Ngary, de son vrai nom Ndiaga Diongue.",
-  "categories": [
-   "People"
   ]
  },
  {
@@ -75197,170 +75673,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "ÉLECTIONS AU SOUDAN DU SUD Moins de moyens pour l’ONU à l’approche du scrutin Passée de 28 à 18 sites opérationnels, la Mission des Nations unies au Soudan du Sud doit protéger les civils à l’approche d’un scrutin dont la tenue est annoncée pour le 11 février 2027. La persistance des affrontements…"
- },
- {
-  "id": "59294adbba27",
-  "titre": "Drame de Bargny : La CAP exprime sa profonde consternation et demande trois jours de deuil national",
-  "lien": "https://www.igfm.sn/drame-de-bargny-la-cap-exprime-sa-profonde-consternation-et-demande-trois-jours-de-deuil-national",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-12-02T00:04:48+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "d4dd4201cd74",
-  "titre": "Enquête parlementaire sur le foncier : Zones d’ombre autour de la cession d’un terrain à Mor Ngom dans le secteur de l’aéroport militaire",
-  "lien": "https://senego.com/enquete-parlementaire-sur-le-foncier-zones-dombre-autour-de-la-cession-dun-terrain-a-mor-ngom-dans-le-secteur-de-laeroport-militaire_2030472.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-01T23:58:53+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La Commission d’enquête parlementaire sur le patrimoine bâti de l’État a poursuivi ses travaux ce mardi 1er décembre 2026, sous la direction du député Momath Talla Ndao. Elle a entendu Gora Diagne, chef du Bureau du Cadastre de Ngor-Almadies, Amadou Diop, ancien chef du Bureau des Domaines de…",
-  "categories": [
-   "Assemblée nationale"
-  ]
- },
- {
-  "id": "b17efc5f73f7",
-  "titre": "Le Liban durcit sa position sur le Hezbollah, ses partisans bloquent des routes à Beyrouth",
-  "lien": "https://www.france24.com/fr/moyen-orient/20261201-le-liban-durcit-sa-position-sur-le-hezbollah-ses-partisans-bloquent-les-routes-%C3%A0-beyrouth",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-01T23:34:51+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le gouvernement libanais a intensifié la pression sur le Hezbollah. \"Le Conseil des ministres a décidé de renvoyer l'affaire des explosifs dits de Dahr el-Baïdar (saisis début octobre) devant le Conseil de justice\", a annoncé le ministre de l'Information Paul Morcos, mardi. Une décision condamnée…",
-  "categories": [
-   "Moyen-Orient"
-  ]
- },
- {
-  "id": "0d912d998e02",
-  "titre": "Drame de Bargny : l’APR impute la recrudescence de l’émigration clandestine à « deux années de promesses non tenues »",
-  "lien": "https://www.seneweb.com/fr/news/Actualites/drame-de-bargny-lapr-impute-la-recrudescence-de-lemigration-clandestine-a-deux-annees-de-promesses-non-tenues_n_999005259.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T23:33:46+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’Alliance pour la République (APR) réagit au naufrage meurtrier survenu au large de Bargny, dans le département de Rufisque."
- },
- {
-  "id": "6536bf6287c3",
-  "titre": "À Kédougou, deux sœurs nigérianes déférées, les victimes confiées à La Lumière",
-  "lien": "https://senego.com/a-kedougou-deux-soeurs-nigerianes-deferees-les-victimes-confiees-a-la-lumiere_2030471.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-01T23:33:19+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Deux sœurs nigérianes ont été déférées au parquet de Kédougou pour traite et proxénétisme présumés. Les deux jeunes femmes concernées ont été confiées à l’ONG La Lumière.",
-  "categories": [
-   "Faits Divers",
-   "Justice",
-   "Sénégal",
-   "Société",
-   "dnlt"
-  ]
- },
- {
-  "id": "d49e9cf56732",
-  "titre": "Kiiraay : le congrès fixé aux 15 et 16 janvier 2027",
-  "lien": "https://www.xibaaru.sn/kiiraay-le-congres-fixe-aux-15-et-16-janvier-2027/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-12-01T23:30:51+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le parti Kiiraay – Les Patriotes républicains tiendra son congrès les 15 et 16 janvier 2027. L’annonce a été faite par Bassirou Diomaye Faye, qui a déjà engagé les préparatifs en vue…",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "4d7782dcf0db",
-  "titre": "Le milliardaire américain Warren Buffett, grand oracle de la finance, est mort",
-  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-01T23:25:26+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Septième fortune mondiale selon Forbes, Warren Buffett \"s'est éteint paisiblement\" mardi à l'âge de 96 ans, selon un communiqué de son entreprise Berkshire Hathaway. Réputé pour ses investissements fructueux, il avait quitté ses fonctions de président en septembre pour devenir président émérite.",
-  "categories": [
-   "Amériques"
-  ]
- },
- {
-  "id": "7c162214cebe",
-  "titre": "Dispute conjugale à Colobane : une femme poignarde son mari avec un couteau",
-  "lien": "https://www.seneweb.com/fr/news/Societe/dispute-conjugale-a-colobane-une-femme-poignarde-son-mari-avec-un-couteau_n_999005258.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T23:23:58+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Alors que l'on n'a pas encore fini d'épiloguer sur le drame conjugal survenu dans le département de Bignona, où le maire Sagar Coly a été brûlé..."
- },
- {
-  "id": "8d59432e760e",
-  "titre": "Après l’hécatombe, Bargny gronde: Des manifestants pour réclamer le retour des rescapés qui est attendu ce mercredi",
-  "lien": "https://www.dakaractu.com/Apres-l-hecatombe-Bargny-gronde-Des-manifestants-pour-reclamer-le-retour-des-rescapes-qui-est-attendu-ce-mercredi_a278767.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-01T23:22:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La tension est montée d'un cran à Bargny ce mardi 1er décembre, quelques jours après le drame de la pirogue partie de la commune avec 314 personnes à bord. Calme jusqu'à 18 heures, la ville a vu des jeunes descendre dans la rue pour manifester et réclamer le retour des rescapés en Mauritanie. Selon…",
-  "categories": [
-   "Actu"
-  ]
- },
- {
-  "id": "912594867347",
-  "titre": "La «lettre ouverte» aux Français de Teddy Riner est «100% rédigée par l’IA», selon le logiciel Pangram",
-  "lien": "https://www.seneweb.com/fr/news/Actualites/la-lettre-ouverte-aux-francais-de-teddy-riner-est-100-redigee-par-lia-selon-le-logiciel-pangram_n_999005257.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T23:19:07+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Canard Enchaîné affirme qu’un texte publié en ouverture du nouveau site Internet du candidat a été généré par l’intelligence artificielle, ce que confirme le logiciel Pangram."
- },
- {
-  "id": "358497132802",
-  "titre": "Sénégal : Le gel des importations de bananes levé, après la commercialisation de 50 000 tonnes de production locale",
-  "lien": "https://www.seneweb.com/fr/news/Agriculture/senegal-le-gel-des-importations-de-bananes-leve-apres-la-commercialisation-de-50-000-tonnes-de-production-locale_n_999005256.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-01T23:13:31+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le gouvernement sénégalais a décidé de mettre fin au gel des importations de bananes à compter du 30 novembre 2026."
  }
 ]
