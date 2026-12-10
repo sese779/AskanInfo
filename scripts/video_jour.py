@@ -233,7 +233,8 @@ def lire_synthese(slug, regles):
     img = None
     if meta.get("photo"):
         img = illustration(ROOT, meta.get("photo"), meta.get("credit_photo"))
-    img = img or image_pour([meta["titre"]], regles)
+    img = img or image_pour([meta["titre"]], regles, None,
+                            [meta["titre"], meta.get("chapo"), texte.split("---", 2)[-1]])
     chemin = credit = None
     if img and img.get("type") != "logo":
         from urllib.parse import unquote

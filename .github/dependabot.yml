@@ -1,11 +1,18 @@
-# Propose automatiquement les mises à jour de sécurité des outils utilisés
+# Propose automatiquement les mises à jour des outils utilisés, une fois par mois,
+# regroupées en une seule PR par famille (bibliothèques Python, actions GitHub).
 version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
   - package-ecosystem: pip
     directory: /
     schedule:
       interval: monthly
+    groups:
+      python:
+        patterns: ["*"]

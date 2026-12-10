@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           ref: main
 
@@ -61,7 +61,7 @@ jobs:
           echo "wolof=$wolof" >> "$GITHUB_OUTPUT"
           echo "Nouvel épisode : $nouveau"
 
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         if: steps.verif.outputs.nouveau == 'oui'
         with:
           python-version: "3.12"
@@ -69,10 +69,10 @@ jobs:
       - name: Installer Piper et ffmpeg
         if: steps.verif.outputs.nouveau == 'oui'
         run: |
-          pip install -q piper-tts==1.8.0 PyYAML==6.0.3 Pillow==12.3.0
+          pip install -q piper-tts==1.8.0 PyYAML==6.0.4 Pillow==13.0.0
           command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         if: steps.verif.outputs.nouveau == 'oui'
         with:
           path: voix
@@ -87,7 +87,7 @@ jobs:
 
       # Voix wolof (vidéo wolof du soir) : installée seulement si une vidéo wolof est à faire.
       # En cas d'échec, le reste continue ; la vidéo wolof sera retentée au passage suivant.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         if: steps.verif.outputs.wolof == 'oui'
         with:
           path: ~/.cache/huggingface
