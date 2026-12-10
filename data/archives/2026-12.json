@@ -1,5 +1,119 @@
 [
  {
+  "id": "279298416c9b",
+  "titre": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher révèle un député démocrate",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-03T02:59:48+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après l’audition du patron de Nvidia, c’était au tour de Tim Teter, directeur juridique de l’entreprise, d’être entendu, mercredi 2 décembre, par les élus du Congrès américain. Les révélations issues de cet échange mettent dans l’embarras Jensen Huang, toujours plus embourbé dans ce scandale."
+ },
+ {
+  "id": "5baefb93788f",
+  "titre": "A bord du Mizukaze, seize écrivains français et japonais réunis pour créer un roman en commun",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/03/a-bord-du-mizukaze-seize-ecrivains-francais-et-japonais-reunis-pour-creer-un-roman-en-commun_6817738_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-03T02:30:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le livre, auquel a notamment participé Hervé Le Tellier, Prix Goncourt 2020, a été élaboré lors d’un long voyage ferroviaire et devrait sortir en avril 2027."
+ },
+ {
+  "id": "af27293e6797",
+  "titre": "La PODC réclame une journée de deuil national et relève 48,5 % de baisse aux Canaries",
+  "lien": "https://senego.com/la-podc-reclame-une-journee-de-deuil-national-et-releve-485-de-baisse-aux-canaries_2030906.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T02:30:07+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La PODC appelle à un deuil national pour les victimes de la migration irrégulière. Elle relève une baisse de 48,5 % des arrivées de Sénégalais aux Canaries.",
+  "categories": [
+   "Communiqués",
+   "Drame",
+   "Sénégal",
+   "Société",
+   "deuil national"
+  ]
+ },
+ {
+  "id": "8a1a98ffb5f3",
+  "titre": "Crise migratoire au Maroc et en Mauritanie : Dakar organise l’assistance de milliers de Sénégalais",
+  "lien": "https://www.leral.net/Crise-migratoire-au-Maroc-et-en-Mauritanie-Dakar-organise-l-assistance-de-milliers-de-Senegalais_a412466.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-03T02:29:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le gouvernement sénégalais a déclenché un dispositif d’urgence pour venir en aide à ses ressortissants en difficulté au Maroc e...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "eb3570d54d02",
+  "titre": "Drames de la migration irrégulière : la société civile demande une journée de recueillement national",
+  "lien": "https://www.leral.net/Drames-de-la-migration-irreguliere-la-societe-civile-demande-une-journee-de-recueillement-national_a412464.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-03T02:21:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Face à la multiplication des tragédies en mer, la Plateforme des Organisations de Développement Communautaire (PODC) interpell...",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "f3159069f2b5",
+  "titre": "Matam : un éclatement de pneu provoque un spectaculaire tonneau, deux blessés refusent les soins",
+  "lien": "https://www.leral.net/Matam-un-eclatement-de-pneu-provoque-un-spectaculaire-tonneau-deux-blesses-refusent-les-soins_a412463.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-03T02:12:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un accident de la circulation s’est produit à l’entrée de Matam, après l’éclatement d’un pneu d’une Peugeot 3008. Deux passager...",
+  "categories": [
+   "Fait divers"
+  ]
+ },
+ {
+  "id": "8c977922b3a9",
+  "titre": "Algérie-Sénégal : accord énergétique signé, Sonelgaz et Senelec discutent 100 MW",
+  "lien": "https://senego.com/algerie-senegal-accord-energetique-signe-sonelgaz-et-senelec-discutent-100-mw_2030897.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T02:06:15+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’Algérie et le Sénégal ont signé un accord de coopération énergétique. Sonelgaz et Senelec discutent de centrales totalisant 100 MW, sans site ni technologie précisés.",
+  "categories": [
+   "Afrique",
+   "Diplomatie",
+   "Énergie",
+   "Sénégal",
+   "Algérie"
+  ]
+ },
+ {
   "id": "d98d5bedfa2d",
   "titre": "Haïti : les autorités lancent une nouvelle opération à Carrefour, une commune aux mains des gangs",
   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261203-haiti-carrefour-nouvelle-operation-gangs-police-armee-salvador",
