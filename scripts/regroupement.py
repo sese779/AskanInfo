@@ -142,6 +142,8 @@ def lire_images(racine):
         for champ in ("mots_cles", "tous_les_mots"):
             v = r.get(champ) or []
             v = [v] if isinstance(v, str) else v
+            # une case par mot, ou plusieurs mots dans une case séparés par une virgule ou un +
+            v = [m for c in v for m in re.split(r"[,+;]", str(c))]
             listes.append([_phrase(c) for c in v if _phrase(c)])
         cles, tous = listes
         secours = str(r.get("secours_rubrique") or "").strip()
