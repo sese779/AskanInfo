@@ -16,6 +16,57 @@
   ]
  },
  {
+  "id": "04fc0dec59fd",
+  "titre": "RDC : 10 choses à savoir sur Johnny Luboya, le nouveau chef de la maison militaire de Félix Tshisekedi",
+  "lien": "https://www.jeuneafrique.com/1869735/politique/rdc-10-choses-a-savoir-sur-johnny-luboya-le-nouveau-chef-de-la-maison-militaire-de-felix-tshisekedi/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-10T12:27:06+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien gouverneur de l’Ituri, qui entretenait des relations tendues avec l’Ouganda, hérite d’un poste stratégique en pleine offensive des rebelles."
+ },
+ {
+  "id": "9dba5fa154a1",
+  "titre": "Diomaye Faye : Kiiraay doit convaincre sur l’emploi et le pouvoir d’achat",
+  "lien": "https://senego.com/diomaye-faye-kiiraay-doit-convaincre-sur-lemploi-et-le-pouvoir-dachat_2033460.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-10T11:28:59+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après sa rupture avec Pastef, Bassirou Diomaye Faye veut installer Kiiraay dans la mouvance patriotique. Le parti devra convaincre sur l’emploi et le pouvoir d’achat.",
+  "categories": [
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "Kiiraay"
+  ]
+ },
+ {
+  "id": "ec304e869ed0",
+  "titre": "Tambacounda : Quatre morts sur les routes en 24 heures",
+  "lien": "https://www.senenews.com/actualites/tambacounda-quatre-morts-sur-les-routes-en-24-heures_609132.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-10T11:25:59+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La sécurité routière reste un sujet d'inquiétude majeure dans la région de Tambacounda. Deux accidents mortels se sont produits hier, mercredi 9 décembre, s'ajoutant à deux autres drames enregistrés la veille, portant à quatre le bilan des décès sur les routes de la zone en 24 heures. Une hécatombe…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "tambacounda"
+  ]
+ },
+ {
   "id": "fa791a9e0a84",
   "titre": "Nigéria : la commission électorale teste son dispositif technologique",
   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-nig%C3%A9ria-la-commission-%C3%A9lectorale-teste-son-dispositif-technologique",
@@ -29,6 +80,19 @@
   "extrait": "🇳🇬 Avant le scrutin du 16 janvier, le Nigeria teste son matériel électoral malgré l'insécurité dans certaines localités. À Tutungo, village meurtri par les conflits et les déplacements de populations, la commission électorale a organisé une simulation grandeur nature."
  },
  {
+  "id": "f934acdd8f00",
+  "titre": "REPLAY : le discours d'Emmanuel Macron à l'occasion des 150 ans des l'École de Guerre",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-le-discours-d-emmanuel-macron-%C3%A0-l-occasion-des-150-ans-des-l-%C3%A9cole-de-guerre",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-10T11:20:54+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Revivez la prise de parole du président français Emmanuel Macron qui s'est adressé aux officiers ce jeudi 10 décembre 2026 à l'occasion des 150 ans de l'École de Guerre."
+ },
+ {
   "id": "1ad757c3f09c",
   "titre": "Football en RD Congo : deux décès relancent le débat sur le suivi médical",
   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-football-en-rd-congo-deux-d%C3%A9c%C3%A8s-relancent-le-d%C3%A9bat-sur-le-suivi-m%C3%A9dical",
@@ -40,6 +104,19 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine. Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des…"
+ },
+ {
+  "id": "8888c0937cee",
+  "titre": "France : Marine Le Pen peut-elle convaincre Alger de renouer le dialogue ?",
+  "lien": "http://fr.africanews.com/2026/12/10/france-marine-le-pen-peut-elle-convaincre-alger-de-renouer-le-dialogue/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-10T11:17:45+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À quelques mois de la présidentielle de 2027, la candidate du Rassemblement national se dit prête à normaliser les relations avec l'Algérie"
  },
  {
   "id": "4b9eb90edc60",
@@ -69,6 +146,19 @@
   "categories": [
    "Afrique"
   ]
+ },
+ {
+  "id": "17754f59a40a",
+  "titre": "L'Ukraine aura besoin de 900 milliards de dollars pour sa sécurité post-conflit",
+  "lien": "http://fr.africanews.com/2026/12/10/lukraine-aura-besoin-de-900-milliards-de-dollars-pour-sa-securite-post-conflit/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-10T11:14:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le pays pourra compter sur ses alliées occidentaux pour réunir cette somme astronomique."
  },
  {
   "id": "c65018476ed8",
@@ -133,6 +223,19 @@
   ]
  },
  {
+  "id": "cd998fcb0442",
+  "titre": "France : une Algérienne poursuit l'écrivain Kamel Daoud pour plagiat",
+  "lien": "http://fr.africanews.com/2026/12/10/france-le-proces-pour-plagiat-de-kamel-daoud-ouvert-a-paris/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-10T11:08:34+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Saâda Arbane accuse Kamel Daoud d’avoir utilisé les expériences de la guerre civile algérienne des années 1990 qu’elle lui avait confiées lors de séances avec son épouse, psychothérapeute, pour écrire son roman « Houthis » qui a remporté le Prix Goncourt 2024."
+ },
+ {
   "id": "4b8760364812",
   "titre": "Émigration clandestine : Serigne Babacar Sy Mansour appelle dirigeants et citoyens à leurs responsabilités",
   "lien": "https://www.seneweb.com/fr/news/Societe/emigration-clandestine-serigne-babacar-sy-mansour-appelle-dirigeants-et-citoyens-a-leurs-responsabilites_n_999006039.html",
@@ -146,6 +249,19 @@
   "extrait": "Face à la multiplication des drames liés à l’émigration irrégulière et aux difficultés sociales que traverse le pays, le khalife général des tidianes, Serigne Babacar Sy Mansour..."
  },
  {
+  "id": "df90462545fc",
+  "titre": "Liban : le Hezbollah joue-t-il sa survie ?",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-liban-le-hezbollah-joue-t-il-sa-survie",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-10T11:06:04+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Hezbollah multiplie les manifestations et les blocages routiers à Beyrouth pour protester contre les procédures judiciaires visant le mouvement et contre la volonté du gouvernement libanais de le désarmer. Face à la fermeté du président Joseph Aoun et aux pressions de l'Iran, cette confrontation…"
+ },
+ {
   "id": "06dd82011b54",
   "titre": "Radioprotection",
   "lien": "https://www.enqueteplus.com/content/radioprotection",
@@ -157,6 +273,19 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Radioprotection L’utilisation des rayonnements ionisants gagne du terrain au Sénégal. Dans les hôpitaux, les mines, l’industrie pétrolière ou encore les activités de recherche, les applications civiles du nucléaire se multiplient. Mais cette évolution pose une question essentielle : celle de la…"
+ },
+ {
+  "id": "dc069e2de1af",
+  "titre": "À New York, une boule à neige géante tourne en dérision les liens Trump-Epstein",
+  "lien": "http://fr.africanews.com/2026/12/10/a-new-york-une-boule-a-neige-geante-tourne-en-derision-les-liens-trump-epstein/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-10T11:03:40+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une boule à neige géante de Noël représentant Donald Trump et le délinquant sexuel condamné Jeffrey Epstein est apparue à Times Square, à New York, le mercredi 9 décembre 2026. L'installation satirique souligne l'ancienne association du président américain avec Epstein."
  },
  {
   "id": "6f9399f0c1a8",
@@ -317,6 +446,19 @@
   "categories": [
    "Politique"
   ]
+ },
+ {
+  "id": "23640ff53711",
+  "titre": "Sénégal : 194 migrants secourus au large de Dakar sur la route des Canaries",
+  "lien": "http://fr.africanews.com/2026/12/10/senegal-194-migrants-secourus-au-large-de-dakar-sur-la-route-des-canaries/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-10T10:49:56+00:00",
+  "rubrique": "Diaspora",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La marine sénégalaise a porté secours à 194 migrants au large de Dakar, alors qu’ils tentaient de rejoindre les îles Canaries par la dangereuse route de l’Atlantique. Cette nouvelle opération de sauvetage intervient dans un contexte de multiplication des départs depuis les côtes ouest-africaines."
  },
  {
   "id": "d31041ee81d5",
@@ -684,6 +826,22 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "La sécurité routière reste un sujet d’inquiétude majeure dans la région de Tambacounda."
+ },
+ {
+  "id": "fb9a5137d106",
+  "titre": "« Aidez-moi ! » : les cris d’une passagère déclenchent une course-poursuite à travers Dakar.",
+  "lien": "https://www.leral.net/Aidez-moi--les-cris-d-une-passagere-declenchent-une-course-poursuite-a-travers-Dakar_a412837.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-10T10:24:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dans la nuit du 7 au 8 décembre, des policiers du commissariat de la Médina en service sur la Corniche remarquent un véhicul...",
+  "categories": [
+   "Fait divers"
+  ]
  },
  {
   "id": "9ece98fa67b9",
@@ -74170,173 +74328,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Dette publique et négociations avec le FMI La Chine et la France, les deux principaux créanciers bilatéraux du Sénégal, coprésident le comité formé la semaine dernière, selon deux des sources interrogées par Reuters. Le comité doit négocier avec Dakar les modalités de traitement de la dette…"
- },
- {
-  "id": "4d31a7a1668f",
-  "titre": "Fanta Samira quitte la TFM après six ans et écrit : « le respect n’est plus servi »",
-  "lien": "https://senego.com/fanta-samira-quitte-la-tfm-apres-six-ans-et-ecrit-le-respect-nest-plus-servi_2031065.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-03T11:31:18+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Fanta Samira quitte la TFM après une collaboration entamée en octobre 2020. Elle remercie les équipes du Groupe Futurs Médias et évoque une décision difficile.",
-  "categories": [
-   "Divertissement",
-   "People",
-   "Sénégal",
-   "Fanta Samira",
-   "Groupe Futurs Médias"
-  ]
- },
- {
-  "id": "36a5acdae64a",
-  "titre": "Ulrich Siegmund parade à Bruxelles, sans attendre d’avoir été élu le premier ministre-président d’extrême droite d’un Land allemand",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/03/ulrich-siegmund-parade-a-bruxelles-sans-attendre-d-avoir-ete-elu-le-premier-ministre-president-d-extreme-droite-d-un-land-allemand_6817870_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-03T11:30:08+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Deux jours après la publication d’une enquête par le gendarme européen des partis politiques, dénonçant les propos racistes de mouvements affiliés au même groupe que l’AfD au Parlement européen, le vainqueur des élections de Saxe Anhalt est venu voir des parlementaires et des investisseurs en…"
- },
- {
-  "id": "5af863f004ed",
-  "titre": "Affaire Adji Sarr : Ousmane Sonko prend de nouveau la parole, plus de trois ans après",
-  "lien": "https://www.senenews.com/actualites/affaire-adji-sarr-ousmane-sonko-prend-de-nouveau-la-parole-plus-de-trois-ans-apres_608496.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-03T11:29:15+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ousmane Sonko revient à la charge sur l’affaire Adji Sarr. Dans un entretien accordé au quotidien américain The New York Times, le président de l’Assemblée nationale sénégalaise est revenu sur les poursuites judiciaires qui l’avaient visé dans le dossier du salon de massage Sweet Beauté. Il a de…",
-  "categories": [
-   "Politique",
-   "Sénégal - Actualités",
-   "Sonko"
-  ]
- },
- {
-  "id": "dbf52f55c487",
-  "titre": "Lamb – Sanctions financières : Balla Gaye perd 2 millions de FCFA, Ada Fass 60.000 FCFA !",
-  "lien": "https://wiwsport.com/2026/12/03/lamb-sanctions-financieres-balla-gaye-perd-2-millions-de-fcfa-ada-fass-60-000-fcfa/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-12-03T11:29:07+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Pour avoir enfreint les règles en vigueur, Balla Gaye 2 et Ada Fass ont été sanctionné financièrement par la Fédération Sénégalaise de lutte (FSL) à l’issue de leur combat du 29 novembre dernier. Balla Gaye 2 perd deux fois ! En effet après avoir perdu dans l’enceinte avec cette…",
-  "categories": [
-   "Lamb"
-  ]
- },
- {
-  "id": "f0e64f941b4b",
-  "titre": "Le Liban en images, la colère des soutiens du Hezbollah après une décision du gouvernement",
-  "lien": "https://www.lemonde.fr/international/video/2026/12/03/le-liban-en-images-la-colere-des-soutiens-du-hezbollah-apres-une-decision-du-gouvernement_6817869_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-03T11:28:41+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le gouvernement libanais a décidé de renvoyer des membres du mouvement armé devant le Conseil de justice, une instance judiciaire exceptionnelle, pour transport d’armes. Une décision sans précédent, contestée par le groupe chiite."
- },
- {
-  "id": "b2946140bf81",
-  "titre": "Modou Lô et Ciryl Gane échangent des techniques lors d’une séance de lutte conviviale",
-  "lien": "https://www.senenews.com/actualites/sport/lamb-sport/modou-lo-et-ciryl-gane-sentrainent-ensemble-le-choc-des-titans-de-la-lutte-et-du-mma_608495.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-03T11:28:39+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le lutteur sénégalais Modou Lô et le champion français de MMA Ciryl Gane se sont retrouvés autour d'une séance de lutte. Sur les images, les deux sportifs échangent quelques prises dans une ambiance conviviale. Une rencontre qui permet au combattant de MMA de découvrir de plus près les techniques…",
-  "categories": [
-   "Lamb",
-   "Sénégal - Actualités",
-   "Ciryl Gane",
-   "Modou lo"
-  ]
- },
- {
-  "id": "f0747deef05a",
-  "titre": "Dans le New York Times : Sonko rompt le silence et charge la gestion de Diomaye Faye",
-  "lien": "https://senego.com/dans-le-new-york-times-sonko-rompt-le-silence-et-charge-la-gestion-de-diomaye-faye_2031059.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-03T11:27:28+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Dans un entretien accordé au quotidien américain The New York Times et publié ce mercredi, l’ancien Premier ministre et président de l’Assemblée nationale, Ousmane Sonko, revient sur la fracture politique qui l’oppose au chef de l’État. Entre accusations de violation de la Constitution, désaccord…",
-  "categories": [
-   "Actualités",
-   "Politique",
-   "Vedette",
-   "différends",
-   "Rupture"
-  ]
- },
- {
-  "id": "aa8b4602e52d",
-  "titre": "Présidentielle en Gambie : Ousainou Darboe affiche sa confiance et promet des réformes",
-  "lien": "https://emedia.sn/presidentielle-en-gambie-ousainou-darboe-affiche-sa-confiance-et-promet-des-reformes/",
-  "source": "Emedia",
-  "site_source": "https://emedia.sn",
-  "date": "2026-12-03T11:27:21+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le candidat à l’élection présidentielle gambienne, Ousainou Darboe, président de l’United Democratic Party (UDP), affiche sa confiance quant à ses chances de battre le président sortant Adama Barrow. À la tête de la coalition « Gambia For5 Coalition », qui regroupe plusieurs partis politiques et…",
-  "categories": [
-   "A L'INSTANT",
-   "ACTUALITÉS",
-   "UNE",
-   "Gambie",
-   "présidentielle"
-  ]
- },
- {
-  "id": "2c90b99db89e",
-  "titre": "EN DIRECT, guerre en Ukraine : la Russie a de nouveau attaqué des villes et des sites énergétiques, ainsi qu’un centre commercial à Kiev, où 4 personnes ont été tuées",
-  "lien": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-la-russie-a-de-nouveau-attaque-des-villes-et-des-sites-energetiques-ainsi-qu-un-centre-commercial-a-kiev-ou-4-personnes-ont-ete-tuees_6816226_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-03T11:26:22+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le premier ministre ukrainien, Serhi Koretsky, a annoncé que des bombardements russes à l’aide de bombes aériennes guidées avaient touché Zaporijia, des ponts enjambant le Dniepr, et la ville de Kharkiv. Au total, au moins cinq personnes ont été tuées et 11 autres, blessées."
- },
- {
-  "id": "ed0bf8ed1b4b",
-  "titre": "​Sécurisation foncière au Sénégal: 138 communes modernisées en cinq ans",
-  "lien": "https://www.pressafrik.com/​Securisation-fonciere-au-Senegal-138-communes-modernisees-en-cinq-ans_a315485.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-03T11:26:00+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Programme de coopération et d’appui à la sécurisation foncière a contribué à la modernisation e... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
  }
 ]
