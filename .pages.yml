@@ -187,7 +187,11 @@ content:
         list: true
         fields:
           - name: mots_cles
-            label: "Mots-clés (ex. JOJ, Lions, Assemblée nationale) ; facultatif pour une photo de secours"
+            label: "Mots-clés (OU) : un seul suffit, cherché dans le titre uniquement (ex. JOJ, Lions, Assemblée nationale) ; facultatif"
+            type: string
+            list: true
+          - name: tous_les_mots
+            label: "Tous ces mots (ET) : la photo s'affiche seulement si l'article contient TOUS ces mots, dans le titre, le chapô ou le texte. Un mot par case, ou plusieurs séparés par une virgule (ex. Abass Fall, maire de Dakar). Prioritaire sur les mots-clés ; facultatif"
             type: string
             list: true
           - name: secours_rubrique

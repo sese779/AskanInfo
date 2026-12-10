@@ -122,8 +122,15 @@ def illustration(racine, image, credit, type_="photo"):
     return {"image": quote(image), "credit": credit, "type": "logo" if type_ == "logo" else "photo"}
 
 
+def _phrase(texte):
+    """Texte normalisé, mots séparés par des espaces, pour chercher des mots entiers."""
+    return re.sub(r"[^a-z0-9]+", " ", normaliser(str(texte))).strip()
+
+
 def lire_images(racine):
-    """images.yaml -> liste de règles valides {mots, image, type, credit}."""
+    """images.yaml -> liste de règles valides {mots, tous, secours, image, type, credit}.
+    mots_cles : un seul suffit, cherché dans le titre ;
+    tous_les_mots : tous doivent être présents, cherchés dans le titre, le chapô et le texte."""
     f = racine / "images.yaml"
     if not f.exists():
         return []
@@ -131,24 +138,38 @@ def lire_images(racine):
     for r in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("images") or []:
         if not isinstance(r, dict) or r.get("actif") is False:
             continue
-        cles = r.get("mots_cles") or []
-        cles = [cles] if isinstance(cles, str) else cles
-        cles = [normaliser(c).strip() for c in cles if str(c).strip()]
+        listes = []
+        for champ in ("mots_cles", "tous_les_mots"):
+            v = r.get(champ) or []
+            v = [v] if isinstance(v, str) else v
+            # une case par mot, ou plusieurs mots dans une case séparés par une virgule ou un +
+            v = [m for c in v for m in re.split(r"[,+;]", str(c))]
+            listes.append([_phrase(c) for c in v if _phrase(c)])
+        cles, tous = listes
         secours = str(r.get("secours_rubrique") or "").strip()
         img = illustration(racine, r.get("image"), r.get("credit"), r.get("type"))
-        if not (img and (cles or secours)):
+        if not (img and (cles or tous or secours)):
             print(f"  ! images.yaml : règle ignorée (image absente, crédit ou mots-clés manquants) : {r.get('image') or r}")
             continue
-        regles.append({"mots": cles, "secours": secours, **img})
+        regles.append({"mots": cles, "tous": tous, "secours": secours, **img})
     return regles
 
 
-def image_pour(titres, regles, rubrique=None):
-    """Image du premier mot-clé trouvé ; à défaut, la photo de secours de la rubrique."""
-    texte = " " + " ".join(re.sub(r"[^a-z0-9]+", " ", normaliser(t)) for t in titres) + " "
+def image_pour(titres, regles, rubrique=None, complet=None):
+    """Photo d'un article, dans cet ordre :
+    1. une règle « tous les mots » dont chaque mot est dans le titre, le chapô ou le texte
+       (complet) : la plus précise, donc prioritaire ;
+    2. une règle « mots-clés » dont un mot est dans le titre ;
+    3. la photo de secours de la rubrique."""
+    if complet:
+        plein = " " + " ".join(_phrase(t) for t in complet if t) + " "
+        for r in regles:
+            if r.get("tous") and all(f" {m} " in plein for m in r["tous"]):
+                return r
+    texte = " " + " ".join(_phrase(t) for t in titres if t) + " "
     for r in regles:
         for c in r["mots"]:
-            if f" {re.sub(r'[^a-z0-9]+', ' ', c).strip()} " in texte:
+            if f" {c} " in texte:
                 return r
     if rubrique:
         return next((r for r in regles if r.get("secours") == rubrique), None)
@@ -177,10 +198,13 @@ def sujets(items, contenus, regles, maintenant, nb_une=5, heures=36):
         # mots-clés des photos : cherchés dans le titre affiché seulement (celui de la synthèse,
         # sinon celui de la tête du sujet), pas dans les autres titres ni dans le chapô
         titres = [synthese["titre"] if synthese else un_par_media[0]["titre"]]
+        # « tous les mots » : la synthèse entière, sinon les titres et extraits du sujet
+        complet = ([synthese["titre"], synthese.get("chapo"), synthese.get("texte")] if synthese
+                   else [t for i in g for t in (i["titre"], i.get("extrait"))])
         return {"tete": un_par_media[0], "autres": un_par_media[1:], "tous": g, "nb_medias": len(un_par_media),
                 "nb_principaux": len(principaux), "secondaire": not principaux,
                 "rubrique": g[0]["rubrique"], "synthese": synthese,
-                "image": (synthese or {}).get("photo") or image_pour(titres, regles, g[0]["rubrique"])}
+                "image": (synthese or {}).get("photo") or image_pour(titres, regles, g[0]["rubrique"], complet)}
 
     # les groupes qui renvoient à la même synthèse parlent du même événement : on les réunit,
     # pour ne pas afficher deux fois la même synthèse (et la même photo) à l'accueil

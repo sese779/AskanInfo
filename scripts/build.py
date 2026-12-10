@@ -159,6 +159,7 @@ def lire_contenus(dossier, type_):
             "date_fr": date_fr(date),
             "slug": f.stem,
             "html": nettoyer_html(markdown.markdown(m.group(2), extensions=["extra"]), type_),
+            "texte": m.group(2),
         })
     return contenus
 
@@ -414,7 +415,7 @@ def main():
         preparer_photo(r, ROOT, OUT)
     for c in a_la_une:
         preparer_photo(c["photo"], ROOT, OUT)
-        c["illustration"] = c["photo"] or image_pour([c["titre"]], regles, c["rubrique"])
+        c["illustration"] = c["photo"] or image_pour([c["titre"]], regles, c["rubrique"], [c["titre"], c["chapo"], c["texte"]])
     items.sort(key=lambda i: i["date"], reverse=True)
     recents = items[:400]
     maintenant = parse_date(recents[0]["date"]) if recents else datetime.now(timezone.utc)
