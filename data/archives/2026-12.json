@@ -1,5 +1,128 @@
 [
  {
+  "id": "33362b4abecb",
+  "titre": "Soudan du Sud : l’opposition menace de boycotter les élections générales",
+  "lien": "http://fr.africanews.com/2026/12/03/soudan-du-sud-lopposition-menace-de-boycotter-les-elections-generales/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-03T06:05:22+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une coalition de partis dénonce les frais d'inscription fixés par la Commission électorale nationale, qu'elle juge excessifs."
+ },
+ {
+  "id": "ea816b678169",
+  "titre": "Dakhla : 2 800 Sénégalais, majoritairement de Bargny, attendent leur rapatriement",
+  "lien": "http://www.ndarinfo.com/Dakhla-2-800-Senegalais-majoritairement-de-Bargny-attendent-leur-rapatriement_a47409.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-03T06:05:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Quelque 2 800 Sénégalais, majoritairement originaires de Bargny, sont hébergés dans trois centres d'accueil de la région d...",
+  "categories": [
+   "Actualité nationale"
+  ]
+ },
+ {
+  "id": "9821ba4badd4",
+  "titre": "Émoi à Bambey : le corps d’un nouveau-né exhumé dans une concession",
+  "lien": "https://www.seneweb.com/fr/news/Actualites/emoi-a-bambey-le-corps-dun-nouveau-ne-exhume-dans-une-concession_n_999005392.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-03T06:04:12+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un bébé a été exhumé dans une concession à Bambey. L’affaire secoue le quartier Keur Secourra."
+ },
+ {
+  "id": "82f5815e3887",
+  "titre": "La Matinale Senego : Hakimi sacré, Tahirou Sarr réagit au drame de Bargny",
+  "lien": "https://senego.com/la-matinale-senego-hakimi-sacre-tahirou-sarr-reagit-au-drame-de-bargny_2030959.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T06:03:21+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Bonjour et bienvenue dans la matinale de Senego du jeudi 03 décembre 2026. Au menu de cette nuit : les distinctions des CAF Awards à Lagos, les réactions après le naufrage de Bargny et les initiatives politiques qui s’accélèrent au Sénégal. Les trois sujets principaux Achraf Hakimi a remporté le…",
+  "categories": [
+   "Actualités",
+   "La Matinale",
+   "Sénégal",
+   "Vedette",
+   "Vidéos"
+  ]
+ },
+ {
+  "id": "c1b8aa1b7faf",
+  "titre": "Comment vivre sans les GAFAM",
+  "lien": "https://www.rfi.fr/fr/podcasts/8-milliards-de-voisins/20261203-comment-vivre-sans-les-gafam",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2026-12-03T06:00:43+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’omniprésence et l’omnipotence des GAFAM (Google, Apple, Facebook, Amazon, Microsoft) dans notre vie quotidienne semblent de plus en plus contestées aujourd’hui.",
+  "categories": [
+   "8 milliards de voisins"
+  ]
+ },
+ {
+  "id": "ad64c892297f",
+  "titre": "CAN Beach-Soccer : un dirigeant marocain victime d’un vol à Saly",
+  "lien": "https://www.seneweb.com/fr/news/Sport/can-beach-soccer-un-dirigeant-marocain-victime-dun-vol-a-saly_n_999005391.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-03T05:55:03+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un membre de la délégation marocaine, Khadim Skhoun, directeur de l’équipe nationale de Beach-Soccer, a été victime d’un vol à Saly..."
+ },
+ {
+  "id": "f68c42b5da02",
+  "titre": "Marine nationale : une pirogue de 165 migrants dont 23 enfants interceptée au large du Sénégal",
+  "lien": "http://www.ndarinfo.com/Marine-nationale-une-pirogue-de-165-migrants-dont-23-enfants-interceptee-au-large-du-Senegal_a47408.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-03T05:47:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une pirogue partie de Tanji, en Gambie, avec 165 candidats à l'émigration à bord, dont 23 enfants, a été interceptée par la Marin...",
+  "categories": [
+   "Actualité nationale"
+  ]
+ },
+ {
+  "id": "ab431f5b6037",
+  "titre": "Ministère de la Justice du Sénégal : CPI : À La Haye, le Sénégal monte au créneau pour défendre l’indépendance",
+  "lien": "https://www.leral.net/Ministere-de-la-Justice-du-Senegal-CPI-A-La-Haye-le-Senegal-monte-au-creneau-pour-defendre-l-independance_a412468.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-03T05:31:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Document publié par Ministère de la Justice du Sénégal, daté du mercredi 2 décembre 2026.",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
   "id": "8be79dd2a973",
   "titre": "« Ça risque d’être la plus grande épidémie d’Ebola jamais observée » : des modélisations alertent sur une contagion régionale en Afrique",
   "lien": "https://www.lemonde.fr/planete/article/2026/12/03/ca-risque-d-etre-la-plus-grande-epidemie-d-ebola-jamais-observee-des-modelisations-alertent-sur-une-contagion-regionale-en-afrique_6817824_3244.html",
