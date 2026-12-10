@@ -9,7 +9,7 @@ importants du moment.
 
 Le propriétaire règle certains paramètres dans `redaction.yaml` (menu « Rédaction (agent) »
 de Pages CMS). **Lis-le au début de chaque passage** ; ses valeurs remplacent les nombres
-écrits ci-dessous (nombre de synthèses, sources minimum, longueurs, sujet diaspora,
+écrits ci-dessous (nombre de synthèses, sources minimum, longueurs, sujet diaspora, sujet monde,
 récapitulatif du lundi, podcast). Une valeur absente ou hors des limites notées dans le
 fichier : garde la valeur par défaut de ces consignes. `rubriques_prioritaires` sert
 seulement à départager des sujets d'importance égale ; `sujets_a_eviter` est une liste
@@ -40,7 +40,11 @@ journée. Valeurs invalides ou plus de 3 passages : ne change rien et signale-le
    `content/syntheses/` (regarde les liens déjà cités dans les en-têtes).
 4. Choisis au maximum **5 sujets**, les plus importants. Si un sujet sur la
    **vie des Sénégalais à l'étranger** (hors drame migratoire) est couvert par
-   au moins 2 sources, retiens-en un par jour. Lance un sous-agent par
+   au moins 2 sources, retiens-en un par jour. De même, retiens chaque jour **un sujet
+   international** (rubrique Monde, hors Afrique) quand un événement majeur est couvert par
+   au moins 2 sources principales (RFI, France 24, Le Monde…) : de préférence un sujet qui
+   touche le Sénégal, l'Afrique ou la diaspora (diplomatie, économie, migrations, prix).
+   Ces deux sujets comptent dans le maximum. Lance un sous-agent par
    sujet, en parallèle, avec ces consignes et la liste des articles du sujet.
 5. Chaque sous-agent écrit un fichier `content/syntheses/AAAA-MM-JJ-titre-court.md`
    (modèle : `modeles/synthese.md`).

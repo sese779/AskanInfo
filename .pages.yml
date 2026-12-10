@@ -282,6 +282,10 @@ content:
         label: "Un sujet « Sénégalais à l'étranger » par jour quand il existe"
         type: boolean
         default: true
+      - name: sujet_monde_quotidien
+        label: "Un sujet international (rubrique Monde) par jour quand il existe"
+        type: boolean
+        default: true
       - name: senegalais_du_week_end
         label: "Synthèse du lundi « Les Sénégalais du week-end »"
         type: boolean

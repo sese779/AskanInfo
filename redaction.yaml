@@ -16,6 +16,7 @@ rubriques_prioritaires: []      # rubriques à privilégier à importance égale
 sujets_a_eviter: []             # mots-clés de sujets à ne pas traiter (ex. un feuilleton people)
 
 sujet_diaspora_quotidien: true  # un sujet « vie des Sénégalais à l'étranger » par jour s'il existe
+sujet_monde_quotidien: true     # un sujet international (rubrique Monde) par jour s'il existe
 senegalais_du_week_end: true    # synthèse du lundi matin sur les joueurs à l'étranger
 joueurs_minimum: 3              # joueurs concernés pour l'écrire (2 à 6)
 
