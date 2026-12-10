@@ -210,3 +210,19 @@ images:
     credit: AN
     source: "Photo : fb"
     actif: true
+  - mots_cles:
+      - Abass Fall
+      - Maire de Dakar
+    image: /static/images/img_2_1796842186261.jpg
+    type: photo
+    credit: "Photo : fb"
+    actif: true
+  - mots_cles:
+      - Ahmadou Alhaminou Mohamed Lô
+      - Ahmadou Alhaminou Lô
+      - Premier ministre du Sénégal
+      - Premier ministre du Senegal
+    image: /static/images/IMG_6153.jpeg
+    type: photo
+    credit: "Photo : wiki"
+    actif: true

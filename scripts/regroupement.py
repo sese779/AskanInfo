@@ -169,13 +169,14 @@ def sujets(items, contenus, regles, maintenant, nb_une=5, heures=36):
                 vus.add(i["source"])
                 un_par_media.append(i)
         synthese = next((synthese_par_lien[i["lien"]] for i in g if i["lien"] in synthese_par_lien), None)
-        # tous les titres du sujet, plus le titre et le chapô de la synthèse
-        titres = [i["titre"] for i in g] + ([synthese["titre"], synthese.get("chapo") or ""] if synthese else [])
         # la tête du sujet : de préférence un média principal
         principaux = [i for i in un_par_media if not i.get("secondaire")]
         if principaux and principaux[0] is not un_par_media[0]:
             un_par_media.remove(principaux[0])
             un_par_media.insert(0, principaux[0])
+        # mots-clés des photos : cherchés dans le titre affiché seulement (celui de la synthèse,
+        # sinon celui de la tête du sujet), pas dans les autres titres ni dans le chapô
+        titres = [synthese["titre"] if synthese else un_par_media[0]["titre"]]
         return {"tete": un_par_media[0], "autres": un_par_media[1:], "tous": g, "nb_medias": len(un_par_media),
                 "nb_principaux": len(principaux), "secondaire": not principaux,
                 "rubrique": g[0]["rubrique"], "synthese": synthese,
