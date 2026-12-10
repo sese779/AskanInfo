@@ -44,31 +44,33 @@ def calque(texte_haut=None, sous_titre=None, credit=None, grand=None, date=None)
     """Tout ce qui ne bouge pas : marque, grand texte, date, sous-titre, crédit photo."""
     c = Image.new("RGBA", (L, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(c)
+    pay = L > H   # format paysage (YouTube) : autre mise en page
+    haut_deg, bas_deg = (220, 500) if pay else (300, 900)
     # dégradé sombre en haut et en bas pour la lisibilité
-    for y in range(0, 300):
-        d.line([(0, y), (L, y)], fill=(0, 0, 0, int(150 * (1 - y / 300))))
-    for y in range(H - 900, H):
-        d.line([(0, y), (L, y)], fill=(0, 0, 0, int(210 * (y - (H - 900)) / 900)))
+    for y in range(0, haut_deg):
+        d.line([(0, y), (L, y)], fill=(0, 0, 0, int(150 * (1 - y / haut_deg))))
+    for y in range(H - bas_deg, H):
+        d.line([(0, y), (L, y)], fill=(0, 0, 0, int(210 * (y - (H - bas_deg)) / bas_deg)))
     if grand:   # grand texte : voile sombre sur toute l'image
         d.rectangle([0, 0, L, H], fill=(0, 0, 0, 140))
     marque(d)
     if date:
         f = police(130)
-        d.text(((L - d.textlength(date, font=f)) / 2, 560), date, font=f, fill=OCRE)
+        d.text(((L - d.textlength(date, font=f)) / 2, 260 if pay else 560), date, font=f, fill=OCRE)
     if grand:
         for taille in (80, 70, 62):
             f = police(taille)
-            ls = lignes(d, grand, f, L - 120, 6)
+            ls = lignes(d, grand, f, L - (400 if pay else 120), 4 if pay else 6)
             if not ls[-1].endswith("…") or taille == 62:
                 break
-        y = 760 if date else 700
+        y = (430 if date else 330) if pay else (760 if date else 700)
         for ligne in ls:
             d.text(((L - d.textlength(ligne, font=f)) / 2, y), ligne, font=f, fill=CREME)
             y += int(taille * 1.2)
     if sous_titre:
         f = police(52)
-        ls = lignes(d, sous_titre, f, L - 140)
-        y0 = 1560 - len(ls) * 66
+        ls = lignes(d, sous_titre, f, L - (500 if pay else 140))
+        y0 = (H - 110 if pay else 1560) - len(ls) * 66
         for i, ligne in enumerate(ls):
             x = (L - d.textlength(ligne, font=f)) / 2
             d.text((x + 3, y0 + i * 66 + 3), ligne, font=f, fill=(0, 0, 0, 200))
@@ -106,7 +108,7 @@ def clip(tmp, n, fond, couches, duree, sens):
 
 
 def main(modele, episode, sortie):
-    ep = yaml.safe_load(Path(episode).read_text(encoding="utf-8"))
+    ep = episode if isinstance(episode, dict) else yaml.safe_load(Path(episode).read_text(encoding="utf-8"))
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         clips, wavs, n = [], [], 0
@@ -148,6 +150,7 @@ def main(modele, episode, sortie):
                         "-i", str(audio), "-c:v", "copy", "-c:a", "aac", "-b:a", "96k", "-shortest",
                         "-movflags", "+faststart", str(sortie)], check=True)
     print("Vidéo :", sortie)
+    return [d for _, d in wavs]
 
 
 if __name__ == "__main__":

@@ -56,3 +56,11 @@ par AskanInfo) » dans `photos/credits.json` ; remplacer par l'auteur ou la sour
 
 ## Périmètre (décision du 6 décembre 2026)
 Askan Histoires ne se limite pas au Sénégal : grands récits de toute l'Afrique (exemple : Thomas Sankara).
+
+## Version longue YouTube (16:9)
+```
+python histoires/film.py <voix Piper> dia film-dia.mp4
+```
+Assemble `dia-1.yaml`, `dia-2.yaml`, `dia-3.yaml`… en un seul film horizontal 1920×1080 (sans les
+annonces « partie suivante »), et écrit `film-dia.chapitres.txt` : les chapitres à coller dans la
+description YouTube.
