@@ -226,3 +226,39 @@ images:
     type: photo
     credit: "Photo : wiki"
     actif: true
+  - secours_rubrique: Politique
+    image: /static/images/secours-politique.jpg
+    type: photo
+    credit: "Photo : HaguardDuNord, CC BY-SA 3.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:Dakar_-_Palais_pr%C3%A9sidentiel_(2).JPG
+    actif: true
+  - secours_rubrique: Société
+    image: /static/images/secours-societe.jpg
+    type: photo
+    credit: "Photo : Jackson yv, CC BY-SA 4.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:%C3%8Ele_de_Gor%C3%A9e_Dakar_S%C3%A9n%C3%A9gal_07.jpg
+    actif: true
+  - secours_rubrique: Diaspora
+    image: /static/images/secours-diaspora.jpg
+    type: photo
+    credit: "Photo : DIOP BARKA, CC BY-SA 4.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:A%C3%A9roport_international_Blaise_Diagne.jpg
+    actif: true
+  - secours_rubrique: Économie
+    image: /static/images/secours-economie.jpg
+    type: photo
+    credit: "Photo : Remi Jouan, CC BY 3.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:Dakar_-_Port_(1).JPG
+    actif: true
+  - secours_rubrique: Culture
+    image: /static/images/secours-culture.jpg
+    type: photo
+    credit: "Photo : Jeff Attaway, CC BY 2.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:African_Renaissance_Monument_(5502494604).jpg
+    actif: true
+  - secours_rubrique: Actualité
+    image: /static/images/secours-actualite.jpg
+    type: photo
+    credit: "Photo : KaBa (KaaBaa), CC BY 3.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:DakarHarbourAerial.JPG
+    actif: true
