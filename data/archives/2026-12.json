@@ -1,5 +1,334 @@
 [
  {
+  "id": "35e6cbaa1aa5",
+  "titre": "Mexique: inondations en Basse-Californie, centaines d'évacués",
+  "lien": "http://fr.africanews.com/2026/12/03/mexique-inondations-en-basse-californie-centaines-devacues/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-03T07:04:54+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des pluies torrentielles ont provoqué des inondations meurtrières dans le nord du Mexique, submergeant des maisons et entraînant des centaines de sauvetages et d'évacuations. À Tijuana, les habitants font face à des conséquences dévastatrices."
+ },
+ {
+  "id": "acf0eae14c0c",
+  "titre": "Paris a voté le nom « Thiaroye 1944 » pour une place, en mémoire du massacre",
+  "lien": "https://senego.com/paris-a-vote-le-nom-thiaroye-1944-pour-une-place-en-memoire-du-massacre_2030967.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T07:03:57+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Conseil de Paris a voté en octobre 2026 pour nommer une place « Thiaroye 1944 ». La cérémonie pourrait avoir lieu début 2027, sans date arrêtée.",
+  "categories": [
+   "Afrique",
+   "International",
+   "Société",
+   "Aissata Seck",
+   "Massacre de Thiaroye"
+  ]
+ },
+ {
+  "id": "47c0ca4622eb",
+  "titre": "À Dakar, 796 annonces sur 951 demandent trois mois à l’entrée, caution et avance comprises",
+  "lien": "https://senego.com/a-dakar-796-annonces-sur-951-demandent-trois-mois-a-lentree-caution-et-avance-comprises_2030965.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T07:03:53+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le premier baromètre de KeurScan recense 796 annonces sur 951 exigeant trois mois à l’entrée. À Ouakam, une chambre au loyer médian de 80 000 FCFA demande 240 000 FCFA.",
+  "categories": [
+   "Dakar",
+   "Économie",
+   "Sénégal",
+   "Société",
+   "KeurScan"
+  ]
+ },
+ {
+  "id": "91f6bfaaaec3",
+  "titre": "CAF Awards : Révélations sur une cérémonie truquée, comment Patrice Motsepe a tout planifié",
+  "lien": "https://www.senenews.com/premium/caf-awards-revelations-sur-une-ceremonie-truquee-comment-patrice-motsepe-a-tout-planifie_608451.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-03T07:00:51+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour une instance qui avait tranché dans un sens, la sentence est un désaveu public, et l'un des plus graves qu'elle pouvait subir. Article SeneNews Premium — contenu intégral réservé aux abonnés. S'abonner",
+  "categories": [
+   "Articles Premium",
+   "A-La-Une",
+   "Afrique - Actualité",
+   "Football",
+   "SeneNews Sport"
+  ]
+ },
+ {
+  "id": "8d9b3475f873",
+  "titre": "Des centaines de drones lancés par l'Ukraine vers la Russie après des frappes sanglantes sur Kiev",
+  "lien": "https://www.france24.com/fr/europe/20261203-centaines-drones-lanc%C3%A9s-ukraine-vers-russie-apr%C3%A8s-frappes-sanglantes-kiev",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-03T07:00:39+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Russie a abattu dans la nuit quelque 918 drones ukrainiens au-dessus d'une vingtaine de ses régions et la Crimée annexée, a indiqué le ministère russe de la Défense dans un communiqué, au lendemain d'attaques russes qui ont fait 24 morts, endommagé l'ambassade d'Allemagne et l'opéra national de…",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "14b9083fd184",
+  "titre": "A Suzhou, l’essor des « One Person Company », ou autoentrepreneurs appuyés par l’IA, masque le chômage préoccupant des jeunes",
+  "lien": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-03T07:00:10+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "De plus en plus de municipalités chinoises misent sur l’IA générative et l’autoentrepreneuriat pour éloigner une jeunesse diplômée du spectre du chômage. Comme à Suzhou, qui finance le bureau, le lit et les « tokens » de ceux optant pour ce statut précaire."
+ },
+ {
+  "id": "c22537df8177",
+  "titre": "Nguiguis, ancien haut lieu de prise de décisions des damels du Cayor",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/nguiguis-ancien-haut-lieu-de-prise-de-decisions-des-damels-du-cayor/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-03T07:00:04+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "C’est l’une des localités les plus célèbres de l’épopée des Damels du Cayor. À l’instar de Mboul, Ngolngol ou Souguère, Nguiguiss fut un haut lieu de décision, où se concoctaient les stratégies pour vaincre les ennemis du royaume. Cent quarante ans après, la localité est passée du refus à…",
+  "categories": [
+   "Société / Fait divers"
+  ]
+ },
+ {
+  "id": "ae55a678a410",
+  "titre": "« Tragédie humaine » : revue de presse du Sénégal sur l’émigration clandestine",
+  "lien": "https://www.senenews.com/actualites/revue-de-presse-actualites/revue-de-presse-senegal-jeudi-3-decembre-2026_608452.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-03T07:00:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'essentiel de la revue de presse du jour Migration. Le Quotidien rapporte que le Premier ministre annonce un durcissement des peines contre les passeurs, alors que près de 5000 Sénégalais attendent leur rapatriement entre Dakhla et Nouakchott. Libération indique que Une pirogue partie de la…",
+  "categories": [
+   "Revue de presse"
+  ]
+ },
+ {
+  "id": "2110f517476a",
+  "titre": "Bateau de migrants en Mauritanie : l’OIM redoute plus de 100 morts",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/bateau-de-migrants-en-mauritanie-loim-redoute-plus-de-100-morts/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-03T06:55:47+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un nouveau drame de la migration a fait plus de 100 morts sur un bateau en route vers l’Europe et arrivé en Mauritanie, selon l’Organisation internationale pour les migrations (OIM) et des sources humanitaires et sénégalaises. Cet événement est survenu alors qu’un nombre record d’arrivées de…",
+  "categories": [
+   "Société / Fait divers"
+  ]
+ },
+ {
+  "id": "cd47febba587",
+  "titre": "Du « président Bobo » à la République d’Aequoria : quand la satire remplace l’opposition en Afrique",
+  "lien": "https://www.jeuneafrique.com/1865574/politique/du-president-bobo-a-la-republique-daequoria-quand-la-satire-remplace-lopposition-en-afrique/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-03T06:55:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sur TikTok, YouTube ou encore sur scène, une génération d’humoristes africains dit tout haut ce que des oppositions affaiblies, cooptées ou muselées n’osent plus dire, même tout bas. Non sans risques toutefois."
+ },
+ {
+  "id": "5c683b834863",
+  "titre": "Pirogue de 165 migrants : cinq capitaines présumés arrêtés puis déférés au parquet",
+  "lien": "https://senego.com/pirogue-de-165-migrants-cinq-capitaines-presumes-arretes-puis-deferes-au-parquet_2030964.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T06:50:56+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après l’interception d’une pirogue partie de Gambie, cinq capitaines présumés ont été arrêtés par la DNLT et déférés au parquet. Une autre tentative a été déjouée à Bargny.",
+  "categories": [
+   "Faits Divers",
+   "Justice",
+   "Sénégal",
+   "Société",
+   "Bargny"
+  ]
+ },
+ {
+  "id": "b9348d89ad8e",
+  "titre": "IA : la Chine et la Russie alléchées par les puces Nvidia vendues au Kazakhstan",
+  "lien": "https://www.france24.com/fr/asie-pacifique/20261203-ia-chine-russie-all%C3%A9ch%C3%A9es-par-les-puces-nvidia-vendues-kazakhstan",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-03T06:46:41+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Nvidia a obtenu fin octobre le droit d'exporter 45 000 puces vers le Kazakhstan, qui compte bien trouver une place sur la carte mondiale de l'intelligence artificielle. Des ambitions qui ne passent pas inaperçues en Chine et en Russie, toujours à la recherche de sources d'approvisionnement pour se…",
+  "categories": [
+   "Asie-Pacifique"
+  ]
+ },
+ {
+  "id": "c78e876bddb4",
+  "titre": "Al Aminou Lo à Bargny, dans la zone fortement affectée par le drame : « Le Plan Diomaye pour la jeunesse va apporter des réponses immédiates »",
+  "lien": "https://www.dakaractu.com/Al-Aminou-Lo-a-Bargny-dans-la-zone-fortement-affectee-par-le-drame-Le-Plan-Diomaye-pour-la-jeunesse-va-apporter-des_a278814.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-03T06:46:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À Bargny, le Premier ministre Ahmadou Al Aminou Lo a promis, ce mercredi des « réponses immédiates » à la jeunesse à travers le Plan Diomaye pour la jeunesse. Il s'y est rendu pour présenter les condoléances du gouvernement aux familles endeuillées par le naufrage d'une embarcation de migrants…",
+  "categories": [
+   "Actu"
+  ]
+ },
+ {
+  "id": "d952b738b84f",
+  "titre": "Au Sénégal, les ZES affichent 57,4 milliards FCFA réalisés sur 206,8 programmés",
+  "lien": "https://senego.com/au-senegal-les-zes-affichent-574-milliards-fcfa-realises-sur-2068-programmes_2030962.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-03T06:44:15+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les zones économiques spéciales de Diamniadio, Diass et Sandiara totalisent 206,8 milliards FCFA d’investissements programmés, dont 57,4 milliards réalisés.",
+  "categories": [
+   "Agriculture",
+   "Économie",
+   "Sénégal",
+   "Apix",
+   "Investissements"
+  ]
+ },
+ {
+  "id": "4f0fb0ae4833",
+  "titre": "Absa Faye : « Je ne suis pas dans une démarche de postérité personnelle »",
+  "lien": "http://www.ndarinfo.com/Absa-Faye-Je-ne-suis-pas-dans-une-demarche-de-posterite-personnelle_a47410.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-03T06:39:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans un entretien exclusif accordé à L'Observateur, la Première dame Absa Faye, ambassadrice du pôle santé de la Fondation Sénéga...",
+  "categories": [
+   "Infos Flash"
+  ]
+ },
+ {
+  "id": "f431e41821de",
+  "titre": "Absa Faye met les points sur les i, Aby Ndour vise 1 milliards F CFA, Abdoulaye Baldé, l’avertissement de Modou Lô, …: 5 infos à ne pas manquer sur Seneweb ce matin",
+  "lien": "https://www.seneweb.com/fr/news/Lupourvous/absa-faye-met-les-points-sur-les-i-aby-ndour-vise-1-milliards-f-cfa-abdoulaye-balde-lavertissement-de-modou-lo-5-infos-a-ne-pas-manquer-sur-seneweb-ce-matin_n_999005393.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-03T06:33:04+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Découvrez l’essentiel de l’actualité traitée par les quotidiens d’information ce jeudi 3 décembre."
+ },
+ {
+  "id": "7b354106cdf8",
+  "titre": "Absa Faye met les points sur les i, Aby Ndour vise 1 milliard F CFA, Abdoulaye Baldé, l’avertissement de Modou Lô, …: 5 infos à ne pas manquer sur Seneweb ce matin",
+  "lien": "https://www.seneweb.com/fr/news/Lupourvous/absa-faye-met-les-points-sur-les-i-aby-ndour-vise-1-milliard-f-cfa-abdoulaye-balde-lavertissement-de-modou-lo-5-infos-a-ne-pas-manquer-sur-seneweb-ce-matin_n_999005393.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-03T06:33:04+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Découvrez l’essentiel de l’actualité traitée par les quotidiens d’information ce jeudi 3 décembre."
+ },
+ {
+  "id": "20f9e6e50d41",
+  "titre": "Inondations dans l’Himalaya : le Népal déclare mortes près de 4 000 personnes portées disparues",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/03/inondations-dans-l-himalaya-le-nepal-declare-mortes-pres-de-4-000-personnes-portees-disparues_6817832_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-03T06:16:33+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le précédent bilan officiel faisait état de 1 451 morts et 5 500 disparus. Cependant, ce nouveau bilan « ne peut être une simple addition [de ces deux nombres] car il peut y avoir des doublons avec les corps retrouvés [dont certains étaient incomplets]. Seuls 112 d’entre eux ont été identifiés »,…"
+ },
+ {
+  "id": "374f589355c0",
+  "titre": "Data centers : sept questions sur ces infrastructures qui se multiplient en France",
+  "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/data-centers-sept-questions-sur-ces-infrastructures-qui-se-multiplient-en-france_6817820_4355771.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-03T06:13:25+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Black-out : la face cachée des data centers » (3/5). Qui possède les centres de données ? Quels sont leurs impacts sur l’environnement ? Voici ce qu’il faut savoir pour comprendre les débats autour de ces infrastructures numériques de plus en plus contestées."
+ },
+ {
+  "id": "a1f6e65ce780",
+  "titre": "Explorez l’impact en eau, électricité et C0₂ des 2 900 data centers actuels ou futurs en Europe",
+  "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/explorez-l-impact-en-eau-electricite-et-c0-des-2-900-data-centers-actuels-ou-futurs-en-europe_6817818_4355771.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-03T06:13:00+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Black-out : la face cachée des data centers » (2/5). « Le Monde » publie une carte inédite des centres de données à travers l’Europe et de leurs impacts potentiels, élaborée en collaboration avec le consortium Investigate Europe et l’ONG Data for Good."
+ },
+ {
+  "id": "a227b2460f1d",
+  "titre": "Comment les futurs data centers en France risquent d’accaparer l’eau et l’électricité",
+  "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-l-eau-et-l-electricite_6817826_4355771.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-03T06:11:59+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Black-out : la face cachée des data centers » (1/5). « Le Monde », en collaboration avec l’ONG Data for Good et le consortium Investigate Europe, a évalué l’empreinte potentielle sur l’environnement de l’ensemble des centres de données connus et surtout en projet. Les projections de cette enquête…"
+ },
+ {
   "id": "33362b4abecb",
   "titre": "Soudan du Sud : l’opposition menace de boycotter les élections générales",
   "lien": "http://fr.africanews.com/2026/12/03/soudan-du-sud-lopposition-menace-de-boycotter-les-elections-generales/",
