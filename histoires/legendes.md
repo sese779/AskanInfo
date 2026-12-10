@@ -295,3 +295,47 @@ Voix de synthèse.
 
 #PatriceLumumba #GrandsDiscours #Congo #RDC #Afrique #Histoire #AskanHistoires #AskanInfo
 ```
+
+---
+
+## Nelson Mandela (1/3) : l'avocat contre l'apartheid
+
+**Titre YouTube :** Nelson Mandela, l'avocat contre l'apartheid (1/3) | Askan Histoires
+
+```
+Né en 1918 à Mvezo, avocat à Johannesburg, militant de l'ANC face à l'apartheid, puis choix de la lutte armée après Sharpeville : la jeunesse de Nelson Mandela, jusqu'à son arrestation en 1962. Partie 1/3
+
+Sources : Wikipédia, Encyclopædia Universalis, Nations unies, Al Jazeera.
+Photos (Wikimedia Commons) : domaine public ; Kingkongphoto & celebrity-photos.com (CC BY-SA 2.0).
+Voix de synthèse.
+
+#NelsonMandela #AfriqueDuSud #Apartheid #Afrique #Histoire #AskanHistoires #AskanInfo
+```
+
+## Nelson Mandela (2/3) : 27 ans de prison
+
+**Titre YouTube :** Mandela : « un idéal pour lequel je suis prêt à mourir » (2/3) | Askan Histoires
+
+```
+20 avril 1964, procès de Rivonia : « J'ai combattu la domination blanche, et j'ai combattu la domination noire. » Condamné à perpétuité, Mandela passe 27 ans en prison, avant d'être libéré le 11 février 1990. Partie 2/3
+
+Sources : Wikipédia, Nations unies (déclaration de Rivonia, traduction AskanInfo), Outlook India, Kathrada Foundation, NPR, Slate.
+Photo : © Communautés européennes 1990, Parlement européen (Wikimedia Commons).
+Voix de synthèse.
+
+#NelsonMandela #AfriqueDuSud #Apartheid #Rivonia #Histoire #AskanHistoires #AskanInfo
+```
+
+## Nelson Mandela (3/3) : le président de la réconciliation
+
+**Titre YouTube :** Nelson Mandela président : la nation arc-en-ciel (3/3) | Askan Histoires
+
+```
+Prix Nobel de la paix 1993, premières élections libres en 1994, premier président noir d'Afrique du Sud, la Coupe du monde de rugby 1995, un seul mandat : la réconciliation selon Mandela, mort en 2013 à 95 ans. Partie 3/3
+
+Sources : Wikipédia, Encyclopædia Universalis, RTBF, Al Jazeera, NPR.
+Photos (Wikimedia Commons) : Paul Weinberg (CC BY-SA 3.0) ; Kingkongphoto & celebrity-photos.com (CC BY-SA 2.0).
+Voix de synthèse.
+
+#NelsonMandela #AfriqueDuSud #Réconciliation #Afrique #Histoire #AskanHistoires #AskanInfo
+```

@@ -19,11 +19,13 @@ plans:
     sans_sous_titres: true
   - date: "12 juin 1964"
     voix: "Il échappe à la peine de mort, mais il est condamné à la prison à perpétuité."
-  - voix: "Il passe dix-huit ans à Robben Island, une île-prison au large du Cap. Il casse des pierres dans une carrière, dort dans une cellule minuscule."
-  - date: "1982 · 1988"
+  - voix: "Il passe dix-huit de ses vingt-sept années de prison à Robben Island, une île-prison au large du Cap."
+  - date: "Années 1980"
     voix: "Il est ensuite transféré dans d'autres prisons. Dans le monde entier, on réclame sa libération. Le régime de l'apartheid est de plus en plus isolé."
   - date: "11 février 1990"
     voix: "Le 11 février 1990, après vingt-sept ans de détention, Nelson Mandela sort de prison, le poing levé, devant les caméras du monde entier."
   - grand: "Quatre ans plus tard, il est président."
+    haut: "Nelson Mandela, juin 1990"
+    photo: mandela-1990
     voix: "Quatre ans plus tard, il est président. La dernière partie dans la prochaine vidéo. Abonnez-vous pour ne pas la manquer."
     sans_sous_titres: true

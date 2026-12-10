@@ -9,17 +9,21 @@ sources:
 plans:
   - grand: "27 ans de prison. Puis président."
     haut: "Nelson Mandela · partie 1 sur 3"
+    photo: mandela-1994
     voix: "Vingt-sept ans de prison. Puis président de son pays. Voici l'histoire de Nelson Mandela. Partie un : l'avocat contre l'apartheid."
     sans_sous_titres: true
   - date: "18 juillet 1918"
+    photo: mandela-1937
     voix: "Il naît le 18 juillet 1918 à Mvezo, en Afrique du Sud, dans une famille liée à la royauté thembu. Son prénom est Rolihlahla. C'est à l'école qu'on lui donne le prénom de Nelson."
-  - voix: "Il étudie le droit, et s'installe à Johannesburg. En 1944, il participe à la création de la Ligue de la jeunesse du Congrès national africain, l'ANC."
+  - haut: "Avec sa première épouse, Evelyn, 1944"
+    photo: mandela-1944
+    voix: "Il étudie le droit, et s'installe à Johannesburg. Dans les années 1940, il rejoint le Congrès national africain, l'ANC, et sa jeune Ligue de la jeunesse, plus radicale."
   - date: "1948"
     voix: "En 1948, le Parti national arrive au pouvoir et instaure l'apartheid : la séparation des races, inscrite dans la loi. Les Noirs n'ont presque aucun droit."
   - date: "1952"
-    voix: "En 1952, avec Oliver Tambo, il ouvre le premier cabinet d'avocats noirs du pays. La même année, il mène une campagne de désobéissance contre les lois racistes."
+    voix: "Avec Oliver Tambo, il ouvre l'un des premiers cabinets d'avocats noirs de Johannesburg. En 1952, il mène une campagne de désobéissance contre les lois racistes."
   - date: "21 mars 1960"
-    voix: "Le 21 mars 1960, à Sharpeville, la police tire sur des manifestants noirs. Des dizaines de morts. L'ANC est interdit."
+    voix: "Le 21 mars 1960, à Sharpeville, la police tire sur des manifestants noirs. Soixante-neuf morts. L'ANC est interdit."
   - voix: "Mandela choisit alors la lutte armée. En 1961, il fonde la branche armée de l'ANC, qui commet des sabotages. Il entre dans la clandestinité."
   - grand: "Le 5 août 1962, il est arrêté."
     voix: "Le 5 août 1962, il est arrêté. Il ne sera libre que vingt-sept ans plus tard. La suite dans la deuxième partie. Abonnez-vous pour ne pas la manquer."

@@ -13,6 +13,7 @@ Légende : ✅ fait · ⚠️ sujet sensible (victimes, chiffres débattus, reli
 - ✅ Léopold Sédar Senghor (Sénégal)
 - ✅ Thomas Sankara (Burkina Faso)
 - ✅ Patrice Lumumba (RDC)
+- ✅ Nelson Mandela (Afrique du Sud)
 
 ## Sénégal
 - Lat Dior, le damel du Cayor contre le chemin de fer
@@ -49,7 +50,6 @@ Légende : ✅ fait · ⚠️ sujet sensible (victimes, chiffres débattus, reli
 - Ruben Um Nyobè et la guerre au Cameroun ⚠️
 - La reine Nzinga (Angola)
 - Kimpa Vita (Kongo)
-- Nelson Mandela
 - Steve Biko ⚠️
 - Soweto, 16 juin 1976 ⚠️
 - Miriam Makeba
