@@ -1,5 +1,18 @@
 [
  {
+  "id": "b908927432dc",
+  "titre": "Budget de l’UE : Emmanuel Macron confirme qu’il participera aux négociations en janvier au plus tard",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/11/budget-de-l-ue-emmanuel-macron-confirme-qu-il-participera-aux-negociations-en-janvier-au-plus-tard_6820770_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-11T19:15:25+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les 27 dirigeants européens mènent des tractations budgétaires difficiles, avec dans toutes les têtes la possible victoire de l’extrême droite en France au printemps prochain."
+ },
+ {
   "id": "67179f3c2a1d",
   "titre": "Tchad : au moins 10 morts dans une attaque contre des civils dans le centre du pays",
   "lien": "https://www.dakaractu.com/Tchad-au-moins-10-morts-dans-une-attaque-contre-des-civils-dans-le-centre-du-pays_a279080.html",
@@ -249,6 +262,22 @@
   ]
  },
  {
+  "id": "39d5d85ebd8e",
+  "titre": "Ukraine : des hauts gradés tués dans l'explosion d’une voiture à Kiev, au moins 25 morts dans une frappe sur un bus à Zaporijjia",
+  "lien": "https://www.pressafrik.com/Ukraine-des-hauts-grades-tues-dans-l-explosion-d-une-voiture-a-Kiev-au-moins-25-morts-dans-une-frappe-sur-un-bus-a_a315939.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-11T18:49:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Trois militaires haut gradés, dont un général, et un ex-membre des forces armées ukrainiennes on... www.pressafrik.com",
+  "categories": [
+   "Monde"
+  ]
+ },
+ {
   "id": "a0d0994f8798",
   "titre": "Affaire Bara Ndiaye : PASTEF dénonce une atteinte à l’immunité parlementaire et annonce une plainte contre X",
   "lien": "https://senego.com/affaire-bara-ndiaye-pastef-denonce-une-atteinte-a-limmunite-parlementaire-et-annonce-une-plainte-contre-x_2033941.html",
@@ -377,6 +406,22 @@
   "extrait": "Le ministère de l’Industrie et du Commerce a suspendu les importations de carottes à compter du 9 décembre 2026. La décision intervient après une réunion de l’interprofession sur les quotas et la prochaine campagne de commercialisation. L’Interprofession carotte du Sénégal (IPCA) s’est réunie le 7…",
   "categories": [
    "Texto"
+  ]
+ },
+ {
+  "id": "42672b8d223b",
+  "titre": "Lutte contre l’orpaillage clandestin : 20 machines cracheuses saisies et 12 abris détruits à Kédougou",
+  "lien": "https://www.leral.net/Lutte-contre-l-orpaillage-clandestin-20-machines-cracheuses-saisies-et-12-abris-detruits-a-Kedougou_a412985.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-11T18:24:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "",
+  "categories": [
+   "Actualités"
   ]
  },
  {
@@ -75588,59 +75633,6 @@
    "Beach soccer",
    "CAN",
    "Equipe nationale Football"
-  ]
- },
- {
-  "id": "aebd13a68f2c",
-  "titre": "Le Sénégal et le Mali qualifiés, un duel africain les attend en quart de finale",
-  "lien": "https://senego.com/le-senegal-et-le-mali-qualifies-un-duel-africain-les-attend-en-quart-de-finale_2031582.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-04T19:23:40+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Qualifiés vendredi pour les quarts du Mondial U17 au Qatar, le Sénégal et le Mali s’affronteront lundi. Les Lionceaux ont battu la Grèce 1-0, les Aiglonnets le Venezuela 2-0.",
-  "categories": [
-   "Afrique",
-   "Coupe du monde 2026",
-   "Football",
-   "Mali",
-   "Mondial u17"
-  ]
- },
- {
-  "id": "3d1efafe5726",
-  "titre": "Nioro du Rip : Plusieurs vols de bétail déjoués par la gendarmerie en une semaine",
-  "lien": "https://www.seneweb.com/fr/news/Societe/nioro-du-rip-plusieurs-vols-de-betail-dejoues-par-la-gendarmerie-en-une-semaine_n_999005543.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-04T19:18:16+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La brigade de gendarmerie territoriale de Nioro du Rip a fait échouer plusieurs tentatives de vol de bétail en l’espace d’une semaine."
- },
- {
-  "id": "edf88d4576a2",
-  "titre": "Neuf clips de Wally Seck : Aïcha Koné apparaît dans « Cache-cache »",
-  "lien": "https://senego.com/neuf-clips-de-wally-seck-aicha-kone-apparait-dans-cache-cache_2031580.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-04T19:17:01+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Wally Seck enchaîne neuf clips, parmi lesquels « Cache-cache » avec Aïcha Koné. La réapparition de la chanteuse aux côtés du Faramareen suscite la curiosité.",
-  "categories": [
-   "Culture",
-   "People",
-   "Sénégal",
-   "Abou Thioubalo",
-   "Aïcha Koné"
   ]
  }
 ]
