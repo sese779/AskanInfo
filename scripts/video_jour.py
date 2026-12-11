@@ -233,8 +233,10 @@ def lire_synthese(slug, regles):
     img = None
     if meta.get("photo"):
         img = illustration(ROOT, meta.get("photo"), meta.get("credit_photo"))
-    img = img or image_pour([meta["titre"]], regles, None,
-                            [meta["titre"], meta.get("chapo"), texte.split("---", 2)[-1]])
+    # exactement la photo affichée sur le site : photo de l'article, sinon mots-clés,
+    # sinon photo de secours de la rubrique (même choix que scripts/build.py)
+    img = img or image_pour([meta["titre"]], regles, meta.get("rubrique", "Actualité"),
+                            [meta["titre"], meta.get("chapo", ""), texte.split("---", 2)[-1]])
     chemin = credit = None
     if img and img.get("type") != "logo":
         from urllib.parse import unquote
