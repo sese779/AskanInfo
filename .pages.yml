@@ -104,6 +104,9 @@ content:
       - name: credit_photo
         label: "Crédit de la photo (obligatoire si une photo est choisie, ex. « Photo : Nom, CC BY-SA 4.0, via Wikimedia Commons »)"
         type: string
+      - name: source_photo
+        label: "Page d'origine de la photo (rempli par l'agent quand il choisit une photo sur Wikimedia Commons)"
+        type: string
       - name: body
         label: Texte
         type: text
