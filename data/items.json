@@ -1,5 +1,98 @@
 [
  {
+  "id": "2d0e3abeadaf",
+  "titre": "Après son interdiction de sortie du territoire, le député Cheikh Bara Ndiaye arrêté par la Section de recherches",
+  "lien": "https://www.igfm.sn/apres-son-interdiction-de-sortie-du-territoire-le-depute-cheikh-bara-ndiaye-arrete-par-la-section-de-recherches",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-11T19:05:54+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "5d1bc2501f77",
+  "titre": "Salon de l’habitat de Bruxelles : Le FONGIP et la SAGE mobilisés pour faciliter l’accès au logement de la diaspora",
+  "lien": "https://lesoleil.sn/actualites/economie/salon-de-lhabitat-de-bruxelles-le-fongip-et-la-sage-mobilises-pour-faciliter-lacces-au-logement-de-la-diaspora/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-11T19:05:51+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Faciliter l’accès au logement et stimuler l’investissement productif de la diaspora sénégalaise. C’est l’ambition affichée par le FONGIP et la SAGE au Salon de l’investissement Sénégal-Belgique, organisé par l’Observatoire des Sénégalais de la Diaspora les 11 et 12 décembre à Bruxelles. Les deux…",
+  "categories": [
+   "Économie"
+  ]
+ },
+ {
+  "id": "02964619a58e",
+  "titre": "Arrêté à l’AIBD ce vendredi, le député Cheikh Bara Ndiaye vient d’être transféré",
+  "lien": "https://www.senenews.com/actualites/arrete-a-laibd-ce-vendredi-le-depute-cheikh-bara-ndiaye-vient-detre-transfere_609294.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-11T19:03:37+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le député Cheikh Bara Ndiaye a été conduit à la Section de recherches (SR) de la gendarmerie de Colobane après avoir été intercepté à l’Aéroport international Blaise-Diagne (AIBD). Le parlementaire avait été empêché de quitter le territoire national alors qu’il s’apprêtait à embarquer sur un vol à…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Cheikh Bara Ndiaye"
+  ]
+ },
+ {
+  "id": "c2666777058c",
+  "titre": "Gel des importations de carottes : Les douanes et les services du commerce intérieur appelés à la fermeté",
+  "lien": "https://www.seneweb.com/fr/news/Societe/gel-des-importations-de-carottes-les-douanes-et-les-services-du-commerce-interieur-appeles-a-la-fermete_n_999006187.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-11T19:02:22+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Interprofession carotte du Sénégal (IPCA) s'est récemment réunie à l'Agence de régulation des marchés (ARM) pour faire l'évaluation de la campagne de commercialisation..."
+ },
+ {
+  "id": "ecf8afff7a04",
+  "titre": "Bokk Jiu Jitsu : deux combattants de plus de 60 ans titrés aux Mondiaux",
+  "lien": "https://senego.com/bokk-jiu-jitsu-deux-combattants-de-plus-de-60-ans-titres-aux-mondiaux_2033951.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-11T19:01:51+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au championnat du monde Master disputé à Las Vegas du 3 au 5 septembre 2026, Pierre Laurent et Peter McCollaum, membres de Bokk Jiu Jitsu, ont remporté leur catégorie.",
+  "categories": [
+   "Autres sports",
+   "Sénégal",
+   "Sports",
+   "Bokk Jiu Jitsu",
+   "Jiu-jitsu brésilien"
+  ]
+ },
+ {
+  "id": "4749f577790c",
+  "titre": "Accord avec le FMI: Le Sénégal n'a plus le luxe de l'hésitation",
+  "lien": "https://www.igfm.sn/accord-avec-le-fmi-le-senegal-n-a-plus-le-luxe-de-l-hesitation",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-11T19:01:36+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
   "id": "9360d446eb5b",
   "titre": "Comment le géant marocain OCP prépare sa conquête américaine",
   "lien": "https://www.jeuneafrique.com/1870453/economie-entreprises/comment-le-geant-marocain-ocp-prepare-sa-conquete-americaine/",
@@ -11,6 +104,356 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Freiné par la crise du soufre et par les droits de douane américains, le groupe dirigé par Mostafa Terrab prépare patiemment sa montée en puissance aux États-Unis. Tout en misant sur le Nigeria, le Japon, l’Inde, le Pakistan ou encore le Brésil."
+ },
+ {
+  "id": "29635d3311d0",
+  "titre": "Tivaouane : les 72 heures d’Usratul Amine s’ouvrent le 18 décembre en hommage à Serigne Abdou Aziz Sy Al Amine",
+  "lien": "https://www.seneweb.com/fr/news/Video/tivaouane-les-72-heures-dusratul-amine-souvrent-le-18-decembre-en-hommage-a-serigne-abdou-aziz-sy-al-amine_n_999006186.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-11T18:56:40+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le point de presse tenu à la Salle des banquets de Tivaouane, en prélude à la 3e édition des 72 heures d’Usratul Amine (UA), prévues les 18, 19 et 20 décembre 2026..."
+ },
+ {
+  "id": "d3c2fb6b8ffe",
+  "titre": "Mil et sésame : des prix planchers de 250 et 355 FCFA/kg pour la campagne",
+  "lien": "https://senego.com/mil-et-sesame-des-prix-planchers-de-250-et-355-fcfa-kg-pour-la-campagne_2033949.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-11T18:54:59+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Dakar, deux accords fixent des prix planchers pour le mil et le sésame. Les achats visés atteignent 60 000 tonnes, sous réserve des livraisons et paiements.",
+  "categories": [
+   "Agriculture",
+   "Économie",
+   "Sénégal",
+   "Dakar",
+   "Mil"
+  ]
+ },
+ {
+  "id": "d303b7f1dc1d",
+  "titre": "[Direct Mbacké] Suivez Le Grand Meeting De Kiiraay Avec Abib Diop",
+  "lien": "https://www.seneweb.com/fr/news/EN%20DIRECT/direct-mbacke-suivez-le-grand-meeting-de-kiiraay-avec-abib-diop_n_999006185.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-11T18:50:01+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "[Direct Mbacké] Suivez Le Grand Meeting De Kiiraay Avec Abib Diop"
+ },
+ {
+  "id": "ce73762009aa",
+  "titre": "Kolda : les acteurs territoriaux mobilisés pour le retour définitif de la paix en Casamance",
+  "lien": "https://www.pressafrik.com/Kolda-les-acteurs-territoriaux-mobilises-pour-le-retour-definitif-de-la-paix-en-Casamance_a315939.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-11T18:49:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les acteurs territoriaux de Kolda se mobilisent pour réserver un accueil à la flamme pour le retou... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "a0d0994f8798",
+  "titre": "Affaire Bara Ndiaye : PASTEF dénonce une atteinte à l’immunité parlementaire et annonce une plainte contre X",
+  "lien": "https://senego.com/affaire-bara-ndiaye-pastef-denonce-une-atteinte-a-limmunite-parlementaire-et-annonce-une-plainte-contre-x_2033941.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-11T18:48:02+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Groupe parlementaire PASTEF – Les Patriotes monte au créneau après l’interdiction de sortie du territoire opposée au député Bara Ndiaye, vendredi 11 décembre 2026, à l’Aéroport international Blaise Diagne (AIBD) de Diass. Dans un communiqué, les députés dénoncent une violation de l’immunité…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Sénégal",
+   "cheikh bara ndiaye",
+   "interdiction sortie"
+  ]
+ },
+ {
+  "id": "b25d082e5981",
+  "titre": "Cheikh Bara Ndiaye interdit de sortie du territoire : Seydi Gassama rappelle les garanties légales",
+  "lien": "https://www.seneweb.com/fr/news/Societe/cheikh-bara-ndiaye-interdit-de-sortie-du-territoire-seydi-gassama-rappelle-les-garanties-legales_n_999006184.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-11T18:46:32+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le directeur exécutif d’Amnesty International Sénégal, Seydi Gassama, a réagi à l’interdiction de sortie du territoire visant le député Cheikh Bara Ndiaye, qui..."
+ },
+ {
+  "id": "5485740bfcef",
+  "titre": "Autoroute à péage Thiadiaye-Fatick : un accident fait 10 blessés dont 3 graves",
+  "lien": "https://senego.com/autoroute-a-peage-thiadiaye-fatick-un-accident-fait-10-blesses-dont-3-graves_2033935.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-11T18:44:54+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un accident de la circulation a fait dix blessés, dont trois dans un état grave, ce vendredi aux environs de 14 heures sur l’autoroute à péage Thiadiaye-Fatick. Il s’agit de l’horaire de Ndiawo bambali dans la commune de Mabo. Arrivés sur les lieux, les sapeurs-pompiers de Fatick ont été secondés…",
+  "categories": [
+   "Actualités",
+   "Société",
+   "accident",
+   "autoroute",
+   "Kaolack"
+  ]
+ },
+ {
+  "id": "617888ee1d25",
+  "titre": "Journée internationale de la montagne : le Kenya face au défi climatique",
+  "lien": "http://fr.africanews.com/2026/12/11/journee-internationale-de-la-montagne-le-kenya-face-au-defi-climatique/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-11T18:41:28+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les montagnes sont essentielles à la survie de nombreuses communautés. À l'occasion de la Journée internationale de la montagne, célébrée ce vendredi 11 décembre, l'alpiniste kényan James Kagambi alerte sur la nécessité de préserver ces écosystèmes."
+ },
+ {
+  "id": "f4cb646f0fd5",
+  "titre": "Jiu-jitsu brésilien : une discipline qui prend ses marques au Sénégal",
+  "lien": "https://lesoleil.sn/actualites/sports/jiu-jitsu-bresilien-une-discipline-qui-prend-ses-marques-au-senegal/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-11T18:41:12+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Introduit au Sénégal en 2013, le jiu-jitsu brésilien, une discipline basée sur le combat au sol et la maîtrise technique, compte actuellement quatre clubs dans le pays. A Dakar, le groupement sportif Bokk Jiu Jitsu participe à la promotion de cette discipline. Ils sont une vingtaine sur le tatami.…",
+  "categories": [
+   "Sports",
+   "Bokk Jiu Jitsu",
+   "Championnat du Monde",
+   "Jiu-Jitsu brésilien",
+   "Mamadou Lamine Bâ"
+  ]
+ },
+ {
+  "id": "8c5f2d59ded6",
+  "titre": "Interview d’Imane Dahou, experte en cybersécurité, politiques et régulation des projets institutionnels à l’UE : « L’Afrique doit encore bâtir les infrastructures et les compétences en IA »",
+  "lien": "https://www.dakaractu.com/Interview-d-Imane-Dahou-experte-en-cybersecurite-politiques-et-regulation-des-projets-institutionnels-a-l-UE-L-Afrique_a279078.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-11T18:38:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Lors de cet entretien tenu en marge de la 15e édition des Atlantic Dialogues à Rabat, Imane Dahou, experte en cybersécurité, politiques et régulation, a souligné que la notion de souveraineté face à l’intelligence artificielle est souvent galvaudée et réduite à un discours politique démagogique.…",
+  "categories": [
+   "Actu"
+  ]
+ },
+ {
+  "id": "3b6023f0e1d0",
+  "titre": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-11T18:32:34+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un général de brigade et deux officiers d’active figurent parmi les quatre morts de l’attentat commis vendredi 11 décembre. Le service de sécurité d’Ukraine attribue cet attentat à la Russie."
+ },
+ {
+  "id": "c51b70336c48",
+  "titre": "Sénégal : les importations de carottes de nouveau gelées depuis le 9 décembre",
+  "lien": "https://www.dakaractu.com/Senegal-les-importations-de-carottes-de-nouveau-gelees-depuis-le-9-decembre_a279077.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-11T18:31:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministère de l’Industrie et du Commerce a suspendu les importations de carottes à compter du 9 décembre 2026. La décision intervient après une réunion de l’interprofession sur les quotas et la prochaine campagne de commercialisation. L’Interprofession carotte du Sénégal (IPCA) s’est réunie le 7…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "ff7174d28400",
+  "titre": "L'avant-centre du Mans Habib Diallo, qui n'avait plus été convoqué depuis octobre, sera du déplacement au Havre",
+  "lien": "https://www.lequipe.fr/Football/Actualites/L-avant-centre-du-mans-habib-diallo-qui-n-avait-plus-ete-convoque-depuis-octobre-sera-du-deplacement-au-havre/1750206#at_medium=RSS_feeds",
+  "source": "L'Équipe",
+  "site_source": "https://www.lequipe.fr",
+  "date": "2026-12-11T18:23:28+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'avant-centre sénégalais du Mans Habib Diallo (31 ans), qui n'avait plus été convoqué par Patrick Videira depuis une défaite à Troyes le 31 octobre (0-2), a été réintégré dans le groupe pour affronter Le Havre samedi (20h45).",
+  "categories": [
+   "Foot, Ligue 1, Le Mans"
+  ]
+ },
+ {
+  "id": "efb43869ed63",
+  "titre": "Lutte contre l'orpaillage illégal à Kédougou : douze abris détruits et vingt machines saisies",
+  "lien": "https://www.pressafrik.com/Lutte-contre-l-orpaillage-illegal-a-Kedougou-douze-abris-detruits-et-vingt-machines-saisies_a315940.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-11T18:22:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le cadre de la lutte contre l'exploitation irrégulière des ressources minières, la brigad... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "c78d50add7c2",
+  "titre": "Nominations à la DGCAF : le SAID et le STAF annoncent quatre jours de grève générale à partir du 28 décembre",
+  "lien": "https://www.pressafrik.com/Nominations-a-la-DGCAF-le-SAID-et-le-STAF-annoncent-quatre-jours-de-greve-generale-a-partir-du-28-decembre_a315938.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-11T18:20:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les Bureaux exécutifs nationaux (BEN) du Syndicat autonome des agents des Impôts et des Domaine... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "6f95e741c9f9",
+  "titre": "[Vidéo] Gisu mala Mbao : Leuz, entre culture et engagement",
+  "lien": "https://lesoleil.sn/actualites/arts-et-culture/video-gisu-mala-mbao-leuz-entre-culture-et-engagement/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-11T18:19:39+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Du rap, de l’énergie et un quartier fier de ses talents. Le 12 décembre, Mbao accueille le « Gisu Mala Mbao Show », un festival porté par le rappeur Leuz. Il nous raconte pourquoi il a voulu cet événement et ce qu’il espère apporter à sa communauté. Pape L. FAYE et O.B. NDONGO",
+  "categories": [
+   "Arts et culture",
+   "Soleil TV"
+  ]
+ },
+ {
+  "id": "32a0d97cab47",
+  "titre": "Migration irrégulière : Ahmadou Alhaminou Mouhamed Lo réunit les forces vives",
+  "lien": "https://senego.com/migration-irreguliere-ahmadou-alhaminou-mouhamed-lo-reunit-les-forces-vives_2033939.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-11T18:19:21+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Premier ministre a présidé un Conseil interministériel élargi aux forces vives pour définir des réponses concertées à la migration irrégulière, avec une attention aux zones côtières.",
+  "categories": [
+   "Administration",
+   "Sénégal",
+   "Société",
+   "Ahmadou Alhaminou Mouhamed Lô",
+   "Dakar"
+  ]
+ },
+ {
+  "id": "f91bd6356c02",
+  "titre": "Nouvelle Direction des Domaines : Les Syndicats exigent l’annulation des nominations",
+  "lien": "https://senego.com/nouvelle-direction-des-domaines-les-syndicats-exigent-lannulation-des-nominations_2033931.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-11T18:17:30+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le bras de fer s’intensifie entre les autorités et les agents de l’administration fiscale et domaniale. Dans un communiqué conjoint rendu public ce vendredi 11 décembre 2026, le Syndicat autonome des agents des Impôts et des Domaines (SAID) et le Syndicat des travailleurs de l’Administration…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "annulation nominations",
+   "Nouvelle Direction des Domaines"
+  ]
+ },
+ {
+  "id": "65a1430051ea",
+  "titre": "[Vidéo] Obree Daman présente son nouvel EP Le son d’une génération",
+  "lien": "https://lesoleil.sn/actualites/arts-et-culture/video-4/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-11T18:11:52+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une scène mythique, une génération qui s’exprime. Le samedi 12 décembre à 20h30, Obree Daman dévoile son nouvel EP au Théâtre national Daniel-Sorano. A travers le « son d’une génération », l’artiste vut s’inscrire davantage parmi les voix qui comptent au Sénégal, et au-delà. Amadou Kébé-Oumar…",
+  "categories": [
+   "Arts et culture",
+   "Soleil TV",
+   "Obree Daman",
+   "Son d'une génération"
+  ]
+ },
+ {
+  "id": "a9e4ff5e49a8",
+  "titre": "Blocage de Bara Ndiaye à l’AIBD : le groupe parlementaire PASTEF dénonce une violation de l’immunité et annonce une plainte",
+  "lien": "https://kewoulo.info/blocage-de-bara-ndiaye-a-laibd-le-groupe-parlementaire-pastef-denonce-une-violation-de-limmunite-et-annonce-une-plainte/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-11T18:11:52+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Blocage de Bara Ndiaye à l'AIBD : le groupe parlementaire PASTEF dénonce une violation de l'immunité et annonce une plainte",
+  "categories": [
+   "A LA UNE",
+   "Communiqué",
+   "Société",
+   "AIBD",
+   "Blocage de Bara Ndiaye"
+  ]
+ },
+ {
+  "id": "16f05bba5f5f",
+  "titre": "Les syndicats des impôts annoncent une grève générale à partir du 28 décembre",
+  "lien": "https://www.seneplus.com/article/les-syndicats-des-impots-annoncent-une-greve-generale-partir-du-28-decembre-1",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-11T18:07:06+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les syndicats des impôts annoncent une grève générale à partir du 28 décembre Farid Akele Fri, 12/11/2026 - 18:07"
  },
  {
   "id": "fab855679f29",
@@ -332,6 +775,22 @@
   ]
  },
  {
+  "id": "64d504c6bf91",
+  "titre": "Détresse respiratoire et mortalité néonatale : 23 décès pour 1 000 naissances vivantes au Sénégal",
+  "lien": "https://www.dakaractu.com/Detresse-respiratoire-et-mortalite-neonatale-23-deces-pour-1-000-naissances-vivantes-au-Senegal_a279076.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-11T17:30:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les sixièmes Journées de périnatalité de la Société sénégalaise de pédiatrie (SOSEPED) se sont ouvertes le vendredi 11 décembre 2026. Consacrées à la détresse respiratoire du nouveau-né, elles visent à partager les bonnes pratiques, à identifier les difficultés et à proposer des pistes pour…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
   "id": "5e2f2ba4ff4c",
   "titre": "Scission de la DGID : le SAID et le STAF décrètent quatre jours de grève générale à partir du 28 décembre",
   "lien": "https://emedia.sn/scission-de-la-dgid-le-said-et-le-staf-decretent-quatre-jours-de-greve-generale-a-partir-du-28-decembre/",
@@ -362,6 +821,22 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "L’utilisation des langues nationales dans les apprentissages scolaires s’impose progressivement comme un axe majeur de la réforme du système éducatif sénégalais"
+ },
+ {
+  "id": "cc9c615cd324",
+  "titre": "Nominations à la DGCAF : les syndicats fiscaux parlent de « provocation délibéré » et exigent la suspension du décret",
+  "lien": "https://www.pressafrik.com/Nominations-a-la-DGCAF-les-syndicats-fiscaux-parlent-de-provocation-delibere-et-exigent-la-suspension-du-decret_a315936.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-11T17:29:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les Bureaux exécutifs nationaux (BEN) du Syndicat autonome des agents des Impôts et des Domaine... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
  },
  {
   "id": "3751e88ee0a1",
@@ -787,6 +1262,22 @@
   "extrait": "Dans une tribune au « Monde », un collectif de personnalités, dont Alain Finkielkraut, Eva Illouz et Ariane Mnouchkine, marque son soutien au nouveau premier ministre israélien, se réjouissant notamment de la création d’une commission d’enquête sur le 7-Octobre."
  },
  {
+  "id": "d60e16ce150e",
+  "titre": "Recettes pétrolières et gazières : Babacar Ba réclame des éclaircissements sur la gestion des revenus de 2025",
+  "lien": "https://www.xibaaru.sn/recettes-petrolieres-et-gazieres-babacar-ba-reclame-des-eclaircissements-sur-la-gestion-des-revenus-de-2025/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-11T17:00:02+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président du Forum du Justiciable, Babacar Ba, interpelle le chef de l’État sur les interrogations entourant la gestion des revenus issus de l’exploitation des ressources naturelles du Sénégal. Il estime que…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
   "id": "11cb94972713",
   "titre": "Bara Ndiaye empêché de quitter le pays, Pastef dénonce une violation de l'immunité parlementaire",
   "lien": "https://www.seneplus.com/article/bara-ndiaye-empeche-de-quitter-le-pays-pastef-denonce-une-violation-de-limmunite",
@@ -1137,22 +1628,6 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Le gouvernement a de nouveau recouru à l’article 49.3, cette fois sur la partie recettes du budget de l’État. Il s’agit du troisième passage en force de la semaine. En réaction, une nouvelle motion de censure a été déposée à gauche. Le point avec notre reporter Johan Bodin à l’Assemblée nationale."
- },
- {
-  "id": "b4a96f0e42d9",
-  "titre": "Après son interdiction de sortie du territoire, le député Cheikh Bara Ndiaye arrêté par la Section de recherches",
-  "lien": "https://www.dakaractu.com/Apres-son-interdiction-de-sortie-du-territoire-le-depute-Cheikh-Bara-Ndiaye-arrete-par-la-Section-de-recherches_a279071.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-11T16:26:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Nouveau rebondissement dans l'affaire Cheikh Bara Ndiaye. Le député du parti Pastef, qui s'est vu notifier ce matin une interdiction de sortie du territoire alors qu'il s'apprêtait à se rendre en France pour assister au meeting de Pastef à Lyon, vient d'être arrêté par des éléments de la Section de…",
-  "categories": [
-   "Actu"
-  ]
  },
  {
   "id": "8e9339e9456d",
@@ -1526,6 +2001,22 @@
    "Sénégal",
    "Sports",
    "DAFCON 2026"
+  ]
+ },
+ {
+  "id": "4bc789083079",
+  "titre": "Interdiction de voyage de Bara Ndiaye : PASTEF exige des explications aux ministres de la Justice et de l’Intérieur",
+  "lien": "https://www.xibaaru.sn/interdiction-de-voyage-de-bara-ndiaye-pastef-exige-des-explications-aux-ministres-de-la-justice-et-de-linterieur/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-11T16:00:43+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Groupe parlementaire PASTEF-Les Patriotes est monté au créneau après l’interdiction de sortie du territoire opposée au député Bara Ndiaye, ce vendredi 11 décembre 2026, à l’Aéroport international Blaise Diagne (AIBD) de…",
+  "categories": [
+   "Politique"
   ]
  },
  {
@@ -2288,6 +2779,22 @@
   ]
  },
  {
+  "id": "ea611044972a",
+  "titre": "Israël : Gadi Eisenkot pressenti pour succéder à Benyamin Netanyahu",
+  "lien": "https://www.leral.net/Israel-Gadi-Eisenkot-pressenti-pour-succeder-a-Benyamin-Netanyahu_a412966.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-11T15:01:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La scène politique israélienne connaîtrait un tournant majeur. D'après une information rapportée par Le Soleil, l'ancien généra...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
   "id": "94c2a4df0f2f",
   "titre": "Polygamie à bord",
   "lien": "https://lesoleil.sn/actualites/polygamie-a-bord/",
@@ -2302,6 +2809,22 @@
   "categories": [
    "Actualités",
    "Billet"
+  ]
+ },
+ {
+  "id": "897ebfd49dab",
+  "titre": "Migration irrégulière : le gouvernement engage une concertation élargie avec les forces vives de la Nation",
+  "lien": "https://www.xibaaru.sn/migration-irreguliere-le-gouvernement-engage-une-concertation-elargie-avec-les-forces-vives-de-la-nation/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-11T15:00:59+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Premier ministre Ahmadou Alhaminou Mouhamed LO a présidé, ce vendredi 11 décembre 2026, au Building administratif Président Mamadou DIA, un Conseil interministériel élargi aux forces vives de la Nation, consacré à…",
+  "categories": [
+   "Société"
   ]
  },
  {
@@ -75088,490 +75611,5 @@
   "categories": [
    "Amériques"
   ]
- },
- {
-  "id": "4bd51ff781f2",
-  "titre": "Linguère : une élève de 10 ans meurt percutée par un véhicule",
-  "lien": "https://senego.com/linguere-une-eleve-de-10-ans-meurt-percutee-par-un-vehicule_2031567.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-04T19:04:43+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Une élève de dix ans est décédée ce vendredi après avoir été percutée par un véhicule sur la route nationale n° 3, entre Linguère et Dah ra. Le chauffeur a été placé en garde à vue pour homicide involontaire. La communauté éducative de Linguère est en deuil après le décès de B. Ba, élève en […]",
-  "categories": [
-   "Actualités",
-   "Société",
-   "accident",
-   "eleve",
-   "linguere"
-  ]
- },
- {
-  "id": "a3a30b68f313",
-  "titre": "Face au chômage, des Jakartamen choisissent de travailler sur place",
-  "lien": "https://senego.com/face-au-chomage-des-jakartamen-choisissent-de-travailler-sur-place_2031574.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-04T19:04:02+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Face au chômage et aux difficultés économiques, des Jakartamen interrogés par Senegal7 tentent de gagner leur vie sur place, malgré les tracasseries quotidiennes.",
-  "categories": [
-   "Économie",
-   "Sénégal",
-   "Société",
-   "Chômage des jeunes",
-   "Emigration"
-  ]
- },
- {
-  "id": "7310e895b4c1",
-  "titre": "Mondial U17 : une campagne (déjà) historique pour le Sénégal",
-  "lien": "https://lesoleil.sn/actualites/sports/mondial-u17-une-campagne-deja-historique-pour-le-senegal/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-04T19:03:28+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les Lionceaux ont écrit une page inédite de leur histoire. Vainqueur de la Grèce en huitièmes de finale ce vendredi 4 décembre à Doha, le Sénégal accède pour la première fois aux quarts de finale d’une Coupe du monde U17, alors que le buteur Séga Fall Mbodj inscrit aussi son nom dans l’histoire. Le…",
-  "categories": [
-   "Sports",
-   "Mondial U17",
-   "Sénégal"
-  ]
- },
- {
-  "id": "0649589ce8c4",
-  "titre": "Ballon d’Or africain : 307 points d’écart entre Hakimi et Sadio Mané, la CAF publie les résultats détaillés du vote",
-  "lien": "https://senego.com/ballon-dor-africain-307-points-decart-entre-hakimi-et-sadio-mane-la-caf-publie-les-resultats-detailles-du-vote_2031564.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-04T19:01:13+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La Confédération africaine de football (CAF) a dévoilé les résultats détaillés du vote pour le titre de Joueur africain de l’année 2026. Sacré lors de la cérémonie organisée le 2 décembre à Lagos, Achraf Hakimi a devancé Sadio Mané de 307 points, a constaté Senego. Les suffrages des sélectionneurs,…",
-  "categories": [
-   "Actualités",
-   "Afrique",
-   "Football",
-   "International",
-   "lions-du-senegal"
-  ]
- },
- {
-  "id": "be0dff7cbb7e",
-  "titre": "Après Novembre bleu, un décembre tristement noir (Par Matel BOCOUM)",
-  "lien": "https://lesoleil.sn/le-decodeur/chronique/apres-novembre-bleu-un-decembre-tristement-noir-par-matel-bocoum/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-04T19:00:55+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après avoir célébré Octobre Rose, puis Novembre Bleu, deux campagnes de sensibilisation visant à sauver des vies, le Sénégal fait face à un mois de décembre marqué par d’importantes pertes en vies humaines. Ce mois commence sur une note de tristesse dans notre pays, qui sort du bel élan des Jeux…",
-  "categories": [
-   "Chronique"
-  ]
- },
- {
-  "id": "ca9f4e1cde67",
-  "titre": "Procès Ndiaga Seck à Louga : la défense saisit le tribunal pour un huis clos",
-  "lien": "https://senego.com/proces-ndiaga-seck-a-louga-la-defense-saisit-le-tribunal-pour-un-huis-clos_2031572.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-04T18:57:38+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Les avocats de Matar Ndiaga Seck et de ses 31 coprévenus ont saisi le tribunal correctionnel de Louga pour demander le huis clos à l’audience du 14 décembre.",
-  "categories": [
-   "Justice",
-   "Sénégal",
-   "Société",
-   "huis clos",
-   "Louga"
-  ]
- },
- {
-  "id": "61f508d40e6c",
-  "titre": "Mame Coumba Diop défend l’art comme levier patrimonial à l’exposition « Lu Tax »",
-  "lien": "https://senego.com/mame-coumba-diop-defend-lart-comme-levier-patrimonial-a-lexposition-lu-tax_2031570.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-04T18:57:34+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À la Maison de la Culture Douta Seck, l’exposition « Lu Tax » rend hommage à Doudou Ndiaye Coumba Rose et met en dialogue créations traditionnelles et contemporaines.",
-  "categories": [
-   "Afrique",
-   "Culture",
-   "Sénégal",
-   "Doudou Ndiaye Coumba Rose",
-   "douta seck"
-  ]
- },
- {
-  "id": "12c0d0c51edd",
-  "titre": "Rapatriement : le premier vol de Sénégalais en difficulté au Maroc arrive ce samedi à l'aéroport de Yoff",
-  "lien": "https://www.pressafrik.com/Rapatriement-le-premier-vol-de-Senegalais-en-difficulte-au-Maroc-arrive-ce-samedi-a-l-aeroport-de-Yoff_a315564.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-04T18:54:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Gouvernement du Sénégal a mobilisé des moyens aériens des forces armées sénégalaises pou... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "a4992af4a9ae",
-  "titre": "A Cuba, un avion lâche des tracts à La Havane appelant à l’« indépendance du peuple cubain »",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/04/a-cuba-un-avion-lache-des-tracts-a-la-havane-appelant-a-l-independance-du-peuple-cubain_6818297_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-04T18:50:38+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président Miguel Diaz-Canel a dénoncé une « provocation contre-révolutionnaire », au moment où les relations entre La Havane et Washington connaissent un vif regain de tensions."
- },
- {
-  "id": "56459d7335f1",
-  "titre": "Plus de 3 000 Sénégalais bloqués à Dakhla : Le rapatriement annoncé",
-  "lien": "https://senego.com/plus-de-3-000-senegalais-bloques-a-dakhla-le-rapatriement-annonce_2031563.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-04T18:49:37+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le rapatriement des rescapés du drame de Bargny se poursuit, tandis que l’État du Sénégal prépare le retour de plus de 3 000 compatriotes bloqués à Dakhla, au Maroc. Le directeur des Sénégalais de l’extérieur, El Hadj Abdou Karim Cissé, annonce le déploiement imminent d’une mission pour organiser…",
-  "categories": [
-   "Actualités",
-   "Sénégal",
-   "Société",
-   "Abdou Karim Cissé",
-   "Dakhla"
-  ]
- },
- {
-  "id": "df8d611b66dc",
-  "titre": "Le militant pro-palestinien suédois Andreas Malm interpellé à Paris et expulsé à Stockholm",
-  "lien": "https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-04T18:48:45+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le militant suédois anticapitaliste et propalestinien Andreas Malm, figure majeure de l'écologie radicale, a été expulsé de France vers la Suède vendredi, après son interpellation la veille à Paris, où il était invité à une rencontre organisée par l'université Paris 1 Panthéon-Sorbonne. Le ministre…",
-  "categories": [
-   "France"
-  ]
- },
- {
-  "id": "f83c05722aaa",
-  "titre": "Tivaouane Peulh : deux corps sans vie en état de putréfaction découverts sur la plage de l’APIX",
-  "lien": "https://www.seneweb.com/fr/news/Societe/tivaouane-peulh-deux-corps-sans-vie-en-etat-de-putrefaction-decouverts-sur-la-plage-de-lapix_n_999005542.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-04T18:46:04+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Deux corps sans vie de sexe masculin, en état de putréfaction avancée, ont été découverts sur la plage de l’APIX, à Tivaouane Peulh..."
- },
- {
-  "id": "6fa0a4a85fa6",
-  "titre": "L'Intelligence artificielle au cœur des réflexions à Dakar",
-  "lien": "https://www.seneplus.com/article/lintelligence-artificielle-au-coeur-des-reflexions-dakar",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-04T18:41:30+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'Intelligence artificielle au cœur des réflexions à Dakar Paap Seen Fri, 12/04/2026 - 18:41"
- },
- {
-  "id": "fe5d513ab1b1",
-  "titre": "Beach Soccer : Le Maroc renverse le Mozambique et s’offre une première finale historique !",
-  "lien": "https://www.seneweb.com/fr/news/Sport/beach-soccer-le-maroc-renverse-le-mozambique-et-soffre-une-premiere-finale-historique_n_999005541.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-04T18:40:06+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Face au Mozambique en demi-finales de la Coupe d’Afrique des nations (CAN) 2026 de Beach Soccer, les Lions de l’Atlas se sont imposés au terme d’un match à suspense"
- },
- {
-  "id": "99b6c734d462",
-  "titre": "Coupe du monde U17 : France et Japon complètent le tableau de quart de de finale",
-  "lien": "https://www.seneweb.com/fr/news/Sport/coupe-du-monde-u17-france-et-japon-completent-le-tableau-de-quart-de-de-finale_n_999005540.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-04T18:35:55+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La France et le Japon ont complété le tableau des quarts de finale"
- },
- {
-  "id": "19aa3975facf",
-  "titre": "Gabon : en congrès, le parti d’Oligui Nguema poursuit sa métamorphose",
-  "lien": "https://www.jeuneafrique.com/1868571/politique/gabon-le-parti-doligui-nguema-en-congres-pour-choisir-ses-dirigeants/",
-  "source": "Jeune Afrique",
-  "site_source": "https://www.jeuneafrique.com",
-  "date": "2026-12-04T18:31:35+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Alors que dix partis rejoignent l’Union démocratique des bâtisseurs, son secrétaire général Mays Mouissi s’apprête à quitter ses fonctions. Un passage de témoin stratégique pour le président gabonais, à l’heure de structurer sa majorité."
- },
- {
-  "id": "ec298fd88647",
-  "titre": "Ligue 1 – 8e journée : Jaraaf-US Gorée, le derby de Dakar en attraction",
-  "lien": "https://www.seneweb.com/fr/news/Sport/ligue-1-8e-journee-jaraaf-us-goree-le-derby-de-dakar-en-attraction_n_999005539.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-04T18:31:10+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le derby dakarois entre le Jaraaf (3e, 12 pts) et l’US Gorée (1er, 15 pts) sera l’affiche phare de la 8e journée de Ligue 1"
- },
- {
-  "id": "4be610c6db06",
-  "titre": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
-  "lien": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-04T18:30:17+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En novembre, le chômage a baissé outre-Atlantique pour s’établir à 4 %, malgré la destruction de 6 000 emplois, selon le bureau des statistiques du travail."
- },
- {
-  "id": "7509f268f699",
-  "titre": "Romain Le Cour Grandmaison, politiste : dans la lutte contre les gangs en Haïti, « le laisser-faire total transforme le pays en laboratoire des politiques de sécurité »",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/04/romain-le-cour-grandmaison-politiste-dans-la-lutte-contre-les-gangs-en-haiti-le-laisser-faire-total-transforme-le-pays-en-laboratoire-des-politiques-de-securite_6818294_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-04T18:30:10+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Depuis fin octobre, le Salvador a envoyé jusqu’à 2 500 soldats en Haïti, une force étrangère de plus pour lutter contre les gangs. Dans un entretien au « Monde », le spécialiste du crime organisé estime que, derrière les opérations spectaculaires revendiquées par le président Nayib Bukele, se…"
- },
- {
-  "id": "6c2f8e87d7bf",
-  "titre": "Sénégalais en difficulté au Maroc : le gouvernement organise leur rapatriement par voie aérienne.",
-  "lien": "https://www.leral.net/Senegalais-en-difficulte-au-Maroc-le-gouvernement-organise-leur-rapatriement-par-voie-aerienne_a412531.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-04T18:29:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le gouvernement du Sénégal a mobilisé des moyens aériens des Forces armées pour organiser le rapatriement de compatriotes e...",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "95c20727da86",
-  "titre": "CAN Beach Soccer 2026 : le cinq de départ du Sénégal pour la demi-finale face à l’Angola",
-  "lien": "https://www.pressafrik.com/CAN-Beach-Soccer-2026-le-cinq-de-depart-du-Senegal-pour-la-demi-finale-face-a-l-Angola_a315563.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-04T18:26:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’équipe nationale du Sénégal de beach soccer affronte l’Angola ce vendredi 4 décembre 2026 à 18h3... www.pressafrik.com",
-  "categories": [
-   "Sport"
-  ]
- },
- {
-  "id": "bfd1f6e9e8a8",
-  "titre": "Naufrage de Bargny : les six recommandations du Conseil supérieur Khadrya",
-  "lien": "http://www.ndarinfo.com/Naufrage-de-Bargny-les-six-recommandations-du-Conseil-superieur-Khadrya_a47430.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-04T18:26:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Conseil supérieur Khadrya pour l'Afrique a présenté ses condoléances aux familles des victimes du naufrage de la pirogue partie d...",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "3bac063932f4",
-  "titre": "Une écolière de 10 ans mortellement fauchée à la sortie des classes",
-  "lien": "https://www.seneweb.com/fr/news/Societe/une-ecoliere-de-10-ans-mortellement-fauchee-a-la-sortie-des-classes_n_999005538.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-04T18:25:49+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La communauté éducative de Linguère est endeuillée par le décès tragique de Bineta Ba, âgée de dix ans et élève en classe de CE1..."
- },
- {
-  "id": "7baccf406839",
-  "titre": "Trafic de migrants : le Pool judiciaire financier recense 288 arrestations et 117 procédures en 2026",
-  "lien": "https://www.pressafrik.com/Trafic-de-migrants-le-Pool-judiciaire-financier-recense-288-arrestations-et-117-procedures-en-2026_a315562.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-04T18:19:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Pool judiciaire financier (PJF) a enregistré 117 procédures et 288 arrestations pour des fait... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "e3912b1135df",
-  "titre": "Sénégal-Maroc : « La CAF s’est montrée faible », Mansour Loum charge l’instance africaine",
-  "lien": "https://senego.com/senegal-maroc-la-caf-sest-montree-faible-mansour-loum-charge-linstance-africaine_2031556.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-04T18:17:32+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le journaliste Mansour Loum estime que la Confédération africaine de football (CAF) n’a pas été à la hauteur dans la gestion du contentieux opposant le Sénégal au Maroc après la finale de la CAN 2025. Selon lui, la faiblesse de l’instance dirigeante du football africain a favorisé les soupçons et…",
-  "categories": [
-   "Actualités",
-   "Football",
-   "Sénégal",
-   "sport",
-   "Mansour Loum"
-  ]
- },
- {
-  "id": "8b58e2f66b23",
-  "titre": "CAN Beach Soccer : C’est terminé pour la demi-finale entre le Maroc et le Mozambique",
-  "lien": "https://www.senenews.com/actualites/sport/can-beach-soccer-cest-termine-pour-la-demi-finale-entre-le-maroc-et-le-mozambique_608625.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-04T18:14:54+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "C'est terminé : le Maroc s'impose face au Mozambique en prolongations (5-4) et se qualifie pour la première finale de son histoire en CAN de Beach Soccer. Dans la foulée, les Lions de l'Atlas décrochent aussi leur premier billet pour la Coupe du monde de la discipline, prévue en 2027. Les Marocains…",
-  "categories": [
-   "Afrique - Actualité",
-   "SeneNews Sport",
-   "maroc"
-  ]
- },
- {
-  "id": "0b8aa543e666",
-  "titre": "Troisième édition de la Journée à la Ferme Orange : les Pays-Bas et l’État du Sénégal lancent HortiFuture",
-  "lien": "https://lesoleil.sn/agriculture/troisieme-edition-de-la-journee-a-la-ferme-orange-les-pays-bas-et-letat-du-senegal-lancent-hortifuture/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-04T18:10:20+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La coopération agricole entre le Sénégal et les Pays-Bas va franchir un nouveau cap. L’ambassade des Pays-Bas a annoncé, le jeudi 3 décembre 2026, lors de la journée de la ferme Orange, le lancement du programme HortiFuture en 2027. Prévu pour une durée de cinq ans, ce programme mise sur le…",
-  "categories": [
-   "Agriculture",
-   "Cheikh Oumar Bâ",
-   "le ministre de l’Agriculture et de la So",
-   "Pays-Bas",
-   "Troisième édition de la Journée à la Fer"
-  ]
- },
- {
-  "id": "fca182ee00b7",
-  "titre": "Saint-Louis : le calendrier des pharmacies de garde jusqu'au 23 janvier 2027",
-  "lien": "http://www.ndarinfo.com/Saint-Louis-le-calendrier-des-pharmacies-de-garde-jusqu-au-23-janvier-2027_a47429.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-04T18:09:00+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Syndicat des pharmaciens privés du Sénégal, secteur de Saint-Louis, a publié le calendrier des pharmacies de garde de la vill...",
-  "categories": [
-   "Actualité nationale"
-  ]
- },
- {
-  "id": "f1b98ee026aa",
-  "titre": "Mondial U17 : « Nous ne sommes pas venus pour faire de la figuration », Lamine Sané",
-  "lien": "https://wiwsport.com/2026/12/04/mondial-u17-nous-ne-sommes-pas-venus-pour-faire-de-la-figuration-lamine-sane/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-12-04T18:08:08+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Après la qualification du Sénégal pour les quarts de finale de la Coupe du monde U17, Lamine Sané a affiché clairement ses ambitions. Au micro d’Alkass English, le sélectionneur des Lionceaux a assuré que son équipe était venue au Qatar avec l’objectif de remporter le trophée. Il…",
-  "categories": [
-   "Coupe du monde",
-   "Equipe nationale Football",
-   "Football"
-  ]
- },
- {
-  "id": "955f27e33317",
-  "titre": "L’effervescence diplomatique mauritanienne qui contraste avec les divergences internes",
-  "lien": "https://www.seneplus.com/article/leffervescence-diplomatique-mauritanienne-qui-contraste-avec-les-divergences-internes",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-04T18:07:40+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’effervescence diplomatique mauritanienne qui contraste avec les divergences internes Alioune Diatta Fri, 12/04/2026 - 18:07"
  }
 ]
