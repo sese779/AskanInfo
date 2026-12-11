@@ -281,3 +281,63 @@ images:
     type: photo
     credit: "Photo : fb"
     actif: true
+  - secours_rubrique: Société
+    image: /static/images/secours-societe-2.jpg
+    type: photo
+    credit: "Photo : Kalsoum17, CC BY-SA 4.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:March%C3%A9_de_la_zone_des_niayes.jpg
+    actif: true
+  - secours_rubrique: Société
+    image: /static/images/secours-societe-3.jpg
+    type: photo
+    credit: "Photo : Babacar Dioum, CC BY-SA 4.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:H%C3%B4pital_sous_forme_de_monument.jpg
+    actif: true
+  - secours_rubrique: Société
+    image: /static/images/secours-societe-4.jpg
+    type: photo
+    credit: "Photo : Rignese, CC BY-SA 3.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:BU_Universit%C3%A9_Chekh_Anta_Diop_de_Dakar.JPG
+    actif: true
+  - secours_rubrique: Politique
+    image: /static/images/secours-politique-2.jpg
+    type: photo
+    credit: "Photo : HaguardDuNord, CC BY-SA 3.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:Dakar_-_Assembl%C3%A9e_nationale.JPG
+    actif: true
+  - secours_rubrique: Politique
+    image: /static/images/secours-politique-3.jpg
+    type: photo
+    credit: "Photo : Bess Sadler from Palo Alto, CA, USA, CC BY 2.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:Dakar-Palais_pr%C3%A9sidentiel.jpg
+    actif: true
+  - secours_rubrique: Économie
+    image: /static/images/secours-economie-2.jpg
+    type: photo
+    credit: "Photo : Zarbialavi, CC BY-SA 4.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:Dakar_Le_port_de_commerce.jpg
+    actif: true
+  - secours_rubrique: Économie
+    image: /static/images/secours-economie-3.jpg
+    type: photo
+    credit: "Photo : Pamgueye This photo was taken with Samsung Galaxy A12, CC BY-SA 4.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:Train_Express_R%C3%A9gional_de_Dakar.jpg
+    actif: true
+  - secours_rubrique: Diaspora
+    image: /static/images/secours-diaspora-2.jpg
+    type: photo
+    credit: "Photo : Barke11, CC BY-SA 4.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:A%C3%A9roport_international_Blaise-Diagne_03.jpg
+    actif: true
+  - secours_rubrique: Culture
+    image: /static/images/secours-culture-2.jpg
+    type: photo
+    credit: "Photo : Bigfall91, CC BY-SA 4.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:Au_pieds_du_monument_de_la_renaissance_africaine.jpg
+    actif: true
+  - secours_rubrique: Actualité
+    image: /static/images/secours-actualite-2.jpg
+    type: photo
+    credit: "Photo : KaBa (KaaBaa), CC BY 3.0, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:%C3%8Eles_de_la_Madeleine,_Dakar.jpg
+    actif: true
