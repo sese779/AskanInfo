@@ -19,6 +19,9 @@ sources:
   - nom: Seneweb
     titre: "Gambie : le gouvernement révise à la hausse le prix de la tonne d’arachide"
     url: https://www.seneweb.com/fr/news/Afrique/gambie-le-gouvernement-revise-a-la-hausse-le-prix-de-la-tonne-darachide_n_999006170.html
+photo: /static/images/auto-2026-12-11-prix-plancher-mil-250-sesame-355.jpg
+credit_photo: "Photo : T.K. Naliaka, CC BY-SA 4.0, via Wikimedia Commons"
+source_photo: https://commons.wikimedia.org/wiki/File:Millet_grains,_unmilled,_milled,_pellets.jpg
 ---
 
 Le mil ne doit plus s'acheter à moins de 250 FCFA le kilogramme, et le sésame à moins de 355 FCFA : ces prix minimum sont rapportés par Le Soleil, PressAfrik et SenePlus. Selon Le Soleil, ils découlent d'un protocole d'accord sur la vente de trois cultures, le mil, le maïs et le sésame, signé le jeudi 10 décembre 2026 par l'État, les producteurs et les industriels, entre autres parties. Le quotidien rattache cette mesure à l'objectif de souveraineté alimentaire.

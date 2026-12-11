@@ -7,6 +7,7 @@ s'ils partagent assez de mots rares (les mots trop fréquents comme « JOJ » ou
 """
 
 import re
+import zlib
 import unicodedata
 from collections import Counter
 from datetime import timedelta
@@ -172,7 +173,11 @@ def image_pour(titres, regles, rubrique=None, complet=None):
             if f" {c} " in texte:
                 return r
     if rubrique:
-        return next((r for r in regles if r.get("secours") == rubrique), None)
+        # plusieurs photos de secours possibles par rubrique : on en choisit une selon
+        # le titre (toujours la même pour un article donné), pour varier les images
+        secours = [r for r in regles if r.get("secours") == rubrique]
+        if secours:
+            return secours[zlib.crc32(" ".join(titres).encode("utf-8")) % len(secours)]
     return None
 
 
