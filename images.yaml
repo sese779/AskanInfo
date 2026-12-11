@@ -262,3 +262,9 @@ images:
     credit: "Photo : KaBa (KaaBaa), CC BY 3.0, via Wikimedia Commons"
     source: https://commons.wikimedia.org/wiki/File:DakarHarbourAerial.JPG
     actif: true
+  - mots_cles:
+      - "Cheikh Bara Ndiaye, député "
+    image: /static/images/img_1_1797016328130.jpg
+    type: photo
+    credit: "Photo : fb"
+    actif: true
