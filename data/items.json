@@ -1,5 +1,21 @@
 [
  {
+  "id": "480721ca2f18",
+  "titre": "Nouveau gouvernement israélien, manifestations du Hezbollah, examen du budget français",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261211-nouveau-gouvernement-isra%C3%A9lien-manifestations-du-hezbollah-examen-du-budget-fran%C3%A7ais",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-11T19:24:48+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au sommaire de l'émission cette semaine : le jour d'après pour Gadi Ensenkot, qui prend la tête du nouveau gouvernement israélien dans un contexte particulièrement tendu ; le bras de fer au Liban entre les partisans du Hezbollah et le gouvernement ; l'examen du budget de la sécurité sociale, qui…",
+  "categories": [
+   "Une semaine dans le monde"
+  ]
+ },
+ {
   "id": "541e0013f519",
   "titre": "Kédougou : la gendarmerie démantèle un site d’orpaillage clandestin et saisit un important matériel",
   "lien": "https://www.pressafrik.com/Kedougou-la-gendarmerie-demantele-un-site-d-orpaillage-clandestin-et-saisit-un-important-materiel_a315942.html",
@@ -216,6 +232,22 @@
   "extrait": "Freiné par la crise du soufre et par les droits de douane américains, le groupe dirigé par Mostafa Terrab prépare patiemment sa montée en puissance aux États-Unis. Tout en misant sur le Nigeria, le Japon, l’Inde, le Pakistan ou encore le Brésil."
  },
  {
+  "id": "07a2fcc2a124",
+  "titre": "Burkina Faso : Ibrahim Traoré affiche les capacités militaires du pays",
+  "lien": "https://www.xibaaru.sn/burkina-faso-ibrahim-traore-affiche-les-capacites-militaires-du-pays/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-11T19:00:11+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Burkina Faso a célébré, ce vendredi 11 décembre 2026, sa fête nationale à travers une grande parade militaire, paramilitaire et civile organisée à Ouagadougou. Présidant la cérémonie officielle, le chef de…",
+  "categories": [
+   "International"
+  ]
+ },
+ {
   "id": "29635d3311d0",
   "titre": "Tivaouane : les 72 heures d’Usratul Amine s’ouvrent le 18 décembre en hommage à Serigne Abdou Aziz Sy Al Amine",
   "lien": "https://www.seneweb.com/fr/news/Video/tivaouane-les-72-heures-dusratul-amine-souvrent-le-18-decembre-en-hommage-a-serigne-abdou-aziz-sy-al-amine_n_999006186.html",
@@ -358,6 +390,19 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Sud Géo Plus du 10 décembre 2026 Daouda Toumbou Fri, 12/11/2026 - 18:44"
+ },
+ {
+  "id": "09199d10334f",
+  "titre": "Israël : Quel avenir politique pour Benjamin Netanyahu ?",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261211-isra%C3%ABl-quel-avenir-politique-pour-benjamin-netanyahu",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-11T18:42:05+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 10 décembre, Gadi Eisenkot est devenu le quinzième Premier ministre israélien. Après 19 ans cumulés au pouvoir, Benjamin Netanyahu se retrouve donc évincé du pouvoir. Mais pour combien de temps ? Décryptage avec notre journaliste Ava Luquet."
  },
  {
   "id": "617888ee1d25",
@@ -75518,116 +75563,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Michel Platini passe à l’offensive sur le terrain judiciaire. L’ancien patron de l’UEFA a décidé de poursuivre la FIFA devant le tribunal de Marseille afin d’obtenir plus de 54 millions d’euros de réparations, selon les informations de \"L’Équipe\"."
- },
- {
-  "id": "77661b506866",
-  "titre": "Beach soccer : le Maroc bat le Mozambique 5-4 et file en finale",
-  "lien": "https://senego.com/beach-soccer-le-maroc-bat-le-mozambique-5-4-et-file-en-finale_2031587.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-04T19:36:25+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Vainqueur du Mozambique 5-4 à Saly, le Maroc s’est qualifié pour la finale de la CAN de beach soccer. Il y affrontera le Sénégal ou l’Angola.",
-  "categories": [
-   "Afrique",
-   "Autres sports",
-   "Sénégal",
-   "Sports",
-   "Beach Soccer"
-  ]
- },
- {
-  "id": "cced3df5d538",
-  "titre": "CAN Beach Soccer 2026 : le Sénégal domine l’Angola (4-1) et file en finale face au Maroc",
-  "lien": "https://www.pressafrik.com/CAN-Beach-Soccer-2026-le-Senegal-domine-l-Angola-4-1-et-file-en-finale-face-au-Maroc_a315566.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-04T19:35:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’équipe nationale du Sénégal de beach soccer s’est qualifiée pour la finale de la Coupe d’Afriqu... www.pressafrik.com",
-  "categories": [
-   "Sport"
-  ]
- },
- {
-  "id": "5c2cd626b7a4",
-  "titre": "Sénégalais bloqués au Maroc : Deux vols militaires prévus pour rapatrier des compatriotes en difficulté",
-  "lien": "https://www.seneweb.com/fr/news/Immigration/senegalais-bloques-au-maroc-deux-vols-militaires-prevus-pour-rapatrier-des-compatriotes-en-difficulte_n_999005545.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-04T19:32:59+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le gouvernement du Sénégal a mobilisé des moyens aériens des forces armées sénégalaises pour organiser le retour de compatriotes en difficulté au Maroc, notamment des malades, des blessés et des mineurs non accompagnés."
- },
- {
-  "id": "91ef1570219a",
-  "titre": "CAF Awards 2026 : Sadio Mané deuxième, Pape Gueye à la quatrième place",
-  "lien": "https://wiwsport.com/2026/12/04/caf-awards-2026-sadio-mane-deuxieme-pape-gueye-a-la-quatrieme-place/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-12-04T19:32:42+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - À l’issue de la cérémonie des CAF Awards 2026, organisée ce mercredi à Lagos, au Nigeria, la Confédération africaine de football a dévoilé les résultats du vote pour le titre de Joueur africain de l’année. Sadio Mané termine à la deuxième place, tandis que Pape Gueye occupe le…",
-  "categories": [
-   "Equipe nationale Football",
-   "Football"
-  ]
- },
- {
-  "id": "6177447c3685",
-  "titre": "CAN Beach Soccer : Le Sénégal domine l’Angola et rejoint le Maroc en finale",
-  "lien": "https://www.senenews.com/actualites/can-beach-soccer-cest-termine-pour-la-demi-finale-entre-le-senegal-et-langola_608628.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-04T19:32:06+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’équipe nationale du Sénégal de beach soccer a validé son billet pour la finale de la Coupe d’Afrique des nations (CAN) après sa victoire face à l’Angola (4-1). Les Lions de la plage se qualifient également pour la Coupe du monde 2027. Les champions d’Afrique en titre ont répondu présents dans…",
-  "categories": [
-   "A-La-Une",
-   "Sénégal - Actualités",
-   "SeneNews Sport",
-   "Senegal"
-  ]
- },
- {
-  "id": "bad853d41dc6",
-  "titre": "GAMBIE : Le pari controversé du 3e mandat",
-  "lien": "https://www.enqueteplus.com/content/gambie-le-pari-controvers%C3%A9-du-3e-mandat",
-  "source": "EnQuête",
-  "site_source": "https://www.enqueteplus.com",
-  "date": "2026-12-04T19:30:27+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "GAMBIE Le pari controversé du 3e mandat Ce samedi 5 décembre, Adama Barrow brigue un troisième mandat dans un contexte marqué par des frustrations sociales et des réformes constitutionnelles inachevées, ravivant le débat sur la consolidation démocratique en Gambie. Dix ans après avoir incarné…"
- },
- {
-  "id": "a966ba315986",
-  "titre": "Ligue 2 - 8e journée : Guelwaars-Niary Tally et Amitié FC-Jamono, duel à distance entre les clubs du Sine",
-  "lien": "https://www.seneweb.com/fr/news/Sport/ligue-2-8e-journee-guelwaars-niary-tally-et-amitie-fc-jamono-duel-a-distance-entre-les-clubs-du-sine_n_999005544.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-04T19:29:35+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La 8e journée de Ligue 2 s’annonce disputée avec plusieurs affiches importantes dans la course au sommet."
  }
 ]
