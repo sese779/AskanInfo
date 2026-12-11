@@ -4,7 +4,7 @@ chapo: >-
   Depuis le jeudi 10 décembre, la société nationale de transport Dakar Dem Dikk
   fait face à un arrêt de travail sans date de fin, décidé par la coordination
   de ses syndicats.
-date: 2026-12-10T17:55
+date: 2026-12-11T17:55
 rubrique: Société
 sources:
   - nom: Senenews
