@@ -1,5 +1,57 @@
 [
  {
+  "id": "fa207c6ad9d3",
+  "titre": "Livre: «Qui contrôle la mer contrôle le monde?», se demande l'économiste et historien Arnaud Orain",
+  "lien": "https://www.rfi.fr/fr/podcasts/chronique-des-transports/20261211-livre-qui-contr%C3%B4le-la-mer-contr%C3%B4le-le-monde-se-demande-l-%C3%A9conomiste-et-historien-arnaud-orain",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2026-12-11T23:01:12+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Il s'est posé la question pour nous : qui contrôle la mer contrôle-t-il le monde ? L'économiste Arnaud Orain est aussi historien et professeur à Paris à l'École des hautes études en sciences sociales. Cette année, la guerre au Proche-Orient aura permis de souligner l'importance de ses travaux sur…",
+  "categories": [
+   "Chronique des transports"
+  ]
+ },
+ {
+  "id": "811f5ed05520",
+  "titre": "Non-lieu en faveur de l’avocat Juan Branco poursuivi pour viols",
+  "lien": "https://www.xibaaru.sn/non-lieu-en-faveur-de-lavocat-juan-branco-poursuivi-pour-viols/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-11T23:00:04+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un non-lieu a été prononcé en faveur de l’avocat parisien Juan Branco, qui avait été mis en examen pour viols sur deux femmes et pour agressions sexuelles sur une troisième, a appris…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "7fcbeba023d0",
+  "titre": "Dédicace de son livre : Mame Birame Wathie charge Diomaye et dénonce une « continuité » de la gouvernance de Macky Sall",
+  "lien": "https://senego.com/dedicace-de-son-livre-mame-biram-wath-charge-diomaye-et-denonce-une-continuite-de-la-gouvernance-de-macky-sall_2034014.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-11T22:59:32+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l’occasion de la cérémonie de dédicace de son ouvrage, organisée ce vendredi à Dakar, le journaliste et écrivain Mame Birame Wathie a livré un discours particulièrement critique à l’endroit du président Bassirou Diomaye Faye. Revenant sur son parcours dans la presse, ses précédentes publications…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "Mame Birame Wathie"
+  ]
+ },
+ {
   "id": "74f9cf22d4dd",
   "titre": "Déthié Fall, Abdourahmane Diouf et la « Déthié Formula » : Idrissa Seck évoque ses ex cadres de Rewmi",
   "lien": "https://www.seneweb.com/fr/news/Politique/dethie-fall-abdourahmane-diouf-et-la-dethie-formula-idrissa-seck-evoque-ses-ex-cadres-de-rewmi_n_999006207.html",
@@ -435,6 +487,22 @@
   "categories": [
    "Actualité",
    "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "d05418020292",
+  "titre": "Thierno Alassane Sall critique à la fois Kiiraay et PASTEF sur leur rapport à la légalité",
+  "lien": "https://www.xibaaru.sn/thierno-alassane-sall-critique-a-la-fois-kiiraay-et-pastef-sur-leur-rapport-a-la-legalite/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-11T22:00:37+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dans une déclaration rendue publique ce vendredi 11 décembre 2026, le député et président de la République des Valeurs (RV), Thierno Alassane Sall, a vivement critiqué les camps de Kiiraay et de…",
+  "categories": [
+   "Politique"
   ]
  },
  {
@@ -1156,22 +1224,6 @@
    "Sénégal",
    "Adama Sarr",
    "Serigne Mourtalla Diop"
-  ]
- },
- {
-  "id": "6ffba7fbe620",
-  "titre": "Non-lieu en faveur de l’avocat Juan Branco, poursuivi pour viols",
-  "lien": "https://www.pressafrik.com/Non-lieu-en-faveur-de-l-avocat-Juan-Branco-poursuivi-pour-viols_a315946.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-11T20:37:00+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un non-lieu a été prononcé en faveur de l'avocat parisien Juan Branco, qui avait été mis en exame... www.pressafrik.com",
-  "categories": [
-   "Société"
   ]
  },
  {
@@ -75582,56 +75634,6 @@
   "extrait": "Le Gouvernement du Sénégal a mobilisé des moyens aériens des Forces armées sénégalaises pour organiser le retour au pays de compatriotes en difficulté au Maroc. L’opération concerne notamment les malades, les blessés nécessitant une prise en charge urgente ainsi que les mineurs non accompagnés.…",
   "categories": [
    "Texto"
-  ]
- },
- {
-  "id": "e8b1f56e9ba5",
-  "titre": "Arrêt sur image : Voici Chérif Diène, l’adolescent mort lors des affrontements de Yoff (photo)",
-  "lien": "https://www.senenews.com/actualites/arret-sur-image-voici-cherif-diene-ladolescent-mort-lors-des-affrontements-de-yoff-photo_608648.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-04T23:00:46+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Âgé de 17 ans, Chérif Diène a perdu la vie lors des affrontements entre jeunes manifestants et forces de l’ordre à Yoff, vendredi 4 décembre. Né en 2009, le mineur faisait partie des victimes du drame survenu en marge d’une mobilisation réclamant des nouvelles d’une pirogue portée disparue depuis…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "Cherif Diène"
-  ]
- },
- {
-  "id": "7db1c506e1ea",
-  "titre": "Au Sénégal, une campagne veut faire interdire le plomb dans les peintures",
-  "lien": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261204-au-s%C3%A9n%C3%A9gal-une-campagne-veut-faire-interdire-le-plomb-dans-les-peintures",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-04T23:00:42+00:00",
-  "rubrique": "Société",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au Sénégal, une coalition d'organisations vient de lancer une campagne pour faire interdire le plomb dans les peintures. Un poison pour la santé et pour l'environnement. Une norme limite pourtant sa présence depuis 2022, mais elle n'est pas appliquée. Et les peintures à l'huile, où l'on peut en…",
-  "categories": [
-   "Reportage Afrique"
-  ]
- },
- {
-  "id": "4e86eb6fd5f3",
-  "titre": "Emigration irrégulière : le PUR appelle à offrir de véritables perspectives d’avenir à la jeunesse",
-  "lien": "https://www.xibaaru.sn/emigration-irreguliere-le-pur-appelle-a-offrir-de-veritables-perspectives-davenir-a-la-jeunesse/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-12-04T23:00:39+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Parti de l’unité et du rassemblement (PUR) réagit au naufrage d’une pirogue partie de Bargny, qui a fait plus de 200 disparus au large des côtes mauritaniennes. Dans un communiqué daté…",
-  "categories": [
-   "Société"
   ]
  }
 ]
