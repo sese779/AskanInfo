@@ -268,3 +268,10 @@ images:
     type: photo
     credit: "Photo : fb"
     actif: true
+  - mots_cles:
+      - LONASE
+      - Loterie nationale Senegal
+    image: /static/images/IMG_6167.jpeg
+    type: photo
+    credit: "Photo : fb"
+    actif: true
