@@ -16,6 +16,64 @@
   ]
  },
  {
+  "id": "4fd0ec75068d",
+  "titre": "En Allemagne, la descente aux enfers de Friedrich Merz, un chancelier à l’impopularité historique",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/11/en-allemagne-la-descente-aux-enfers-de-friedrich-merz-un-chancelier-a-l-impopularite-historique_6820617_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-11T04:00:48+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le dirigeant conservateur avait promis de réduire de moitié le score du parti d’extrême droite Alternative pour l’Allemagne en 2018. L’élection, le 8 décembre, d’Ulrich Siegmund, issu de cette formation, à la tête du Land de Saxe-Anhalt, vient le fragiliser encore un peu plus."
+ },
+ {
+  "id": "465ff1b4e5b6",
+  "titre": "En Israël, Gadi Eisenkot devient Premier ministre et veut tourner la page Netanyahu",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261211-israel-gadi-eisenkot-devient-premier-ministre-tourner-page-netanyahu",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-11T03:39:53+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Parlement israélien a accordé sa confiance à Gadi Eisenkot jeudi. Le nouveau Premier ministre rassemble des partis allant de la gauche à la droite nationaliste, en passant par des ultra-orthodoxes. Il déloge Benjamin Netanyahu, 77 ans, dont 19 ans à la tête d'un gouvernement depuis 1996.",
+  "categories": [
+   "Moyen-Orient"
+  ]
+ },
+ {
+  "id": "04e302784ada",
+  "titre": "Ukraine en direct : le chef de la diplomatie française appelle Pékin à aider à éviter une \"escalade\"",
+  "lien": "https://www.france24.com/fr/europe/20261211-en-direct-ukraine-russie-frappes-zelensky-poutine-chine",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-11T03:23:48+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministre français des Affaires étrangères Jean-Noël Barrot a appelé vendredi à Pékin la Chine à aider à éviter une \"escalade\" dans la guerre en Ukraine. Le président ukrainien Volodymyr Zelensky a indiqué jeudi soir que la Russie avait frappé Kiev et Dnipro avec 16 missiles balistiques et touché…",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "2edf0ad1ccd2",
+  "titre": "En Colombie, quatre personnes arrêtées après l’attaque au drone visant le président Abelardo de la Espriella",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/11/en-colombie-quatre-personnes-arretees-apres-l-attaque-au-drone-visant-le-president-abelardo-de-la-espriella_6820576_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-11T03:06:44+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le chef d’Etat a attribué cette tentative d’attentat, qui s’est déroulée mercredi près de la frontière équatorienne et qui a fait deux morts, à des factions dissidentes de l’ex-guérilla des FARC."
+ },
+ {
   "id": "af8fb145318a",
   "titre": "Ahmadou Alhaminou Lo prépare la commission Sénégal-Mauritanie et l’agenda 2027",
   "lien": "https://senego.com/ahmadou-alhaminou-lo-prepare-la-commission-senegal-mauritanie-et-lagenda-2027_2033709.html",
@@ -33,6 +91,22 @@
    "Sénégal",
    "agenda législatif",
    "Ahmadou Alhaminou Lô"
+  ]
+ },
+ {
+  "id": "2000e242a76f",
+  "titre": "Hisnul Abrar 2026 / Les disciples répondent présents aux travaux champêtres de Cheikh Baa",
+  "lien": "https://www.dakaractu.com/Hisnul-Abrar-2026-Les-disciples-repondent-presents-aux-travaux-champetres-de-Cheikh-Baa_a279047.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-11T02:42:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Comme chaque année, la mobilisation est massive à Hisnul Abrar. Les disciples mourides ont afflué nombreux pour prendre part aux travaux champêtres, confiés par Cheikh Bass Abdou Khadre à Serigne Bassirou Diène. Une édition 2026 qui confirme, une fois de plus, l'engagement intact des talibés autour…",
+  "categories": [
+   "Texto"
   ]
  },
  {
@@ -74824,95 +74898,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Entendu par la commission bancaire du Sénat alors que le scandale d’adultère et d’espionnage qui secoue l’entreprise est en passe de devenir une affaire d’Etat et de sécurité nationale, le PDG a admis l’existence d’une contrebande mais nié avoir été informé d’un quelconque risque."
- },
- {
-  "id": "6ec6f68d107b",
-  "titre": "Guerre en Ukraine : les alliés cherchent à faire bloc avec Kiev pour asphyxier les routes maritimes russes",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-04T04:00:16+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "A l’initiative du Royaume-Uni et de la France, une conférence internationale sur la « flotte fantôme » russe doit avoir lieu, à Paris, vendredi 4 décembre. L’Ukraine et ses soutiens cherchent à renforcer leur coordination contre les navires sous sanction, notamment en matière de renseignement."
- },
- {
-  "id": "9caeea403242",
-  "titre": "Défense: trois géants israéliens de l'armement apportent leur soutien aux ambitions du Maroc dans le secteur",
-  "lien": "https://www.rfi.fr/fr/afrique/20261204-d%C3%A9fense-trois-g%C3%A9ants-isra%C3%A9liens-de-l-armement-apportent-leur-soutien-aux-ambitions-du-maroc-dans-le-secteur",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-04T03:51:09+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Alors que le royaume entend se doter d'une industrie de défense dans la décennie à venir, les sociétés israéliennes Elbit Systems, Israel Aerospace Industries et Rafael Advanced Defense Systems ont fait part de leur association avec l'entreprise marocaine Al Nasr Industries And Systems pour…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "7f298fd967a8",
-  "titre": "Un an après sa ratification, où en est l'accord de paix entre le Rwanda et la RDC?",
-  "lien": "https://www.rfi.fr/fr/afrique/20261204-un-an-apr%C3%A8s-sa-ratification-o%C3%B9-en-est-l-accord-de-paix-entre-le-rwanda-et-la-rdc",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-04T03:51:00+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Près de six mois après la signature d'un accord de paix entre Kinshasa et Kigali sous la médiation des États-Unis, les présidents rwandais et congolais, Paul Kagame et Félix Tshisekedi, ratifiaient officiellement le texte, le 4 décembre 2025. Un an après exactement, où en est sa mise en oeuvre ?",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "ff4c448b2d54",
-  "titre": "Burundi: les jeunes enrôlés de force dans l'armée russe sont de plus en plus nombreux, s'inquiète une ONG",
-  "lien": "https://www.rfi.fr/fr/afrique/20261204-burundi-les-jeunes-enr%C3%B4l%C3%A9s-de-force-dans-l-arm%C3%A9e-russe-sont-de-plus-en-plus-nombreux-s-inqui%C3%A8te-une-ong",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-04T03:50:31+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Près de 700 Burundais âgés de 18 à 32 ans auraient été enrôlés de force dans l'armée russe entre janvier et juillet dernier contre seulement une trentaine en 2025, affirme l'Observatoire national pour la lutte contre la criminalité transnationale. Des départs massifs qui « relèvent plus de la…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "38dc992a0e74",
-  "titre": "La main tendue des Lituaniens à un ex-militant antisoviétique installé aux Etats-Unis",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/04/la-main-tendue-des-lituaniens-a-un-ex-militant-antisovietique-installe-aux-etats-unis_6818167_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-04T03:45:02+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’infortune de Tom Chadaravicius, victime de l’essor de l’IA puis d’un accident qui l’a réduit à vivre dans sa voiture, a ému ses compatriotes dans son pays d’origine. Une cagnotte en ligne a permis à cet informaticien de sortir de l’impasse."
- },
- {
-  "id": "b8a09918d055",
-  "titre": "Edmundo Gonzalez Urrutia, ex-candidat de l'opposition au Venezuela, est de retour d'exil",
-  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-04T03:24:36+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après plus de deux ans d'exil en Espagne, Edmundo Gonzalez Urrutia, ancien candidat à la présidentielle au Venezuela, est arrivé à Caracas jeudi soir, accueilli par la cheffe de l'opposition María Corina Machado.",
-  "categories": [
-   "Amériques"
-  ]
  }
 ]
