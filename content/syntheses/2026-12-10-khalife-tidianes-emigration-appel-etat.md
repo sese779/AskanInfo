@@ -6,7 +6,7 @@ chapo: >-
   Depuis Tivaouane, Serigne Babacar Sy Mansour a réagi mercredi aux drames de
   l'émigration irrégulière en adressant des messages aux familles, aux jeunes et
   aux autorités.
-date: 2026-12-11T17:55
+date: 2026-12-11T17:56
 rubrique: Société
 sources:
   - nom: Dakaractu
