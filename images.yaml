@@ -275,3 +275,9 @@ images:
     type: photo
     credit: "Photo : fb"
     actif: true
+  - mots_cles:
+      - serigne Mountakha mbacke, khalif
+    image: /static/images/IMG_6168.webp
+    type: photo
+    credit: "Photo : fb"
+    actif: true
