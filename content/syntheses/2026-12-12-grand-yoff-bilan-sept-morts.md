@@ -1,45 +1,72 @@
 ---
-titre: "Effondrement à Grand-Yoff : sept morts, une personne sauvée et des appels à contrôler les bâtiments"
-chapo: "Les sapeurs-pompiers font état de sept décès après l'écroulement d'un immeuble à Arafat, tandis que Khalifa Sall et le maire Madiop Diop réclament des mesures contre les constructions menaçant ruine."
-date: 2026-12-12T17:55:00+00:00
+titre: >-
+  Effondrement à Grand-Yoff : sept morts, une personne sauvée et des appels à
+  contrôler les bâtiments
+chapo: >-
+  Les sapeurs-pompiers font état de sept décès après l'écroulement d'un immeuble
+  à Arafat, tandis que Khalifa Sall et le maire Madiop Diop réclament des
+  mesures contre les constructions menaçant ruine.
+date: 2026-12-12T17:55
 rubrique: Faits divers
 sources:
   - nom: L'Observateur (iGFM)
-    titre: "Effondrement d'un immeuble à Grand Yoff - Le bilan officiel s'établit à 7 morts, une rescapée et 12 blessés"
+    titre: >-
+      Effondrement d'un immeuble à Grand Yoff - Le bilan officiel s'établit à 7
+      morts, une rescapée et 12 blessés
     url: https://www.igfm.sn/effondrement-d-un-immeuble-a-grand-yoff-le-bilan-officiel-s-etablit-a-7-morts-une-rescapee-et-12-blesses
   - nom: L'Observateur (iGFM)
-    titre: "Effondrement de bâtiment R+3 à Grand Yoff Arafat"
+    titre: Effondrement de bâtiment R+3 à Grand Yoff Arafat
     url: https://www.igfm.sn/effondrement-de-batiment-r-3-a-grand-yoff-arafat
   - nom: Le Soleil
-    titre: "(Bilan Provisoire) Grand-Yoff : sept morts dénombrés dans l’effondrement d’un immeuble, les recherches se poursuivent"
+    titre: >-
+      (Bilan Provisoire) Grand-Yoff : sept morts dénombrés dans l’effondrement
+      d’un immeuble, les recherches se poursuivent
     url: https://lesoleil.sn/actualites/societe-fait-divers/bilan-provisoire-grand-yoff-sept-morts-denombres-dans-leffondrement-dun-immeuble-les-recherches-se-poursuivent/
   - nom: Le Soleil
-    titre: "Grand-yoff – effondrement d’un immeuble : Le maire Madiop Diop appelle à renforcer le contrôle des bâtiments menaçant ruine"
+    titre: >-
+      Grand-yoff – effondrement d’un immeuble : Le maire Madiop Diop appelle à
+      renforcer le contrôle des bâtiments menaçant ruine
     url: https://lesoleil.sn/actualites/societe-fait-divers/grand-yoff-effondrement-dun-immeuble-le-maire-madiop-diop-appelle-a-renforcer-le-controle-des-batiments-menacant-ruine/
   - nom: PressAfrik
-    titre: "Effondrement d’un bâtiment à Grand-Yoff : sept (7) morts et une personne sauvée des décombres (Sapeurs-pompiers)"
+    titre: >-
+      Effondrement d’un bâtiment à Grand-Yoff : sept (7) morts et une personne
+      sauvée des décombres (Sapeurs-pompiers)
     url: https://www.pressafrik.com/Effondrement-d-un-batiment-a-Grand-Yoff-sept-7-morts-et-une-personne-sauvee-des-decombres-Sapeurs-pompiers_a315974.html
   - nom: Senenews
     titre: "URGENT – Grand-Yoff : 7 morts et 1 survivant extraits des décombres"
     url: https://www.senenews.com/actualites/urgent-grand-yoff-7-morts-et-1-survivant-extraits-des-decombres_609377.html
   - nom: Senenews
-    titre: "Effondrement meurtrier à Grand Yoff : Khalifa Sall interpelle l’État sur les bâtiments menaçant ruine"
+    titre: >-
+      Effondrement meurtrier à Grand Yoff : Khalifa Sall interpelle l’État sur
+      les bâtiments menaçant ruine
     url: https://www.senenews.com/actualites/effondrement-meurtrier-a-grand-yoff-khalifa-sall-interpelle-letat-sur-les-batiments-menacant-ruine_609365.html
   - nom: Seneweb
-    titre: "« Nous ne devons plus attendre...» : L'alerte de Khalifa Sall suite au drame de Grand Yoff"
+    titre: >-
+      « Nous ne devons plus attendre...» : L'alerte de Khalifa Sall suite au
+      drame de Grand Yoff
     url: https://www.seneweb.com/fr/news/S%C3%A9curit%C3%A9/nous-ne-devons-plus-attendre-lalerte-de-khalifa-sall-suite-au-drame-de-grand-yoff_n_999006247.html
   - nom: Dakaractu
-    titre: "Effondrement d’un immeuble à Grand Yoff : le maire Madiop Diop appelle à une meilleure prévention des bâtiments menaçant ruine"
+    titre: >-
+      Effondrement d’un immeuble à Grand Yoff : le maire Madiop Diop appelle à
+      une meilleure prévention des bâtiments menaçant ruine
     url: https://www.dakaractu.com/Effondrement-d-un-immeuble-a-Grand-Yoff-le-maire-Madiop-Diop-appelle-a-une-meilleure-prevention-des-batiments-menacant_a279108.html
   - nom: Actusen
-    titre: "Grand Yoff : un immeuble de quatrième étage s’effondre sur une habitation en pleine soirée"
+    titre: >-
+      Grand Yoff : un immeuble de quatrième étage s’effondre sur une habitation
+      en pleine soirée
     url: https://actusen.sn/grand-yoff-un-immeuble-de-quatrieme-etage-seffondre-sur-une-habitation-en-pleine-soiree/
   - nom: Leral
-    titre: "Grand-Yoff : après l’effondrement meurtrier, Khalifa Sall appelle à une action urgente contre les bâtiments menaçant ruine."
+    titre: >-
+      Grand-Yoff : après l’effondrement meurtrier, Khalifa Sall appelle à une
+      action urgente contre les bâtiments menaçant ruine.
     url: https://www.leral.net/Grand-Yoff-apres-l-effondrement-meurtrier-Khalifa-Sall-appelle-a-une-action-urgente-contre-les-batiments-menacant-ruine_a413057.html
   - nom: Senego
-    titre: "Effondrement à Grand-Yoff : 7 corps sans vie retrouvés sous les décombres, un survivant évacué à l’hôpital"
+    titre: >-
+      Effondrement à Grand-Yoff : 7 corps sans vie retrouvés sous les décombres,
+      un survivant évacué à l’hôpital
     url: https://senego.com/effondrement-a-grand-yoff-7-corps-sans-vie-retrouves-sous-les-decombres-un-survivant-evacue-a-lhopital_2034240.html
+photo: /static/images/IMG_6182.png
+credit_photo: "Photo : fb"
 ---
 L'immeuble qui s'est écroulé vendredi 11 décembre au soir à Arafat, quartier de Grand-Yoff, a coûté la vie à sept personnes, selon les sapeurs-pompiers cités par plusieurs médias.
 
