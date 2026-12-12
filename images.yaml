@@ -351,3 +351,9 @@ images:
     type: photo
     credit: "Photo : fb"
     actif: true
+  - mots_cles:
+      - Idrissa Seck
+    image: /static/images/IMG_6183.jpeg
+    type: photo
+    credit: "Photo : fb"
+    actif: true
