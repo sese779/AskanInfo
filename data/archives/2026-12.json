@@ -1,5 +1,64 @@
 [
  {
+  "id": "97fb6ebd2ac1",
+  "titre": "Libération des 3 jeunes-Le Collectif pour la défense des intérêts du Bossea exprime sa satisfaction",
+  "lien": "https://www.igfm.sn/liberation-des-3-jeunes-le-collectif-pour-la-defense-des-interets-du-bossea-exprime-sa-satisfaction",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-05T00:42:19+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "d819d9801e34",
+  "titre": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-05T00:42:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le patron du géant américain des puces d’intelligence artificielle doit de nouveau être entendu par des parlementaires américains, le 10 décembre, lors d’une audition à huis clos, devant la commission du renseignement de la Chambre des représentants."
+ },
+ {
+  "id": "81bbcd0620f1",
+  "titre": "Le Maroc rejoint la finale et le Mondial 2027 grâce au but décisif d’El Bidouri",
+  "lien": "https://senego.com/le-maroc-rejoint-la-finale-et-le-mondial-2027-grace-au-but-decisif-del-bidouri_2031675.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-05T00:32:07+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Vainqueur du Mozambique 5-4 après prolongation, le Maroc disputera sa première finale de CAN de beach soccer et jouera le Mondial 2027. El Bidouri a inscrit le but décisif.",
+  "categories": [
+   "Afrique",
+   "Autres sports",
+   "Sports",
+   "Amine El Bidouri",
+   "Beach Soccer"
+  ]
+ },
+ {
+  "id": "8da80d180a1c",
+  "titre": "Manif à Yoff- Un mort enregistré",
+  "lien": "https://www.igfm.sn/manif-a-yoff-un-mort-enregistre",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-05T00:27:52+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
   "id": "34421b8f487f",
   "titre": "PASTEF face à la « dépastefisation » : « Nous n’avons jamais démarché un groupe de presse »",
   "lien": "https://senego.com/pastef-face-a-la-depastefisation-nous-navons-jamais-demarche-un-groupe-de-presse_2031670.html",
