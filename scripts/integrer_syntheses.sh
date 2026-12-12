@@ -3,7 +3,8 @@
 # branches « claude/… ». Exécuté depuis main par le workflow horaire : l'agent
 # ne peut donc pas modifier ce contrôle.
 # Une branche n'est intégrée que si elle ne modifie QUE des fichiers
-# content/syntheses/*.md ou content/podcast/*.md (scripts de la revue de presse). Sinon elle est ignorée (relecture humaine).
+# content/syntheses|podcast|video/*.md, ou ajoute des photos d'articles
+# static/images/auto-AAAA-MM-JJ-nom.jpg (JPEG, 900 Ko au plus). Sinon elle est ignorée (relecture humaine).
 set -euo pipefail
 
 PUBLIES=data/publies.txt   # tout ce qui a déjà été publié depuis une branche
@@ -19,8 +20,8 @@ for branche in $(git for-each-ref --format='%(refname:short)' refs/remotes/origi
   if [ -z "$fichiers" ]; then
     continue
   fi
-  if echo "$fichiers" | grep -qvE '^content/(syntheses|podcast|video)/[A-Za-z0-9][A-Za-z0-9._-]*\.md$'; then
-    echo "::notice::$branche modifie d'autres fichiers que des synthèses ou scripts de podcast : ignorée (relecture humaine nécessaire)."
+  if echo "$fichiers" | grep -qvE '^(content/(syntheses|podcast|video)/[A-Za-z0-9][A-Za-z0-9._-]*\.md|static/images/auto-[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+\.jpg)$'; then
+    echo "::notice::$branche modifie d'autres fichiers que des synthèses, scripts de podcast ou photos d'articles : ignorée (relecture humaine nécessaire)."
     continue
   fi
   # seulement les synthèses pas encore publiées (on ne modifie jamais une
@@ -32,6 +33,15 @@ for branche in $(git for-each-ref --format='%(refname:short)' refs/remotes/origi
       continue
     fi
     if [ ! -e "$f" ] && git cat-file -e "$branche:$f" 2>/dev/null; then
+      # photo d'article : un vrai JPEG de 900 Ko au plus, sinon on la laisse de côté
+      if [[ "$f" == static/images/* ]]; then
+        taille=$(git cat-file -s "$branche:$f")
+        debut=$(git cat-file blob "$branche:$f" | head -c 3 | od -An -tx1 | tr -d ' \n')
+        if [ "$taille" -gt 921600 ] || [ "$debut" != "ffd8ff" ]; then
+          echo "::notice::$f refusée (taille $taille octets ou format non JPEG)."
+          continue
+        fi
+      fi
       nouveaux="$nouveaux $f"
     fi
   done
