@@ -1,5 +1,125 @@
 [
  {
+  "id": "5dd3c6564347",
+  "titre": "Les Etats-Unis durcissent les règles d’exportation sur l’informatique quantique pour protéger la sécurité nationale",
+  "lien": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T02:03:44+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les nouvelles restrictions s’appliqueront notamment à certains outils de refroidissement à grande échelle, qui permettent d’accroître la vitesse de calcul des ordinateurs quantiques."
+ },
+ {
+  "id": "bffb24fcbfa3",
+  "titre": "Meeting à Mbacké : Abib Diop salue une « mobilisation exceptionnelle » et appelle à soutenir le président Diomaye Faye pour un second mandat",
+  "lien": "https://www.seneweb.com/fr/news/Politique/meeting-a-mbacke-abib-diop-salue-une-mobilisation-exceptionnelle-et-appelle-a-soutenir-le-president-diomaye-faye-pour-un-second-mandat_n_999006217.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-12T01:34:40+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Mamadou Abib Diop, directeur général de la SAR et coordonnateur communal du parti Kiiraay à Touba, a présidé le vendredi 11 décembre 2026 un méga meeting au stade municipal de Mbacké."
+ },
+ {
+  "id": "92fb86a30445",
+  "titre": "Présidentielle : Mélenchon est arrivé en Martinique pour lancer son étape antillaise",
+  "lien": "https://www.seneweb.com/fr/news/International/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise_n_999006216.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-12T01:28:50+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le candidat de La France insoumise Jean-Luc Mélenchon, donné par les sondages en mesure de se qualifier pour le deuxième tour, a entamé vendredi sa traditionnelle étape de campagne présidentielle aux…"
+ },
+ {
+  "id": "161c997e9857",
+  "titre": "Section de recherches : le député Cheikh Bara Ndiaye placé en garde à vue",
+  "lien": "https://www.seneweb.com/fr/news/Justice/section-de-recherches-le-depute-cheikh-bara-ndiaye-place-en-garde-a-vue_n_999006215.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-12T01:25:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Intercepté à l'aéroport Blaise Diagne de Diass, à la suite d'une opposition à sa sortie du territoire national, Cheikh Bara Ndiaye a été conduit dans les locaux de la Section de recherches de Dakar po…"
+ },
+ {
+  "id": "38265c173952",
+  "titre": "US Gorée accueille Casa Sports, lanterne rouge, et peut perdre la tête",
+  "lien": "https://senego.com/us-goree-accueille-casa-sports-lanterne-rouge-et-peut-perdre-la-tete_2034041.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-12T01:20:17+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À la 9e journée, l’US Gorée accueille le dernier Casa Sports après sa défaite contre le Jaraaf. HLM et Jaraaf peuvent rejoindre le leader en tête.",
+  "categories": [
+   "Football",
+   "Sénégal",
+   "Sports",
+   "AJEL de Rufisque",
+   "Casa Sports"
+  ]
+ },
+ {
+  "id": "d097e6c494e4",
+  "titre": "Section de recherches de Colobane : Cheikh Bara Ndiaye placé en garde à vue après son audition",
+  "lien": "https://www.pressafrik.com/Section-de-recherches-de-Colobane-Cheikh-Bara-Ndiaye-place-en-garde-a-vue-apres-son-audition_a315954.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-12T01:15:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le député de Pastef, Cheikh Bara Ndiaye, a été placé en garde à vue à l’issue de son audition pa... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "395205b73568",
+  "titre": "Idrissa Seck réclame le départ du Premier ministre après son discours sur la situation économique",
+  "lien": "https://www.leral.net/Idrissa-Seck-reclame-le-depart-du-Premier-ministre-apres-son-discours-sur-la-situation-economique_a413009.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-12T01:13:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’ancien chef du gouvernement critique vivement les propos du Premier ministre sur la situation économique du Sénégal. Selo...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "5df74ef98029",
+  "titre": "Khaby Lame assigné en justice à Dakar : son ex-manager réclame plus de 138 millions FCFA",
+  "lien": "https://www.leral.net/Khaby-Lame-assigne-en-justice-a-Dakar-son-ex-manager-reclame-plus-de-138-millions-FCFA_a413007.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-12T01:01:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un différend commercial oppose la star sénégalo-italienne de TikTok à son ancien manager administratif, Seydina Mouhame...",
+  "categories": [
+   "People"
+  ]
+ },
+ {
   "id": "ea73cd4a025d",
   "titre": "Effondrement d’un bâtiment à Grand-Yoff : les sapeurs-pompiers mobilisés",
   "lien": "https://www.pressafrik.com/Effondrement-d-un-batiment-a-Grand-Yoff-les-sapeurs-pompiers-mobilises_a315953.html",
@@ -14,6 +134,19 @@
   "categories": [
    "Société"
   ]
+ },
+ {
+  "id": "807ef9a6dfc4",
+  "titre": "Japon : les super-héros envahissent les allées du Tokyo Comic Con",
+  "lien": "http://fr.africanews.com/2026/12/12/tokyo-comic-con-un-record-de-18-stars-internationales-dont-nicolas-cage/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-12T00:53:21+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des stars hollywoodiennes et des cosplayers se sont réunis à Chiba à l’occasion des 10 ans du Tokyo Comic Con. Cette édition propose un record de célébrités, des concerts d’anime et des figurines de cosplay imprimées en 3D."
  },
  {
   "id": "87e1181833f0",
@@ -542,6 +675,22 @@
    "Sénégal",
    "Bassirou diomaye Faye",
    "Mame Birame Wathie"
+  ]
+ },
+ {
+  "id": "d69218ceafbf",
+  "titre": "Présidentielle 2027 : les outre-mer, simple réservoir de voix ?",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261211-pr%C3%A9sidentielle-2027-les-outre-mer-simple-r%C3%A9servoir-de-voix",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-11T22:45:06+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plusieurs candidats à la présidentielle se sont rendus ou ont prévu de se rendre prochainement dans les territoires d'outre mer pour courtiser les électeurs. Mais se soucient-ils vraiment de ce qui se passe sur place? Françoise Vergès nous donne son point de vue, elle est historienne et…",
+  "categories": [
+   "La question qui fâche"
   ]
  },
  {
@@ -75797,99 +75946,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Le président Miguel Diaz-Canel a dénoncé une « provocation contre-révolutionnaire », au moment où les relations entre La Havane et Washington connaissent un regain de tensions. Mais, selon des autorités américaines, le pilote, parti depuis la Floride pour lancer des tracts, est un Canadien de 37…"
- },
- {
-  "id": "260c059cc879",
-  "titre": "Mbaye Dione dénonce les promesses politiques non tenues lors de son ziar à Pire",
-  "lien": "https://senego.com/mbaye-dione-denonce-les-promesses-politiques-non-tenues-lors-de-son-ziar-a-pire_2031677.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-05T01:53:30+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "En visite auprès du khalife général de Pire avant le Gamou annuel, Mbaye Dione a dénoncé les promesses politiques non tenues et évoqué l’émigration de jeunes par la mer.",
-  "categories": [
-   "Politique",
-   "Religion",
-   "Sénégal",
-   "Société",
-   "afp"
-  ]
- },
- {
-  "id": "0d9f08d943c0",
-  "titre": "Billie Holiday, légende du jazz condamnée pour drogue dans les années 1940, graciée à titre posthume par Donald Trump",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/05/billie-holiday-legende-du-jazz-condamne-pour-drogue-dans-les-annees-1940-graciee-a-titre-posthume-par-donald-trump_6818398_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-05T01:48:08+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Considérée comme l’une des plus grandes voix américaines du XXᵉ siècle, l’artiste, en proie à la toxicomanie, avait été condamnée en 1947 à une peine de prison d’un an et un jour en Pennsylvanie, pour détention de stupéfiants."
- },
- {
-  "id": "7fd4e4655ebf",
-  "titre": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée",
-  "lien": "https://www.pressafrik.com/Mali-a-Tonka-sous-blocus-jihadiste-au-moins-19-civils-tues-par-le-Jnim-et-par-l-armee_a315577.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-05T01:43:00+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au Mali, la localité de Tonka, dans la région de Tombouctou, est sous blocus du Jnim, lié à a... www.pressafrik.com",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "735cce202e75",
-  "titre": "«J’ai été un objet que l’on possédait»: à son procès en France, une Ivoirienne raconte huit ans d'esclavage moderne",
-  "lien": "https://www.pressafrik.com/J-ai-ete-un-objet-que-l-on-possedait-a-son-proces-en-France-une-Ivoirienne-raconte-huit-ans-d-esclavage-moderne_a315576.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-05T01:36:00+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un procès pour traite des êtres humains s’est ouvert vendredi 4 décembre au tribunal correctionne... www.pressafrik.com",
-  "categories": [
-   "Monde"
-  ]
- },
- {
-  "id": "23d1d210dc9d",
-  "titre": "Le pilote d’un avion de chasse américain F-16 a été secouru près de l’Iran, annonce Donald Trump",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/05/le-pilote-d-un-avion-de-chasse-americain-f-16-a-ete-secouru-pres-de-l-iran-annonce-donald-trump_6818365_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-05T01:28:46+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Plusieurs médias américains rapportent que l’appareil se serait écrasé aux abords du détroit d’Ormuz. « Personne ne sait exactement ce qui est arrivé à l’avion », a pour sa part affirmé le président américain, ajoutant que le pilote était « en excellente forme »."
- },
- {
-  "id": "cf6b41946c64",
-  "titre": "​Instituto Cervantes de Dakar : Lusmore Daud invite le public à imaginer « un autre monde possible »",
-  "lien": "https://www.pressafrik.com/​Instituto-Cervantes-de-Dakar-Lusmore-Daud-invite-le-public-a-imaginer-un-autre-monde-possible_a315575.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-05T01:25:00+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’Instituto Cervantes de Dakar a accueilli des expositions d’art contemporain dans le cadre du OF... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
  }
 ]
