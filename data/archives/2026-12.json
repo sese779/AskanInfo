@@ -1,5 +1,653 @@
 [
  {
+  "id": "4062b413e24b",
+  "titre": "Présidentielle en Gambie : Barrow défend son bilan, Dabo appelle à une gouvernance inclusive",
+  "lien": "https://kewoulo.info/presidentielle-en-gambie-barrow-defend-son-bilan-dabo-appelle-a-une-gouvernance-inclusive/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-05T12:05:29+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au cours de la journée électorale du samedi 5 décembre 2026, quelques instants après avoir accompli leur devoir civique dans leurs centres de vote respectifs, le président sortant…",
+  "categories": [
+   "A LA UNE",
+   "International",
+   "POLITIQUE",
+   "Adama Barrow",
+   "centres de vote respectifs"
+  ]
+ },
+ {
+  "id": "5eae93cca0ff",
+  "titre": "Présidentielle en Gambie : Oyéwole Charles Balogun invite l’Afrique à s’inspirer du vote à la bille",
+  "lien": "https://www.seneweb.com/fr/news/Afrique/presidentielle-en-gambie-oyewole-charles-balogun-invite-lafrique-a-sinspirer-du-vote-a-la-bille_n_999005598.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-05T12:03:36+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Gambie, les électeurs choisissent leur président en déposant une bille dans l’urne de leur candidat."
+ },
+ {
+  "id": "64e873404488",
+  "titre": "Mort d'un manifestant à Yoff : Seydi Gassama dénonce «l'usage excessif de la force» par l’Etat et demande des suspensions",
+  "lien": "https://www.pressafrik.com/Mort-d-un-manifestant-a-Yoff-Seydi-Gassama-denonce-l-usage-excessif-de-la-force-par-l-Etat-et-demande-des-suspensions_a315589.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-05T12:03:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À la suite du décès du jeune Chérif D. survenu lors d'affrontements à Yoff, le directeur exécuti... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "00adece44838",
+  "titre": "Présidentielle en Gambie : Joseph Colley signale une forte affluence dans les bureaux de vote visités",
+  "lien": "https://www.seneweb.com/fr/news/Afrique/presidentielle-en-gambie-joseph-colley-signale-une-forte-affluence-dans-les-bureaux-de-vote-visites_n_999005597.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-05T12:00:53+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les opérations de vote se déroulent normalement depuis ce samedi matin, selon, le président de la Commission électorale indépendante de Gambie (IEC), Joseph Colley."
+ },
+ {
+  "id": "12a521df58bc",
+  "titre": "Drames en mer : Ansoumana Dione réclame l’arrêt des activités politiques et des assises nationales sur l’émigration irrégulière",
+  "lien": "https://www.xibaaru.sn/drames-en-mer-ansoumana-dione-reclame-larret-des-activites-politiques-et-des-assises-nationales-sur-lemigration-irreguliere/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-05T12:00:09+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Face à la multiplication des drames liés à l’émigration irrégulière, Ansoumana Dione interpelle directement le président Bassirou Diomaye Faye. Dans une déclaration, le président fondateur de l’Association sénégalaise pour le suivi et…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "f5891a34d1ea",
+  "titre": "« Je dis à mon fils que ce ne sont que des feux d'artifice » : La vie dans une ville yéménite assiégée par les Houthis",
+  "lien": "https://www.bbc.com/afrique/articles/cmregq8y1239o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-05T11:58:15+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Orla Guerin s'entretient avec sept personnes bloquées dans la ville stratégique de Taïz, coupées du monde extérieur depuis des semaines."
+ },
+ {
+  "id": "c1b4eba19454",
+  "titre": "Présidentielle en Gambie : Adama Barrow vote et vise un troisième mandat",
+  "lien": "https://lesoleil.sn/actualites/politique/presidentielle-en-gambie-adama-barrow-vote-et-vise-un-troisieme-mandat/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-05T11:53:23+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président gambien sortant, Adama Barrow, a accompli son devoir citoyen ce samedi, aux environs de 11 heures (GMT), au centre de vote de McCarthy Square, à Banjul. Tout de blanc vêtu et accompagné de ses deux épouses, il s’est présenté aux urnes dans une ambiance sereine. À l’issue de son vote,…",
+  "categories": [
+   "Infos Afrique",
+   "Politique",
+   "Adama Barrow",
+   "élection présidentielle",
+   "Gambie"
+  ]
+ },
+ {
+  "id": "9c6f0a7a2c07",
+  "titre": "Gambie : Adama Barrow confiant en sa réélection, appelle les électeurs à la sérénité",
+  "lien": "https://www.leral.net/Gambie-Adama-Barrow-confiant-en-sa-reelection-appelle-les-electeurs-a-la-serenite_a412561.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-05T11:53:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après avoir accompli son devoir citoyen à MacCarthy Square, le président sortant a invité les Gambiens à voter massivement et...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "3d569065a90b",
+  "titre": "El Hierro : 280 migrants en une nuit, dont deux pirogues parties de Saint-Louis",
+  "lien": "http://www.ndarinfo.com/El-Hierro-280-migrants-en-une-nuit-dont-deux-pirogues-parties-de-Saint-Louis_a47438.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-05T11:52:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sept embarcations transportant 365 migrants sont arrivées entre vendredi soir et samedi matin aux Canaries, dont cinq à El Hierr...",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "8e062f206bba",
+  "titre": "Trois pétroliers attaqués au large des Émirats (agences maritimes)",
+  "lien": "https://www.senenews.com/actualites/trois-petroliers-attaques-au-large-des-emirats-agences-maritimes_608680.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-05T11:50:32+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La tension monte dans le golfe d’Oman. Trois pétroliers ont été la cible d’attaques successives à proximité du port émirati de Fujairah, au sud du détroit d’Ormuz. Les incidents, signalés vendredi et samedi par des agences britanniques de sécurité maritime, ont fait plusieurs blessés et provoqué…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "pétroliers"
+  ]
+ },
+ {
+  "id": "a5ba6bf4d7ca",
+  "titre": "Madagascar : Andry Rajoelina et son ancien Premier ministre recherchés par Interpol",
+  "lien": "https://www.leral.net/Madagascar-Andry-Rajoelina-et-son-ancien-Premier-ministre-recherches-par-Interpol_a412560.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-05T11:50:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La justice malgache a émis des mandats d’arrêt internationaux contre l’ancien président Andry Rajoelina et son ex-Premie...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "0b9013b6d7ad",
+  "titre": "Présidentielle en Gambie : Adama Barrow appelle les électeurs à voter dans le calme",
+  "lien": "https://emedia.sn/presidentielle-en-gambie-adama-barrow-appelle-les-electeurs-a-voter-dans-le-calme/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-05T11:49:28+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président sortant de la Gambie, Adama Barrow, a accompli son devoir civique ce matin à 11 heures à Banjul, dans le cadre de l’élection présidentielle. À l’issue de son vote, il s’est adressé à la presse, appelant l’ensemble des citoyens à faire preuve de calme et de responsabilité tout au long…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Adama Barrow"
+  ]
+ },
+ {
+  "id": "f0c87aae52ca",
+  "titre": "Rapatriement des migrants sénégalais : Diomaye Faye mobilise un avion militaire et obtient 11 vols du Maroc.",
+  "lien": "https://www.leral.net/Rapatriement-des-migrants-senegalais-Diomaye-Faye-mobilise-un-avion-militaire-et-obtient-11-vols-du-Maroc_a412562.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-05T11:46:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a annoncé la mobilisation d’un avion militair...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "31762f86b289",
+  "titre": "Promotion du 7ème art : «Seetaan», le cinéma africain se regarde enfin en face",
+  "lien": "https://lequotidien.sn/promotion-du-7eme-art-seetaan-le-cinema-africain-se-regarde-enfin-en-face/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-05T11:45:51+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Gorée Cinéma revient avec un nouveau concept. Son nom, «Seetaan», veut dire «regarder» en wolof. Ce ciné-club panafricain a été lancé mercredi au Pathé...",
+  "categories": [
+   "Culture"
+  ]
+ },
+ {
+  "id": "5653a22708fa",
+  "titre": "Madagascar lance un mandat d’arrêt international contre l’ex-président Rajoelina",
+  "lien": "https://www.jeuneafrique.com/1868693/politique/madagascar-lance-un-mandat-darret-international-contre-lex-president-rajoelina/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-05T11:44:29+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien chef de l’État et son Premier ministre, Christian Ntsay, sont poursuivis pour des faits liés au transfert de cinq avions Boeing 777 vers l’Iran en juillet 2025 sous des immatriculations malgaches temporaires, selon un communiqué du ministère de la Justice."
+ },
+ {
+  "id": "5c8eae4484c2",
+  "titre": "Aldiouma Sow dénonce une « instrumentalisation politique » de la douleur des familles endeuillées",
+  "lien": "https://www.leral.net/Aldiouma-Sow-denonce-une-instrumentalisation-politique-de-la-douleur-des-familles-endeuillees_a412559.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-05T11:42:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dans une déclaration au ton particulièrement virulent, Aldiouma Sow, de Kiiraay – Les Patriotes Républicains, a vivement dénonc...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "d32805fa1544",
+  "titre": "Bargny : Diomaye annonce un avion militaire, « 11 vols ou plus » et une aide financière aux rapatriés",
+  "lien": "https://senego.com/bargny-diomaye-annonce-un-avion-militaire-11-vols-ou-plus-et-une-aide-financiere-aux-rapatries_2031796.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-05T11:40:15+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "En déplacement à Bargny pour présenter les condoléances aux familles des victimes du drame migratoire, le président Bassirou Diomaye Faye a annoncé plusieurs mesures pour faciliter le rapatriement des migrants encore à Dakhla, au Maroc, ainsi que leur accompagnement à leur retour au Sénégal. Comme…",
+  "categories": [
+   "Politique",
+   "Vedette"
+  ]
+ },
+ {
+  "id": "4ff7fcee35f3",
+  "titre": "Mamadou Dème interpelle Diomaye sur « l’absence d’humanité » des institutions",
+  "lien": "https://senego.com/mamadou-deme-interpelle-diomaye-sur-labsence-dhumanite-des-institutions_2031802.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-05T11:39:26+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le sociologue des migrations Mamadou Dème interpelle Bassirou Diomaye Faye sur les départs clandestins et critique la place accordée aux ressources de la diaspora.",
+  "categories": [
+   "Diaspora",
+   "Politique",
+   "Sénégal",
+   "Société",
+   "Bassirou diomaye Faye"
+  ]
+ },
+ {
+  "id": "2ecc276bc968",
+  "titre": "Guerre en Ukraine : Bruxelles dénonce les frappes russes contre les civils et évoque de possibles crimes de guerre",
+  "lien": "https://www.leral.net/Guerre-en-Ukraine-Bruxelles-denonce-les-frappes-russes-contre-les-civils-et-evoque-de-possibles-crimes-de-guerre_a412558.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-05T11:39:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’Union européenne condamne les attaques répétées de la Russie contre les populations civiles et les infrastructures civiles e...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "ead7ff9b908e",
+  "titre": "​Bargny : 667 migrants rapatriés, leur état de santé inquiète",
+  "lien": "https://www.pressafrik.com/​Bargny-667-migrants-rapatries-leur-etat-de-sante-inquiete_a315590.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-05T11:38:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les 667 migrants rapatriés de Nouadhibou ont regagné Bargny, mais leur état de santé suscite de... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "ddbfbbd70828",
+  "titre": "Gambie : 58 Sénégalais parmi les 115 migrants secourus au cours d’une opération",
+  "lien": "https://www.leral.net/Gambie-58-Senegalais-parmi-les-115-migrants-secourus-au-cours-d-une-operation_a412557.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-05T11:37:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une opération menée par les services de l’immigration gambiens a permis de secourir 115 migrants en détresse et d’intercepter 1...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "2e78293b2382",
+  "titre": "Yassine Bounou sacré meilleur gardien aux CAF Awards : « C’est scandaleux », s’exclame Rémy Ngono",
+  "lien": "https://www.seneweb.com/fr/news/Sport/yassine-bounou-sacre-meilleur-gardien-aux-caf-awards-cest-scandaleux-sexclame-remy-ngono_n_999005595.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-05T11:36:50+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La \"razzia\" du Maroc aux CAF Awards continue de faire jaser. Plusieurs observateurs du football africain estiment que certains trophées attribués aux Marocains devraient revenir aux Sénégalais."
+ },
+ {
+  "id": "33f979d4da84",
+  "titre": "Émigration : le chef de l'État promet un appui financier aux jeunes rapatriés",
+  "lien": "http://www.ndarinfo.com/Emigration-le-chef-de-l-Etat-promet-un-appui-financier-aux-jeunes-rapatries_a47437.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-05T11:36:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, s'est rendu ce samedi matin à Bargny pour présenter les condoléances de l...",
+  "categories": [
+   "Infos Flash"
+  ]
+ },
+ {
+  "id": "b4250b12ac3f",
+  "titre": "Gambie : après son vote à MacCarthy Square, Adama Barrow appelle au calme et se dit confiant",
+  "lien": "https://www.seneweb.com/fr/news/Afrique/gambie-apres-son-vote-a-maccarthy-square-adama-barrow-appelle-au-calme-et-se-dit-confiant_n_999005594.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-05T11:32:57+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Président sortant Adama Barrow a appelé les Gambiens à voter en grand nombre ce samedi 5 décembre, puis à attendre les résultats chez eux."
+ },
+ {
+  "id": "00a74e70b2a0",
+  "titre": "Route de Khelcom : 2 morts dans 2 accidents…",
+  "lien": "https://senego.com/route-de-khelcom-2-morts-dans-2-accidents_2031795.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-05T11:32:31+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Deux conducteurs de Jakarta ont perdu la vie dans deux accidents distincts, survenus dans des circonstances similaires sur la route de Khelcom. Dans les deux cas, les engins ont été percutés par des véhicules dont les conducteurs ont pris la fuite. La première victime est Papa Dame Diop, un…",
+  "categories": [
+   "Buzz",
+   "Faits Divers",
+   "Accidents",
+   "Khelcom",
+   "Morts"
+  ]
+ },
+ {
+  "id": "e7761d4d75c6",
+  "titre": "Présidentielle en Gambie : 1,14 million d’électeurs aux urnes, les Observateurs entre satisfaction et prudence",
+  "lien": "https://kewoulo.info/presidentielle-en-gambie-114-million-delecteurs-aux-urnes-les-observateurs-entre-satisfaction-et-prudence/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-05T11:31:56+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Avec 1 146 474 électeurs inscrits en 2026 contre 962 157 en 2021, la Gambie enregistre une progression de 19,2 % de son corps électoral. Sept candidats sont…",
+  "categories": [
+   "A LA UNE",
+   "Featured",
+   "International",
+   "1",
+   "14 million d'électeurs aux urnes"
+  ]
+ },
+ {
+  "id": "4f05cf49b975",
+  "titre": "​Pirogue disparue depuis le 9 novembre : le maire de Yoff dénonce l’absence de dialogue entre l'Etat et les populations",
+  "lien": "https://www.pressafrik.com/​Pirogue-disparue-depuis-le-9-novembre-le-maire-de-Yoff-denonce-l-absence-de-dialogue-entre-l-Etat-et-les-populations_a315588.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-05T11:30:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le maire de Yoff, Issa Laye Samb, a appelé au dialogue entre l’État et les jeunes après le... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "bdafbb27af5f",
+  "titre": "Christine Lagarde prend la tête du Forum économique mondial de Davos",
+  "lien": "http://fr.africanews.com/2026/12/05/christine-lagarde-prend-la-tete-du-forum-economique-mondial-de-davos/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-05T11:27:44+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Élue à l’unanimité par le conseil d’administration du Forum économique mondial, l’actuelle présidente de la Banque centrale européenne (BCE), a fait part de son intention d’accepter cette responsabilité."
+ },
+ {
+  "id": "4c98c4ccfab0",
+  "titre": "Des pirates liés à la Chine soupçonnés d’intrusions dans des systèmes sensibles américains",
+  "lien": "https://www.dakaractu.com/Des-pirates-lies-a-la-Chine-soupconnes-d-intrusions-dans-des-systemes-sensibles-americains_a278883.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-05T11:27:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des pirates informatiques liés à la Chine sont soupçonnés d’être à l’origine d’une série d’intrusions récentes dans des systèmes gouvernementaux américains, dont dans les réseaux sensibles de la CIA et du FBI, rapporte vendredi le New York Times, citant des fonctionnaires américains. Le journal…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "5ef6816d1824",
+  "titre": "Madagascar: l'ex-président Andry Rajoelina visé par un mandat d'arrêt international",
+  "lien": "https://www.dakaractu.com/Madagascar-l-ex-president-Andry-Rajoelina-vise-par-un-mandat-d-arret-international_a278882.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-05T11:23:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Antananarivo a annoncé, vendredi 4 décembre, l'émission de mandats d'arrêts internationaux contre l'ex-chef de l'État qui avait quitté la Grande Île pour Dubaï le 12 octobre 2025 après trois semaines de contestation de la Gen Z, mais aussi contre son ancien Premier ministre Christian Ntsay. La…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "348b9bfe8d15",
+  "titre": "CAF Awards : Après avoir plombé le vote du Sénégal, Abdoulaye Thiam présente ses excuses",
+  "lien": "https://www.rewmi.com/caf-awards-apres-avoir-plombe-le-vote-du-senegal-abdoulaye-thiam-presente-ses-excuses/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-05T11:21:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après la publication de ses choix aux CAF Awards 2026, le journaliste sénégalais Abdoulaye Thiam fait face à de nombreuses critiques sur les réseaux sociaux. Certains internautes lui reprochent notamment d’avoir placé plusieurs représentants du football sénégalais à des positions jugées peu…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "81097fbb5717",
+  "titre": "Gambie : Avant l’ouverture des bureaux, les assesseurs prêtent serment",
+  "lien": "https://www.senenews.com/actualites/politique/gambie-avant-louverture-des-bureaux-les-assesseurs-pretent-serment_608678.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-05T11:20:02+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Avant que les électeurs ne commencent à voter ce samedi pour la présidentielle en Gambie, les membres des bureaux de vote ont pris la parole. En chœur, ils se sont engagés à respecter les règles du scrutin et à garder le secret sur les informations confidentielles qui leur seront confiées. Un…",
+  "categories": [
+   "International",
+   "Politique",
+   "gambie"
+  ]
+ },
+ {
+  "id": "c3a5e57a26b4",
+  "titre": "Emigration irrégulière : Serigne Modou Guèye demande la suppression des agences publiques non performantes et à investir davantage dans la jeunesse",
+  "lien": "https://senego.com/emigration-irreguliere-serigne-modou-gueye-demande-la-suppression-des-agences-publiques-non-performantes-et-a-investir-davantage-dans-la-jeunesse_2031792.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-05T11:14:33+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "« Nos jeunes se ruent vers l’Occident. Ils fuient la misère et la précarité économique. Aucun espoir ne s’offre à eux-même. Il est temps de les donner des moyens d’espérer avec une politique de jeunesse plus hardie ». Telle est la conviction de Serigne Modou Guèye, membre fondateur du parti…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Emigration irrégulière",
+   "Serigne Modou Guèye"
+  ]
+ },
+ {
+  "id": "cbd8d87982cf",
+  "titre": "OPINION – Adama Dieng : Dih : A Amman, épargnez-nous une déclaration de plus !",
+  "lien": "https://lequotidien.sn/opinion-adama-dieng-dih-a-amman-epargnez-nous-une-declaration-de-plus/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-05T11:14:15+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Onze ans après, le même cri d’alarme Le 15 décembre 2015, à l’issue de la 32e Conférence internationale de la Croix-Rouge et du Croissant-Rouge,...",
+  "categories": [
+   "Opinions & débats"
+  ]
+ },
+ {
+  "id": "2ea6376f84be",
+  "titre": "Les moutons et les hyènes",
+  "lien": "https://lequotidien.sn/les-moutons-et-les-hyenes/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-05T11:13:59+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les moutons ne devraient pas s’asseoir à la même table que les hyènes. Un patron de presse bien connu vient de s’en rendre compte...",
+  "categories": [
+   "La tasse au quotidien"
+  ]
+ },
+ {
+  "id": "920dcc810754",
+  "titre": "Gambie: les électeurs se rendent aux urnes pour élire leur président lors d'un scrutin test pour la démocratie",
+  "lien": "https://www.dakaractu.com/Gambie-les-electeurs-se-rendent-aux-urnes-pour-elire-leur-president-lors-d-un-scrutin-test-pour-la-democratie_a278881.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-05T11:13:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les électeurs gambiens sont appelés aux urnes samedi 5 décembre pour élire leur nouveau président. Marqué par 22 ans de dictature de Yahya Jammeh (1994-2017), ce petit pays d'Afrique de l'Ouest n’a connu que trois présidents depuis qu'il a acquis son indépendance du Royaume-Uni, en 1965. Sept…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "bdbd0da84cfb",
+  "titre": "Goudomp : 200 cartes d'égalité des chances remises aux autorités",
+  "lien": "https://www.seneweb.com/fr/news/Societe/goudomp-200-cartes-degalite-des-chances-remises-aux-autorites_n_999005593.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-05T11:12:17+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Journée internationale des personnes vivant avec un handicap a été célébrée le 3 décembre à Simbandi Brassou, dans le département de Goudomp (région de Sédhiou)."
+ },
+ {
+  "id": "d68459d7eb48",
+  "titre": "Diphtérie-Programme de riposte : Plus de 600 cas dénombrés et plus d’une dizaine de décès au Sénégal",
+  "lien": "https://lequotidien.sn/diphterie-programme-de-riposte-plus-de-600-cas-denombres-et-plus-dune-dizaine-de-deces-au-senegal/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-05T11:11:28+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plus de 600 cas de diphtérie et plus d’une dizaine de décès ont été enregistrés au Sénégal dans un contexte de lutte contre l’épidémie....",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "ab5a7ab6e279",
+  "titre": "MAMELLES Diomaye amise sur l’économie de l’eau : 137 milliards investis, 50 000 m³ par jour : le pari hydraulique de dakar",
+  "lien": "https://lequotidien.sn/mamelles-diomaye-amise-sur-leconomie-de-leau-137-milliards-investis-50-000-m%c2%b3-par-jour-le-pari-hydraulique-de-dakar/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-05T11:09:42+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal franchit un cap dans sa stratégie de sécurisation de l’approvisionnement en eau potable. En inaugurant, ce jeudi 3 décembre, l’usine de dessalement...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "855c1edc003e",
+  "titre": "Babacar Justin Ndiaye ou la misère du métaphorisme",
+  "lien": "https://lequotidien.sn/babacar-justin-ndiaye-ou-la-misere-du-metaphorisme/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-05T11:07:58+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La dissolution de l’Assemblée nationale est possible à compter de ce 2 décembre 2026 et les analyses politiques se multiplient. Parmi elles, la tribune...",
+  "categories": [
+   "Opinions & débats"
+  ]
+ },
+ {
   "id": "4cc6c5c65b5d",
   "titre": "Twin transition summit de Dakar : Plaidoyer pour un nouveau modèle de développement africain",
   "lien": "https://lequotidien.sn/twin-transition-summit-de-dakar-plaidoyer-pour-un-nouveau-modele-de-developpement-africain/",
