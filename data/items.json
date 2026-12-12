@@ -32,6 +32,51 @@
   ]
  },
  {
+  "id": "0d8d95fafe0a",
+  "titre": "Bambey : un maçon de 68 ans succombe après une chute d’un bâtiment",
+  "lien": "https://www.seneweb.com/fr/news/Societe/bambey-un-macon-de-68-ans-succombe-apres-une-chute-dun-batiment_n_999006267.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-12T18:03:58+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Évacué dans trois structures hospitalières à la suite de son accident, M. Tall n’a pas survécu à ses blessures"
+ },
+ {
+  "id": "dba6f86d478f",
+  "titre": "En Allemagne, des dizaines de milliers de personnes manifestent contre l’arrivée au pouvoir de l’AfD en Saxe-Anhalt",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T18:02:21+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pendant sa campagne, Ulrich Siegmund, élu mardi élu à la tête du Land, a promis de multiplier les expulsions d’étrangers, d’instaurer des « patrouilles citoyennes » en plus de la police, de réduire la place du passé nazi dans les cours d’histoire et de mettre fin au financement de l’audiovisuel…"
+ },
+ {
+  "id": "552807f7a858",
+  "titre": "PUR : Serigne Moustapha Sy Al Maktoum rejoint Kiiraay de Bassirou Diomaye Faye",
+  "lien": "https://www.senenews.com/actualites/pur-serigne-moustapha-sy-al-maktoum-rejoint-kiiraay-de-bassirou-diomaye-faye_609382.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-12T18:02:20+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Parti de l’unité et du rassemblement (PUR) a décidé de soutenir la dynamique de la mouvance présidentielle. La formation politique annonce également qu’elle ira en coalition avec Kiiraay lors des prochaines élections locales. Dans un communiqué signé par son secrétaire général national, le PUR…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Kiiraay",
+   "PUR"
+  ]
+ },
+ {
   "id": "45ba251b032b",
   "titre": "À Bignona, seuls 10 jeunes ont déposé un dossier pour 25 places du Paeej",
   "lien": "https://senego.com/a-bignona-seuls-10-jeunes-ont-depose-un-dossier-pour-25-places-du-paeej_2034297.html",
@@ -546,6 +591,38 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "En déplacement à Bargny pour présenter ses condoléances, Khalifa Sall a lancé un appel solennel à la classe politique et à l’État..."
+ },
+ {
+  "id": "36b40c014a93",
+  "titre": "Effondrement à Grand-Yoff : sept morts et une rescapée, selon les sapeurs-pompiers",
+  "lien": "http://www.ndarinfo.com/Effondrement-a-Grand-Yoff-sept-morts-et-une-rescapee-selon-les-sapeurs-pompiers_a47517.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-12T17:06:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'effondrement d'un immeuble R+4 à Grand-Yoff a fait sept morts, d'après le bilan provisoire présenté samedi par les sapeurs-pompier...",
+  "categories": [
+   "Infos Flash"
+  ]
+ },
+ {
+  "id": "2f6d5261133f",
+  "titre": "Sédhiou : une randonnée pédestre pour sensibiliser à la Journée internationale de l'élevage",
+  "lien": "https://www.leral.net/Sedhiou-une-randonnee-pedestre-pour-sensibiliser-a-la-Journee-internationale-de-l-elevage_a413062.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-12T17:05:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "A Sédhiou, le gouverneur Diadia Dia a été à la tête, samedi, d'une randonnée pédestre organisée pour sensibiliser le...",
+  "categories": [
+   "Société"
+  ]
  },
  {
   "id": "b28c25e2000a",
@@ -77238,42 +77315,6 @@
    "Sénégal",
    "Société",
    "abdoulaye diouf sarr"
-  ]
- },
- {
-  "id": "19b0c2eaab17",
-  "titre": "Drame à Bargny : Entre réactions, regrets et tristesse, ces personnalités politiques qui interpellent l’autorité !",
-  "lien": "https://www.dakaractu.com/Drame-a-Bargny-Entre-reactions-regrets-et-tristesse-ces-personnalites-politiques-qui-interpellent-l-autorite-_a278892.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-05T18:06:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ce samedi, le quartier de Ndiandia, à Bargny, localité la plus touchée par le drame de la migration irrégulière avec plus de 75 disparus, a accueilli plusieurs responsables politiques venus présenter leurs condoléances, participer aux prières et porter la voix des familles éprouvées. Abdoulaye…",
-  "categories": [
-   "Actu"
-  ]
- },
- {
-  "id": "9728adde0ff6",
-  "titre": "Cybercriminalité : un individu déféré au parquet pour chantage, sextorsion et diffusion de données intimes",
-  "lien": "https://senego.com/cybercriminalite-un-individu-defere-au-parquet-pour-chantage-sextorsion-et-diffusion-de-donnees-intimes_2031895.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-05T18:05:02+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La Division spéciale de lutte contre la cybercriminalité (DSC) a procédé à l’interpellation et au déferrement au parquet d’un individu poursuivi pour plusieurs infractions, notamment association de malfaiteurs, diffusion de données à caractère personnel, diffamation, menaces, chantage, incitation à…",
-  "categories": [
-   "Actualités",
-   "Bignona",
-   "Police",
-   "Arrestation",
-   "Chantage sexuel"
   ]
  }
 ]
