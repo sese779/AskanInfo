@@ -1,5 +1,93 @@
 [
  {
+  "id": "6d025e784458",
+  "titre": "Découvrez les Unes des journaux sénégalais du samedi 12 décembre 2026",
+  "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-samedi-12-decembre-2026_2034052.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-12T05:05:39+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Découvrez les Unes des journaux sénégalais du samedi 12 décembre 2026",
+  "categories": [
+   "Actualités",
+   "Revue de presse",
+   "Sénégal",
+   "samedi 12 décembre 2026",
+   "Unes des journaux sénégalais"
+  ]
+ },
+ {
+  "id": "1bc04e6e3214",
+  "titre": "Carles Puigdemont, le retour en Catalogne d’un indépendantiste en quête de revanche",
+  "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T05:00:40+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Définitivement amnistié par la justice, le leader indépendantiste, qui était poursuivi pour sa tentative avortée de sécession de la catalogne en 2017, revient en Espagne. Il compte bien reprendre le combat alors que son parti a obtenu un piètre résultat lors des élections législatives du 29…"
+ },
+ {
+  "id": "44f6536b3678",
+  "titre": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
+  "lien": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T05:00:30+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les nouvelles restrictions émises le 19 novembre par l’administration Trump sur les centres de données de Malaisie, de Singapour, Thaïlande et d’Indonésie freinent un secteur en surchauffe, alors que les gouvernements peinaient à limiter les retombées négatives en termes d’environnement, de…"
+ },
+ {
+  "id": "5cf06bcf2aed",
+  "titre": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax",
+  "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/epidemie-de-rougeole-aux-etats-unis-chez-les-amish-les-ravages-du-virus-et-des-antivax_6821110_4500055.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T05:00:13+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La rougeole est de retour aux Etats-Unis, où elle a fait une vingtaine de morts depuis 2025. La Pennsylvanie est en première ligne de cette flambée de l’épidémie. Les communautés amish qui y vivent sont pointées du doigt alors que leur résistance à la vaccination s’explique moins par des raisons…"
+ },
+ {
+  "id": "5c9d73cff5f0",
+  "titre": "Guerre en Ukraine : A Zaporijia, où le bourdonnement mortel des drones va croissant, « on comprend à quel point les Russes veulent nous détruire »",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/12/guerre-en-ukraine-a-zaporijia-ou-le-bourdonnement-mortel-des-drones-va-croissant-on-comprend-a-quel-point-les-russes-veulent-nous-detruire_6821106_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T04:30:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "A la tête de cette ville du sud de l’Ukraine distante de vingt kilomètres du front et peuplée de 700 000 habitants, Rehina Kharchenko raconte au « Monde » comment Moscou intensifie son offensive en faisant survoler par ces engins les civils. Vingt-cinq sont morts dans les transports en commun,…"
+ },
+ {
+  "id": "d0048c0db05b",
+  "titre": "Est de la RDC: les combats récents ont déplacé 150 000 personnes, selon Ocha",
+  "lien": "https://www.rfi.fr/fr/afrique/20261212-est-de-la-rdc-les-combats-r%C3%A9cents-ont-d%C3%A9plac%C3%A9-150-000-personnes-selon-ocha",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-12T04:09:03+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans l’est de la République démocratique du Congo, la situation humanitaire continue de se dégrader dans la plaine de la Ruzizi, au Sud-Kivu. Au moins 156 000 personnes, soit plus de 26 000 ménages, ont été déplacées depuis le 20 novembre en raison de l’intensification des affrontements armés. Dans…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
   "id": "1187f33ab116",
   "titre": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
   "lien": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html",
@@ -30,6 +118,38 @@
    "Politique",
    "Sénégal",
    "Aminata Touré"
+  ]
+ },
+ {
+  "id": "dc0e174aa0f6",
+  "titre": "Le Nigeria confirme la présence de navires européens et américains dans le golfe de Guinée",
+  "lien": "https://www.rfi.fr/fr/afrique/20261212-le-nigeria-confirme-la-pr%C3%A9sence-de-navires-europ%C3%A9ens-et-am%C3%A9ricains-dans-le-golfe-de-guin%C3%A9e",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-12T03:50:12+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Nigeria, la marine nationale a confirmé jeudi 10 décembre la présence simultanée de bâtiments américains et européens dans ses eaux nationales ces dernières semaines. Abuja assure que ces navires interviennent avec son autorisation et sous sa surveillance, dans le cadre d'accords de coopération…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "9c6c767915e8",
+  "titre": "Éthiopie: le débat sur les féminicides relancé après le meurtre de Firehiwot Gesese",
+  "lien": "https://www.rfi.fr/fr/afrique/20261212-%C3%A9thiopie-le-d%C3%A9bat-sur-les-f%C3%A9minicides-relanc%C3%A9-apr%C3%A8s-le-meurtre-de-firehiwot-gesese",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-12T03:45:12+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plusieurs jours après l’annonce du féminicide de l’athlète Firehiwot Gesese, l’émotion est toujours vive en Éthiopie. Âgée de seulement 20 ans, la jeune femme incarnait l’espoir de l’athlétisme dans le pays. Mais surtout, son meurtre – perpétré par son mari qui s’est suicidé le lendemain de son…",
+  "categories": [
+   "Afrique"
   ]
  },
  {
@@ -76032,114 +76152,6 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Au Nigeria, cette semaine a été marquée par la multiplication de tractations en coulisses pour tenter de créer un front uni de l'opposition en vue des élections générales de janvier 2027. Deux coalitions, réunissant chacune plusieurs partis d'oppositions se sont réunis, lundi 30 novembre et jeudi 3…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "d561d4bb0f4a",
-  "titre": "Guerre en Ukraine : Moscou manie la propagande pour éjecter les Européens des pourparlers de paix",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-05T05:00:30+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après la publication d’un échange vraisemblablement faux entre le président français et le premier ministre britannique, des responsables russes ont copieusement accusé les Européens de haine anti-russe. Un message usurpant l’identité d’une journaliste du « Monde » a même été diffusé, jeudi, pour…"
- },
- {
-  "id": "6f3a4c5bcafa",
-  "titre": "Cinq ans après son invasion, l’Ukraine pourchasse les Russes jusqu’en Afrique",
-  "lien": "https://www.lemonde.fr/afrique/article/2026/12/05/cinq-ans-apres-son-invasion-l-ukraine-pourchasse-les-russes-jusqu-en-afrique_6818508_3212.html",
-  "source": "Le Monde Afrique",
-  "site_source": "https://www.lemonde.fr/afrique/",
-  "date": "2026-12-05T05:00:28+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’attaque de Benghazi, en Libye, a confirmé l’extension en Afrique du conflit entre la Russie et l’Ukraine. Depuis 2023, d’abord au Soudan, ensuite au Mali ou encore au Nigeria, Kiev est à la manœuvre pour combattre les bras armés du Kremlin, Wagner puis Africa Corps. Parallèlement, il mène une…"
- },
- {
-  "id": "c4563a69cf77",
-  "titre": "Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/05/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_6818504_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-05T04:48:21+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’actuel ambassadeur des Etats-Unis auprès des Nations unies prendra ses fonctions de « Press Secretary » le 1er janvier, a annoncé le président américain, vendredi soir."
- },
- {
-  "id": "207cdbbc2a79",
-  "titre": "Découvrez les Unes des journaux sénégalais du samedi 05 décembre 2026",
-  "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-samedi-05-decembre-2026_2031684.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-05T04:42:33+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Découvrez les Unes des journaux sénégalais du samedi 05 décembre 2026",
-  "categories": [
-   "Actualités",
-   "Revue de presse",
-   "Sénégal",
-   "revue de presse sénégalaise",
-   "samedi 05 décembre 2026"
-  ]
- },
- {
-  "id": "36d16e9656d0",
-  "titre": "Techniques ancestrales et créateurs contemporains : près de Marrakech, la petite fabrique des tapis Beni Rugs",
-  "lien": "https://www.lemonde.fr/m-styles/article/2026/12/05/techniques-ancestrales-et-createurs-contemporains-pres-de-marrakech-la-petite-fabrique-des-tapis-beni-rugs_6818503_4497319.html",
-  "source": "Le Monde Afrique",
-  "site_source": "https://www.lemonde.fr/afrique/",
-  "date": "2026-12-05T04:30:12+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Fascinés par le tissage traditionnel berbère, les New-Yorkais Robert Wright et Tiberio Lobo-Navia ont fondé en 2018 la marque de tapis Beni Rugs. C’est dans une manufacture près de Marrakech qu’ils font fabriquer, selon des techniques ancestrales locales, des modèles dont ils confient le design à…"
- },
- {
-  "id": "179fdcc126fb",
-  "titre": "Gambie : Adama Barrow vise un troisième mandat lors d’une présidentielle test",
-  "lien": "https://senego.com/gambie-adama-barrow-vise-un-troisieme-mandat-lors-dune-presidentielle-test_2031687.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-05T04:12:09+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Sept candidats, dont le président sortant Adama Barrow, sont en lice en Gambie. Le scrutin interroge la continuité politique et les réformes démocratiques.",
-  "categories": [
-   "Afrique",
-   "Élections",
-   "Politique",
-   "adama barrow",
-   "CEDEAO"
-  ]
- },
- {
-  "id": "fe1efd933b3c",
-  "titre": "Gabon: le parti présidentiel UDB organise son premier congrès ordinaire",
-  "lien": "https://www.rfi.fr/fr/afrique/20261205-gabon-le-parti-pr%C3%A9sidentiel-udb-organise-son-premier-congr%C3%A8s-ordinaire",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-05T04:06:11+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Organisé samedi 5 et dimanche 6 décembre, l'événement a pour objectif de renforcer l'assise de la formation sur la vie politique gabonaise en vue des échéances électorales à venir. Créée il y a moins d'un an et demi par le président Brice Clotaire Oligui Nguema, celle-ci contrôle déjà…",
   "categories": [
    "Afrique"
   ]
