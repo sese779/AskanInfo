@@ -1,5 +1,156 @@
 [
  {
+  "id": "1187f33ab116",
+  "titre": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T04:00:33+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après un échange téléphonique avec son homologue russe, le président américain a annoncé, vendredi, deux cessez-le-feu entre Moscou et Kiev."
+ },
+ {
+  "id": "c101b1cca109",
+  "titre": "Aminata Touré appelle à l’unité autour de Diomaye au meeting de Mbacké",
+  "lien": "https://senego.com/aminata-toure-appelle-a-lunite-autour-de-diomaye-au-meeting-de-mbacke_2034054.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-12T03:50:35+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Mbacké, Aminata Touré a appelé à l’unité autour du président Bassirou Diomaye Faye. Elle a aussi critiqué le refus annoncé de voter la loi de finances rectificative.",
+  "categories": [
+   "Assemblée nationale",
+   "Diourbel",
+   "Politique",
+   "Sénégal",
+   "Aminata Touré"
+  ]
+ },
+ {
+  "id": "1eda06eac684",
+  "titre": "Cheikh Bara Ndiaye : l’article 12 place la police judiciaire sous l’autorité du procureur",
+  "lien": "https://senego.com/cheikh-bara-ndiaye-larticle-12-place-la-police-judiciaire-sous-lautorite-du-procureur_2034051.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-12T03:21:11+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Chérif Al Ousseynou Lahi rappelle que la police judiciaire agit sous la direction du procureur de la République, et distingue le parquet du ministère de l’Intérieur.",
+  "categories": [
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "Aibd",
+   "cheikh bara ndiaye"
+  ]
+ },
+ {
+  "id": "0258cc6767a1",
+  "titre": "Boxe : Anthony Joshua prend le dessus sur Tyson Fury aux points",
+  "lien": "https://www.seneweb.com/fr/news/International/boxe-anthony-joshua-prend-le-dessus-sur-tyson-fury-aux-points_n_999006221.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-12T03:17:13+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Très attendu ce vendredi par les nombreux amateurs du noble art, le choc entre Anthony Joshua et Tyson Fury, annoncé comme le combat de la décennie, a finalement tourné à l’avantage du premier."
+ },
+ {
+  "id": "349e2c70b574",
+  "titre": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T03:16:38+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Etat fédéral a trois mois pour traquer ses failles de sécurité, les risques ayant augmenté ces derniers mois avec les progrès fulgurants de l’intelligence artificielle."
+ },
+ {
+  "id": "8f91106ed8f2",
+  "titre": "Mouhamadou Moustapha Dia à la DGCAF : le pari de la continuité",
+  "lien": "https://www.leral.net/Mouhamadou-Moustapha-Dia-a-la-DGCAF-le-pari-de-la-continuite_a413011.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-12T03:12:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "En nommant Mouhamadou Moustapha Dia directeur des Domaines et de la Conservation foncière le 10 décembre 2026, l'exécuti...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "192e09d407ef",
+  "titre": "Affaire Cheikh Bara Ndiaye : Chérif Al Ousseynou Lahi recadre le débat sur les prérogatives de la police judiciaire et du parquet",
+  "lien": "https://www.leral.net/Affaire-Cheikh-Bara-Ndiaye-Cherif-Al-Ousseynou-Lahi-recadre-le-debat-sur-les-prerogatives-de-la-police-judiciaire-et-du_a413010.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-12T03:10:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Alors que l'interpellation du député Cheikh Bara Ndiaye à l'aéroport international Blaise-Diagne (AIBD) continue de susciter de...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "6cab13f7bbfc",
+  "titre": "La gendarmerie place le député Cheikh Bara Ndiaye en garde à vue",
+  "lien": "https://senego.com/la-gendarmerie-place-le-depute-cheikh-bara-ndiaye-en-garde-a-vue_2034050.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-12T03:08:29+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Empêché de partir pour Lyon, le député Cheikh Bara Ndiaye a été interpellé puis placé en garde à vue. Pastef conteste la restriction de déplacement.",
+  "categories": [
+   "Assemblée nationale",
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "cheikh bara ndiaye"
+  ]
+ },
+ {
+  "id": "651010563f93",
+  "titre": "Thierno Alassane Sall : « L’un n’excuse pas l’autre » entre Pastef et Kiiraay",
+  "lien": "https://senego.com/thierno-alassane-sall-lun-nexcuse-pas-lautre-entre-pastef-et-kiiraay_2034048.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-12T03:08:23+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Thierno Alassane Sall critique à la fois l’interdiction de sortie visant Cheikh Bara Ndiaye et la déchéance de deux députés, estimant qu’aucune entorse ne justifie l’autre.",
+  "categories": [
+   "Assemblée nationale",
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "cheikh bara ndiaye"
+  ]
+ },
+ {
   "id": "d65c826708d7",
   "titre": "Chérif Alhaiba Aïdara prie pour les disparus et appelle les jeunes à rester au Sénégal",
   "lien": "https://senego.com/cherif-alhaiba-aidara-prie-pour-les-disparus-et-appelle-les-jeunes-a-rester-au-senegal_2034046.html",
@@ -75992,18 +76143,5 @@
   "categories": [
    "Afrique"
   ]
- },
- {
-  "id": "c13ecf8f8b09",
-  "titre": "Dans le détroit d’Ormuz, de plus en plus de navires attaqués, mais des mines introuvables",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/05/dans-le-detroit-d-ormuz-de-plus-en-plus-de-navires-attaques-mais-des-mines-introuvables_6818500_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-05T04:00:18+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Malgré d’importants moyens déployés, l’armée américaine peine à sécuriser complètement le passage de navires commerciaux dans le détroit d’Ormuz. Contrairement à ce qu’affirme Téhéran, ils ne sont pas victimes de mines, mais directement ciblés par des drones et des missiles des forces iraniennes."
  }
 ]
