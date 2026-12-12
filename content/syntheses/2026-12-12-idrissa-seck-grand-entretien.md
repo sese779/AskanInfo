@@ -6,7 +6,7 @@ chapo: >-
   Dans un entretien accordé vendredi 11 décembre à plusieurs médias, l'ancien
   Premier ministre a commenté la relation entre l'exécutif et l'Assemblée
   nationale, l'émigration irrégulière et son propre avenir politique.
-date: 2026-12-12T08:55
+date: 2026-12-12T08:56
 rubrique: Politique
 sources:
   - nom: L'Observateur (iGFM)
