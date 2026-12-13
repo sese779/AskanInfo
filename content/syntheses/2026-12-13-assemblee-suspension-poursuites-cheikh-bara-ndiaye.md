@@ -6,7 +6,7 @@ chapo: >-
   Jugée recevable samedi par le Bureau de l'Assemblée, la résolution déposée par
   Pastef en faveur de son député est soumise en urgence à une commission puis à
   une séance plénière ce 13 décembre.
-date: 2026-12-13T08:55:00+00:00
+date: 2026-12-13T08:56
 rubrique: Politique
 sources:
   - nom: Dakaractu
@@ -100,6 +100,8 @@ sources:
       Bara Ndiaye : le Bureau juge recevable la proposition de suspendre les
       poursuites pénales
     url: https://senego.com/bara-ndiaye-le-bureau-juge-recevable-la-proposition-de-suspendre-les-poursuites-penales_2034368.html
+photo: /static/images/img_1_1797016328130.jpg
+credit_photo: "Photo : fb"
 ---
 Interpellé vendredi après avoir été empêché de partir pour Lyon, puis placé en garde à vue, le député Cheikh Bara Ndiaye voit désormais son dossier porté devant ses collègues. Son groupe, Pastef-Les Patriotes, a déposé un projet de résolution réclamant l'arrêt provisoire des poursuites pénales qui le visent, rapporte Dakaractu. Le texte invoque l'alinéa 4 de l'article 61 de la Constitution.
 

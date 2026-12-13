@@ -1,12 +1,10 @@
 images:
   - mots_cles:
-      - Assemblée nationale
-      - député
-      - députés
-      - commission des finances
-      - loi de finances
-      - budget 2027
-      - LFR
+      - Assemblée nationale, député
+      - Assemblée nationale,  commission des finances
+      - Assemblée nationale,  loi de finances
+      - Assemblée nationale,  budget 2027
+      - Assemblée nationale,  LFR
     image: /static/images/IMG_6053.webp
     type: photo
     credit: "Photo : assemblee nationale"
