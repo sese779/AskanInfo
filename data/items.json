@@ -32,6 +32,19 @@
   ]
  },
  {
+  "id": "6a1338d90600",
+  "titre": "Ziguinchor : Les personnes à mobilité réduite chargent les autorités locales, « les premières à bafouer (leurs) droits »",
+  "lien": "https://www.seneweb.com/fr/news/Societe/ziguinchor-les-personnes-a-mobilite-reduite-chargent-les-autorites-locales-les-premieres-a-bafouer-leurs-droits_n_999006329.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-13T15:06:51+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La célébration de la Journée internationale des personnes handicapées a pris des allures de réquisitoire contre les autorités administratives et territoriales de Ziguinchor."
+ },
+ {
   "id": "6c3b0be27e9b",
   "titre": "L’innocence de Juan Branco : retour sur un Kompromat",
   "lien": "https://www.xibaaru.sn/linnocence-de-juan-branco-retour-sur-un-kompromat/",
@@ -443,6 +456,22 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Le directeur exécutif d’Amnesty International Sénégal critique la position du procureur Ibrahima Ndoye sur les poursuites judiciaires liées notamment au délit de diffusion de fausses nouvelles."
+ },
+ {
+  "id": "1a851ef6224d",
+  "titre": "CEDEAO : Bassirou Diomaye Faye ouvre à Abuja la 70e session des chefs d'État",
+  "lien": "http://www.ndarinfo.com/CEDEAO-Bassirou-Diomaye-Faye-ouvre-a-Abuja-la-70e-session-des-chefs-d-Etat_a47528.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-13T14:06:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président Bassirou Diomaye Faye a ouvert dimanche à Abuja la 70e session ordinaire de la Conférence des chefs d'État et d...",
+  "categories": [
+   "Actualité nationale"
+  ]
  },
  {
   "id": "2337513c5a64",
@@ -77830,34 +77859,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Hadda Hazem, directrice du quotidien arabophone « El Fadjr », a été condamnée à une peine d’un an de prison ferme pour s’être opposée aux « Hommes de l’aube ». Cette campagne, lancée sur les réseaux sociaux dans plusieurs pays, dont l’Algérie, incite les enfants et les adolescents à se rendre dans…"
- },
- {
-  "id": "8f43a28cc3de",
-  "titre": "Migration : Daouda Ba élu président de l’AJMS et plaide pour une meilleure formation des journalistes",
-  "lien": "https://www.pressafrik.com/Migration-Daouda-Ba-elu-president-de-l-AJMS-et-plaide-pour-une-meilleure-formation-des-journalistes_a315628.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-06T15:08:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le journaliste de l’Agence de presse sénégalaise (APS), Daouda Ba, a été élu président d... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "f7cd392a6167",
-  "titre": "Derrière l’affaire Nvidia, la bataille de l’espionnage s’accentue entre les Etats-Unis et la Chine",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/06/derriere-l-affaire-nvidia-la-bataille-de-l-espionnage-s-accentue-entre-les-etats-unis-et-la-chine_6818827_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-06T15:06:46+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "CIA d’un côté, sécurité d’Etat de l’autre… Les deux premières puissances mondiales s’observent de près. Avec des priorités divergentes : l’une entend percer les mystères du Parti communiste, l’autre rattraper son retard sur le plan technologique."
  }
 ]
