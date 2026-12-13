@@ -308,7 +308,9 @@ images:
   - secours_rubrique: Politique
     image: /static/images/secours-politique-3.jpg
     type: photo
-    credit: "Photo : Bess Sadler from Palo Alto, CA, USA, CC BY 2.0, via Wikimedia Commons"
+    credit: >-
+      Photo : Bess Sadler from Palo Alto, CA, USA, CC BY 2.0, via Wikimedia
+      Commons
     source: https://commons.wikimedia.org/wiki/File:Dakar-Palais_pr%C3%A9sidentiel.jpg
     actif: true
   - secours_rubrique: Économie
@@ -320,7 +322,9 @@ images:
   - secours_rubrique: Économie
     image: /static/images/secours-economie-3.jpg
     type: photo
-    credit: "Photo : Pamgueye This photo was taken with Samsung Galaxy A12, CC BY-SA 4.0, via Wikimedia Commons"
+    credit: >-
+      Photo : Pamgueye This photo was taken with Samsung Galaxy A12, CC BY-SA
+      4.0, via Wikimedia Commons
     source: https://commons.wikimedia.org/wiki/File:Train_Express_R%C3%A9gional_de_Dakar.jpg
     actif: true
   - secours_rubrique: Diaspora
@@ -340,4 +344,16 @@ images:
     type: photo
     credit: "Photo : KaBa (KaaBaa), CC BY 3.0, via Wikimedia Commons"
     source: https://commons.wikimedia.org/wiki/File:%C3%8Eles_de_la_Madeleine,_Dakar.jpg
+    actif: true
+  - mots_cles:
+      - Cheikh Bara Ndiaye
+    image: /static/images/img_1_1797016328130.jpg
+    type: photo
+    credit: "Photo : fb"
+    actif: true
+  - mots_cles:
+      - Idrissa Seck
+    image: /static/images/IMG_6183.jpeg
+    type: photo
+    credit: "Photo : fb"
     actif: true
