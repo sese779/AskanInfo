@@ -6,8 +6,9 @@ _site/static/images/web/ (les originaux du dépôt ne sont jamais modifiés) :
 - « pleine » : la photo entière, remise à l'endroit (orientation des téléphones),
   1200 px de large au plus, pour la page de l'article ;
 - « carte » : 1200 × 675 (16:9, le format des sites de presse et des aperçus de partage).
-  Si la photo est proche du 16:9, elle est simplement recadrée au centre ; sinon elle est
-  posée entière sur un fond flouté tiré d'elle-même, pour ne jamais couper un visage.
+  Une photo en largeur est recadrée au format 16:9 (comme sur les sites de presse) ; une
+  photo en hauteur ou carrée est posée entière sur un fond flouté tiré d'elle-même, pour ne
+  jamais couper un visage.
 
 Les logos (type « logo ») ne sont pas touchés.
 """
@@ -19,7 +20,7 @@ from PIL import Image, ImageFilter, ImageOps
 
 LARGEUR = 1200
 CARTE = (1200, 675)
-TOLERANCE = 0.12      # écart de format accepté avant de passer au fond flouté
+PAYSAGE = 1.2         # largeur/hauteur au-delà de laquelle une photo est simplement recadrée
 QUALITE = 84
 
 _deja = {}
@@ -45,7 +46,9 @@ def _pleine(im):
 def _carte(im):
     l, h = CARTE
     ratio, cible = im.width / im.height, l / h
-    if abs(ratio - cible) / cible <= TOLERANCE:
+    if ratio >= PAYSAGE:
+        # photo en largeur (4:3, 3:2, 16:9…) : recadrée au format presse, sans bandes floues,
+        # en gardant un peu plus le haut de l'image (visages, enseignes)
         return ImageOps.fit(im, CARTE, Image.LANCZOS, centering=(0.5, 0.4))
     fond = ImageOps.fit(im, CARTE, Image.LANCZOS).filter(ImageFilter.GaussianBlur(28))
     fond = Image.blend(fond, Image.new("RGB", CARTE, (20, 20, 20)), 0.35)

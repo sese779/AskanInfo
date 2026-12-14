@@ -274,9 +274,34 @@ def lire_source(source, config):
             "secondaire": bool(source.get("secondaire")),
             "extrait": extrait,
             **({"categories": categories} if categories else {}),
+            **({"image": image} if (image := image_flux(e)) and source.get("images", True) else {}),
         })
     print(f"  {source['nom']} : {len(items)} article(s)")
     return items
+
+
+IMAGE_HTML = re.compile(r"""<img[^>]+src=["'](https://[^"'<>\s]+)["']""", re.I)
+
+
+def image_flux(e):
+    """Vignette que le média fournit dans son flux RSS (media:content, media:thumbnail,
+    enclosure, ou première image du résumé). On garde seulement son adresse : l'image
+    reste chez le média, elle n'est jamais copiée."""
+    candidates = []
+    for m in (e.get("media_content") or []) + (e.get("media_thumbnail") or []):
+        if str(m.get("medium", "image")) == "image" or str(m.get("type", "")).startswith("image"):
+            candidates.append(m.get("url"))
+    for l in e.get("links") or []:
+        if str(l.get("type", "")).startswith("image"):
+            candidates.append(l.get("href"))
+    html = " ".join([str(e.get("summary") or "")] + [str(c.get("value") or "") for c in e.get("content") or []])
+    candidates += IMAGE_HTML.findall(html)[:1]
+    for url in candidates:
+        url = str(url or "").strip()
+        if url.startswith("https://") and len(url) < 500 and not re.search(r"[\s<>\"']", url) \
+                and not re.search(r"(logo|avatar|icon|pixel|gravatar|1x1)", url, re.I):
+            return url
+    return None
 
 
 def cle_doublon(titre):
