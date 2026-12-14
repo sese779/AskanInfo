@@ -71,7 +71,8 @@ nouvelle **sans** champ `photo` :
 1. Choisis une recherche précise tirée du sujet : le lieu (ville, quartier, monument,
    bâtiment officiel), l'institution, l'objet (marché, port, pirogue, stade, école…), ou la
    personnalité publique concernée. Pour Faits divers, justice et drames : **jamais une
-   personne**, seulement un lieu.
+   personne**, seulement un lieu. Pour « Les Sénégalais du week-end » : le joueur le plus
+   remarquable du week-end (voir cette section), jamais une photo de stade ou de rubrique.
 2. `python scripts/photo_commons.py chercher "<recherche>" <dossier temporaire>` : regarde
    **chaque vignette** (outil de lecture d'image) et lis titre, description et date.
 3. Ne retiens une photo que si elle montre **vraiment** le sujet : le bon lieu, le bon
@@ -131,6 +132,16 @@ championnat du Sénégal. Les joueurs suivis sont listés dans `joueurs.yaml`.
   (pas `"secondaire": true`) et être attribué (« selon RFI », « rapporte Wiwsport »).
   Pas de note ni de statistique absente des sources.
 - Un paragraphe court par joueur ou par championnat, 150 à 300 mots au total.
+- **Le joueur le plus remarquable du week-end** passe en premier : dans le titre, le
+  premier paragraphe et la photo. Pour le choisir, d'après les sources seulement :
+  triplé ou plus > doublé > but ou passe décisive qui fait gagner un grand match >
+  premier but avec un nouveau club, distinction (homme du match, équipe de la semaine) >
+  simple but. À égalité, prends celui dont le club et le championnat sont les plus suivis.
+- **Photo** : celle de ce joueur, choisie selon « Photo de chaque synthèse » avec son nom
+  comme recherche (puis « nom + club » si besoin). Il doit être nommé dans la description
+  **et** reconnaissable ; de préférence une photo récente, sous le maillot de son club
+  actuel ou des Lions. Rien de bon pour lui : essaie le deuxième joueur le plus remarquable,
+  puis rien (jamais la photo d'un autre joueur présentée comme la sienne).
 
 ## Revue de presse audio (dernier passage de la journée)
 
