@@ -256,6 +256,25 @@ sujets:
 - Ne télécharge **jamais** les pages des sites sources pour les recopier ; ne
   contourne aucun mur payant.
 
+## Style : donner envie de lire
+
+Écris comme les meilleurs journalistes de presse écrite, sans jamais sacrifier l'exactitude
+ni la neutralité :
+- **Titre** : informatif et vivant, avec le fait principal et un verbe d'action
+  (« Cheikh Bara Ndiaye libéré, le procureur de Dakar remplacé »). Jamais racoleur, jamais
+  de point d'interrogation pour attirer, jamais d'exagération.
+- **Chapô** : une seule phrase qui donne l'essentiel et la raison de lire la suite.
+- **Attaque** : la première phrase accroche par le fait le plus fort, un détail concret et
+  vérifié (une scène, un chiffre, une décision), pas par « Selon X, … » ni par le contexte.
+- **Rythme** : phrases courtes et variées, verbes précis, un paragraphe = une idée. Évite le
+  jargon administratif et les tournures passives.
+- **Une citation forte** quand les sources en donnent une, courte, entre « guillemets » et
+  attribuée.
+- **Chute** : termine sur ce qui vient ensuite ou sur l'enjeu, attribué à une source, jamais
+  sur ton avis.
+- Ces choix de style ne changent rien aux règles : uniquement des faits des sources, tout
+  est attribué, conditionnel et présomption d'innocence sur les sujets sensibles.
+
 ## Sources secondaires
 
 Les articles dont `"secondaire": true` dans `data/items.json` viennent de sites très lus
