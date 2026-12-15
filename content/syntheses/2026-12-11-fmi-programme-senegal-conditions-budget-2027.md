@@ -25,6 +25,9 @@ sources:
   - nom: Senego
     titre: "FMI : le budget 2027 du Sénégal doit entrer en vigueur avant l’examen du programme"
     url: https://senego.com/fmi-le-budget-2027-du-senegal-doit-entrer-en-vigueur-avant-lexamen-du-programme_2033761.html
+photo: /static/images/auto-2026-12-11-fmi-programme-senegal-conditions-budget-2027.jpg
+credit_photo: "Photo : International Monetary Fund, Public domain, via Wikimedia Commons"
+source_photo: https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg
 ---
 
 Le Fonds monétaire international (FMI) a fait le point sur le programme de 2,2 milliards de dollars négocié avec le Sénégal, selon plusieurs médias sénégalais qui ont relayé ses déclarations jeudi 10 décembre. Conclu au niveau des services, cet accord attend toujours le feu vert final de l'institution, rappellent Seneweb et Senenews.
