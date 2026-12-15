@@ -101,7 +101,7 @@ window.addEventListener("appinstalled", () => {
 
 // Image de sujet introuvable : on retire le cadre plutôt que d'afficher une image cassée
 document.addEventListener("error", function (e) {
-  var f = e.target && e.target.closest && e.target.closest("figure.illustration");
+  var f = e.target && e.target.closest && e.target.closest("figure.illustration, figure.photo-article");
   if (f) f.remove();
 }, true);
 
