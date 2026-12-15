@@ -1,5 +1,146 @@
 [
  {
+  "id": "c5a18bf715e8",
+  "titre": "Somalie: de violents combats dans le Sud-Ouest, l'ancien président déchu revendique le contrôle d'une grande ville",
+  "lien": "https://www.rfi.fr/fr/afrique/20261207-somalie-de-violents-combats-dans-le-sud-ouest-l-ancien-pr%C3%A9sident-d%C3%A9chu-revendique-le-contr%C3%B4le-d-une-grande-ville",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-07T23:56:30+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Somalie, le président déchu de l’État fédéré du Sud-Ouest, Abdiaziz Laftagareen, affirme ce lundi 7 décembre 2026 avoir repris le contrôle de la ville de Baidoa, théâtre de violents combats ces deux derniers jours entre les troupes loyales à Abdiaziz Laftagareen et les troupes fédérales.…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "6edbd8ee32ea",
+  "titre": "Guédiawaye : le démantèlement d'un gang auteur d'une agression à 10,7 millions FCFA et d'un vol de sacoche, quatre individus interpellés",
+  "lien": "https://www.seneweb.com/fr/news/Societe/guediawaye-le-demantelement-dun-gang-auteur-dune-agression-a-107-millions-fcfa-et-dun-vol-de-sacoche-quatre-individus-interpelles_n_999005829.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-07T23:55:48+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Brigade de recherches (BR) de la sûreté urbaine du commissariat central de Guédiawaye a mis fin aux agissements d'un groupe de malfaiteurs."
+ },
+ {
+  "id": "b4d70648bd09",
+  "titre": "Ngor : Un ressortissant nigérian tombe avec près de 150 grammes de cocaïne",
+  "lien": "https://senego.com/ngor-un-ressortissant-nigerian-tombe-avec-pres-de-150-grammes-de-cocaine_2032552.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-07T23:43:01+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les éléments du Groupe de lutte anti-drogue (GLAD) ont réalisé un nouveau coup de filet dans la capitale sénégalaise. Lors d’une opération menée le vendredi 4 décembre 2026 dans le secteur de Ngor et ses environs, les enquêteurs ont appréhendé un individu détenant 148,9 grammes de cocaïne. Selon…",
+  "categories": [
+   "Faits Divers"
+  ]
+ },
+ {
+  "id": "e9116cb065b2",
+  "titre": "Procès Bolloré : le milliardaire giflé au tribunal de Paris avant l’ouverture de l’audience",
+  "lien": "https://www.leral.net/Proces-Bollore-le-milliardaire-gifle-au-tribunal-de-Paris-avant-l-ouverture-de-l-audience_a412661.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-07T23:41:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’homme d’affaires français a été pris à partie dans l’enceinte du tribunal de Paris par un individu qui l’a accusé publiquemen...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "5737d3c1f432",
+  "titre": "Coopération militaire : Dakar et Rabat veulent renforcer leurs liens stratégiques",
+  "lien": "https://www.leral.net/Cooperation-militaire-Dakar-et-Rabat-veulent-renforcer-leurs-liens-strategiques_a412660.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-07T23:38:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l’occasion d’une visite de travail au Maroc, les responsables militaires sénégalais et marocains ont réaffirmé leur volonté d...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "375aba3ae027",
+  "titre": "Syrie : 2 ans après Assad, qu'est-ce qui a vraiment changé ?",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261207-syrie-2-ans-apr%C3%A8s-assad-qu-est-ce-qui-a-vraiment-chang%C3%A9",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-07T23:37:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 8 décembre 2024, après treize ans de guerre civile, une coalition de groupes armés entre dans la capitale, Damas. Le président Assad fuit alors en Russie. L’homme qui a mené l’offensive, Ahmed al-Charaa, devient quelques semaines plus tard président de transition. Depuis, son gouvernement a…",
+  "categories": [
+   "Les clés de l'info"
+  ]
+ },
+ {
+  "id": "0503bc805502",
+  "titre": "Le Royaume-Uni privera les moins de 16 ans de réseaux sociaux dès le 26 mai 2027",
+  "lien": "https://www.france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-07T23:35:35+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les réseaux sociaux qui proposent \"un fil infini\" ou des fonctionnalités \"persuasives\" incitant à rester connecté seront interdits aux moins de 16 ans à partir du 26 mai 2027, a annoncé lundi le gouvernement britannique. Les plateformes devront mettre en place \"des contrôles d'âge hautement…",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "490afe332694",
+  "titre": "Commerce extérieur : le COSEC et les Douanes misent sur le numérique pour fluidifier les échanges",
+  "lien": "https://www.leral.net/Commerce-exterieur-le-COSEC-et-les-Douanes-misent-sur-le-numerique-pour-fluidifier-les-echanges_a412659.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-07T23:35:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le renforcement du partage des données et la modernisation des procédures figurent au cœur d’une nouvelle étape de coopératio...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "83bc074a6f06",
+  "titre": "Présidentielle en Gambie : la CEDEAO valide le déroulement du scrutin, mais relève des inquiétudes",
+  "lien": "https://www.leral.net/Presidentielle-en-Gambie-la-CEDEAO-valide-le-deroulement-du-scrutin-mais-releve-des-inquietudes_a412658.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-07T23:32:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après le vote du 5 décembre 2026, la mission d’observation de la CEDEAO salue une élection globalement pacifique et bie...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
   "id": "c8c5627391b9",
   "titre": "Ils ont sauté du pneumatique en voyant la côte : deux morts au large de Gran Canaria",
   "lien": "http://www.ndarinfo.com/Ils-ont-saute-du-pneumatique-en-voyant-la-cote-deux-morts-au-large-de-Gran-Canaria_a47458.html",
