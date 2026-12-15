@@ -1,5 +1,123 @@
 [
  {
+  "id": "cef0a5d4e41f",
+  "titre": "Intelligence artificielle : des élus californiens proposent des lois pour freiner l’auto-amélioration de la technologie",
+  "lien": "https://www.lemonde.fr/pixels/article/2026/12/08/intelligence-artificielle-des-elus-californiens-proposent-des-lois-pour-freiner-l-auto-amelioration-de-la-technologie_6819256_4408996.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-08T00:59:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le texte du sénateur démocrate Josh Becker prévoit notamment de plafonner la puissance de calcul consacrée aux IA qui conçoivent elles-mêmes leurs successeurs. La démarche se heurte de front à la Maison Blanche qui refuse toute régulation fédérale."
+ },
+ {
+  "id": "35cc17c44809",
+  "titre": "En Saxe-Anhalt, l'extrême droite allemande pour la première fois aux portes du pouvoir",
+  "lien": "https://www.france24.com/fr/europe/20261208-en-saxe-anhalt-l-extr%C3%AAme-droite-allemande-pour-la-premi%C3%A8re-fois-aux-portes-du-pouvoir",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T00:57:32+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour la première fois depuis 1945, l'extrême droite pourrait diriger une région allemande. Le parlement de Saxe-Anhalt doit en effet élire mardi son chef de gouvernement dans un scrutin potentiellement historique.",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "42d92bffcb1e",
+  "titre": "Maroc-Sénégal : la visite de l’amiral Oumar Wade sur fond de défis au Sahel",
+  "lien": "https://senego.com/maroc-senegal-la-visite-de-lamiral-oumar-wade-sur-fond-de-defis-au-sahel_2032562.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T00:54:32+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Rabat, le général Mohammed Berrid a reçu l’amiral Oumar Wade. La visite intervient alors que les défis sécuritaires au Sahel et l’avenir de la MINURSO sont évoqués.",
+  "categories": [
+   "Afrique",
+   "Défense",
+   "Diplomatie",
+   "Sénégal",
+   "coopération militaire"
+  ]
+ },
+ {
+  "id": "01a2310df4ce",
+  "titre": "RDC : 18 zones sans nouveau cas d’Ebola depuis 42 jours, une première dans l’épidémie",
+  "lien": "https://senego.com/rdc-18-zones-sans-nouveau-cas-debola-depuis-42-jours-une-premiere-dans-lepidemie_2032560.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T00:48:21+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "En RDC, 18 zones de santé n’ont signalé aucun nouveau cas d’Ebola depuis 42 jours. Le Dr Richard Fotsing appelle à rester vigilant face aux défis sécuritaires.",
+  "categories": [
+   "Actualités",
+   "Afrique",
+   "Santé",
+   "Ebola",
+   "Ituri"
+  ]
+ },
+ {
+  "id": "311cf864c924",
+  "titre": "Ebola en RDC: malgré sa progression, l'épidémie maîtrisée dans certaines localités",
+  "lien": "https://www.rfi.fr/fr/afrique/20261208-ebola-en-rdc-malgr%C3%A9-sa-progression-l-%C3%A9pid%C3%A9mie-ma%C3%AEtris%C3%A9e-dans-certaines-localit%C3%A9s",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-08T00:42:07+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En République démocratique du Congo, l’épidémie d’Ebola Bundibugyo continue de se propager. Mais dans certaines zones de santé, celle-ci semble pourtant sous contrôle, selon les derniers chiffres officiels. Le ministère de la Santé affirme que 18 zones de santé (sur les 69 touchées par l’épidémie)…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "4b735bb4199f",
+  "titre": "Sept migrants sautent à la mer à Gran Canaria, deux corps récupérés et un rescapé",
+  "lien": "https://senego.com/sept-migrants-sautent-a-la-mer-a-gran-canaria-deux-corps-recuperes-et-un-rescape_2032558.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T00:12:38+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au large de Gran Canaria, sept occupants d’un pneumatique se sont jetés à l’eau. Un migrant a été retrouvé vivant et deux corps ont été récupérés.",
+  "categories": [
+   "Afrique",
+   "Drame",
+   "Société",
+   "canaries",
+   "Gran Canaria"
+  ]
+ },
+ {
+  "id": "92998d708d21",
+  "titre": "Au Royaume-Uni, l’interdiction des réseaux sociaux aux moins de 16 ans prendra effet en mai 2027",
+  "lien": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-08T00:10:24+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La mesure avait été annoncée en juin par Keir Starmer, le prédécesseur d’Andy Burnham à la tête du gouvernement britannique, à l’issue d’une consultation nationale. Près de neuf parents répondants sur dix s’étaient alors déclarés favorables à cette interdiction, selon Downing Street."
+ },
+ {
   "id": "c5a18bf715e8",
   "titre": "Somalie: de violents combats dans le Sud-Ouest, l'ancien président déchu revendique le contrôle d'une grande ville",
   "lien": "https://www.rfi.fr/fr/afrique/20261207-somalie-de-violents-combats-dans-le-sud-ouest-l-ancien-pr%C3%A9sident-d%C3%A9chu-revendique-le-contr%C3%B4le-d-une-grande-ville",
