@@ -1,5 +1,617 @@
 [
  {
+  "id": "f157f6b43079",
+  "titre": "Dakar, capitale de la santé mentale africaine",
+  "lien": "https://www.igfm.sn/dakar-capitale-de-la-sante-mentale-africaine",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-08T17:04:01+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "0b4f7ed5f8ff",
+  "titre": "Qui est Vincent Bolloré et pourquoi est-il controversé en Afrique ?",
+  "lien": "https://www.bbc.com/afrique/articles/cqgm3pg3m4xeo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-08T17:03:01+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Vincent Bolloré a été giflé lundi à son arrivée au palais de justice de Paris, où il comparaissait dans une affaire de corruption présumée. Cette affaire s'ajoute aux autres procédures et controverses ayant impliqué le milliardaire français ces dernières années."
+ },
+ {
+  "id": "0572132e4cc8",
+  "titre": "Titres fonciers, hypothèques et guichet unique : les enjeux économiques de la nouvelle administration des terres au Sénégal",
+  "lien": "https://www.seneweb.com/fr/news/Economie/titres-fonciers-hypotheques-et-guichet-unique-les-enjeux-economiques-de-la-nouvelle-administration-des-terres-au-senegal_n_999005894.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-08T17:02:24+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Longtemps associée à la mobilisation des recettes fiscales, l’administration foncière sénégalaise s’apprête à fonctionner selon une logique différente"
+ },
+ {
+  "id": "e007f908ecc9",
+  "titre": "Parlement panafricain : la délégation sénégalaise engagée dans les travaux sur la prévention des conflits en Afrique",
+  "lien": "https://www.pressafrik.com/Parlement-panafricain-la-delegation-senegalaise-engagee-dans-les-travaux-sur-la-prevention-des-conflits-en-Afrique_a315745.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-08T17:02:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une délégation de l’Assemblée nationale du Sénégal participe depuis le 7 décembre 2026 à l... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "434e93af7ba5",
+  "titre": "Coopération Sénégal–Émirats arabes unis : Diomaye reçu par Cheikh Mohamed ben Zayed",
+  "lien": "https://www.xibaaru.sn/cooperation-senegal-emirats-arabes-unis-diomaye-recu-par-cheikh-mohamed-ben-zayed/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-08T17:00:47+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "En marge de la Conférence des Nations unies sur l’eau, organisée conjointement par le Sénégal et les Émirats arabes unis, le président de la République, Bassirou Diomaye Diakhar Faye, a rencontré ce…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "29bf431ace3c",
+  "titre": "Ahloul Khidmah : servir Touba avec foi et excellence",
+  "lien": "https://senego.com/ahloul-khidmah-servir-touba-avec-foi-et-excellence_2032800.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T17:00:30+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Ahloul Khidmah, nouvelle structure de mobilisation des talibés mourides du Sénégal et de la diaspora, a présenté le 7 décembre à Dakar ses ambitions pour Touba. Ses journées de lancement se tiendront les 18 et 19 décembre 2026 à la Grande Mosquée Massalikoul Jinaan. À l’approche de ses journées de…",
+  "categories": [
+   "Actualités",
+   "Ahloul Khidmah",
+   "Touba"
+  ]
+ },
+ {
+  "id": "82c314a1f2d6",
+  "titre": "DGCAF : LEGS-Africa dénonce une réforme précipitée et réclame des garanties foncières",
+  "lien": "https://www.pressafrik.com/DGCAF-LEGS-Africa-denonce-une-reforme-precipitee-et-reclame-des-garanties-foncieres_a315744.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-08T16:57:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le think tank sénégalais LEGS-Africa exprime ses réserves sur la création de la Direction général... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "d7bf662bb975",
+  "titre": "Vincent Bolloré est-il intouchable?",
+  "lien": "https://www.rfi.fr/fr/podcasts/d%C3%A9bat-du-jour/20261208-vincent-bollor%C3%A9-est-il-intouchable",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2026-12-08T16:56:36+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le procès de Vincent Bolloré pour corruption dans l’affaire des « ports africains » se tient actuellement devant le tribunal judiciaire de Paris. Le milliardaire est très impliqué dans les affaires du continent mais également en France. La galaxie Bolloré touche de nombreux secteurs, des médias à…",
+  "categories": [
+   "Débat du jour"
+  ]
+ },
+ {
+  "id": "505d30f8825d",
+  "titre": "Assemblée nationale : les députés rejettent la LFR 2026 puis adoptent une résolution",
+  "lien": "https://senego.com/assemblee-nationale-les-deputes-rejettent-la-lfr-2026-puis-adoptent-une-resolution_2032814.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T16:54:44+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "En 2026, l’Assemblée nationale a rejeté la LFR et bloqué l’examen du budget 2027, tandis qu’une résolution sur le décret de mise en vigueur a été adoptée.",
+  "categories": [
+   "Assemblée nationale",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "budget 2027"
+  ]
+ },
+ {
+  "id": "6f28bf20ceb6",
+  "titre": "Solidarité à El Hierro : comment des habitants et bénévoles accompagnent l’intégration de jeunes migrants",
+  "lien": "https://www.pressafrik.com/Solidarite-a-El-Hierro-comment-des-habitants-et-benevoles-accompagnent-l-integration-de-jeunes-migrants_a315743.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-08T16:54:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sur l’île espagnole d’El Hierro, des habitants et des bénévoles mobilisent leurs ressources pou... www.pressafrik.com",
+  "categories": [
+   "Monde"
+  ]
+ },
+ {
+  "id": "98ce76bab3bd",
+  "titre": "Procès Bolloré: un premier jour «mouvementé», la défense plaide la nullité de la procédure",
+  "lien": "https://www.dakaractu.com/Proces-Bollore-un-premier-jour-mouvemente--la-defense-plaide-la-nullite-de-la-procedure_a278980.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-08T16:54:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le procès des affaires africaines de Vincent Bolloré et de deux anciens cadres de son groupe s'est ouvert ce lundi 7 décembre 2026 à Paris. Le milliardaire ultraconservateur comparait jusqu'au 17 décembre pour des soupçons de « corruption d'agent public », en l'occurence l'ancien président togolais…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "3335aac00156",
+  "titre": "Budget (France) : Lecornu brandit un premier 49.3 d’une longue série, la censure en ligne de mire",
+  "lien": "https://www.dakaractu.com/Budget-France-Lecornu-brandit-un-premier-49-3-d-une-longue-serie-la-censure-en-ligne-de-mire_a278979.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-08T16:51:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Premier ministre Sébastien Lecornu a dégainé, mardi après-midi, le premier 49.3 d’une longue série pour faire adopter avant Noël le projet de loi de financement de la Sécurité sociale, puis le projet de loi de finances. Une décision qui ouvre une séquence à haut risque, à moins de cinq mois de…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "192ce902981c",
+  "titre": "Le gouvernement britannique prévoit d’interdire de réseaux sociaux les moins de 16 ans pour « rendre leur enfance aux enfants »",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/08/le-gouvernement-britannique-prevoit-d-interdire-de-reseaux-sociaux-les-moins-de-16-ans-pour-rendre-leur-enfance-aux-enfants_6819521_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-08T16:50:04+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’interdiction, qui entrera en vigueur en mai 2027, pourrait concerner quelque 200 plateformes, dont YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest ou Threads, ainsi que d’autres services qui permettraient de la contourner."
+ },
+ {
+  "id": "b29e4753ef23",
+  "titre": "Saël réinvente sa palette amoureuse sur un tempo zouk avec « Rain of Love »",
+  "lien": "https://senego.com/sael-reinvente-sa-palette-amoureuse-sur-un-tempo-zouk-avec-rain-of-love_2032803.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T16:48:55+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Figure emblématique du reggae martiniquais, Saël dévoile « Rain of Love », un nouveau single composé par Staniski et produit par Chabine Prod. Le titre et son clip officiel sont désormais disponibles sur l’ensemble des plateformes.​Après plus de vingt-cinq ans de carrière dans le reggae et le…",
+  "categories": [
+   "Culture",
+   "Sael",
+   "Zouk"
+  ]
+ },
+ {
+  "id": "27c28a41f9b5",
+  "titre": "Kenya : La Haute Cour annule un accord de santé signé avec les États-Unis",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-kenya-la-haute-cour-annule-un-accord-de-sant%C3%A9-sign%C3%A9-avec-les-%C3%A9tats-unis",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-08T16:46:09+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’accord de 2,5 milliards de dollars signé avec les États-Unis en décembre 2025 devait financer des projets dans la santé au Kenya. Selon la Haute cour, le processus qui a mené à sa signature par Nairobi et Washington va à l’encontre de la Constitution."
+ },
+ {
+  "id": "20c50afa2bf1",
+  "titre": "Omar Pène nommé Ambassadeur de la lutte contre les faux médicaments en Afrique",
+  "lien": "https://www.pressafrik.com/Omar-Pene-nomme-Ambassadeur-de-la-lutte-contre-les-faux-medicaments-en-Afrique_a315742.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-08T16:44:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'artiste musicien sénégalais Omar Pène a été nommé Ambassadeur de la lutte contre la prolifératio... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "80a0957c17e6",
+  "titre": "Drame de Sindia : Seydi Gassama met en cause les transporteurs « Cheikhou Charifou » et « War Gaïndé »",
+  "lien": "https://senego.com/drame-de-sindia-seydi-gassama-met-en-cause-les-transporteurs-cheikhou-charifou-et-war-gainde_2032797.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T16:42:53+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le directeur exécutif d’Amnesty International Sénégal, Seydi Gassama, a réagi au grave accident survenu à Sindia, qui a coûté la vie à 11 personnes originaires de Ndramé Escale. Dans un post publié sur sa page Facebook, Seydi Gassama met en cause le non-respect du Code de la route par certains…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "accident",
+   "Seydi Gassama"
+  ]
+ },
+ {
+  "id": "b050fb05ed8f",
+  "titre": "Libye : la France annonce rouvrir un consulat à Benghazi, qu’elle avait fermé depuis plus de quarante ans",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/12/08/libye-la-france-annonce-rouvrir-un-consulat-a-benghazi-qu-elle-avait-ferme-depuis-plus-de-quarante-ans_6819520_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-08T16:42:49+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Il avait été fermé en 1984, en pleine période de confrontation militaire indirecte au Tchad entre la France et la Libye de Mouammar Kadhafi. Le nouveau consul prendra poste dans la deuxième ville du pays, scindé depuis 2011."
+ },
+ {
+  "id": "7fc2306d1b78",
+  "titre": "Afrique du Sud : un village dans la liste Time Out des quartiers les plus branchés au monde",
+  "lien": "http://fr.africanews.com/2026/12/08/afrique-du-sud-un-village-dans-la-liste-time-out-des-quartiers-les-plus-branches-au-monde/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-08T16:41:10+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "out juste inclus dans la liste des quartiers les plus branchés du monde établie par Time Out pour 2026, le village côtier de Kalk Bay, bénéficie d’une protection du patrimoine accordée par la ville du Cap."
+ },
+ {
+  "id": "638b77d5eb06",
+  "titre": "Loi sur la parité : Le rapport 2021-2024 de l’ONP pointe une application de façade",
+  "lien": "https://www.seneweb.com/fr/news/Politique/loi-sur-la-parite-le-rapport-2021-2024-de-lonp-pointe-une-application-de-facade_n_999005893.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-08T16:40:48+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Seize (16) ans après son adoption en grande pompe, la loi sur la parité absolue homme-femme dans les institutions totalement ou partiellement électives bute encore sur de gros obstacles"
+ },
+ {
+  "id": "300a4e98365d",
+  "titre": "Lettre ouverte au Président de l'Assemblée nationale",
+  "lien": "https://www.igfm.sn/lettre-ouverte-au-president-de-l-assemblee-nationale",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-08T16:35:55+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "63858032701b",
+  "titre": "Siteu–Sa Thiès : Pimpi raconte la bagarre et livre sa version",
+  "lien": "https://senego.com/siteu-sa-thies-pimpi-raconte-la-bagarre-et-livre-sa-version_2032799.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T16:35:22+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Alors que les images de l’altercation entre Siteu et Sa Thiès circulent, Pimpi revient sur les circonstances de la bagarre et livre sa version des faits.",
+  "categories": [
+   "Lutte sénégalaise",
+   "People",
+   "Sénégal",
+   "lutte sénégalaise",
+   "Pimpi"
+  ]
+ },
+ {
+  "id": "3532821433d9",
+  "titre": "Transport aérien : résultats mitigés pour le marché africain en 2027",
+  "lien": "http://fr.africanews.com/2026/12/08/transport-aerien-resultats-mitiges-pour-le-marche-africain-en-2027/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-08T16:32:42+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'IATA table sur une augmentation de de 4,3 % contre la hausse de capacité prévue de 5,3 %."
+ },
+ {
+  "id": "e4b79e207871",
+  "titre": "Le Challenge App Afrique évolue: une nouvelle ère pour l’innovation africaine avec l’AfricaTech Prize",
+  "lien": "https://www.rfi.fr/fr/afrique/20261208-le-challenge-app-afrique-%C3%A9volue-une-nouvelle-%C3%A8re-pour-l-innovation-africaine-avec-l-africatech-prize",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-08T16:31:02+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Depuis une décennie, le Challenge App Afrique, porté par RFI et France 24, a marqué l’écosystème numérique du continent en révélant de jeunes talents africains et en soutenant des projets à fort impact. Avec 7 000 candidatures et 10 lauréats distingués, ce concours est devenu une étape…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "57443b26f637",
+  "titre": "De Washington à Moscou : quel est ce mystérieux Boeing qui se pose discrètement en Russie ?",
+  "lien": "https://www.france24.com/fr/europe/20261208-de-washington-%C3%A0-moscou-quel-est-ce-myst%C3%A9rieux-boeing-qui-se-pose-discr%C3%A8tement-en-russie",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T16:30:38+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Boeing N874TW, qui dépend du département de la Justice américain, s’est rendu à deux reprises à Moscou depuis le dimanche 6 décembre. C’est la première fois que cet avion, généralement utilisé pour transférer des prisonniers sensibles ou pour les déplacements de dignitaires du FBI, se rend en…",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "c618ab5d3b0c",
+  "titre": "Budget : Lecornu engage la responsabilité du gouvernement en recourant au 49.3",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-budget-lecornu-engage-la-responsabilit%C3%A9-du-gouvernement-en-recourant-au-49-3",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T16:28:03+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sébastien Lecornu a engagé la responsabilité du gouvernement sur le budget en recourant à l’article 49.3. Dans la foulée, deux motions de censure ont été déposées à l’Assemblée nationale. Leur examen pourrait décider de l’avenir du texte, mais aussi de celui du gouvernement. Explications de Johan…"
+ },
+ {
+  "id": "ee06436bfd97",
+  "titre": "Ninou Diatta : « J’aurais vraiment voulu que Mamour Diagne remporte cette distinction »",
+  "lien": "https://www.senenews.com/actualites/ninou-diatta-jaurais-vraiment-voulu-que-mamour-diagne-remporte-cette-distinction_608944.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-08T16:25:17+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Fraîchement élu meilleur joueur de la CAN Beach Soccer 2026, Jean-Paul « Ninou » Diatta n'a pas oublié Mamour Diagne. Dans un entretien exclusif accordé à Wiwsport, le numéro 2 des Lions a confié qu'il aurait préféré voir l'attaquant sénégalais recevoir le trophée de MVP, saluant son immense…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Ninou Diatta"
+  ]
+ },
+ {
+  "id": "c78c711f1686",
+  "titre": "Canaries : à El Hierro, la solidarité au cœur de l’accueil des migrants",
+  "lien": "http://fr.africanews.com/2026/12/08/canaries-a-el-hierro-la-solidarite-au-coeur-de-laccueil-des-migrants/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-08T16:23:18+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après une traversée éprouvante de l’Atlantique, ils arrivent épuisés, parfois traumatisés, sur les côtes des Canaries. Sur la petite île espagnole d’El Hierro, les habitants et les bénévoles se mobilisent pour accueillir ces migrants venus d’Afrique de l’Ouest."
+ },
+ {
+  "id": "c7a5c4c8c97e",
+  "titre": "Décès d’Hyppo Ngary : Le micro central de l’arène s’est éteint à l’hôpital Idrissa Pouye à l’âge de 75 ans",
+  "lien": "https://senego.com/deces-dhyppo-ngary-le-micro-central-de-larene-sest-eteint-a-lhopital-idrissa-pouye-a-lage-de-75-ans_2032795.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T16:21:55+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le monde de la lutte sénégalaise est en deuil. Hyppo Ngary, de son vrai nom Ndiaga Dione, célèbre micro central de l’arène sénégalaise, est décédé à l’âge de 75 ans. Selon les informations recueillies par Senego, il a rendu son dernier souffle à l’Hôpital général Idrissa Pouye de Grand-Yoff,…",
+  "categories": [
+   "Lutte sénégalaise",
+   "Sports",
+   "Vedette"
+  ]
+ },
+ {
+  "id": "7711e07f0f78",
+  "titre": "Lutte sénégalaise : la voix du micro central, Hypo Ngary, s’est éteinte",
+  "lien": "https://www.pressafrik.com/Lutte-senegalaise-la-voix-du-micro-central-Hypo-Ngary-s-est-eteinte_a315741.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-08T16:20:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Hypo Ngary, de son vrai nom Ndiaga Diongue, est décédé, rapporte des sources médiatiques. Il étai... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "d8a7bee77f88",
+  "titre": "Meurtre d’un chef chinois à New York, Trump réclame une peine plus lourde pour le jeune suspect",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-meurtre-d-un-chef-chinois-%C3%A0-new-york-trump-r%C3%A9clame-une-peine-plus-lourde-pour-le-jeune-suspect",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T16:18:26+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Donald Trump a réagi au meurtre de Jacky Liang, chef cuisinier chinois mort après une violente agression dans le métro de New York. Le président américain a qualifié le plus jeune suspect, âgé de 12 ans au moment des faits, d’\"animal\" et estimé qu’il devait \"payer un prix beaucoup plus élevé\",…"
+ },
+ {
+  "id": "7c6b2f4b192a",
+  "titre": "Transport aérien : l'IATA prévoit une croissance du trafic mais un retour aux pertes en Afrique en 2027",
+  "lien": "https://www.pressafrik.com/Transport-aerien-l-IATA-prevoit-une-croissance-du-trafic-mais-un-retour-aux-pertes-en-Afrique-en-2027_a315740.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-08T16:16:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le marché africain du transport de passagers devrait poursuivre sa croissance en 2027, mais l... www.pressafrik.com",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "7f64d1703def",
+  "titre": "Dahira bi, Partie 02: \"Xunuut ci julli Suba sax na ci Sunna, moo tax École lu Malick di saxal\"",
+  "lien": "https://www.seneweb.com/fr/news/EN%20DIRECT/dahira-bi-partie-02-xunuut-ci-julli-suba-sax-na-ci-sunna-moo-tax-ecole-lu-malick-di-saxal_n_999005892.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-08T16:14:39+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dahira bi, Partie 02: \"Xunuut ci julli Suba sax na ci Sunna, moo tax École lu Malick di saxal\""
+ },
+ {
+  "id": "df75e4bec03b",
+  "titre": "Officiel : Par décret, le président Bassirou Diomaye Faye se sépare de Baidy Niang",
+  "lien": "https://www.senenews.com/actualites/officiel-par-decret-le-president-bassirou-diomaye-faye-se-separe-de-baidy-niang_608943.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-08T16:13:53+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a mis fin aux fonctions de Baidy Niang, Directeur général du Fonds de solidarité nationale. Un décret présidentiel a acté ce changement à la tête de l'institution, rattachée au ministère de la Famille et des Solidarités. Pape Djibril Togola,…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Baidy Niang"
+  ]
+ },
+ {
+  "id": "a0b7bd47e01f",
+  "titre": "Au Liban, le bras de fer avec le Hezbollah se déplace sur le terrain judiciaire",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-au-liban-le-bras-de-fer-avec-le-hezbollah-se-d%C3%A9place-sur-le-terrain-judiciaire",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-08T16:13:49+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président libanais Joseph Aoun appelle à ne pas aggraver les tensions dans le pays alors que le conflit avec le Hezbollah prend désormais une dimension judiciaire. Le chef de l’État a saisi la justice dans ce dossier, ouvrant un nouveau front dans le bras de fer avec le mouvement chiite. Les…"
+ },
+ {
+  "id": "8ac26878800b",
+  "titre": "Dix ans sans statistiques fiables : la filière anacarde sénégalaise sort du flou",
+  "lien": "https://www.seneweb.com/fr/news/Societe/dix-ans-sans-statistiques-fiables-la-filiere-anacarde-senegalaise-sort-du-flou_n_999005891.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-08T16:13:04+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pendant dix ans, le Sénégal a dû se contenter d’estimations pour savoir combien de noix de cajou il produisait"
+ },
+ {
+  "id": "e785779ce219",
+  "titre": "Bande Annonce, Bete Bete – Saison 4 – Episode 24",
+  "lien": "https://senego.com/bande-annonce-bete-bete-saison-4-episode-24_2032793.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T16:11:09+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "BÉTÉ BÉTÉ – Saison 4 – Episode 24 : Bande Annonce",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "36e95a859c0d",
+  "titre": "PONT DES STYLES : La mode tisse un lien entre les générations",
+  "lien": "https://www.enqueteplus.com/content/pont-des-styles-la-mode-tisse-un-lien-entre-les-g%C3%A9n%C3%A9rations",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-08T16:09:55+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "PONT DES STYLES La mode tisse un lien entre les générations À l’Espace Vema, la première édition de ce salon intergénérationnel met en lumière les savoir-faire, l’entrepreneuriat et la transmission. Le Togo est le pays invité d’honneur de ce rendez-vous qui entend faire dialoguer les cultures et…"
+ },
+ {
+  "id": "b229b396070e",
+  "titre": "Drame routier de Nguékokh",
+  "lien": "https://www.enqueteplus.com/content/drame-routier-de-ngu%C3%A9kokh",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-08T16:06:51+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Drame routier de Nguékokh L’accident survenu à hauteur de Nguékokh continue de susciter des réactions. Depuis Abu Dhabi, où il se trouve, le ministre de l’Environnement et de la Transition écologique, Aliou Gori Diouf, a exprimé sa « profonde consternation » après la collision entre un véhicule de…"
+ },
+ {
+  "id": "e76f9e172f93",
+  "titre": "Bassirou Diomaye Faye découvre les espaces du pavillon sénégalais à Abu Dhabi",
+  "lien": "https://senego.com/bassirou-diomaye-faye-decouvre-les-espaces-du-pavillon-senegalais-a-abu-dhabi_2032792.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-08T16:06:23+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après l’ouverture de la Conférence de l’ONU sur l’eau à Abu Dhabi, Bassirou Diomaye Faye a visité le pavillon sénégalais et ses espaces consacrés aux initiatives du pays.",
+  "categories": [
+   "Diplomatie",
+   "Environnement",
+   "Sénégal",
+   "Abu Dhabi",
+   "Bassirou diomaye Faye"
+  ]
+ },
+ {
   "id": "d60f7197256d",
   "titre": "Dylan Thiry : du « maraboutage » au Sénégal au banc des accusés à Paris",
   "lien": "https://www.seneweb.com/fr/news/People/dylan-thiry-du-maraboutage-au-senegal-au-banc-des-accuses-a-paris_n_999005890.html",
