@@ -83,7 +83,6 @@ sources:
       Au Sénégal, l’arrestation d’un député Pastef ravive la fracture entre
       Sonko et Diomaye Faye
     url: https://www.jeuneafrique.com/1870814/politique/au-senegal-larrestation-dun-depute-pastef-ravive-la-fracture-entre-sonko-et-diomaye-faye/
-photo: /static/images/img_1_1797016328130.jpg
 credit_photo: "Photo : fb"
 ---
 Boubou blanc, bonnet bleu et écharpe de député en bandoulière : c'est ainsi que Cheikh Bara Ndiaye est réapparu lundi 14 décembre devant une foule de partisans, rapporte Senenews. Arrêté le 11 décembre à l'aéroport Blaise-Diagne alors qu'il s'apprêtait à partir, selon Le Soleil, l'élu de Pastef était poursuivi pour diffamation. Il a passé trois jours détenu, souligne RFI.
