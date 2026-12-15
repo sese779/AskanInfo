@@ -227,6 +227,22 @@
   "extrait": "Découvrez l’essentiel de l’actualité traitée par les quotidiens d’information ce mercredi 15 décembre.1."
  },
  {
+  "id": "c3395e029ef8",
+  "titre": "Parquet de Saint-Louis : Baye Thiam muté à Pikine-Guédiawaye, Mamadou Doudou Senghor annoncé",
+  "lien": "http://www.ndarinfo.com/Parquet-de-Saint-Louis-Baye-Thiam-mute-a-Pikine-Guediawaye-Mamadou-Doudou-Senghor-annonce_a47553.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-15T06:14:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le procureur de la République de Saint-Louis, Baye Thiam, a été nommé à la tête du parquet de Pikine-Guédiawaye lors du Consei...",
+  "categories": [
+   "Actualité nationale"
+  ]
+ },
+ {
   "id": "2a21520962df",
   "titre": "Chômage des jeunes : le courage ne suffit pas !",
   "lien": "https://www.seneplus.com/article/chomage-des-jeunes-le-courage-ne-suffit-pas",
@@ -1358,6 +1374,25 @@
   "categories": [
    "Environnement"
   ]
+ },
+ {
+  "id": "379c4ee96d46",
+  "titre": "« Ce peuple est meurtri » : libération de Cheikh Bara Ndiaye, mais des questions subsistent",
+  "lien": "https://www.senenews.com/actualites/cheikh-bara-ndiaye-libre-les-choses-se-compliquent-pour-les-autorites-impliquees_609595.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-14T23:08:15+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le député Cheikh Bara Ndiaye a humé l’air de la liberté hier, après la transmission de la résolution de l'Assemblée nationale au ministre de la Justice. Pour son avocat, Me Ciré Clédor Ly, la libération de son client ne suffit pas pour tourner la page. Il veut que les autorités impliquées dans…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Cheikh Bara Ndiaye"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/depute-cheikh-bara-ndiaye-1200x630.jpg"
  },
  {
   "id": "e295bf9e04cd",
@@ -80353,26 +80388,6 @@
   "extrait": "Le Groupe Sonatel a finalisé l’acquisition de 35 % du capital de Comium Gambia, première étape d’une opération qui doit lui donner, à terme, le contrôle total de l’opérateur gambien. À la clé : un réseau modernisé, plus de 300 Gbit/s de capacité internationale et un Orange Digital Center à Banjul.…",
   "categories": [
    "Économie"
-  ]
- },
- {
-  "id": "eb1442dfa1bc",
-  "titre": "Saint-Louis : cinq morts dans une pirogue arrivée de Gambie, treize passagers hospitalisés",
-  "lien": "https://senego.com/saint-louis-cinq-morts-dans-une-pirogue-arrivee-de-gambie-treize-passagers-hospitalises_2032625.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-08T07:20:27+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Une pirogue partie de Gambie avec 163 candidats a rejoint Saint-Louis le 4 décembre. Cinq passagers sont morts pendant la traversée et treize ont été hospitalisés.",
-  "categories": [
-   "Drame",
-   "Faits Divers",
-   "Sénégal",
-   "Société",
-   "émigration irrégulière"
   ]
  }
 ]
