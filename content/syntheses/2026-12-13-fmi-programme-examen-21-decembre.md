@@ -22,6 +22,9 @@ sources:
   - nom: Senego
     titre: "FMI : les 2,2 milliards de dollars pour le Sénégal restent soumis à trois préalables"
     url: https://senego.com/fmi-les-22-milliards-de-dollars-pour-le-senegal-restent-soumis-a-trois-prealables_2034112.html
+photo: /static/images/auto-2026-12-13-fmi-programme-examen-21-decembre.jpg
+credit_photo: "Photo : Marek Ślusarczyk (Tupungato) Photo portfolio, CC BY 3.0, via Wikimedia Commons"
+source_photo: https://commons.wikimedia.org/wiki/File:11_International_Monetary_Fund_IMF_in_Washington_DC_USA_-_Creative_Commons_CC-BY.jpg
 ---
 
 Le Fonds monétaire international (FMI) pourrait examiner le dossier sénégalais en conseil d'administration le 21 décembre, selon Ndarinfo. Cette instance aurait alors à se prononcer sur le plan d'aide de 2,2 milliards de dollars négocié par Dakar.

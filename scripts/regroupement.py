@@ -181,6 +181,16 @@ def image_pour(titres, regles, rubrique=None, complet=None):
     return None
 
 
+def image_media(items):
+    """Vignette fournie par le flux RSS d'un des médias du sujet (un média principal
+    d'abord). L'image reste sur le site du média : on affiche son adresse, avec le
+    nom du média en crédit et un lien vers son article."""
+    for i in sorted(items, key=lambda i: bool(i.get("secondaire"))):
+        if i.get("image"):
+            return {"image": i["image"], "credit": f"Photo : {i['source']}", "type": "media", "lien": i["lien"]}
+    return None
+
+
 def sujets(items, contenus, regles, maintenant, nb_une=5, heures=36):
     """-> (sujets à la une, tous les groupes) ; chaque sujet est un dict prêt pour le gabarit."""
     synthese_par_lien = {}
@@ -209,7 +219,8 @@ def sujets(items, contenus, regles, maintenant, nb_une=5, heures=36):
         return {"tete": un_par_media[0], "autres": un_par_media[1:], "tous": g, "nb_medias": len(un_par_media),
                 "nb_principaux": len(principaux), "secondaire": not principaux,
                 "rubrique": g[0]["rubrique"], "synthese": synthese,
-                "image": (synthese or {}).get("photo") or image_pour(titres, regles, g[0]["rubrique"], complet)}
+                "image": (synthese or {}).get("photo") or image_media(un_par_media)
+                         or image_pour(titres, regles, g[0]["rubrique"], complet)}
 
     # les groupes qui renvoient à la même synthèse parlent du même événement : on les réunit,
     # pour ne pas afficher deux fois la même synthèse (et la même photo) à l'accueil

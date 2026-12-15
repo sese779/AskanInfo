@@ -21,7 +21,7 @@ from check_overlap import passages_copies
 from images_partage import image_article, image_site
 from images_web import preparer as preparer_photo
 from pwa import PAGES_HORS_LIGNE, ecrire_pwa
-from regroupement import illustration, image_pour, lire_images, sujets
+from regroupement import illustration, image_media, image_pour, lire_images, sujets
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
@@ -323,6 +323,17 @@ def ecrire_message_du_jour(env, contenus, episodes, commun):
         nb=len(du_jour), **commun), encoding="utf-8")
 
 
+def items_et_archives(items):
+    """Le fil récent et les mois archivés (pour retrouver la vignette d'une source ancienne)."""
+    tous = list(items)
+    for f in sorted((ROOT / "data" / "archives").glob("*.json")):
+        try:
+            tous += json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    return tous
+
+
 def ecrire_archives(ecrire, items, contenus):
     """Une page par mois : synthèses et articles de la rédaction, puis tous les
     liens du fil, jour par jour (fil récent + data/archives/AAAA-MM.json)."""
@@ -413,9 +424,16 @@ def main():
     # photos au format presse : copie entière (article) et 16:9 (cartes, partage), sans couper
     for r in regles:
         preparer_photo(r, ROOT, OUT)
+    # photos des médias (vignettes de leurs flux RSS) : désactivables dans reglages.yaml
+    if reglages.get("photos_medias") is False:
+        for i in items:
+            i.pop("image", None)
+    par_lien = {i["lien"]: i for i in items_et_archives(items) if i.get("image")}
     for c in a_la_une:
         preparer_photo(c["photo"], ROOT, OUT)
-        c["illustration"] = c["photo"] or image_pour([c["titre"]], regles, c["rubrique"], [c["titre"], c["chapo"], c["texte"]])
+        sources_synthese = [par_lien[s["url"]] for s in c["sources"] if s.get("url") in par_lien]
+        c["illustration"] = (c["photo"] or image_media(sources_synthese)
+                             or image_pour([c["titre"]], regles, c["rubrique"], [c["titre"], c["chapo"], c["texte"]]))
     items.sort(key=lambda i: i["date"], reverse=True)
     recents = items[:400]
     maintenant = parse_date(recents[0]["date"]) if recents else datetime.now(timezone.utc)

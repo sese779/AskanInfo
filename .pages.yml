@@ -157,6 +157,10 @@ content:
     type: file
     path: reglages.yaml
     fields:
+      - name: photos_medias
+        label: "Afficher la photo fournie par le média dans son flux RSS (vignette restée chez le média, créditée et reliée à son article) quand l'article n'a pas de photo choisie"
+        type: boolean
+        default: true
       - name: slogan_fort
         label: Slogan – partie en gras et en vert
         type: string
