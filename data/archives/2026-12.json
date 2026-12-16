@@ -1,5 +1,514 @@
 [
  {
+  "id": "bda42796768a",
+  "titre": "Afrique : Le continent concentre 95% des décès liés au paludisme",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-afrique-le-continent-concentre-95-des-d%C3%A9c%C3%A8s-li%C3%A9s-au-paludisme",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-09T17:48:27+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le paludisme continue de progresser dans le monde, avec neuf millions de malades supplémentaires recensés. L’Afrique reste la région la plus touchée, concentrant à elle seule 95% des décès liés à la maladie."
+ },
+ {
+  "id": "2c219390ad54",
+  "titre": "Guinée : L'exécutif verrouille les déplacements à l’étranger des ministres et hauts cadres",
+  "lien": "https://www.pressafrik.com/Guinee-L-executif-verrouille-les-deplacements-a-l-etranger-des-ministres-et-hauts-cadres_a315807.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-09T17:48:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les missions hors du territoire guinéen des membres du gouvernement, des secrétaires généraux e... www.pressafrik.com",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "49eb318cb736",
+  "titre": "Enceinte de son petit ami : Une adolescente de 17 ans avorte et jette le fœtus dans une poubelle",
+  "lien": "https://www.seneweb.com/fr/news/Faits-Divers/enceinte-de-son-petit-ami-une-adolescente-de-17-ans-avorte-et-jette-le-foetus-dans-une-poubelle_n_999005981.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-09T17:47:23+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un fœtus enveloppé dans un sachet plastique puis jeté dans une poubelle au rond-point de Cambérène."
+ },
+ {
+  "id": "79438ba331a8",
+  "titre": "Passif de Jammeh : Une question toujours pas résolue (2/2)",
+  "lien": "https://lesoleil.sn/actualites/politique/passif-de-jammeh-une-question-toujours-pas-resolue-2-2/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-09T17:47:12+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Absent de la Gambie depuis presque dix ans, Yaya Jammeh semble toujours garder une influence dans le jeu politique. Almameh Gibba, candidat qu’il a désigné, est arrivé à la quatrième place avec plus de 89 000 voix, créant ainsi la surprise. Ayant battu campagne en surfant sur la nostalgie de l’ère…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "8c4f541daeea",
+  "titre": "Les nouveaux chantiers du nouveau mandat d’Adama Barrow (1/2)",
+  "lien": "https://lesoleil.sn/actualites/politique/les-nouveaux-chantiers-du-nouveau-mandat-dadama-barrow/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-09T17:47:08+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Réélu pour un troisième mandat de cinq ans à la tête de la Gambie, le président Adama Barrow doit vite se pencher sur certaines priorités qui tiennent à cœur aux Gambiens. Entre l’emploi des jeunes, la vie chère et le passif du régime de Jammeh, toujours pas soldé, la feuille de route du président…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "d27a24d9925c",
+  "titre": "Au Niger, le CSE, un nouveau service de renseignement aux allures de police politique",
+  "lien": "https://www.jeuneafrique.com/1868969/politique/au-niger-le-cse-un-nouveau-service-de-renseignement-aux-allures-de-police-politique/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-09T17:45:38+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Fin 2025, la junte du général Abdourahamane Tiani a créé le Conseil de sécurité d’État (CSE). Des documents confidentiels, que Jeune Afrique a pu consulter, révèlent son organigramme et l’étendue de ses pouvoirs de surveillance, intérieurs comme extérieurs."
+ },
+ {
+  "id": "92078914db9c",
+  "titre": "Le chiffrement sur internet en danger",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261209-le-chiffrement-sur-internet-en-danger",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-09T17:43:54+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’IA progresse-t-elle plus vite que notre capacité à la contrôler ? Les avancées d’OpenAI et d’Anthropic font craindre une fragilisation des systèmes de chiffrement qui protègent nos données. Comment garantir la sécurité du monde numérique ? Guillaume Grallet, rédacteur en chef tech et sciences au…",
+  "categories": [
+   "Questions directes"
+  ]
+ },
+ {
+  "id": "3e6cc4ebd271",
+  "titre": "Suspension exigée du décret n° 2016-624 du 24 mai 2016 : Les ferrailleurs brandissent les raisons et interpellent le Président de la République",
+  "lien": "https://www.seneweb.com/fr/news/Societe/suspension-exigee-du-decret-n-2016-624-du-24-mai-2016-les-ferrailleurs-brandissent-les-raisons-et-interpellent-le-president-de-la-republique_n_999005980.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-09T17:43:46+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les ferrailleurs attaquent le décret n° 2016-624 du 24 mai 2016 portant réglementation du secteur des ferrailles et des déchets métalliques."
+ },
+ {
+  "id": "65b3cbb4b164",
+  "titre": "Article 60 : le Bureau de l'Assemblée approuve à l'unanimité la déchéance de deux députés",
+  "lien": "http://www.ndarinfo.com/Article-60-le-Bureau-de-l-Assemblee-approuve-a-l-unanimite-la-decheance-de-deux-deputes_a47476.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-09T17:42:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Bureau de l'Assemblée nationale, présidé par Ousmane Sonko, a approuvé à l'unanimité ce mercredi 9 décembre 2026 la déchéance d...",
+  "categories": [
+   "Actualité nationale"
+  ]
+ },
+ {
+  "id": "3d0f049c66f9",
+  "titre": "« L’Algérie me traumatise » : La déclaration de Sadio Mané qui enflamme les réseaux sociaux algériens (vidéo)",
+  "lien": "https://www.senenews.com/actualites/lalgerie-me-traumatise-la-declaration-de-sadio-mane-qui-enflamme-les-reseaux-sociaux-algeriens-video_609070.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-09T17:41:06+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les propos de Sadio Mané sur l'Algérie ont enflammé les réseaux sociaux algériens. La légende du football sénégalais a fait une déclaration aussi humble qu'inattendue, admettant que l'équipe algérienne est celle qui le « traumatise » le plus sur les terrains. Un aveu qui a provoqué une vague de…",
+  "categories": [
+   "Football",
+   "Sénégal - Actualités",
+   "SeneNews Sport",
+   "algérie",
+   "sadio mané"
+  ]
+ },
+ {
+  "id": "50eed4b7c9d3",
+  "titre": "Secteur extractif au Sénégal : 28,95 milliards FCFA de paiements sociaux en cinq ans, les populations attendent des retombées plus visibles",
+  "lien": "https://emedia.sn/secteur-extractif-au-senegal-2895-milliards-fcfa-de-paiements-sociaux-en-cinq-ans-les-populations-attendent-des-retombees-plus-visibles/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-09T17:39:31+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le secteur extractif sénégalais a mobilisé 28,95 milliards de FCFA au titre des paiements sociaux entre 2020 et 2024. Pourtant, derrière ces importantes contributions financières des entreprises minières, pétrolières et gazières, la question de leur impact réel sur les conditions de vie des…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "secteur extractif"
+  ]
+ },
+ {
+  "id": "9b7abcf17cda",
+  "titre": "Fin des abus du « retour de parquet » ? L’Assemblée nationale examine une loi pour encadrer cette pratique controversée",
+  "lien": "https://senego.com/fin-des-abus-du-retour-de-parquet-lassemblee-nationale-examine-une-loi-pour-encadrer-cette-pratique-controversee_2033219.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-09T17:37:28+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La pratique controversée du « retour de parquet » pourrait bientôt être balisée par la loi. Ce mercredi 9 décembre 2026, le Bureau de l’Assemblée nationale s’est penché sur la recevabilité d’une proposition de loi visant à réguler ce mécanisme judiciaire, régulièrement critiqué dans les débats…",
+  "categories": [
+   "Justice"
+  ]
+ },
+ {
+  "id": "0788e923c7fc",
+  "titre": "Tunisie : le recul des droits des femmes inquiète les associations",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-tunisie-le-recul-des-droits-des-femmes-inqui%C3%A8te-les-associations",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-09T17:36:58+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Tunisie, 87 % des femmes qui subissent des violences psychologiques sont après victimes de violences physiques, selon une étude menée par l'Association tunisienne des femmes démocrates. Le collectif dénonce cette situation."
+ },
+ {
+  "id": "5fad9e67afc3",
+  "titre": "Déchéance de son mandat de député : la réaction à chaud de Djiby Ciss",
+  "lien": "https://www.seneweb.com/fr/news/Politique/decheance-de-son-mandat-de-depute-la-reaction-a-chaud-de-djiby-ciss_n_999005979.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-09T17:36:35+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Djiby Ciss et Félicité Mbougar Sarr sont déchus de leurs mandats de députés."
+ },
+ {
+  "id": "0e177ef2dd30",
+  "titre": "En Allemagne, Friedrich Merz exclut la levée du cordon sanitaire réclamée par l’extrême droite",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/09/en-allemagne-friedrich-mertz-exclut-la-levee-du-cordon-sanitaire-reclamee-par-l-extreme-droite_6819825_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-09T17:35:31+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au lendemain de l’arrivée d’Alternative pour l’Allemagne à la tête de l’exécutif de Saxe-Anhalt, le chancelier a promis de ne pas suivre le mouvement d’extrême droite dans la voie du « nationalisme primaire »."
+ },
+ {
+  "id": "89ddb7615491",
+  "titre": "RELAX TIME : OBREE DAMAN, un talent à part, une identité musicale et un parcours inspirant !",
+  "lien": "https://www.seneweb.com/fr/news/EN%20DIRECT/relax-time-obree-daman-un-talent-a-part-une-identite-musicale-et-un-parcours-inspirant_n_999005978.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-09T17:35:09+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "RELAX TIME : OBREE DAMAN, un talent à part, une identité musicale et un parcours inspirant !"
+ },
+ {
+  "id": "d46c831a0de9",
+  "titre": "Affaire du cadre de Marodi : la jeune fille reconnaît avoir inventé un viol, la minorité établie par les enquêteurs",
+  "lien": "https://www.pressafrik.com/Affaire-du-cadre-de-Marodi-la-jeune-fille-reconnait-avoir-invente-un-viol-la-minorite-etablie-par-les-enqueteurs_a315806.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-09T17:30:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une adolescente de 16 ans, qui souhaitait devenir actrice de téléfilm, a reconnu devant le... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "70d229c50b32",
+  "titre": "Conférence des Nations-Unies sur l’eau 2026 : Le Sénégal signe un Accord-cadre sur le Bassin Aquifère Sénégalo-Mauritanien",
+  "lien": "https://www.seneweb.com/fr/news/Diplomatie/conference-des-nations-unies-sur-leau-2026-le-senegal-signe-un-accord-cadre-sur-le-bassin-aquifere-senegalo-mauritanien_n_999005977.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-09T17:27:46+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En marge de la conférence des Nations-Unies sur l’eau qui se tient à Abu Dhabi, le Sénégal a signé, ce mercredi, un Accord-cadre sur le Bassin Aquifère..."
+ },
+ {
+  "id": "86005aa14d30",
+  "titre": "Assemblée nationale : Félicité Mbougar Sarr et Djiby Ciss déchus de leur mandat, les raisons dévoilées",
+  "lien": "https://www.senenews.com/actualites/assemblee-nationale-felicite-mbougar-sarr-et-djiby-ciss-dechus-de-leur-mandat-les-raisons-devoilees_609067.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-09T17:26:23+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Bureau de l'Assemblée nationale a approuvé à l'unanimité, ce mercredi 9 décembre 2026, la déchéance du mandat parlementaire de Félicité Mbougar Sarr et de Djiby Ciss, deux députés issus du parti Kiiray. Cette décision, prise lors d'une réunion présidée par Ousmane Sonko, fait suite à une requête…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Djiby Ciss",
+   "Félicité Mbougar Sarr"
+  ]
+ },
+ {
+  "id": "9c663f2f9e4a",
+  "titre": "Les femmes artistes explorent des récits et imaginaires de la création africaine contemporaine",
+  "lien": "https://www.seneplus.com/article/les-femmes-artistes-explorent-des-recits-et-imaginaires-de-la-creation-africaine",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-09T17:22:33+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les femmes artistes explorent des récits et imaginaires de la création africaine contemporaine Daouda Toumbou Wed, 12/09/2026 - 17:22"
+ },
+ {
+  "id": "2d586a6f2084",
+  "titre": "Saliou Ndiaye et Oumy Boye vont siéger à l’Assemblée après la déchéance de deux députés",
+  "lien": "https://senego.com/saliou-ndiaye-et-oumy-boye-vont-sieger-a-lassemblee-apres-la-decheance-de-deux-deputes_2033218.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-09T17:21:50+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Saliou Ndiaye et Oumy Boye sont appelés à siéger à l’Assemblée nationale après la déchéance de Djiby Ciss et Félicité Mbougar Sarr.",
+  "categories": [
+   "Assemblée nationale",
+   "Politique",
+   "Sénégal",
+   "Djiby Ciss",
+   "Félicité Mbougar Sarr"
+  ]
+ },
+ {
+  "id": "cdacf9a6ce78",
+  "titre": "Match Espagne-Sénégal : où regarder la demi-finale de la Coupe du monde U17 ?",
+  "lien": "https://www.afrik-foot.com/match-espagne-senegal-ou-regarder-la-demi-finale-de-la-coupe-du-monde-u17",
+  "source": "Afrik-Foot",
+  "site_source": "https://www.afrik-foot.com",
+  "date": "2026-12-09T17:19:46+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal défie l’Espagne ce jeudi en demi-finales de la Coupe du monde U17. Quelle chaîne diffuse le match ? À quelle heure ? Le Sénégal vise une finale historique de Coupe du monde U17 ce jeudi à Doha, au Qatar. Sur son chemin se dresse l’Espagne, quatre fois finaliste du tournoi mais jamais…",
+  "categories": [
+   "News",
+   "Coupe du monde U17",
+   "Sénégal"
+  ]
+ },
+ {
+  "id": "1345aa3189fd",
+  "titre": "Ressources minières : Alioune Tine réclame des mesures contre les manquements des sociétés",
+  "lien": "https://senego.com/ressources-minieres-alioune-tine-reclame-des-mesures-contre-les-manquements-des-societes_2033211.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-09T17:13:47+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Alioune Tine pointe du doigt la responsabilité de certaines sociétés minières dans la persistance de la pauvreté au Sénégal. Dans un post sur X, Alioune Tine dénonce les entreprises qui ne respecteraient pas leurs obligations en matière de responsabilité sociétale et de versements à l’État. « Les…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Sénégal",
+   "Alioune Tine",
+   "État"
+  ]
+ },
+ {
+  "id": "70d547d88d0f",
+  "titre": "Coupe intercontinentale de la FIFA Qatar 2026 : les Mamelodi Sundowns défendent l'Afrique",
+  "lien": "http://fr.africanews.com/2026/12/09/coupe-intercontinentale-de-la-fifa-qatar-2026-les-mamelodi-sundowns-defendent-lafrique/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-09T17:13:46+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Paris Saint-Germain, tenant du titre, disputera la finale le 16 décembre au stade Ahmad bin Ali. Il y affrontera le vainqueur de la Challenger Cup, que les Sundowns comptent bien remporter."
+ },
+ {
+  "id": "36184a23c567",
+  "titre": "Les députés Félicité Mbougane Sarr et Djiby Ciss exclus de l’Assemblée nationale",
+  "lien": "https://www.rewmi.com/les-deputes-felicite-mbougane-sarr-et-djiby-ciss-exclus-de-lassemblee-nationale/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-09T17:12:51+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Bureau de l’Assemblée nationale a officiellement acté l’exclusion de deux députés de PASTEF, Félicité Mbougane Sarr et Djiby Ciss. Les deux parlementaires perdent ainsi leur siège à la suite de leur prise de distance avec la position défendue par leur formation politique. Cette décision…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "7c61c6c5acad",
+  "titre": "Paludisme : l'OMS dévoile son rapport sur l'évolution de la maladie",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-paludisme-l-oms-d%C3%A9voile-son-rapport-sur-l-%C3%A9volution-de-la-maladie",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-09T17:11:08+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Arnaud Le Menach, responsable de l'information stratégique sur l'impact du paludisme à l'OMS, est notre invité."
+ },
+ {
+  "id": "0bf9b58a9dfa",
+  "titre": "Émigration clandestine : Au lieu de casser le thermomètre construisons le désir de l’Afrique (Par Dr Dame KANE)*",
+  "lien": "https://senego.com/emigration-clandestine-au-lieu-de-casser-le-thermometre-construisons-le-desir-de-lafrique-par-dr-dame-kane_2033208.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-09T17:09:54+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Face à l’émigration clandestine, les réponses publiques se concentrent sur la répression des départs et le démantèlement des réseaux de passeurs. Pour l’enseignant-chercheur Dr Dame Kane, cela revient à « casser le thermomètre » sans soigner la maladie. Dans cette tribune, il invite à interroger le…",
+  "categories": [
+   "Contribution",
+   "Société"
+  ]
+ },
+ {
+  "id": "3dc2d1c51ad2",
+  "titre": "Lutte contre la fraude et la corruption : l’OFNAC sensibilise les acteurs locaux de Linguèr",
+  "lien": "https://lesoleil.sn/societe/lutte-contre-la-fraude-et-la-corruption-lofnac-sensibilise-les-acteurs-locaux-de-linguer/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-09T17:09:31+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Office national de lutte contre la fraude et la corruption (OFNAC) a organisé, mardi 8 décembre 2026, un comité départemental de développement (CDD) à la préfecture de Linguère. Présidée par le préfet, Téning Faye, cette rencontre a permis de présenter aux acteurs territoriaux les nouveaux textes…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "551fc7ddf147",
+  "titre": "Israël : Eisenkot trouve son gouvernement",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-isra%C3%ABl-eisenkot-trouve-son-gouvernement",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-09T17:08:58+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après des semaines de tractations, Gadi Eisenkot annonce avoir réuni une coalition pour mettre fin au gouvernement de Benjamin Netanyahu. Reste à convaincre la Knesset : quels sont les rapports de force et les défis de cette coalition ?"
+ },
+ {
+  "id": "0b8867082593",
+  "titre": "Ziguinchor : la 21e Mission médicale chinoise renoue avec ses racines à travers des consultations gratuites",
+  "lien": "https://emedia.sn/ziguinchor-la-21e-mission-medicale-chinoise-renoue-avec-ses-racines-a-travers-des-consultations-gratuites/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-09T17:08:40+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La coopération sanitaire entre le Sénégal et la Chine se poursuit avec un nouvel élan à Ziguinchor. La 21e Mission médicale chinoise au Sénégal a effectué son retour dans la capitale du Sud, à l’occasion de journées de consultations médicales gratuites organisées au profit des populations. Une…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "mission chinoise",
+   "Ziguinchor"
+  ]
+ },
+ {
+  "id": "0fdc13014b25",
+  "titre": "Meurtre de Liang Jie Cai : émoi et colère de la communauté asiatique américaine",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-meurtre-de-liang-jie-cai-%C3%A9moi-et-col%C3%A8re-de-la-communaut%C3%A9-asiatique-am%C3%A9ricaine",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-09T17:08:13+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "\"Ça nous touche profondément, on en a tous marre.\" #EtatsUnis : après le tabassage à mort de Liang Jie Cai, un chef cuisinier d'origine chinoise, vif émoi et colère dans la communauté asiatique américaine de New York. #LiangJieCai #AsianLivesmatter"
+ },
+ {
+  "id": "ed4b07f64122",
+  "titre": "Assemblée nationale : Félicité Mbougar Sarr et Djiby Ciss déchus de leur mandat de député",
+  "lien": "https://lesoleil.sn/actualites/politique/assemblee-nationale-felicite-mbougar-sarr-et-djiby-ciss-dechus-de-leur-mandat-de-depute/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-09T17:06:30+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Bureau de l’Assemblée nationale a approuvé à l’unanimité, dans un communiqué, la déchéance du mandat parlementaire de Félicité Mbougar Sarr et de Djiby Ciss. La décision, prise ce mercredi 9 décembre 2026, fait suite à une requête du président du groupe parlementaire Pastef-Les Patriotes, après…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "99afdc90e459",
+  "titre": "\"On M'a Proposé De...\": les Révélations de Mame Birame Wathie",
+  "lien": "https://www.seneweb.com/fr/news/Video/on-ma-propose-de-les-revelations-de-mame-birame-wathie_n_999005976.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-09T17:06:16+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "\"On M'a Proposé De...\": Wathie Brise Le Silence Avec De Grosses Révélations: \"Diomaye A Manqué De..\""
+ },
+ {
   "id": "4c807d4f0948",
   "titre": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Edouard Geffray",
   "lien": "https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre",
