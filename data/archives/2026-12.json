@@ -1,5 +1,534 @@
 [
  {
+  "id": "20193eb79803",
+  "titre": "Assemblée nationale : les députés Pastef Djiby Ciss et Félicité Mbougane Sarr exclus",
+  "lien": "https://www.seneweb.com/fr/news/Actualites/assemblee-nationale-les-deputes-pastef-djiby-ciss-et-felicite-mbougane-sarr-exclus_n_999005972.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-09T16:05:47+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les députés du parti Pastef/Les patriotes, Félicité Mbougane Sarr et Djiby Ciss perdent leur siège à l’Assemblée nationale."
+ },
+ {
+  "id": "5c1762fd1402",
+  "titre": "Assemblée nationale : deux députés pro-Diomaye exclus",
+  "lien": "https://www.seneweb.com/fr/news/Actualites/assemblee-nationale-deux-deputes-pro-diomaye-exclus_n_999005972.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-09T16:05:47+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les députés du parti Pastef/Les patriotes, Félicité Mbougane Sarr et Djiby Ciss perdent leur siège à l’Assemblée nationale."
+ },
+ {
+  "id": "0f980ed807cb",
+  "titre": "La Cour suprême américaine étudie les limites aux expulsions d’immigrés vers des pays tiers",
+  "lien": "https://www.senenews.com/actualites/politique/la-cour-supreme-americaine-etudie-les-limites-aux-expulsions-dimmigres-vers-des-pays-tiers_609054.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-09T16:05:45+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Cour suprême américaine, majoritairement conservatrice, examine mercredi la politique en matière d'expulsions d' immigrés vers des pays tiers adoptée par l'administration Trump, qui compte bien s'affranchir d'importantes garanties de respect des droits humains. Depuis le retour au pouvoir de…",
+  "categories": [
+   "International",
+   "Politique",
+   "immigrés",
+   "usa"
+  ]
+ },
+ {
+  "id": "0eea25b7534b",
+  "titre": "CAN des Sourds : le Sénégal balaie le Mali et s’offre une place dans le dernier carré",
+  "lien": "https://lesoleil.sn/actualites/sports/can-des-sourds-le-senegal-balaie-le-mali-et-soffre-une-place-dans-le-dernier-carre/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-09T16:05:42+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Tenant du titre continental, la sélection sénégalaise de football des sourds sera bien présente au rendez-vous des demi-finales du DAFCON 2026. À Addis-Abeba, elle a pris le meilleur sur le Mali sur le score net de quatre buts à un, ce mercredi 9 décembre 2026. Cette qualification s’inscrit dans…",
+  "categories": [
+   "Sports"
+  ]
+ },
+ {
+  "id": "2c97597a971d",
+  "titre": "Décès de Hypo Ngary – Bécaye Mbaye livre un témoignage bouleversant : « Avant hier vers 16h, il m’a dit… »",
+  "lien": "https://www.senenews.com/actualites/sport/lamb-sport/deces-de-hypo-ngary-becaye-mbaye-livre-un-temoignage-bouleversant-avant-hier-vers-16h-il-ma-dit_609047.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-09T16:03:27+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "El Hadji Bécaye Mbaye a pris part, ce mercredi, à la cérémonie de levée du corps de feu Hypo Ngary, « micro central » de l'arène sénégalaise, rappelé à Dieu hier. Une occasion pour le chroniqueur de faire un témoignage poignant à l'endroit du défunt, saluant la mémoire d'une figure emblématique de…",
+  "categories": [
+   "Lamb",
+   "Sénégal - Actualités",
+   "SeneNews TV",
+   "Hypo Ngary"
+  ]
+ },
+ {
+  "id": "93e7234f6b57",
+  "titre": "DAFCON 2026 : le Sénégal bat le Mali 4-1 et se qualifie en demi-finale",
+  "lien": "https://senego.com/dafcon-2026-le-senegal-bat-le-mali-4-1-et-se-qualifie-en-demi-finale_2033170.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-09T16:02:16+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les Lions sourds du Sénégal ont dominé le Mali 4-1 en quart de finale de la DAFCON 2026. Ils rejoignent le Kenya dans le dernier carré.",
+  "categories": [
+   "Afrique",
+   "Football",
+   "Sénégal",
+   "Sports",
+   "DAFCON 2026"
+  ]
+ },
+ {
+  "id": "6a9988aab955",
+  "titre": "Prix Cénacle 2026 : trois romans finalistes, trois visions de la littérature",
+  "lien": "https://senego.com/prix-cenacle-2026-trois-romans-finalistes-trois-visions-de-la-litterature_2033168.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-09T16:02:09+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Célia Sanchez, Ndèye Fatou Ndiaye et Fara Ndiaye sont finalistes du Prix Cénacle 2026. Leurs romans explorent des univers et des thèmes différents.",
+  "categories": [
+   "Culture",
+   "Évènement",
+   "Sénégal",
+   "Célia Sanchez",
+   "Fara Ndiaye"
+  ]
+ },
+ {
+  "id": "febaf43acad6",
+  "titre": "Exploitation du fer de la Falémé : Diomaye reçoit le PDG du groupe Planet One à Abu Dhabi",
+  "lien": "https://www.xibaaru.sn/exploitation-du-fer-de-la-faleme-diomaye-recoit-le-pdg-du-groupe-planet-one-a-abu-dhabi/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-09T16:00:37+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "En déplacement à Abu Dhabi, le président de la République, Bassirou Diomaye Diakhar Faye, a poursuivi ses échanges avec des acteurs économiques autour des projets d’investissement au Sénégal. Après avoir reçu le…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "d2e60eb71b5d",
+  "titre": "Madagascar : l’avocat d’Andry Rajoelina dénonce une \"instrumentalisation de la justice\"",
+  "lien": "http://fr.africanews.com/2026/12/09/madagascar-lavocat-dandry-rajoelina-denonce-une-instrumentalisation-de-la-justice/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-09T15:56:17+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Visé par un mandat d’arrêt international pour des accusations de financement du terrorisme et de détournement de fonds publics, l’ancien président malgache conteste les poursuites engagées contre lui. Son avocat, Pascal-Pierre Garbarini, y voit une manœuvre politique des autorités malgaches."
+ },
+ {
+  "id": "f4a05f3ed7aa",
+  "titre": "GRANDE NUIT DE LA LITTÉRATURE SÉNÉGALAISE : Trois plumes, un prix, trois visions du roman",
+  "lien": "https://www.enqueteplus.com/content/grande-nuit-de-la-litt%C3%A9rature-s%C3%A9n%C3%A9galaise-trois-plumes-un-prix-trois-visions-du-roman",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-09T15:54:46+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "GRANDE NUIT DE LA LITTÉRATURE SÉNÉGALAISE Trois plumes, un prix, trois visions du roman Célia Sanchez, Ndèye Fatou Ndiaye et Fara Ndiaye sont en lice pour le Prix Cénacle national du Livre 2026, dans la catégorie Roman. Avec « Yaay ! », « Là où dansent les ombres » et « La langue des barbares »,…"
+ },
+ {
+  "id": "713e9209edc0",
+  "titre": "Recrutement des enseignants : 5 000 profils présélectionnés après un tri par IA",
+  "lien": "https://senego.com/recrutement-des-enseignants-5-000-profils-preselectionnes-apres-un-tri-par-ia_2033166.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-09T15:54:46+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Pour les 2 527 postes d’enseignants, le ministère a présélectionné 5 000 profils parmi 138 003 candidatures après un premier traitement assisté par intelligence artificielle.",
+  "categories": [
+   "Administration",
+   "Éducation",
+   "Sénégal",
+   "Baba Thiam",
+   "Education nationale"
+  ]
+ },
+ {
+  "id": "2912293348d5",
+  "titre": "Privé de Mondial 2026, le Somalien Omar Artan arbitrera en Ligue Conférence",
+  "lien": "http://fr.africanews.com/2026/12/09/omar-artan-officiera-jeudi-en-ligue-conference-en-suisse/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-09T15:53:51+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Privé de Coupe du monde 2026 après s'être vu refuser l'entrée aux États-Unis, l'arbitre somalien Omar Artan s'apprête à franchir une nouvelle étape dans sa carrière."
+ },
+ {
+  "id": "e350a3505ea2",
+  "titre": "Guinée : Les ministres interdits de voyage à l’étranger",
+  "lien": "https://www.seneweb.com/fr/news/Afrique/guinee-les-ministres-interdits-de-voyage-a-letranger_n_999005971.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-09T15:52:16+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Guinée, le Premier ministre Bah Oury a signé fin novembre une note circulaire qui interdit les voyages à l’étranger aux membres du gouvernement, aux secrétaires..."
+ },
+ {
+  "id": "1d46140491b5",
+  "titre": "Reforme de l’administration des impôts et domaines, Legs Africa dénonce l’absence de concertation préalable",
+  "lien": "https://www.seneplus.com/article/reforme-de-ladministration-des-impots-et-domaines-legs-africa-denonce-labsence-de",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-09T15:52:16+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Reforme de l’administration des impôts et domaines, Legs Africa dénonce l’absence de concertation préalable Daouda Toumbou Wed, 12/09/2026 - 15:52"
+ },
+ {
+  "id": "14d9c70457bd",
+  "titre": "L'AfD au pouvoir : les nouveaux visages de l’extrême droite allemande en Saxe-Anhalt",
+  "lien": "https://www.france24.com/fr/europe/20261209-afd-au-pouvoir-les-nouveaux-visages-de-l-extreme-droite-en-saxe-anhalt-allemagne",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-09T15:51:39+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après avoir été élu mardi à la tête de l’exécutif de Saxe-Anhalt, Ulrich Siegmund a dévoilé les noms des ministres du premier gouvernement régional d’extrême droite en Allemagne depuis 1945. Une équipe destinée à rassurer ou qui assume pleinement sa radicalité ?",
+  "categories": [
+   "Europe"
+  ]
+ },
+ {
+  "id": "b664829ee32a",
+  "titre": "CAN de football des sourds : le Sénégal domine le Mali (4-1) et file en demi-finale",
+  "lien": "https://www.pressafrik.com/CAN-de-football-des-sourds-le-Senegal-domine-le-Mali-4-1-et-file-en-demi-finale_a315798.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-09T15:51:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’équipe nationale des sourds du Sénégal poursuit son parcours à la Coupe d’Afrique des nations d... www.pressafrik.com",
+  "categories": [
+   "Sport"
+  ]
+ },
+ {
+  "id": "c215c7bca5f2",
+  "titre": "Désinformation russe : 230 fausses informations ciblent trois candidats à la présidentielle française",
+  "lien": "https://www.senenews.com/actualites/politique/france-trois-candidats-a-la-presidentielle-massivement-cibles-par-la-desinformation-russe_609051.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-09T15:49:42+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plus de 200 fausses informations ont été ciblées depuis l'été Édouard Philippe, Gabriel Attal et Raphaël Glucksmann, candidats à l'élection présidentielle en France , dans le cadre de campagnes de désinformation russes sur les réseaux sociaux, selon un rapport publié mercredi par l'entreprise…",
+  "categories": [
+   "International",
+   "Politique",
+   "France"
+  ]
+ },
+ {
+  "id": "193beaed6c05",
+  "titre": "Fonction publique : Du nouveau pour le recrutement des 2 527 enseignants pour cette année",
+  "lien": "https://www.senenews.com/actualites/fonction-publique-du-nouveau-pour-le-recrutement-des-2-527-enseignants-pour-cette-annee_609050.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-09T15:49:03+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le processus de recrutement spécial des 2 527 enseignants connaît une nouvelle évolution. Sur les 138 003 candidatures enregistrées, 5 000 profils ont été présélectionnés avant une nouvelle phase de tri. L'information a été donnée par Baba Thiam, directeur des Ressources humaines du ministère de…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "enseignants"
+  ]
+ },
+ {
+  "id": "dcbb59c8ec25",
+  "titre": "Kamel Daoud accusé d'avoir \"volé\" l'histoire de \"Houris\"",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-kamel-daoud-accus%C3%A9-d-avoir-vol%C3%A9-l-histoire-de-houris",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-09T15:47:17+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’écrivain franco-algérien Kamel Daoud est accusé par Saada Arbane, une Algérienne muette, d’avoir \"volé\" son histoire personnelle dans son roman Houris, récompensé par le prix Goncourt 2024. Ce mercredi, l'écrivain se retrouve face à la justice française."
+ },
+ {
+  "id": "34dfc070355a",
+  "titre": "DAFCON 2026 : les Lions Sourds éliminent le Mali (4-1) et filent en demi-finales",
+  "lien": "https://wiwsport.com/2026/12/09/dafcon-2026-les-lions-sourds-eliminent-le-mali-4-1-et-filent-en-demi-finales/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-09T15:47:12+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Les Lions Sourds du Sénégal poursuivent leur parcours au Championnat d’Afrique des Nations de football des sourds (DAFCON 2026). Les hommes d’Abdoul Salam Mbaye ont largement dominé le Mali (4-1), ce mercredi, en quart de finale à Addis-Abeba. Une victoire qui leur ouvre les portes…",
+  "categories": [
+   "Equipe nationale Football",
+   "Football"
+  ]
+ },
+ {
+  "id": "bb648f1fd14f",
+  "titre": "Réforme des douanes, les agents interpellent Ousmane Sonko",
+  "lien": "https://www.seneplus.com/article/reforme-des-douanes-les-agents-interpellent-ousmane-sonko",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-09T15:42:19+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Réforme des douanes, les agents interpellent Ousmane Sonko Daouda Toumbou Wed, 12/09/2026 - 15:42"
+ },
+ {
+  "id": "8c2fbbf148fb",
+  "titre": "Face à l’état actuel de l’hydraulique au Sénégal, faut-il réinventer une nouvelle autorité de régulation pour améliorer la gouvernance ? (Par Dr Mouhamadou Marc NDIAYE)",
+  "lien": "https://lesoleil.sn/opinions/point-de-vue/face-a-letat-actuel-de-lhydraulique-au-senegal-faut-il-reinventer-une-nouvelle-autorite-de-regulation-pour-ameliorer-la-gouvernance-par-dr-mouhamadou-marc-ndiaye/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-09T15:37:22+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La grande tragédie humaine qui maintient des milliards de personnes dans la pauvreté, les maladies et la malnutrition, c’est le manque d’eau, mais plutôt d’infrastructures requises pour accéder à cette ressource. La question demeure complexe à cause de l’inadéquation entre la disponibilité locale…",
+  "categories": [
+   "Point de vue"
+  ]
+ },
+ {
+  "id": "9658055a15ec",
+  "titre": "Brésil : le maire de Rio Bonito tué par balle lors d’une promenade matinale",
+  "lien": "https://www.senenews.com/actualites/societe/bresil-un-maire-tue-par-balle-en-pleine-rue-pres-de-rio_609048.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-09T15:37:15+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le maire d'une petite ville brésilienne a été tué par balle mercredi en pleine rue alors qu'il faisait une promenade matinale dans sa commune de Rio Bonito, à environ 80 km de Rio de Janeiro. Marcos Abrahao, 64 ans, \"a été tué par balle ce mercredi matin alors qu'il marchait sur une piste…",
+  "categories": [
+   "International",
+   "Société",
+   "bresil"
+  ]
+ },
+ {
+  "id": "a05378ac1c2f",
+  "titre": "L’ONG ADHA réclame des comptes sur les 46 milliards de FCFA de l’UE",
+  "lien": "https://senego.com/long-adha-reclame-des-comptes-sur-les-46-milliards-de-fcfa-de-lue_2033163.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-09T15:36:22+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "ADHA demande la publication des bilans des anciens dispositifs pour la jeunesse et la clarification de l’utilisation des 46 milliards de FCFA liés à l’appui de l’Union européenne.",
+  "categories": [
+   "Administration",
+   "Sénégal",
+   "Société",
+   "ADHA",
+   "CCJS"
+  ]
+ },
+ {
+  "id": "be2a2a587340",
+  "titre": "« Retrouvez nos enfants » : Le cri déchirant des familles des 175 disparus de Yoff",
+  "lien": "https://senego.com/retrouvez-nos-enfants-le-cri-dechirant-des-familles-des-175-disparus-de-yoff_2033156.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-09T15:31:44+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Près d’un mois après la disparition en mer d’une pirogue transportant 175 candidats à l’émigration irrégulière au départ de Yoff, les familles sont toujours sans nouvelles de leurs proches. Elles interpellent l’État du Sénégal et sollicitent une coopération avec les pays susceptibles de détenir des…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "175 migrants",
+   "pirogue disparue"
+  ]
+ },
+ {
+  "id": "c93240deadda",
+  "titre": "Recrutement spécial de 2 527 enseignants : « Nous avons reçu plus de 138 000 candidatures pour 2 500 postes », révèle le DRH",
+  "lien": "https://www.seneweb.com/fr/news/Societe/recrutement-special-de-2-527-enseignants-nous-avons-recu-plus-de-138-000-candidatures-pour-2-500-postes-revele-le-drh_n_999005970.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-09T15:28:44+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plus de 138 000 candidatures pour seulement 2 527 postes. Le chiffre donne la mesure de l'engouement suscité par le recrutement spécial d'enseignants lancé par..."
+ },
+ {
+  "id": "811a7d171fab",
+  "titre": "Ruée vers l’acte d’extrait de naissance et la copie littérale",
+  "lien": "https://lesoleil.sn/societe/ruee-vers-lacte-dextrait-de-naissance-et-la-copie-litterale/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-09T15:22:12+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Centre d’état civil principal de Grand Dakar est envahi par une foule nombreuse depuis le lancement du processus de renouvellement des cartes d’identité biométriques de la Cedeao. C’est la croix et la bannière pour se procurer un extrait de naissance et une copie littérale. Une situation qui…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "552323f00aa8",
+  "titre": "Le Bureau de l’Assemblée nationale exclut Félicité Mbougane Sarr et Djiby Ciss",
+  "lien": "https://senego.com/le-bureau-de-lassemblee-nationale-exclut-felicite-mbougane-sarr-et-djiby-ciss_2033158.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-09T15:18:20+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Bureau de l’Assemblée nationale a exclu Félicité Mbougane Sarr et Djiby Ciss après leur refus de voter la réforme sur la déclaration de patrimoine.",
+  "categories": [
+   "Assemblée nationale",
+   "Politique",
+   "Sénégal",
+   "Société",
+   "Vedette"
+  ]
+ },
+ {
+  "id": "84dc34d2066d",
+  "titre": "​Cession de 35 % de Comium à Sonatel : Banjul dément toute finalisation",
+  "lien": "https://www.pressafrik.com/​Cession-de-35-de-Comium-a-Sonatel-Banjul-dement-toute-finalisation_a315797.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-09T15:17:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans un communiqué daté du 8 décembre 2026, le ministère gambie... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "18ab3e9bec03",
+  "titre": "Ligue des champions : Le Real à Londres pour récupérer la 1re place, Assane Diao retrouve le Betis Séville",
+  "lien": "https://www.seneweb.com/fr/news/Sport/ligue-des-champions-le-real-a-londres-pour-recuperer-la-1re-place-assane-diao-retrouve-le-betis-seville_n_999005969.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-09T15:16:56+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La 6e journée de la Ligue des champions s’annonce décisive dans la course au top 8."
+ },
+ {
+  "id": "776b201e3374",
+  "titre": "Des médecins mettent en garde contre l'IA : des familles accusent ChatGPT d'être responsable de la mort de leurs fils",
+  "lien": "https://www.bbc.com/afrique/articles/c62e82vx1e91o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-09T15:16:07+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les familles de deux adolescents souhaitent une meilleure sensibilisation aux risques auxquels les jeunes pourraient être confrontés s'ils considèrent l'IA comme une amie."
+ },
+ {
+  "id": "12e332c8d231",
+  "titre": "Thiès : Après la découverte de débris de verre dans les repas, le CROUS-T annonce des mesures fortes",
+  "lien": "https://www.leral.net/Thies-Apres-la-decouverte-de-debris-de-verre-dans-les-repas-le-CROUS-T-annonce-des-mesures-fortes_a412762.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-09T15:12:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La présence de débris de verre dans des plats servis à des étudiants au restaurant universitaire de la VCN, à Thiès, a provoqu...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "374baaa8aeb7",
+  "titre": "Félicité Mbougane Sarr et Djiby Ciss exclus de l’assemblée nationale : Le débat sur la déchéance du mandat, ravivé",
+  "lien": "https://www.dakaractu.com/Felicite-Mbougane-Sarr-et-Djiby-Ciss-exclus-de-l-assemblee-nationale-Le-debat-sur-la-decheance-du-mandat-ravive_a278999.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-09T15:09:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Bureau de l’Assemblée nationale a acté la mise à l’écart de deux députés PASTEF, Félicité Mbougane Sarr et Djiby Ciss. Une décision qui relance une controverse juridique de fond : la Constitution prévoit la perte du mandat en cas de démission du parti, mais reste muette sur l’exclusion. Retour…",
+  "categories": [
+   "Actu"
+  ]
+ },
+ {
   "id": "57dc18548b40",
   "titre": "Conférence de l’ONU sur l’eau, Diomaye Faye mise sur des actions concrètes",
   "lien": "https://www.seneplus.com/article/conference-de-lonu-sur-leau-diomaye-faye-mise-sur-des-actions-concretes",
