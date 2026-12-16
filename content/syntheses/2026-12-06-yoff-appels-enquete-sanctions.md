@@ -28,7 +28,7 @@ sources:
       jeune de 17 ans
     url: https://www.rewmi.com/yoff-matar-diene-reclame-une-enquete-independante-apres-le-deces-dun-jeune-de-17-ans/
 photo: /static/images/IMG_6205.png
-credit_photo: "Photo : google"
+credit_photo: "Photo : maps"
 ---
 Vendredi 4 décembre, à Yoff, une manifestation de jeunes réclamant des recherches
 pour retrouver une pirogue disparue a tourné à l'affrontement avec les gendarmes,
