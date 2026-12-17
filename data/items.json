@@ -1,5 +1,57 @@
 [
  {
+  "id": "d40403f2dfd3",
+  "titre": "Conseil des ministres : plusieurs nominations à la tête d’organismes publics",
+  "lien": "https://senego.com/conseil-des-ministres-plusieurs-nominations-a-la-tete-dorganismes-publics_2035750.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T00:30:20+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Conseil des ministres du 16 décembre a acté des nominations dans plusieurs ministères, notamment à l’ITA, à l’ONPN, à la SENTER et au Sénégal numérique.",
+  "categories": [
+   "Administration",
+   "Communiqués",
+   "Politique",
+   "Sénégal",
+   "Administration publique"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpeaz1jnai.jpg?r=1"
+ },
+ {
+  "id": "ebed38fdc72c",
+  "titre": "Éthiopie: à Lalibela, les ravages sanitaires et psychologiques du conflit avec les combattants Fano [2/2]",
+  "lien": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261217-%C3%A9thiopie-%C3%A0-lalibela-les-ravages-sanitaires-et-psychologiques-du-conflit-avec-les-combattants-fano-2-2",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-17T00:21:31+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Lalibela, dans la région de l'Amhara, est connue dans le monde entier pour ses églises rupestres, classées au patrimoine mondial de l'Unesco. Mais depuis avril 2023, le conflit qui oppose l'armée fédérale aux rebelles Fano dans la région a bouleversé le quotidien de cette ville paisible, tournée…",
+  "categories": [
+   "Reportage Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/39d0bbb0-f8c0-11f1-9944-dda51d11c6f2/w:1024/p:16x9/Hopital-de-Lalibela-entr%C3%A9e.jpg"
+ },
+ {
+  "id": "bbddc3bdd64c",
+  "titre": "Au Soudan du Sud, des combats violents font plusieurs morts et provoquent des déplacements de population",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/12/17/au-soudan-du-sud-des-combats-violents-font-plusieurs-morts-et-provoquent-des-deplacements-de-population_6822292_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-17T00:08:14+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des milices antigouvernementales ont attaqué, en début de semaine, des positions de l’armée fédérale et des membres de la communauté murle alliée au pouvoir, dans la région du Grand Pibor, dans l’est du pays, selon des responsables qui ne peuvent pas encore établir de bilan.",
+  "image": "https://img.lemde.fr/2026/12/09/644/0/6500/3250/644/322/60/0/e4ff586_ftp-1-dyqz05v0mcap-2026-12-09t151113z-477056957-rc2m3pa6zz60-rtrmadp-3-southsudan-hunger.JPG"
+ },
+ {
   "id": "ec8123a5a799",
   "titre": "Dakar Court : le Sénégal distingué pour la première fois au Prix de la critique",
   "lien": "https://senego.com/dakar-court-le-senegal-distingue-pour-la-premiere-fois-au-prix-de-la-critique_2035747.html",
@@ -32,6 +84,23 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Budget 2027, l'Assemblée examinera le 30 décembre une résolution contre le décret présidentiel Farid Akele Thu, 12/17/2026 - 00:01"
+ },
+ {
+  "id": "a7f94732ca29",
+  "titre": "Décarbonation du secteur maritime: la Namibie, terrain d'expérimentation de solutions",
+  "lien": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261216-d%C3%A9carbonation-du-secteur-maritime-la-namibie-terrain-d-exp%C3%A9rimentation-de-solutions",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-16T23:59:54+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l'issue de sa 85e session, début décembre, l'Organisation maritime internationale a reporté son calendrier pour atteindre la décarbonation du secteur maritime. Ce dernier représente environ 3% des émissions mondiales de gaz à effet de serre. Le décarboner est donc stratégique. Certains acteurs du…",
+  "categories": [
+   "Afrique économie"
+  ],
+  "image": "https://s.rfi.fr/media/display/0cc0ccb2-f962-11f1-bfbf-b345180e84f4/w:1024/p:16x9/IMG-3327-1.jpg"
  },
  {
   "id": "d0b36ad9862d",
@@ -98,6 +167,23 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": ""
+ },
+ {
+  "id": "145b0d779636",
+  "titre": "Procès Bolloré: quatre ans de prison avec sursis requis contre le milliardaire pour corruption au Togo",
+  "lien": "https://www.rfi.fr/fr/afrique/20261216-proc%C3%A8s-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-contre-le-milliardaire-pour-corruption-au-togo",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-16T23:46:21+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Parquet national financier (PNF) a dressé son réquisitoire au procès pour corruption de l'homme d'affaires breton et de deux de ses ex-collaborateurs devant le tribunal correctionnel de Paris dans l'affaire dite des « ports africains », mercredi 16 décembre : quatre ans de prison avec sursis et…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/6439fd88-f2a5-11f1-866a-dbc46eed09f8/w:1024/p:16x9/AFP-20261207-D9QM6YY-v3-HighRes-FranceJusticeTrialPoliticsTransportCorruptionMe.jpg"
  },
  {
   "id": "b745e3dd2170",
@@ -794,6 +880,23 @@
   "image": "https://image.seneweb.com/content/news/2026-51-16//thumb_1260x800_6b230a3f6a33b_FdEwvyQUOP.jpg"
  },
  {
+  "id": "222aecaae3b0",
+  "titre": "Exécution du budget 2027 : les instructions de Diomaye à son gouvernement",
+  "lien": "https://www.xibaaru.sn/execution-du-budget-2027-les-instructions-de-diomaye-a-son-gouvernement/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-16T22:00:31+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Deux jours après la signature du décret portant mise en vigueur du projet de loi de finances pour 2027, le président de la République, Bassirou Diomaye Faye, a demandé au gouvernement de…",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2024/07/President-Bassirou-Diomaye-Faye-Signature.jpg"
+ },
+ {
   "id": "9e18996a48f0",
   "titre": "L’ONU face à une crise inédite, faute de successeur désigné à Antonio Guterres",
   "lien": "https://www.lemonde.fr/international/article/2026/12/16/l-onu-face-a-une-crise-inedite-faute-de-successeur-designe-a-antonio-guterres_6822281_3210.html",
@@ -1314,6 +1417,23 @@
    "Société"
   ],
   "image": "https://www.pressafrik.com/photo/art/default/99078991-69323164.jpg?v=1797455771"
+ },
+ {
+  "id": "9cedaee45bfb",
+  "titre": "Le communiqué du Conseil des Ministres du mercredi 17 décembre 2026",
+  "lien": "https://www.xibaaru.sn/le-communique-du-conseil-des-ministres-du-mercredi-17-decembre-2026/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-16T21:00:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Conseil des Ministres s’est tenu le mercredi 16 décembre 2026, au Palais de la République, sous la présidence de Son Excellence Monsieur Bassirou Diomaye Diakhar FAYE, Président de la République. AU…",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2026/07/Conseil-des-Ministres.png"
  },
  {
   "id": "700f2e14284b",
@@ -82366,84 +82486,6 @@
   "extrait": "Le président russe Vladimir Poutine tient jeudi sa conférence de presse de fin d’année, un marathon télévisé à l'échelle nationale qui sera scruté de près à la recherche d’indices sur sa stratégie militaire en Ukraine, après près de cinq ans de conflit.",
   "categories": [
    "Europe"
-  ]
- },
- {
-  "id": "4d40c7543f1b",
-  "titre": "Israël prévoit de bouder la cérémonie du Nobel de la paix décerné à Navi Pillay",
-  "lien": "https://www.france24.com/fr/moyen-orient/20261210-isra%C3%ABl-pr%C3%A9voit-de-bouder-la-c%C3%A9r%C3%A9monie-du-nobel-de-la-paix-d%C3%A9cern%C3%A9-%C3%A0-navi-pillay",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-10T00:31:39+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La cérémonie de remise du prix Nobel de la paix doit se tenir jeudi, en l'absence d'Israël, dont l'ambassadrice a décliné l'invitation. Le choix de la juriste sud-africaine Navi Pillay fait polémique pour l'État hébreux, qui lui reproche notamment ses appels répétés aux boycotts et aux sanctions à…",
-  "categories": [
-   "Moyen-Orient"
-  ]
- },
- {
-  "id": "64b3815c1b45",
-  "titre": "Partage de messages antisémites sur Facebook : l'équipe de Jean-Luc Mélenchon plaide \"des erreurs\"",
-  "lien": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-10T00:29:02+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Mediapart affirme mercredi qu'au moins six messages antisémites ou complotistes ont été partagés sur les deux comptes Facebook du candidat à la présidentielle française Jean-Luc Mélenchon. L'équipe du prétendant insoumis plaide des \"erreurs\".",
-  "categories": [
-   "France"
-  ]
- },
- {
-  "id": "a1de02a7a5cc",
-  "titre": "Jensen Huang consent à réduire son salaire à 1 dollar par an, après son retour chez Nvidia",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/10/jensen-huang-consent-a-reduire-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_6819916_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-10T00:18:05+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Poussé à la démission après avoir reconnu une liaison controversée puis réintégré, sur fond d’affaire de contrebande de puces électroniques vers la Chine, le patron de Nvidia, seizième fortune mondiale, a renoncé à toute rémunération en actions jusqu’en 2028."
- },
- {
-  "id": "f4593c669ec6",
-  "titre": "Etats-Unis : la Chambre des représentants vote l’interdiction d’achats d’actions en Bourse pour les élus",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/10/etats-unis-la-chambre-des-representants-vote-l-interdiction-d-achat-d-actions-en-bourse-pour-les-elus_6819883_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-10T00:07:32+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les démocrates se sont divisés sur ce vote. La proposition de loi, qui prévoit des exceptions, se dirige à présent vers le Sénat."
- },
- {
-  "id": "23fdcd3bdb3f",
-  "titre": "La Basketball Africa League mise sur Pretoria et Kigali pour sa saison 7 en 2027",
-  "lien": "https://senego.com/la-basketball-africa-league-mise-sur-pretoria-et-kigali-pour-sa-saison-7-en-2027_2033317.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-10T00:06:13+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La saison 7 de la Basketball Africa League débutera en mars 2027 à Pretoria, puis se poursuivra à Kigali. L’AS Douanes représentera le Sénégal.",
-  "categories": [
-   "Afrique",
-   "Basket",
-   "Sports",
-   "amadou gallo fall",
-   "As Douanes"
   ]
  }
 ]
