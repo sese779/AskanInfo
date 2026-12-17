@@ -1,5 +1,102 @@
 [
  {
+  "id": "8ed6a77f1866",
+  "titre": "Ukraine : à l’aube d’un nouvel hiver, où en sont les négociations ?",
+  "lien": "https://www.lemonde.fr/podcasts/article/2026/12/10/ukraine-a-l-aube-d-un-nouvel-hiver-ou-en-sont-les-negociations_6820114_5463015.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T04:00:12+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Accablée par des bombardements russes incessants, l’Ukraine entre dans un hiver synonyme de coupures de courant, d’obscurité et de froid. Le front est figé et les efforts diplomatiques pour la paix ne semblent mener nulle part. Dans ce podcast, Claire Gatinois, journaliste au service International…"
+ },
+ {
+  "id": "da4d7277779a",
+  "titre": "Cameroun : la gendarmerie démantèle des réseaux de recrutement russes",
+  "lien": "https://senego.com/cameroun-la-gendarmerie-demantele-des-reseaux-de-recrutement-russes_2033322.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-10T03:33:54+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La gendarmerie camerounaise annonce le démantèlement de réseaux recrutant des hommes pour combattre en Ukraine. Le collectif Ramenez nos fils et nos frères réclame des actions concrètes.",
+  "categories": [
+   "Afrique",
+   "Défense",
+   "International",
+   "Justice",
+   "Cameroun"
+  ]
+ },
+ {
+  "id": "e8fdbbcd691d",
+  "titre": "Alger et Brazzaville concrétisent leur collaboration dans les hydrocarbures",
+  "lien": "https://www.rfi.fr/fr/afrique/20261210-alger-et-brazzaville-concr%C3%A9tisent-leur-collaboration-dans-les-hydrocarbures",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-10T03:31:20+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministre des Hydrocarbures du Congo-Brazzaville était en visite en Algérie. Au programme de sa visite de plusieurs jours : le renforcement de la coopération entre les deux pays dans le domaine des hydrocarbures.",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "f05a67e2113f",
+  "titre": "Cameroun: la gendarmerie annonce le démantèlement de plusieurs réseaux de recrutement russes",
+  "lien": "https://www.rfi.fr/fr/afrique/20261210-cameroun-la-gendarmerie-annonce-le-d%C3%A9mant%C3%A8lement-de-plusieurs-r%C3%A9seaux-de-recrutements-russes",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-10T03:28:31+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Cameroun, des réseaux de recrutement pour la Russie ont été démantelés par la gendarmerie, a annoncé devant les députés Galax Etoga, secrétaire d’État à la Défense chargé de la gendarmerie. Une annonce jugée insuffisante par le collectif « Ramenez nos fils et nos frères » qui dénonce…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "671a5c39f92d",
+  "titre": "Nigeria: deux journalistes poursuivis après la publication d'articles sur des dépenses publiques",
+  "lien": "https://www.rfi.fr/fr/afrique/20261210-nigeria-deux-journalistes-poursuivis-apr%C3%A8s-la-publication-d-articles-sur-des-d%C3%A9penses-publiques",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-10T03:25:24+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Nigeria, deux journalistes pour la Fondation pour le journalisme d'investigation poursuivis pour cyberharcèlement après la publication d'articles sur des dépenses publiques ont été libérés sous caution ce mardi. Une libération qui intervient après une multiplication des critiques d'organisations…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "7a643d6385f0",
+  "titre": "Maurice: le gel des avoirs du milliardaire malgache Mamy Ravatomanga prolongé d’un an",
+  "lien": "https://www.rfi.fr/fr/afrique/20261210-maurice-le-gel-des-avoirs-du-milliardaire-malgache-mamy-ravatomanga-prolong%C3%A9-d-un-an",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-10T03:24:14+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Commission mauricienne contre les crimes financiers a obtenu la prolongation de douze mois du gel des avoirs de Mamy Ravatomanga, de son épouse et de deux de leurs sociétés. Il conteste cette mesure et réclame notamment l’accès à ses fonds pour couvrir ses dépenses personnelles et médicales. La…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
   "id": "d96dd8c11b19",
   "titre": "Les Etats-Unis font un pas vers l’interdiction des voitures chinoises sur leur territoire",
   "lien": "https://www.lemonde.fr/international/article/2026/12/10/les-etats-unis-font-un-pas-vers-l-interdiction-des-voitures-chinoises-sur-leur-territoire_6820049_3210.html",
