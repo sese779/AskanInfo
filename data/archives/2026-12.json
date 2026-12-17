@@ -1,5 +1,168 @@
 [
  {
+  "id": "f1696f37f6a2",
+  "titre": "En Afrique du Sud, le terrible scientifique « Dr. Death », un fantôme de l’apartheid qui ravive les blessures du passé",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/12/10/en-afrique-du-sud-le-terrible-scientifique-dr-death-un-fantome-de-l-apartheid-qui-ravive-les-blessures-du-passe_6820220_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-10T05:00:37+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Wouter Basson, acquitté lors de la transition post-apartheid alors qu’il avait dirigé le programme secret d’armes chimiques et bactériologiques du pays, donne aujourd’hui des conférences lors desquelles il revient, sans remords, sur son rôle dans ce projet. Des prises de parole qui reposent la…"
+ },
+ {
+  "id": "dc25e1487f35",
+  "titre": "Presight AI, le vendeur de logiciels de surveillance par IA préféré de la France",
+  "lien": "https://www.lemonde.fr/pixels/article/2026/12/10/presight-ai-le-vendeur-de-logiciels-de-surveillance-par-ia-prefere-de-la-france_6820217_4408996.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T05:00:29+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La société émiratie, filiale du groupe G42, vend des solutions de vidéosurveillance au Kazakhstan et investit en France, avec la bénédiction du gouvernement."
+ },
+ {
+  "id": "7f70d429f48b",
+  "titre": "En Italie, le secteur de l’acier à l’arrêt à cause du prix de l’électricité",
+  "lien": "https://www.lemonde.fr/economie/article/2026/12/10/en-italie-le-secteur-de-l-acier-a-l-arret-a-cause-du-prix-de-l-electricite_6820216_3234.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T05:00:27+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La sidérurgie italienne a suspendu sa production jusqu’au 15 janvier, face à l’envolée des prix de l’énergie. Les entreprises du secteur demandent aussi une meilleure protection contre les importations extra-européennes."
+ },
+ {
+  "id": "9317c02d3bdb",
+  "titre": "Après la rue, Mamadou Sow fait de la gymnastique son métier et vise les médailles",
+  "lien": "https://senego.com/apres-la-rue-mamadou-sow-fait-de-la-gymnastique-son-metier-et-vise-les-medailles_2033371.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-10T04:59:23+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après avoir vécu dans la rue à Dakar, Mamadou Sow a découvert la gymnastique au Village Pilote. Le jeune athlète vise désormais des médailles au plus haut niveau.",
+  "categories": [
+   "Autres sports",
+   "Sénégal",
+   "Sports",
+   "gymnastique",
+   "joj"
+  ]
+ },
+ {
+  "id": "075af7b0ff86",
+  "titre": "RDC: Washington suspend le versement des primes de risque versées aux agents de santé mobilisés contre Ebola",
+  "lien": "https://www.rfi.fr/fr/afrique/20261210-rdc-washington-suspend-le-versement-des-primes-de-risque-vers%C3%A9es-aux-agents-de-sant%C3%A9-mobilis%C3%A9s-contre-ebola",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-10T04:59:21+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En République démocratique du Congo, les États-Unis suspendent le financement des primes de risque versées aux agents de santé employés par l'État et mobilisés contre Ebola. Washington reproche aux autorités congolaises de ne pas rémunérer régulièrement leurs propres personnels. Une décision qui…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "16364760d1ff",
+  "titre": "Un rapport alerte sur la déforestation due à l'expansion de plantations de cacao le sud-est du Liberia",
+  "lien": "https://www.rfi.fr/fr/afrique/20261210-un-rapport-alerte-sur-la-d%C3%A9forestation-due-%C3%A0-l-expansion-de-plantations-de-cacao-le-sud-est-du-liberia",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-10T04:45:47+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un rapport alerte sur la déforestation dans le sud-est du Liberia, due à l’expansion de plantations de cacao. Produit par la fondation libérienne Save My Future Foundation (SAMFU), l’ONG ivoirienne IDEF et l’organisation internationale Fern , le document est le fruit d’une enquête menée en mai…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "cd8c30712cf2",
+  "titre": "Le territoire de Kaliningrad, une obsession de Vladimir Poutine au cœur de la montée des tensions entre la Russie et l’Europe",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/10/le-territoire-de-kaliningrad-une-obsession-de-vladimir-poutine-au-c-ur-de-la-montee-des-tensions-entre-la-russie-et-l-europe_6820182_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T04:45:03+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Kremlin entretient l’idée que les Européens et l’Ukraine souhaitent annexer cette exclave coincée entre la Pologne et la Lituanie, militairement stratégique. Au point de multiplier les provocations, comme ce faux dialogue entre Emmanuel Macron et Andy Burnham."
+ },
+ {
+  "id": "cf69e1133573",
+  "titre": "Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-vladimir-poutine-tient-jeudi-sa-traditionnelle-grande-conference-de-fin-d-annee_6818765_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T04:33:45+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La guerre en Ukraine devrait faire partie des thèmes abordés, à partir de 10 heures (heure de Paris), par le président russe lors de ce marathon médiatique organisé chaque année. D’autre part, la rencontre entre Volodymyr Zelensky et Emmanuel Macron, initialement prévue jeudi à Paris, a été…"
+ },
+ {
+  "id": "0f2d0cc2f072",
+  "titre": "En Israël, Gadi Eisenkot s’apprête à tourner la page Nétanyahou avec des ministres de rupture",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/10/en-israel-gadi-eisenkot-s-apprete-a-tourner-la-page-netanyahou-avec-des-ministres-de-rupture_6820180_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T04:29:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien chef d’état-major va soumettre son gouvernement au vote de confiance de la Knesset, jeudi après-midi. De la défense aux affaires étrangères en passant par les finances ou l’éducation, l’équipe issue de la nouvelle coalition au pouvoir incarne un profond changement."
+ },
+ {
+  "id": "c3bb533542e5",
+  "titre": "Découvrez les Unes des journaux sénégalais du jeudi 10 décembre 2026",
+  "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-jeudi-10-decembre-2026_2033323.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-10T04:28:21+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Découvrez les Unes des journaux sénégalais du jeudi 10 décembre 2026",
+  "categories": [
+   "Actualités",
+   "Revue de presse",
+   "Sénégal",
+   "jeudi 10 décembre 2026",
+   "revue de presse sénégalaise"
+  ]
+ },
+ {
+  "id": "b28b6af5eb36",
+  "titre": "A son procès pour atteinte à la vie privée, Kamel Daoud défend le droit de l’écrivain « à puiser dans la réalité »",
+  "lien": "https://www.lemonde.fr/societe/article/2026/12/10/a-son-proces-pour-atteinte-a-la-vie-privee-kamel-daoud-defend-le-droit-de-l-ecrivain-a-puiser-dans-la-realite_6820147_3224.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-10T04:15:08+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’auteur, couronné du prix Goncourt en 2024 pour son roman « Houris », est poursuivi par une jeune femme algérienne, Saâda Arbane, qui s’est reconnue dans le personnage principal et dénonce le pillage de sa vie. Le romancier comparaissait avec son éditeur, mercredi, devant le tribunal de Paris."
+ },
+ {
   "id": "8ed6a77f1866",
   "titre": "Ukraine : à l’aube d’un nouvel hiver, où en sont les négociations ?",
   "lien": "https://www.lemonde.fr/podcasts/article/2026/12/10/ukraine-a-l-aube-d-un-nouvel-hiver-ou-en-sont-les-negociations_6820114_5463015.html",
