@@ -1,5 +1,33 @@
 [
  {
+  "id": "0cc0b221fdea",
+  "titre": "Le président algérien relance la France sur l’indemnisation des victimes des essais nucléaires",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/12/17/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_6822391_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-17T01:52:15+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La France « doit payer, qu’elle le veuille ou non, et nettoyer » les sites contaminés, a déclaré Abdelmadjid Tebboune, alors que le gouvernement français conteste la nouvelle loi sur l’indemnisation des victimes des essais nucléaires menés notamment en Algérie dans les années 1960.",
+  "image": "https://img.lemde.fr/2026/11/29/464/0/5568/2784/644/322/60/0/f4bfc65_ftp-1-7gdrj3jrh9eg-6c7af113466c4d6092ce5d0558d50493-0-9936066a1bd54bc9bc9eee326cf00e7e.jpg"
+ },
+ {
+  "id": "d6109112526b",
+  "titre": "EN DIRECT, guerre en Ukraine : les dirigeants européens, réunis en sommet à Bruxelles, font à nouveau front commun avec Volodymyr Zelensky",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-les-dirigeants-europeens-reunis-en-sommet-a-bruxelles-font-a-nouveau-front-commun-avec-volodymyr-zelensky_6821338_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-17T01:29:01+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Nous préservons notre unité », s’est félicité le président ukrainien, après une brève apparition devant le sommet européen, mercredi soir. Les dirigeants de l’UE ont notamment fait un pas supplémentaire dans le long et laborieux processus qui pourrait conduire à terme à une adhésion de l’Ukraine.",
+  "image": "https://img.lemde.fr/2026/12/16/695/0/8256/4128/644/322/60/0/f9896f0_ftp-1-rwm02vi6htnz-afp-e2qx2r6.jpg"
+ },
+ {
   "id": "4bdfa9ca6788",
   "titre": "Arachide à Tivaouane : des points ouverts, trois communes sans site officiel",
   "lien": "https://senego.com/arachide-a-tivaouane-des-points-ouverts-trois-communes-sans-site-officiel_2035754.html",
@@ -82451,57 +82479,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "La vente de cette œuvre haute de 71,6 cm, qui n’avait pas été présentée aux enchères auparavant, est « la meilleure (…) jamais enregistrée » par la maison Piguet, à Genève. Par ailleurs, un éléphant Fabergé de 11,5 kilos a été adjugé à 730 000 euros."
- },
- {
-  "id": "4a1e98c78b6a",
-  "titre": "Mame Birame Wathie dénonce le manque de courage de Diomaye face aux bailleurs",
-  "lien": "https://senego.com/mame-birame-wathie-denonce-le-manque-de-courage-de-diomaye-face-aux-bailleurs_2033318.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-10T01:35:58+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Invité par Seneweb, Mame Birame Wathie reproche à Bassirou Diomaye Faye un manque de fermeté face aux bailleurs et aux puissances étrangères, et critique l’arrivée d’anciens cadres de l’APR dans le camp présidentiel.",
-  "categories": [
-   "Diplomatie",
-   "Politique",
-   "Sénégal",
-   "Apr",
-   "Bassirou diomaye Faye"
-  ]
- },
- {
-  "id": "a5b57150587e",
-  "titre": "Équité femmes-hommes au Sénégal : derrière la loi sur la parité, de profondes inégalités persistent",
-  "lien": "https://www.dakaractu.com/Equite-femmes-hommes-au-Senegal-derriere-la-loi-sur-la-parite-de-profondes-inegalites-persistent_a279012.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-10T01:32:00+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La loi sur la parité n’a pas suffi à garantir l’égalité entre les femmes et les hommes au Sénégal. C’est l’un des principaux constats du rapport-bilan sur l’équité femmes-hommes dans les résultats des politiques publiques et l’accès aux postes de décision, couvrant la période 2021-2024, présenté…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "ba8332409f5a",
-  "titre": "En direct : l'Ukraine au menu de la conférence annuelle de Vladimir Poutine",
-  "lien": "https://www.france24.com/fr/europe/20261210-en-direct-ukraine-russie-conference-annuelle-vladimir-poutine-zelensky",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-10T01:17:43+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président russe Vladimir Poutine tient jeudi sa grande conférence traditionnelle de fin d'année, alors que les Russes se préparent à passer une cinquième période des fêtes en temps de guerre, sans aucun cessez-le-feu en vue en Ukraine et alors que les incertitudes économiques se font croissantes…",
-  "categories": [
-   "Europe"
-  ]
  }
 ]
