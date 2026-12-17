@@ -1,5 +1,18 @@
 [
  {
+  "id": "d2329ba661d2",
+  "titre": "Libération de Bello, l’homme au cœur du scandale sexuel qui a secoué la Guinée équatoriale",
+  "lien": "https://www.jeuneafrique.com/1872439/politique/liberation-de-bello-lhomme-au-coeur-du-scandale-sexuel-qui-a-secoue-la-guinee-equatoriale/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-17T18:52:49+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien haut fonctionnaire équato-guinéen Baltasar Ebang Engonga est sorti de prison le 15 décembre. Condamné pour détournements de fonds, il avait provoqué un vaste scandale de vidéos intimes aux répercussions nationales."
+ },
+ {
   "id": "0f221e93f1a7",
   "titre": "RDC, Nigeria, Maroc… Ce que les inondations coûtent aux économies africaines",
   "lien": "https://www.jeuneafrique.com/1870856/societe/rdc-nigeria-maroc-ce-que-les-inondations-coutent-aux-economies-africaines/",
@@ -24,6 +37,112 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Avec huit établissements parmi les dix premiers et plus de 44 % des actifs cumulés des 100 plus grandes banques de la région, le Nigeria confirme son hégémonie. Derrière les géants de Lagos, les banques ivoiriennes et ghanéennes parviennent néanmoins à tirer leur épingle du jeu."
+ },
+ {
+  "id": "a0a565ced71d",
+  "titre": "Le Sénégal a réceptionné Kidira-Bakel et lancé une gare poids lourds face à Abidjan",
+  "lien": "https://senego.com/le-senegal-a-receptionne-kidira-bakel-et-lance-une-gare-poids-lourds-face-a-abidjan_2036017.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T18:01:10+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après la réception de la route Kidira-Bakel, le Sénégal a lancé une gare pour poids lourds. Un investissement destiné à renforcer le corridor vers le Mali face à la concurrence d’Abidjan.",
+  "categories": [
+   "Afrique",
+   "Économie",
+   "Sénégal",
+   "Bakel",
+   "Corridor Dakar-Bamako"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpor0hwcch.jpg?r=1"
+ },
+ {
+  "id": "1286013e89b4",
+  "titre": "FIDAK : le sisal au cœur du savoir-faire malgache en tissage artisanal",
+  "lien": "https://senego.com/fidak-le-sisal-au-coeur-du-savoir-faire-malgache-en-tissage-artisanal_2036015.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T18:01:03+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À la 34e FIDAK, le tissage malgache met en valeur le sisal et d’autres fibres végétales, façonnés à la main en objets du quotidien.",
+  "categories": [
+   "Afrique",
+   "Artisanat",
+   "Culture",
+   "artisanat malgache",
+   "fibres végétales"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpuognrhop.webp?r=1"
+ },
+ {
+  "id": "db06d43f8570",
+  "titre": "Visas pour la Chine : dispense de frais et simplification des formalités pour les Sénégalais jusqu’en 2027",
+  "lien": "https://www.senenews.com/actualites/visas-pour-la-chine-ce-qui-change-desormais-pour-les-voyageurs-du-senegal_609871.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-17T17:58:23+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pas de frais de visa pour les Sénégalais, dispense de déplacement à l'ambassade pour les empreintes jusqu'à fin 2027, entrée sans visa pour les passeports diplomatiques et de service : l'ambassade de Chine au Sénégal a détaillé les formalités applicables aux voyageurs sénégalais, lors d'un…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "chine"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2025/06/bassirou-diomaye-faye-xi-jingping-e1749913041525-1200x630.jpg"
+ },
+ {
+  "id": "a67fc30b74aa",
+  "titre": "Absences injustifiées à l’Assemblée : Cheikh Bara Ndiaye révèle sa convocation par Sonko",
+  "lien": "https://senego.com/absences-injustifiees-a-lassemblee-cheikh-bara-ndiaye-revele-sa-convocation-par-sonko_2036011.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T17:58:02+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le député Cheikh Bara Ndiaye révèle avoir été rappelé à l’ordre par Ousmane Sonko en raison de ses absences à l’Assemblée nationale. Une démarche qui traduit, selon ses déclarations, l’exigence d’assiduité imposée aux députés de Pastef. Invité sur le plateau de Solution TV de Sa NDiogou, le…",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/20261217-175629-4790-capture.gif?r=1"
+ },
+ {
+  "id": "e577514a7c96",
+  "titre": "Coupe du monde 2026 : Dossier Balogun, la Fédération belge passe à l’offensive contre la FIFA",
+  "lien": "https://www.seneweb.com/fr/news/Sport/coupe-du-monde-2026-dossier-balogun-la-federation-belge-passe-a-loffensive-contre-la-fifa_n_999006739.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-17T17:56:18+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le bras de fer entre la Fédération belge de football et la FIFA autour du dossier Folarin Balogun prend une nouvelle tournure.",
+  "image": "https://image.seneweb.com/content/news/2026-51-17//thumb_1260x800_6b242242a9430_XLcIiVgTZC.jpg"
+ },
+ {
+  "id": "8c0eb1b20907",
+  "titre": "Dette publique : La somme colossale que l'Etat du Sénégal a versée à ses créanciers en neuf mois",
+  "lien": "https://www.seneweb.com/fr/news/Economie/dette-publique-la-somme-colossale-que-letat-du-senegal-a-versee-a-ses-creanciers-en-neuf-mois_n_999006738.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-17T17:54:18+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les chiffres sont tout simplement vertigineux. Mais la couleur avait été annoncée dès novembre 2025, date à laquelle le projet de Loi de finances initiale (LFI) 2026 du Sénégal avait été présenté à l’…",
+  "image": "https://image.seneweb.com/content/news/2026-51-17//thumb_1260x800_6b2421c9cca9f_dDxsd7RP6c.jpg"
  },
  {
   "id": "2653bd1b0c17",
@@ -82812,105 +82931,5 @@
   "categories": [
    "Société"
   ]
- },
- {
-  "id": "ce10826e707f",
-  "titre": "39 km de voirie, parc d’attractions, centre de santé et route en 2 × 2 voies : Ce que la CDC et CACO vont réaliser à Saly",
-  "lien": "https://www.seneweb.com/fr/news/Infrastructures/39-km-de-voirie-parc-dattractions-centre-de-sante-et-route-en-2-2-voies-ce-que-la-cdc-et-caco-vont-realiser-a-saly_n_999006073.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-10T18:01:49+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Caisse des Dépôts et Consignations (CDC) et la Commune de Saly unissent leurs forces pour accélérer la transformation urbaine et touristique de la célèbre cité balnéaire"
- },
- {
-  "id": "323b0a3bb48e",
-  "titre": "A Gaza, les images des intempéries dont les répercussions continuent de faire des victimes",
-  "lien": "https://www.lemonde.fr/international/video/2026/12/10/a-gaza-les-images-des-intemperies-dont-les-repercutions-continuent-de-faire-des-victimes_6820377_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-10T18:01:20+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Quatre personnes, dont un adolescent et une femme âgée, sont mortes jeudi dans des effondrements provoqués par de fortes pluies et des vents violents dans la bande de Gaza, ravagée par la guerre entre Israël et le Hamas, ont annoncé les secours."
- },
- {
-  "id": "667bb36a07b1",
-  "titre": "Décès de Chérif Diène à Yoff: le Procureur confirme une mort par arme à feu et poursuit les investigations",
-  "lien": "https://www.leral.net/Deces-de-Cherif-Diene-a-Yoff-le-Procureur-confirme-une-mort-par-arme-a-feu-et-poursuit-les-investigations_a412874.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-10T18:01:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Procureur de la République près le Tribunal de grande instance hors classe de Dakar a annoncé l’ouverture d’une enquête su...",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "06dd3285e578",
-  "titre": "Sénégal, virage à Droite (Par Samboudian KAMARA)",
-  "lien": "https://lesoleil.sn/le-decodeur/chronique/senegal-virage-a-droite-par-samboudian-kamara/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-10T18:00:37+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Il faut d’abord s’entendre sur les définitions. La distinction entre la Droite et la Gauche constitue l’un des principaux repères de la science politique. Héritée de la Révolution française, elle oppose historiquement deux conceptions de l’organisation de la société. La Gauche privilégie…",
-  "categories": [
-   "Chronique"
-  ]
- },
- {
-  "id": "90d59161571d",
-  "titre": "Yeumbeul : quatre individus arrêtés dans une affaire de faux billets de banque",
-  "lien": "https://www.xibaaru.sn/yeumbeul-quatre-individus-arretes-dans-une-affaire-de-faux-billets-de-banque/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-12-10T18:00:04+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Commissariat d’arrondissement de Yeumbeul a interpellé quatre individus, le 8 décembre 2026, pour association de malfaiteurs, détention et mise en circulation de faux billets ayant cours légal au Sénégal. D’après les…",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "ac4f9fc1db84",
-  "titre": "La Sud-Africaine Navi Pillay reçoit le prix Nobel de la paix 2026 à Oslo",
-  "lien": "http://fr.africanews.com/2026/12/10/la-sud-africaine-navi-pillay-recoit-le-prix-nobel-de-la-paix-2026-a-oslo/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-10T17:57:50+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La juriste sud-africaine Navi Pillay a reçu le prix Nobel de la paix 2026 à l'hôtel de ville d'Oslo. L'ancienne cheffe des droits humains de l'ONU a été honorée pour ses efforts pour promouvoir la paix et le droit international."
- },
- {
-  "id": "4d72bb75ac62",
-  "titre": "Sénégal – Espagne : malgré le carton rouge et l’élimination aux tirs au but, Lamine Sané se dit « très fier » de ses joueurs",
-  "lien": "https://www.seneweb.com/fr/news/Video/senegal-espagne-malgre-le-carton-rouge-et-lelimination-aux-tirs-au-but-lamine-sane-se-dit-tres-fier-de-ses-joueurs_n_999006072.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-10T17:57:04+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À l’issue de la demi-finale perdue face à l’Espagne, Lamine Sané a tenu à saluer le parcours et l’état d’esprit de son groupe, estimant que l’équipe venait de très loin"
  }
 ]
