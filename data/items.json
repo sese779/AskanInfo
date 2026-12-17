@@ -1,5 +1,96 @@
 [
  {
+  "id": "0ba95a521f47",
+  "titre": "Village des Lions : Ousseynou Faye veut faire de la Téranga la signature du projet",
+  "lien": "https://senego.com/village-des-lions-ousseynou-faye-veut-faire-de-la-teranga-la-signature-du-projet_2035809.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T07:05:27+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Mbodiène, les promoteurs du Village des Lions veulent associer sport, culture et tourisme, avec la Téranga comme identité et l’accueil du public comme ambition.",
+  "categories": [
+   "Culture",
+   "Football",
+   "Sénégal",
+   "Sports",
+   "football sénégalais"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpu99z5nwb.webp?r=1"
+ },
+ {
+  "id": "1c37bb7a39d2",
+  "titre": "Officiel : Voici les 13 nouvelles nominations actées par le président Bassirou Diomaye Faye",
+  "lien": "https://www.senenews.com/actualites/officiel-voici-les-13-nouvelles-nominations-actees-par-le-president-bassirou-diomaye-faye_609788.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-17T07:01:35+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président Bassirou Diomaye Faye a procédé à une série de nominations dans plusieurs départements ministériels. Le Président de la République a pris des décisions concernant l'Industrie et le Commerce, la Famille, les Transports, l'Agriculture, le Numérique, les Infrastructures, l'Économie,…",
+  "categories": [
+   "A-La-Une",
+   "Politique",
+   "Sénégal - Actualités",
+   "nominations"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2025/01/signature-diomaye-nominations-1200x630.jpg"
+ },
+ {
+  "id": "fcff104d16dc",
+  "titre": "Budget 2027 : Pastef ouvre la voie à un débat parlementaire sur le décret présidentiel",
+  "lien": "https://www.leral.net/Budget-2027-Pastef-ouvre-la-voie-a-un-debat-parlementaire-sur-le-decret-presidentiel_a413526.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-17T07:01:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Bureau de l’Assemblée nationale a déclaré recevable la proposition de résolution introduite par le groupe parlementair...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "bd915b025773",
+  "titre": "Revue de presse du Sénégal : tensions autour du scandale ASER et autres actualités du jour",
+  "lien": "https://www.senenews.com/actualites/revue-de-presse-actualites/revue-de-presse-senegal-jeudi-17-decembre-2026_609789.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-17T07:00:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'essentiel de la revue de presse du jour Libération indique que l'Affaire Rita Carmène prend une tournure inattendue. La Voix + indique que l'actualité est dominée par le scandale entourant l'Agence Sénégalaise d'Électrification Rurale (ASER). Le Dakarois indique que l'actualité est marquée par…",
+  "categories": [
+   "Revue de presse"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/unes-journaux-senegal-2026-12-17-1200x630.jpg"
+ },
+ {
+  "id": "c1d5f94b227b",
+  "titre": "Vers une normalisation du marché du pétrole en 2027?",
+  "lien": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261217-vers-une-normalisation-du-march%C3%A9-du-p%C3%A9trole-en-2027",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2026-12-17T06:59:28+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les cours du Brent chutent depuis près de quatre mois. Malgré une reprise récente des attaques iraniennes dans le détroit d'Ormuz, les marchés anticipent un surplus d'offre et une reprise de la demande mondiale de pétrole dans le prochain mois.",
+  "categories": [
+   "Chronique des matières premières"
+  ],
+  "image": "https://s.rfi.fr/media/display/b053b51a-f98a-11f1-a2ea-c96e65c7c051/w:1024/p:16x9/AP26186626270947.jpg"
+ },
+ {
   "id": "e3f81de6cd09",
   "titre": "« Ceux qui veulent partir, c’est impossible de les retenir » : le Sénégal dépassé face aux départs de pirogue en série",
   "lien": "https://www.jeuneafrique.com/1869797/politique/ceux-qui-veulent-partir-cest-impossible-de-les-retenir-le-senegal-depasse-face-aux-departs-de-pirogue-en-serie/",
@@ -11,6 +102,198 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Malgré les récents naufrages meurtriers, les départs de Sénégalais candidats à l’émigration clandestine vers les Canaries s’intensifient. Entre précarité économique et désillusion politique, Bassirou Diomaye Faye fait face à une exaspération sociale grandissante."
+ },
+ {
+  "id": "b9c0ad04e364",
+  "titre": "Les nominations en Conseil des ministres du mercredi 16 décembre 2026",
+  "lien": "https://www.leral.net/Les-nominations-en-Conseil-des-ministres-du-mercredi-16-decembre-2026_a413525.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-17T06:57:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Président de la République a pris les décisions suivantes : Au titre du ministère d...",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.leral.net/photo/art/default/99084439-69332206.jpg?v=1797490907"
+ },
+ {
+  "id": "dd0ad9e61570",
+  "titre": "Bène-Tally : excédé par ses avances, un jeune homme piège un homosexuel",
+  "lien": "https://www.seneweb.com/fr/news/Faits-Divers/bene-tally-excede-par-ses-avances-un-jeune-homme-piege-un-homosexuel_n_999006682.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-17T06:49:26+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Placé en garde à vue, il a été piégé par sa dernière victime, excédée par ses avances répétées. Selon L’Observateur, un technicien de surface guinéen de 18 ans a été remis aux...",
+  "image": "https://image.seneweb.com/content/news/2026-51-17//thumb_1260x800_6b2385f63e148_oUoIxL3qlO.jpg"
+ },
+ {
+  "id": "3e526c186dfb",
+  "titre": "Kafountine : un chavirement en mer fait deux disparus parmi douze pêcheurs",
+  "lien": "https://www.dakaractu.com/Kafountine-un-chavirement-en-mer-fait-deux-disparus-parmi-douze-pecheurs_a279307.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-17T06:42:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La mer a encore fait des victimes au large de Kafountine, dans le département de Bignona. Une pirogue de pêche avec douze personnes à son bord a chaviré le mardi 15 décembre 2026, à environ 25 milles nautiques des côtes. Si dix membres de l’équipage ont pu être secourus, deux pêcheurs restent…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99084402-69332080.jpg?v=1797490133"
+ },
+ {
+  "id": "5fa8b49c6abd",
+  "titre": "La grosse bourde de Diomaye Faye en 2024, la visite surprise de Macky Sall, l’argent de la Diaspora, un ministre dans de beaux draps, … : 5 infos à ne pas manquer sur Seneweb ce matin",
+  "lien": "https://www.seneweb.com/fr/news/Lupourvous/la-grosse-bourde-de-diomaye-faye-en-2024-la-visite-surprise-de-macky-sall-largent-de-la-diaspora-un-ministre-dans-de-beaux-draps-5-infos-a-ne-pas-manquer-sur-seneweb-ce-matin_n_999006681.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-17T06:40:13+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Découvrez l’essentiel de l’actualité traitée par les quotidiens d’information ce jeudi 17 décembre.",
+  "image": "https://image.seneweb.com/content/news/2026-51-17//thumb_1260x800_6b2383cd4dec8_sboq9ZUts1.jpg"
+ },
+ {
+  "id": "714a40482938",
+  "titre": "Marché de Mbour : Serigne Guèye Diop promet une aide et une reconstruction",
+  "lien": "https://senego.com/marche-de-mbour-serigne-gueye-diop-promet-une-aide-et-une-reconstruction_2035806.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T06:37:49+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après l’incendie du marché de Mbour, le ministre Serigne Guèye Diop promet un soutien financier aux commerçants et étudie plusieurs options pour reconstruire.",
+  "categories": [
+   "Commerce",
+   "Économie",
+   "Sénégal",
+   "Société",
+   "Commerçants"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "3d27786b39b4",
+  "titre": "RDC: l'insalubrité et les maladies infectieuses, autres fléaux des zones de conflit",
+  "lien": "https://www.rfi.fr/fr/afrique/20261217-rdc-l-insalubrit%C3%A9-et-les-maladies-infectieuses-autres-fl%C3%A9aux-des-zones-de-conflit",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-17T06:34:43+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Combien de vies les conflits armés coûtent-ils indirectement, en favorisant des maladies pourtant évitables ? Dans une série de publications consacrées aux conflits et aux maladies infectieuses, les revues du groupe The Lancet examinent les conséquences sanitaires de la guerre. La République…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/629e2748-7cc9-11ed-ad48-005056bfb2b6/w:1024/p:16x9/000_1O815F.jpg"
+ },
+ {
+  "id": "aa0a160a8efe",
+  "titre": "En direct : la Russie affirme avoir frappé un navire transportant une cargaison militaire en mer Noire",
+  "lien": "https://www.france24.com/fr/europe/20261217-en-direct-la-russie-affirme-avoir-frapp%C3%A9-un-navire-transportant-une-cargaison-militaire-en-mer-noire",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-17T06:32:53+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministère russe de la Défense a déclaré avoir frappé un navire transportant une cargaison militaire dans la mer Noire. Le ministère a également indiqué que ses forces avaient visé deux ponts dans la ville ukrainienne de Zaporijjia. Suivez les derniers événements sur la situation en Ukraine sur…",
+  "categories": [
+   "Europe"
+  ],
+  "image": "https://s.france24.com/media/display/62fe879a-ea9e-11f1-912c-174dac1c1bf0/w:1024/p:16x9/AP26200564414743.jpg"
+ },
+ {
+  "id": "5ebd9ac38dea",
+  "titre": "Enceinte de 5 mois : elle accuse son mari de l’avoir frappée au ventre et…",
+  "lien": "https://www.seneweb.com/fr/news/Faits-Divers/enceinte-de-5-mois-elle-accuse-son-mari-de-lavoir-frappee-au-ventre-et_n_999006680.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-17T06:28:49+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un ressortissant nigérian de 44 ans, S. N. I., domicilié à la Médina, a été déféré au parquet ce mardi pour violences physiques et menaces de mort, rapporte Libération.",
+  "image": "https://image.seneweb.com/content/news/2026-51-17//thumb_1260x800_6b2381212ab7b_2WlZHKsokL.jpg"
+ },
+ {
+  "id": "b88dc35071ec",
+  "titre": "Mbour : Après l'incendie du marché, Serigne Guèye Diop promet reconstruction et soutien financier aux sinistrés...",
+  "lien": "https://www.dakaractu.com/Mbour-Apres-l-incendie-du-marche-Serigne-Gueye-Diop-promet-reconstruction-et-soutien-financier-aux-sinistres_a279305.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-17T06:20:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Près de 400 cantines ont été détruites par l'incendie qui a frappé le marché de Mbour dans la nuit de dimanche, vers 1 heure du matin. Sur place, le ministre de l'Industrie et du Commerce, Serigne Guèye Diop, a promis reconstruction et soutien aux sinistrés. Le ministre s'est rendu sur le site du…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99084393-69332057.jpg?v=1797488640"
+ },
+ {
+  "id": "171cbfa4b91d",
+  "titre": "Baisse des financements publics: «L'aide au développement est moins impactée que l'aide humanitaire»",
+  "lien": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261217-baisse-des-financements-publics-l-aide-au-d%C3%A9veloppement-est-moins-impact%C3%A9e-que-l-aide-humanitaire",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-17T06:15:11+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’administrateur du Programme des Nations unies pour le développement, ou PNUD, Alexander De Croo, était en visite au Tchad du 15 au 16 décembre. Un pays qui dépend énormément de l’aide au développement, notamment du fait des multiples crises sécuritaires, humanitaires et climatiques qu’il…",
+  "categories": [
+   "Le grand invité Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/d5b22dd2-f9df-11f1-a7a2-b345180e84f4/w:1024/p:16x9/Alexander-De-Croo-administrateur-du-Programme-des-Nations-Unies-pour-le-d%C3%A9veloppement-PNUD-lors-d-une-interview-%C3%A0-Bangkok-en-Tha%C3%AFlande-le-mercredi-14-octobre-2026.jpg"
+ },
+ {
+  "id": "731d6fafc430",
+  "titre": "Turquie : la famille d’un journaliste assassiné en 2007 demande la réouverture de l’enquête",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/17/turquie-la-famille-d-un-journaliste-assassine-en-2007-demande-la-reouverture-de-l-enquete_6822509_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-17T06:14:42+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Deux ONG ont travaillé sur les enregistrements des caméras de surveillance situées près du lieu du meurtre et sur l’enregistrement de l’un des tirs responsable de l’assassinat du militant et journaliste turc d’origine arménienne Hrant Dink. Elles en concluent que le jeune homme qui a été jugé…",
+  "image": "https://img.lemde.fr/2026/12/16/375/0/4500/2250/644/322/60/0/59f425a_ftp-1-iasxe2jnbgkh-afp-e2nu4t4.jpg"
+ },
+ {
+  "id": "9b5f64d5ac80",
+  "titre": "Commerce de proximité, une nouvelle chaîne de valeur portée par le numérique",
+  "lien": "https://www.seneplus.com/article/commerce-de-proximite-une-nouvelle-chaine-de-valeur-portee-par-le-numerique",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-17T06:12:32+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Commerce de proximité, une nouvelle chaîne de valeur portée par le numérique Daouda Toumbou Thu, 12/17/2026 - 06:12"
  },
  {
   "id": "e3eebd2b4090",
@@ -32,6 +315,22 @@
    "Vedette"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/la-matinale-senego-diomaye-mobilise-lena-daouda-ba-salue-le-budget-ndour-honore-sidiya-diouf_thumbnail.jpg?r=1"
+ },
+ {
+  "id": "d7c9d827d375",
+  "titre": "Kafountine : deux pêcheurs disparus après le chavirement d'une pirogue à 25 milles des côtes",
+  "lien": "http://www.ndarinfo.com/Kafountine-deux-pecheurs-disparus-apres-le-chavirement-d-une-pirogue-a-25-milles-des-cotes_a47576.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-17T06:01:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Deux pêcheurs étaient toujours portés disparus mercredi, au lendemain du chavirement de leur pirogue à environ 25 milles nautiques a...",
+  "categories": [
+   "Infos Flash"
+  ]
  },
  {
   "id": "5c21388fcc3c",
@@ -80,6 +379,22 @@
   "secondaire": false,
   "extrait": "Réunis à Bruxelles, mercredi soir, les dirigeants de l’UE ont notamment fait un pas supplémentaire dans le long processus qui pourrait conduire à terme à une adhésion de l’Ukraine.",
   "image": "https://img.lemde.fr/2026/12/16/695/0/8256/4128/644/322/60/0/f9896f0_ftp-1-rwm02vi6htnz-afp-e2qx2r6.jpg"
+ },
+ {
+  "id": "59dab40b7be0",
+  "titre": "Revue de presse du 17 décembre 2026 : Diomaye Faye, Sonko et le budget 2027 à la une",
+  "lien": "http://www.ndarinfo.com/Revue-de-presse-du-17-decembre-2026-Diomaye-Faye-Sonko-et-le-budget-2027-a-la-une_a47575.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-17T05:48:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La riposte de Pastef au budget 2027 mis en vigueur par décret, le plan d'urgence contre les bâtiments menaçant ruine et la colère de...",
+  "categories": [
+   "Revue de presse"
+  ]
  },
  {
   "id": "668e04e11195",
@@ -418,19 +733,6 @@
    "Assises de l’Entreprise"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/tmpqa2925nb.jpg?r=1"
- },
- {
-  "id": "9f1ec5762df5",
-  "titre": "Les nominations en Conseil des ministres du mercredi 16 décembre 2026",
-  "lien": "https://www.igfm.sn/les-nominations-en-conseil-des-ministres-du-mercredi-16-decembre-2026",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-12-17T00:34:08+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
  },
  {
   "id": "d40403f2dfd3",
@@ -82039,284 +82341,6 @@
    "International",
    "afrique\"",
    "Bassirou diomaye Faye"
-  ]
- },
- {
-  "id": "1013a6f458e2",
-  "titre": "Site squatté de la SODIDA : Une zone étouffée par l’emprise des ateliers mécaniques informels (1/2)",
-  "lien": "https://lesoleil.sn/actualites/site-squatte-de-la-sodida-une-zone-etouffee-par-lemprise-des-ateliers-mecaniques-informels-1-2/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-10T07:00:45+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Autrefois vitrine de l’industrie dakaroise et symbole d’une économie florissante, le site de la Sodida s’est progressivement mué en un vaste atelier mécanique à ciel ouvert. Aujourd’hui, les carcasses de véhicules et le vacarme des outils ont pris le pas sur les anciennes usines. Entre le manque…",
-  "categories": [
-   "Actualités",
-   "SODIDA",
-   "zone industrielle"
-  ]
- },
- {
-  "id": "bc8c9b198dc4",
-  "titre": "Brigade de Keur Massar : Le lutteur Pokola Baldé pas encore tiré d’affaire",
-  "lien": "https://www.senenews.com/actualites/sport/lamb-sport/brigade-de-keur-massar-le-lutteur-pokola-balde-pas-encore-tire-daffaire_609081.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-10T07:00:07+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le différend entre Pokola Baldé et Moussa Ciss connaît un nouveau développement. Entendu par les gendarmes de la brigade de recherches de Keur Massar, le lutteur aurait admis avoir porté un coup de poing à l’entraîneur de Diène Kaïré, tout en affirmant avoir réagi à une provocation. À l’origine de…",
-  "categories": [
-   "Lamb",
-   "A-La-Une",
-   "Sénégal - Actualités",
-   "SeneNews Sport",
-   "Pokola Baldé"
-  ]
- },
- {
-  "id": "926be04dd246",
-  "titre": "Revue de presse du Sénégal : faits marquants du jeudi 10 décembre 2026",
-  "lien": "https://www.senenews.com/actualites/revue-de-presse-actualites/revue-de-presse-senegal-jeudi-10-decembre-2026_609083.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-10T07:00:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'essentiel de la revue de presse du jour Libération indique que un contrôle routier à Dakar s'est transformé en chasse à l'homme après que Khadim Faye, au volant d'une voiture, a pris la fuite avec une passagère en détresse. L’As indique que l'actualité politique est marquée par une décision forte…",
-  "categories": [
-   "Revue de presse"
-  ]
- },
- {
-  "id": "ba6fc674dbd7",
-  "titre": "Visas : le classement 2026 des pays africains les plus ouverts",
-  "lien": "https://www.jeuneafrique.com/1869610/politique/visas-le-classement-2026-des-pays-africains-les-plus-ouverts/",
-  "source": "Jeune Afrique",
-  "site_source": "https://www.jeuneafrique.com",
-  "date": "2026-12-10T06:56:00+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Publié par l’UA et la BAD, l’Indice d’ouverture des visas 2026 révèle un niveau record de circulation sans autorisation d’entrée sur le territoire (30,5 %). Mais de fortes disparités persistent entre pays pionniers et États encore très fermés. Décryptage en infographies."
- },
- {
-  "id": "93801452a03f",
-  "titre": "Diamaguène Sicap Mbao : quatre hommes déférés pour détournement et viol d’une mineure de 15 ans",
-  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/diamaguene-sicap-mbao-quatre-hommes-deferes-pour-detournement-et-viol-dune-mineure-de-15-ans/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-10T06:54:15+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Commissariat d’arrondissement de Diamaguène Sicap Mbao a procédé au déferrement devant le Parquet de quatre individus pour association de malfaiteurs, détournement de mineure âgée de 15 ans suivi de viol et complicité. Quatre hommes ont été présentés au Parquet le 7 décembre 2026 dans une…",
-  "categories": [
-   "Société / Fait divers"
-  ]
- },
- {
-  "id": "93de7b56622a",
-  "titre": "Thioker : un homme saute du 4e étage et meurt",
-  "lien": "https://www.seneweb.com/fr/news/Actualites/thioker-un-homme-saute-du-4e-etage-et-meurt_n_999006013.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-10T06:47:01+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un homme de 45 ans, identifié sous les initiales de C. Sylla, est mort après avoir sauté du quatrième étage d'un immeuble sis à Niayes..."
- },
- {
-  "id": "8e1cfa1043cb",
-  "titre": "Coupe du monde U17 : Sénégal-Espagne, les Lionceaux à 90 minutes de l’histoire",
-  "lien": "https://www.rewmi.com/coupe-du-monde-u17-senegal-espagne-les-lionceaux-a-90-minutes-de-lhistoire/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-12-10T06:46:28+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après leur exploit face au Mali, les Lionceaux du Sénégal s’attaquent à un nouveau défi de taille. Opposés à l’Espagne en demi-finale de la Coupe du monde U17 ce jeudi (13h00), les hommes de Lamine Sané veulent poursuivre leur formidable parcours et décrocher une place en finale. Mais face à une…",
-  "categories": [
-   "Actualité",
-   "GRANDE UNE"
-  ]
- },
- {
-  "id": "bc96baae77eb",
-  "titre": "Dangote veut investir près de 40 milliards de FCFA en Afrique d’ici 2030",
-  "lien": "https://lesoleil.sn/actualites/economie/dangote-veut-investir-pres-de-40-milliards-de-fcfa-en-afrique-dici-2030/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-10T06:45:35+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le groupe Dangote a dévoilé cette semaine, depuis Lagos, une feuille de route financière colossale : au moins 68 milliards de dollars (soit près de 40,98 milliards de francs CFA) seront engagés sur le continent d’ici 2030. L’annonce a été faite devant son fondateur, Aliko Dangote, déjà au cœur de…",
-  "categories": [
-   "Économie",
-   "Afrique",
-   "Aliko Dangote",
-   "Dangote",
-   "investissement"
-  ]
- },
- {
-  "id": "cc8c391ec025",
-  "titre": "« Il m’a simplement enlacé » : deux hommes risquent cinq ans de prison ferme",
-  "lien": "https://www.rewmi.com/il-ma-simplement-enlace-deux-hommes-risquent-cinq-ans-de-prison-ferme/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-12-10T06:43:46+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "M. S. Diatta, peintre, et I. Sène, frigoriste, risquent gros. Ils sont poursuivis pour « association de malfaiteurs », « actes contre nature » et « outrage public à la pudeur » après qu’un voisin les a filmés dans une posture jugée ambiguë sur le balcon d’un bâtiment vide à Guédiawaye. Selon…",
-  "categories": [
-   "Actualité",
-   "GRANDE UNE"
-  ]
- },
- {
-  "id": "8e97771a0493",
-  "titre": "Déchéance de Djiby Ciss et Félicité Mbougar Sarr : un ancien député juge la décision illégale",
-  "lien": "http://www.ndarinfo.com/Decheance-de-Djiby-Ciss-et-Felicite-Mbougar-Sarr-un-ancien-depute-juge-la-decision-illegale_a47483.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-10T06:41:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'ancien député Alioune Souaré juge « illégale » la déchéance des députés Félicité Mbougar Sarr et Djiby Ciss, prononcée par l...",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "1073bb17f349",
-  "titre": "Mbour : la prostituée refuse un plan à trois et se fait….",
-  "lien": "https://www.rewmi.com/mbour-la-prostituee-refuse-un-plan-a-trois-et-se-fait/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-12-10T06:40:47+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "A. Kondjira, une travailleuse du sexe originaire de Vélingara, a été condamnée par le tribunal de Mbour à six mois de prison assortis du sursis. Elle a été jugée coupable de « coups et blessures volontaires » et de « défaut de carnet de santé ». L’Observateur, qui a assisté à l’audience, rapporte ……",
-  "categories": [
-   "Actualité",
-   "GRANDE UNE"
-  ]
- },
- {
-  "id": "0f8c55d24932",
-  "titre": "Emigration irrégulière : 194 migrants secourus au large de Dakar, 9521 personnes sauvées en mer depuis janvier 2026",
-  "lien": "https://actusen.sn/emigration-irreguliere-194-migrants-secourus-au-large-de-dakar-9521-personnes-sauvees-en-mer-depuis-janvier-2026/",
-  "source": "Actusen",
-  "site_source": "https://actusen.sn",
-  "date": "2026-12-10T06:37:07+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dans le cadre de la lutte contre l’émigration irrégulière, la Marine nationale a porté secours, ce mercredi 9 décembre 2026, à une pirogue transportant 194 migrants, à environ 60 km au sud-ouest de Dakar. Selon le communiqué, cette opération porte à 9521 le nombre de candidats secourus par les…",
-  "categories": [
-   "Actualité",
-   "News"
-  ]
- },
- {
-  "id": "c427fbe1f681",
-  "titre": "Nanomatériaux et physique informatique : l'UGB lance la première édition d'ICONIC",
-  "lien": "http://www.ndarinfo.com/Nanomateriaux-et-physique-informatique-l-UGB-lance-la-premiere-edition-d-ICONIC_a47482.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-10T06:26:00+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'Université Gaston Berger de Saint-Louis accueille du 9 au 11 décembre 2026 la première édition de la Conférence international...",
-  "categories": [
-   "Actualité nationale"
-  ]
- },
- {
-  "id": "405b358e392c",
-  "titre": "Marché aux poissons de Pikine : Idrissa Samb offre 200 cartes de Couverture sanitaire universelle aux femmes mareyeuses",
-  "lien": "https://actusen.sn/marche-aux-poissons-de-pikine-idrissa-samb-offre-200-cartes-de-couverture-sanitaire-universelle-aux-femmes-mareyeuses/",
-  "source": "Actusen",
-  "site_source": "https://actusen.sn",
-  "date": "2026-12-10T06:20:48+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le ministre de l’Emploi et de la Formation professionnelle et technique a encore posé un acte fort. Idrissa Samb, puisque c’est de lui qu’il s’agit a offert 200 cartes de Couverture sanitaire universelle (CSU) aux femmes mareyeuses du marché aux poissons de Pikine. «Cette initiative majeure, qui…",
-  "categories": [
-   "News",
-   "UNE"
-  ]
- },
- {
-  "id": "d4c2d92787b9",
-  "titre": "RDC : l’ONU alerte sur la poursuite des combats et la menace d’Ebola",
-  "lien": "http://fr.africanews.com/2026/12/10/rdc-lonu-alerte-sur-la-poursuite-des-combats-et-la-menace-debola/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-10T06:20:43+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La situation reste préoccupante dans l’est de la République démocratique du Congo (RDC), où les efforts diplomatiques peinent à mettre fin aux violences. Devant le Conseil de sécurité des Nations unies, mercredi 9 décembre, le chef de la MONUSCO, James Swan, a déploré l’absence de progrès concret."
- },
- {
-  "id": "0857a065f47b",
-  "titre": "Ligue des champions : le Real Madrid frappe fort face à Arsenal",
-  "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261210-ligue-champions-real-madrid-frappe-fort-arsenal",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-10T06:16:38+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène. Avec six victoires en six matches,…",
-  "categories": [
-   "Sports"
-  ]
- },
- {
-  "id": "238accfec34b",
-  "titre": "Pourquoi le paludisme progresse à nouveau après une décennie de recul",
-  "lien": "https://www.france24.com/fr/afrique/20261210-pourquoi-le-paludisme-progresse-%C3%A0-nouveau-apr%C3%A8s-une-d%C3%A9cennie-de-recul",
-  "source": "France 24 Afrique",
-  "site_source": "https://www.france24.com/fr/afrique/",
-  "date": "2026-12-10T06:15:29+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'Organisation mondiale de la santé (OMS) a publié mercredi son rapport annuel sur le paludisme, une maladie parasitaire transmise par les moustiques dans les pays tropicaux. Malgré dix ans de progrès, on constate une hausse préoccupante des cas et des décès, liée à des financements insuffisants et…",
-  "categories": [
-   "Afrique"
   ]
  }
 ]
