@@ -1,5 +1,80 @@
 [
  {
+  "id": "d96dd8c11b19",
+  "titre": "Les Etats-Unis font un pas vers l’interdiction des voitures chinoises sur leur territoire",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/10/les-etats-unis-font-un-pas-vers-l-interdiction-des-voitures-chinoises-sur-leur-territoire_6820049_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T02:30:46+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une loi votée par la Chambre des représentants « empêche les voitures et technologies automobiles chinoises d’envahir notre marché », a avancé Debbie Dingell, députée démocrate du Michigan, alors que le secteur craint d’être menacé par la compétitivité des véhicules électriques venus de Chine."
+ },
+ {
+  "id": "07c2cb1856a7",
+  "titre": "En Allemagne, les pudiques Mémoires du discret « monsieur Merkel »",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/10/en-allemagne-les-pudiques-memoires-du-discret-monsieur-merkel_6820048_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T02:30:07+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Deux ans après la parution des Mémoires d’Angela Merkel, le livre de son époux s’est, lui aussi, hissé en tête des ventes dans un pays qui reste nostalgique de l’ancienne chancelière. Il y dresse un portrait nuancé de sa vie dans l’ex-RDA."
+ },
+ {
+  "id": "dc85b66b5da8",
+  "titre": "Filière anacarde : des données fiables pour envisager un prélèvement destiné à un fonds",
+  "lien": "https://senego.com/filiere-anacarde-des-donnees-fiables-pour-envisager-un-prelevement-destine-a-un-fonds_2033320.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-10T02:27:24+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le ministère de l’Industrie et du Commerce veut des données fiables sur la production d’anacarde, notamment pour envisager un prélèvement destiné à un fonds dédié aux acteurs de la filière.",
+  "categories": [
+   "Agriculture",
+   "Économie",
+   "Sénégal",
+   "Anacarde",
+   "Boubacar Konta"
+  ]
+ },
+ {
+  "id": "bb4f7d210fd4",
+  "titre": "Nvidia : Jensen Huang a réduit son salaire à 1 dollar et renoncé à 189 millions de dollars d'actions",
+  "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261210-nvidia-jensen-huang-reduit-salaire-1-dollar-renonce-189-millions-dollars-actions",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-10T02:16:06+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Revenu à la tête du géant des puces Nvidia le 23 novembre après un scandale d'espionnage, Jensen Huang a accepté d'abaisser sa rémunération à un dollar par an, et a renoncé à tout programme d'actions jusqu'à fin janvier 2028, selon un document rendu public mercredi.",
+  "categories": [
+   "Éco/Tech"
+  ]
+ },
+ {
+  "id": "aef77bd85b16",
+  "titre": "Un « Penseur » inédit d’Auguste Rodin vendu 7,2 millions d’euros aux enchères en Suisse",
+  "lien": "https://www.lemonde.fr/culture/article/2026/12/10/un-penseur-inedit-d-auguste-rodin-vendu-7-2-millions-d-euros-aux-encheres-en-suisse_6820015_3246.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T02:06:35+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La vente de cette œuvre haute de 71,6 cm, qui n’avait pas été présentée aux enchères auparavant, est « la meilleure (…) jamais enregistrée » par la maison Piguet, à Genève. Par ailleurs, un éléphant Fabergé de 11,5 kilos a été adjugé à 730 000 euros."
+ },
+ {
   "id": "4a1e98c78b6a",
   "titre": "Mame Birame Wathie dénonce le manque de courage de Diomaye face aux bailleurs",
   "lien": "https://senego.com/mame-birame-wathie-denonce-le-manque-de-courage-de-diomaye-face-aux-bailleurs_2033318.html",
