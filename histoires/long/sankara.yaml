@@ -1,0 +1,164 @@
+titre: "Thomas Sankara : l'histoire complète"
+serie: "Thomas Sankara"
+format: "long YouTube"
+sources:
+  - "Wikipédia, « Thomas Sankara »"
+  - "Encyclopædia Britannica et Encyclopædia Universalis, « Thomas Sankara »"
+  - "La Nouvelle Tribune, discours de Thomas Sankara devant François Mitterrand, 17 novembre 1986 (texte intégral)"
+  - "Élysée, allocution de François Mitterrand à Ouagadougou, 17 novembre 1986 (texte officiel)"
+  - "Burkina24 et thomassankara.net, discours sur la dette, Addis-Abeba, 29 juillet 1987"
+  - "Cour internationale de justice, ordonnance du 10 janvier 1986 (différend frontalier Burkina Faso / Mali)"
+  - "Al Jazeera, Burkina24, Le360, Hespress : procès de l'assassinat, verdict du 6 avril 2022"
+  - "Burkina24, AllAfrica, Koaci : réinhumation du 23 février 2023"
+  - "APA : inauguration du mausolée, 17 mai 2025"
+plans:
+  # --- Introduction
+  - chapitre: "Introduction"
+    grand: "Président à 33 ans. Assassiné à 37."
+    haut: "Thomas Sankara · l'histoire complète"
+    photo: sankara-portrait
+    sans_sous_titres: true
+    voix: "Il a pris la tête de son pays à trente-trois ans. Il a changé jusqu'à son nom. Il a défié les grandes puissances, et il a été assassiné à trente-sept ans. Voici l'histoire complète de Thomas Sankara."
+  - voix: "Pour les uns, il est un héros, l'homme intègre qui voulait libérer l'Afrique. Pour d'autres, un militaire arrivé au pouvoir par la force, dont le régime a aussi réprimé. Dans ce film, nous racontons les deux faces de son histoire, à partir des faits."
+    photo: sankara-graffiti
+
+  # --- Enfance et formation
+  - chapitre: "Enfance et formation"
+    date: "21 déc. 1949"
+    voix: "Thomas Isidore Noël Sankara naît le 21 décembre 1949 à Yako, en Haute-Volta, une colonie française d'Afrique de l'Ouest, devenue aujourd'hui le Burkina Faso."
+  - voix: "Son père est un ancien combattant de l'armée française, devenu infirmier-gendarme. Sa mère vient d'un milieu modeste. Thomas grandit dans une famille nombreuse."
+    photo: sankara-1984
+  - voix: "Élève brillant, il étudie au lycée Ouezzin Coulibaly de Bobo-Dioulasso, puis entre au Prytanée militaire du Kadiogo, à Ouagadougou. Il y passe son baccalauréat."
+  - date: "Madagascar"
+    voix: "Il poursuit sa formation d'officier à l'étranger : d'abord au Cameroun, puis à l'Académie militaire d'Antsirabe, à Madagascar. Il y étudie aussi les sciences politiques, l'économie et l'agriculture."
+  - date: "1972"
+    voix: "En 1972, il assiste à Madagascar à une révolte populaire qui fait tomber le régime du président Philibert Tsiranana. Cet événement le marque profondément."
+  - voix: "Rentré au pays en 1973 comme sous-lieutenant, il forme les jeunes recrues. Une phrase lui est attribuée : sans formation politique patriotique, un militaire n'est qu'un criminel en puissance."
+    photo: sankara-portrait
+
+  # --- L'officier
+  - chapitre: "L'officier politique"
+    date: "1976"
+    voix: "En 1974, il se fait remarquer lors d'un premier conflit frontalier avec le Mali. En 1976, il prend le commandement du centre d'entraînement commando de Pô, au sud du pays."
+  - voix: "La même année, lors d'un stage au Maroc, il se lie avec un autre officier, Blaise Compaoré. Ensemble, ils fondent un groupe clandestin d'officiers de gauche. Compaoré deviendra son meilleur ami, son frère d'armes."
+    photo: sankara-1984
+  - date: "Septembre 1981"
+    voix: "En septembre 1981, le régime militaire du colonel Saye Zerbo le nomme secrétaire d'État à l'Information."
+  - grand: "« Malheur à ceux qui bâillonnent le peuple ! »"
+    haut: "Thomas Sankara, 21 avril 1982"
+    sans_sous_titres: true
+    voix: "Mais le 21 avril 1982, quand le gouvernement supprime le droit de grève, il démissionne, en direct à la télévision, avec cette phrase : malheur à ceux qui bâillonnent le peuple."
+  - date: "Janvier 1983"
+    voix: "En novembre 1982, un nouveau coup d'État porte au pouvoir Jean-Baptiste Ouédraogo. En janvier 1983, Sankara devient Premier ministre."
+  - voix: "Ses discours enflamment la jeunesse. Lorsque le peuple se met debout, lance-t-il, l'impérialisme tremble. En avril 1983, il invite à Ouagadougou le dirigeant libyen Mouammar Kadhafi."
+    photo: sankara-harlem
+  - date: "17 mai 1983"
+    voix: "Le 17 mai 1983, il est limogé et placé en résidence surveillée. Certains y voient la pression de la France, inquiète de ses positions."
+
+  # --- La prise du pouvoir
+  - chapitre: "La prise du pouvoir"
+    date: "4 août 1983"
+    voix: "Le 4 août 1983, les commandos de Pô, menés par Blaise Compaoré, marchent sur Ouagadougou. Le régime tombe. Thomas Sankara prend la tête du Conseil national de la révolution. Il a trente-trois ans."
+  - voix: "Le 2 octobre 1983, à la radio, il présente le programme de la révolution, qu'il qualifie de démocratique et populaire."
+    photo: sankara-portrait
+
+  # --- La révolution
+  - chapitre: "La révolution"
+    date: "4 août 1984"
+    voix: "Pour le premier anniversaire, le 4 août 1984, la Haute-Volta change de nom. Elle devient le Burkina Faso : en mooré et en dioula, le pays des hommes intègres."
+  - voix: "Dans chaque quartier et chaque village, des Comités de défense de la révolution sont créés, sur le modèle cubain. Ils prennent la place des pouvoirs des chefs traditionnels."
+    photo: sankara-1984
+  - voix: "Le train de vie de l'État est réduit. Les ministres roulent en Renault 5, une petite voiture bon marché. Les salaires des fonctionnaires sont ponctionnés de cinq à douze pour cent."
+  - voix: "Il veut que le pays vive de ce qu'il produit. L'importation de fruits et légumes est interdite. Le Faso dan fani, le pagne tissé au Burkina, est encouragé."
+    photo: sankara-harlem
+  - date: "1986"
+    voix: "Le gouvernement se fixe un objectif : deux repas et dix litres d'eau par jour pour chaque habitant. Il affirme l'avoir atteint en 1986."
+  - date: "Avril 1985"
+    voix: "En avril 1985, il lance les trois luttes, pour protéger l'environnement : contre les coupes de bois abusives, contre les feux de brousse, et contre la divagation des animaux."
+  - grand: "Les femmes au cœur de la révolution"
+    sans_sous_titres: true
+    voix: "Les droits des femmes sont au cœur de son discours."
+  - voix: "L'excision est interdite. La dot et le lévirat, qui obligeait une veuve à épouser le frère de son mari, sont supprimés. Un âge légal du mariage est fixé. Il tente aussi de combattre la polygamie."
+    photo: sankara-portrait
+  - voix: "Un jour, il demande même aux hommes d'aller faire le marché à la place des femmes, pour qu'ils comprennent leur quotidien."
+
+  # --- Sur la scène mondiale
+  - chapitre: "Sur la scène mondiale"
+    date: "4 oct. 1984"
+    voix: "Le 4 octobre 1984, à New York, il parle devant l'Assemblée générale des Nations unies. Il dénonce le soutien des États-Unis à l'Afrique du Sud de l'apartheid, l'invasion de la Grenade, et réclame la fin du droit de veto des grandes puissances."
+    photo: sankara-harlem
+  - voix: "Il se rapproche de Cuba : à partir de 1986, environ six cents jeunes Burkinabè y sont envoyés. Avec la France, les relations se tendent. Entre 1983 et 1985, l'aide française baisse de quatre-vingts pour cent."
+  - date: "17 nov. 1986"
+    voix: "Le 17 novembre 1986, le président français François Mitterrand fait escale à Ouagadougou. Au dîner officiel, Sankara prend la parole."
+  - grand: "« La France si belle et si propre »"
+    haut: "Thomas Sankara, 17 novembre 1986"
+    sans_sous_titres: true
+    voix: "Devant son invité, il lance : nous n'avons pas compris comment des bandits, comme Jonas Savimbi, des tueurs comme Pieter Botha, ont eu le droit de parcourir la France si belle et si propre. Ils l'ont tachée de leurs mains et de leurs pieds couverts de sang."
+  - voix: "Pieter Botha est alors le président de l'Afrique du Sud de l'apartheid. Jonas Savimbi, le chef d'une rébellion armée en Angola, soutenue par l'Afrique du Sud."
+  - grand: "« Un homme un peu dérangeant »"
+    haut: "François Mitterrand, 17 novembre 1986"
+    sans_sous_titres: true
+    voix: "Mitterrand lui répond : c'est un homme un peu dérangeant, le président Sankara. Avec lui, il n'est pas facile de dormir en paix : il ne vous laisse pas la conscience tranquille. J'admire ses qualités, ajoute-t-il, mais il tranche trop. À mon avis, il va plus loin qu'il ne faut."
+
+  # --- La face sombre
+  - chapitre: "La face sombre"
+    grand: "La révolution a aussi sa face sombre."
+    sans_sous_titres: true
+    voix: "Mais la révolution a aussi sa face sombre."
+  - voix: "Peu après la prise du pouvoir, sept hommes accusés de complot sont fusillés. C'est la première fois qu'une peine de mort est exécutée dans l'histoire du pays."
+  - voix: "Les Comités de défense de la révolution sont accusés d'abus. Leurs détracteurs les décrivent comme une milice qui fait régner la terreur dans certains quartiers. L'imprimerie d'un journal indépendant, L'Observateur, est incendiée."
+    photo: sankara-1987
+  - date: "25 déc. 1985"
+    voix: "Le 25 décembre 1985, une guerre éclate avec le Mali, pour une bande de territoire disputée à la frontière, la bande d'Agacher. Elle dure cinq jours. L'affaire est portée devant la Cour internationale de justice, qui partage la zone entre les deux pays en 1986."
+
+  # --- La dette
+  - chapitre: "Le discours sur la dette"
+    date: "29 juillet 1987"
+    voix: "Le 29 juillet 1987, à Addis-Abeba, au sommet de l'Organisation de l'unité africaine, Sankara prononce l'un de ses discours les plus célèbres : sur la dette des pays africains."
+  - voix: "Pour lui, la dette prend ses origines dans la colonisation. Et il ajoute : la dette ne peut pas être remboursée, parce que d'abord, si nous ne payons pas, nos bailleurs de fonds ne mourront pas."
+    photo: sankara-1987
+  - grand: "« Je ne serai pas là à la prochaine conférence »"
+    haut: "Thomas Sankara, 29 juillet 1987"
+    sans_sous_titres: true
+    voix: "Il appelle à un front uni contre la dette. Et il prévient : si le Burkina Faso tout seul refuse de payer la dette, je ne serai pas là à la prochaine conférence."
+
+  # --- L'assassinat
+  - chapitre: "15 octobre 1987"
+    date: "15 oct. 1987"
+    voix: "Moins de trois mois plus tard, le 15 octobre 1987, en fin d'après-midi, Thomas Sankara est en réunion au Conseil de l'Entente, à Ouagadougou."
+  - voix: "Un commando ouvre le feu. Selon un survivant, Sankara sort en disant : ne bougez pas, c'est de moi qu'ils ont besoin."
+  - voix: "Thomas Sankara est tué, avec douze autres personnes : des membres de son cabinet, des gardes, un gendarme, et son chauffeur."
+    photo: sankara-memorial
+  - voix: "Le soir même, à la radio, un communiqué annonce la fin du Conseil national de la révolution. Blaise Compaoré, son ami et frère d'armes, prend le pouvoir."
+  - voix: "Sankara est enterré à la hâte, au cimetière de Dagnoën, à Ouagadougou. Son certificat de décès, publié quelques jours plus tard, indique qu'il est mort de mort naturelle."
+  - voix: "Blaise Compaoré gouvernera le Burkina Faso pendant vingt-sept ans, jusqu'à son renversement en 2014."
+
+  # --- La justice
+  - chapitre: "Le procès"
+    date: "2015"
+    voix: "En 2015, après la chute de Compaoré, la justice burkinabè rouvre le dossier. Les restes de Sankara et de ses compagnons sont exhumés pour l'enquête. Un mandat d'arrêt est lancé contre Blaise Compaoré, réfugié en Côte d'Ivoire."
+  - date: "11 oct. 2021"
+    voix: "Le 11 octobre 2021, plus de trente-quatre ans après les faits, le procès s'ouvre devant le tribunal militaire de Ouagadougou. Il dure six mois."
+  - date: "6 avril 2022"
+    voix: "Le 6 avril 2022, le verdict tombe. Blaise Compaoré est condamné par contumace à la prison à perpétuité, pour complicité d'assassinat et atteinte à la sûreté de l'État."
+  - voix: "Hyacinthe Kafando, présenté comme le chef du commando, et le général Gilbert Diendéré reçoivent la même peine. Les juges vont au-delà des réquisitions du parquet."
+    photo: sankara-graffiti
+
+  # --- La mémoire
+  - chapitre: "La mémoire"
+    haut: "Mémorial Thomas-Sankara, Ouagadougou"
+    photo: sankara-memorial
+    voix: "Le 23 février 2023, Thomas Sankara et ses douze compagnons sont inhumés au Conseil de l'Entente, là même où ils ont été tués. Sa famille avait désapprouvé le choix de ce lieu."
+  - date: "17 mai 2025"
+    voix: "Le 17 mai 2025, un mausolée y est inauguré en leur mémoire."
+  - voix: "Aujourd'hui, ses discours circulent sur les réseaux sociaux, et son visage s'affiche sur les murs, du Burkina Faso jusqu'en France. Pour une partie de la jeunesse africaine, il est devenu une icône. On l'appelle souvent le Che africain."
+    photo: sankara-graffiti
+  - voix: "Ses admirateurs retiennent son intégrité, son refus de la corruption, son combat pour la dignité de l'Afrique. Ses critiques rappellent qu'il était arrivé au pouvoir par un coup d'État, et que son régime a aussi réprimé."
+    photo: sankara-portrait
+  - grand: "Thomas Sankara, 1949-1987"
+    sans_sous_titres: true
+    photo: sankara-1987
+    voix: "Thomas Sankara n'a gouverné que quatre ans. Mais près de quarante ans après sa mort, il fait toujours débat, et il inspire toujours."
+  - grand: "Abonnez-vous pour la prochaine histoire"
+    sans_sous_titres: true
+    voix: "C'était Askan Histoires. Si ce film vous a plu, abonnez-vous, et dites-nous en commentaire quelle histoire africaine vous voulez découvrir."

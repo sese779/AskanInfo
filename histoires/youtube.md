@@ -244,3 +244,43 @@ Voix de synthèse. Askan Histoires, par AskanInfo.
 
 #PatriceLumumba #Congo #RDC #Afrique #Histoire #AskanHistoires #AskanInfo
 ```
+
+---
+
+## Thomas Sankara : l'histoire complète (film long, 9 min)
+
+**Titre :** Thomas Sankara : l'histoire complète du capitaine du Burkina Faso | Askan Histoires
+
+```
+De Yako à Ouagadougou, du jeune officier au président de 33 ans : la révolution du Burkina Faso, le face-à-face avec Mitterrand, le discours sur la dette, la face sombre du régime, l'assassinat du 15 octobre 1987, le procès de 2022 et la mémoire de Thomas Sankara. Un film d'Askan Histoires, à partir des faits.
+
+Chapitres :
+0:00 Introduction
+0:26 Enfance et formation
+1:30 L'officier politique
+2:44 La prise du pouvoir
+3:06 La révolution
+4:29 Sur la scène mondiale
+5:48 La face sombre
+6:29 Le discours sur la dette
+6:59 15 octobre 1987
+7:52 Le procès
+8:35 La mémoire
+
+Sources :
+- Wikipédia, « Thomas Sankara » ; Encyclopædia Britannica ; Encyclopædia Universalis
+- Discours de Thomas Sankara devant François Mitterrand, 17 novembre 1986 (La Nouvelle Tribune) ; allocution de François Mitterrand (Élysée)
+- Discours sur la dette, Addis-Abeba, 29 juillet 1987 (Burkina24, thomassankara.net)
+- Cour internationale de justice, ordonnance du 10 janvier 1986
+- Al Jazeera, Burkina24, Le360, Hespress (procès, 2022) ; Burkina24, AllAfrica, Koaci (2023) ; APA (2025)
+
+Photos (Wikimedia Commons) :
+- Sam Manuel et Ernest Harsch, The Militant (domaine public)
+- CIA (domaine public)
+- Lamine Traoré, Voice of America (domaine public)
+- EKokou (CC BY-SA 4.0)
+
+Voix de synthèse. Askan Histoires, par AskanInfo.
+
+#ThomasSankara #BurkinaFaso #Afrique #Histoire #Documentaire #AskanHistoires #AskanInfo
+```
