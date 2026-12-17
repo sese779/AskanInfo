@@ -1,5 +1,634 @@
 [
  {
+  "id": "48550d4eff13",
+  "titre": "États-Unis-Afrique : l’imprévisibilité de l’administration Trump met le continent sous pression",
+  "lien": "https://www.jeuneafrique.com/1869460/economie-entreprises/etats-unis-afrique-limprevisibilite-de-ladministration-trump-met-le-continent-sous-pression/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-10T14:06:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le sommet d’affaires États-Unis-Afrique, qui vient de se tenir à Maurice, a pointé les limites de l’Agoa, accord clé entre le continent et Washington reconduit pour deux ans seulement. Pour remédier au manque de visibilité, les exportateurs africains plaident pour l’adoption d’un cadre commercial…"
+ },
+ {
+  "id": "8bc9df36de67",
+  "titre": "Un Palestinien de Cisjordanie reconnu officiellement sous le statut de réfugié par une juridiction française",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/10/un-palestinien-de-cisjordanie-reconnu-officiellement-sous-le-statut-de-refugie-par-une-juridiction-francaise_6820331_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T14:04:43+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Selon la Cour nationale du droit d’asile, plusieurs éléments permettent de dire que l’homme « peut craindre d’être personnellement persécuté du fait de sa nationalité palestinienne en cas de retour en Cisjordanie », comme la destruction de sa maison familiale et la mort de son cousin, tué par…"
+ },
+ {
+  "id": "3b453e10c085",
+  "titre": "Rapprochement UE-Sahel : trois ONG appellent à ne pas oublier les droits humains",
+  "lien": "https://www.jeuneafrique.com/1869945/politique/rapprochement-ue-sahel-trois-ong-appellent-a-ne-pas-oublier-les-droits-humains/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-10T14:03:07+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Interrogée sur une éventuelle reprise de la coopération avec les pays de l’Alliance des États du Sahel, la cheffe de la diplomatie européenne a plaidé mardi pour une « approche sur mesure », en argumentant qu’en l’absence de dialogue, « le vide sera comblé par quelqu’un d’autre »."
+ },
+ {
+  "id": "77689c90d3f8",
+  "titre": "IA: nouveau nerf de la guerre ?",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/on-va-plus-loin/20261210-ia-nouveau-nerf-de-la-guerre",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-10T14:02:55+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que les cyberattaques contre les services de renseignement se multiplient, la Chine expose fièrement ses soldats humanoïdes rendus autonomes par intelligence artificielle. Une guerre contre l'homme mais sans l'homme ? On va plus loin avec Anne Corpet et Zyad Limam.",
+  "categories": [
+   "On va plus loin"
+  ]
+ },
+ {
+  "id": "d9c2bcaea809",
+  "titre": "Mondial U17 : Le Sénégal résiste à l’Espagne et rejoint les vestiaires sur un score vierge (0-0)",
+  "lien": "https://senego.com/mondial-u17-le-senegal-resiste-a-lespagne-et-rejoint-les-vestiaires-sur-un-score-vierge-0-0_2033508.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-10T14:01:49+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les Lionceaux du Sénégal tiennent bon face à l’Espagne. À la pause de cette demi-finale de la Coupe du monde U17, les deux équipes sont à égalité (0-0), au terme d’une première période marquée par la domination espagnole et une belle résistance défensive sénégalaise. Comme attendu, la Roja…",
+  "categories": [
+   "Actualités",
+   "Football",
+   "Sénégal",
+   "sport",
+   "Vedette"
+  ]
+ },
+ {
+  "id": "4bb48a91cd5b",
+  "titre": "Corruption au Sénégal : Moustapha Ka révèle que le pays reste sous les 50 points depuis 28 ans",
+  "lien": "https://www.xibaaru.sn/corruption-au-senegal-moustapha-ka-revele-que-le-pays-reste-sous-les-50-points-depuis-28-ans/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-10T14:00:33+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Sénégal peine toujours à sortir de la zone rouge de l’Indice de perception de la corruption (IPC). Le président de l’Office national de lutte contre la corruption (OFNAC), Moustapha Ka, a…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "02a9c2d2eea6",
+  "titre": "Au Maroc, la chute de Jonathan Harroch, l’ancien « roi du fitness », condamné pour traite d’êtres humains",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/12/10/au-maroc-la-chute-de-jonathan-harroch-l-ancien-roi-du-fitness-condamne-pour-traite-d-etres-humains_6820330_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-10T14:00:09+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Poursuivi pour traite d’êtres humains, attentat à la pudeur avec violence, ou encore incitation à la débauche, l’homme d’affaires franco-marocain, visage des salles de sport low cost City Club, a écopé de neuf ans de prison ferme en première instance."
+ },
+ {
+  "id": "a724e69b1efd",
+  "titre": "La Hongrie instaure un impôt sur la fortune et tente un rééquilibrage fiscal, après des années de violence sociale sous Orban",
+  "lien": "https://www.lemonde.fr/economie/article/2026/12/10/la-hongrie-instaure-un-impot-sur-la-fortune-et-tente-un-reequilibrage-fiscal-apres-des-annees-de-violence-sociale-sous-orban_6820329_3234.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T14:00:06+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le projet de taxation des grandes fortunes porté par l’économiste français Gabriel Zucman trouve un écho inattendu dans la Hongrie du conservateur Péter Magyar. La mesure vise à corriger les déséquilibres d’un système fiscal particulièrement favorable aux plus aisés."
+ },
+ {
+  "id": "885ce5599007",
+  "titre": "Mondial U17 : le Sénégal tient l’Espagne en échec (0-0) à la pause",
+  "lien": "https://senego.com/mondial-u17-le-senegal-tient-lespagne-en-echec-0-0-a-la-pause_2033511.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-10T14:00:03+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À la pause de la demi-finale du Mondial U17, le Sénégal et l’Espagne sont à 0-0. Les Lionceaux défendent beaucoup et peinent à créer le danger.",
+  "categories": [
+   "Football",
+   "Sports",
+   "Baba Camara",
+   "Espagne",
+   "Lamine Sané"
+  ]
+ },
+ {
+  "id": "366122f08437",
+  "titre": "EN DIRECT, Israël : Gadi Eisenkot va-t-il succéder à Benyamin Nétanyahou ? Suivez le vote de confiance à la Knesset",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-israel-gadi-eisenkot-va-t-il-succeder-a-benyamin-netanyahou-suivez-le-vote-de-confiance-a-la-knesset_6820328_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T14:00:03+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Gadi Eisenkot, ex-chef d’état-major âgé de 66 ans, souhaite mettre en place un « gouvernement d’urgence » minoritaire pour remplacer celui du premier ministre sortant, Benyamin Nétanyahou, qui a cumulé dix-neuf ans à la tête de l’exécutif."
+ },
+ {
+  "id": "1091a7f5b8ca",
+  "titre": "Après dix ans d’atermoiements, l’Union européenne se dote d’un « espace Schengen militaire »",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/10/apres-dix-ans-d-atermoiements-l-union-europeenne-se-dote-d-un-espace-schengen-militaire_6820327_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-10T13:58:59+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Poussés à réagir par la guerre en Ukraine, les Etats membres et le Parlement européen se sont entendus, jeudi 10 décembre, sur un règlement facilitant le transfert de troupes et d’équipements militaires à travers le territoire européen. Une vieille demande de l’Etat-major de l’Alliance atlantique…"
+ },
+ {
+  "id": "8984b21fa1e2",
+  "titre": "Allemagne: l'AfD s'empare de la Saxe-Anhalt",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/on-va-plus-loin/20261210-allemagne-l-afd-s-empare-de-la-saxe-anhalt",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-10T13:53:51+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour la première fois depuis la seconde guerre mondiale, l'extreme-droite parvient à se hisser à des responsabilités exécutives en Allemagne, dans le land de Saxe-Anhalt. On va plus loin avec Anne Corpet et Christian Makarian.",
+  "categories": [
+   "On va plus loin"
+  ]
+ },
+ {
+  "id": "d1bc297e761d",
+  "titre": "Au Liban, le gouvernement forcé de reporter une réunion à cause de manifestations du Hezbollah",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261210-liban-gouvernement-forc%C3%A9-reporter-r%C3%A9union-%C3%A0-cause-manifestations-hezbollah",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-10T13:52:25+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Liban, le gouvernement a annoncé avoir dû reporter une réunion jeudi, des partisans du Hezbollah bloquant les accès au siège de la présidence du Conseil dans le centre de Beyrouth.",
+  "categories": [
+   "Moyen-Orient"
+  ]
+ },
+ {
+  "id": "1b448e570654",
+  "titre": "Mondial U17 – Espagne-Sénégal : les Lionceaux tiennent tête à la Roja à la pause (0-0)",
+  "lien": "https://wiwsport.com/2026/12/10/mondial-u17-espagne-senegal-les-lionceaux-tiennent-tete-a-la-roja-a-la-pause-0-0/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-10T13:50:37+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Le Sénégal et l’Espagne se neutralisent à la mi-temps (0-0), ce jeudi, en demi-finale de la Coupe du monde U17. Dominés dans le jeu, les Lionceaux ont surtout dû défendre face aux nombreuses offensives espagnoles. Solides derrière, les hommes de Lamine Sané ont toutefois peiné à se…",
+  "categories": [
+   "Coupe du monde",
+   "Equipe nationale Football",
+   "Football",
+   "U-17"
+  ]
+ },
+ {
+  "id": "95e3dbac4949",
+  "titre": "Saël signe son retour avec « Rain of Love », une pluie d'amour aux sonorités envoûtantes",
+  "lien": "https://www.seneweb.com/fr/news/Culture/sael-signe-son-retour-avec-rain-of-love-une-pluie-damour-aux-sonorites-envoutantes_n_999006051.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-10T13:50:21+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La scène musicale accueille une nouvelle proposition artistique de la star Saël"
+ },
+ {
+  "id": "2da47e4ea138",
+  "titre": "COUPS ET BLESSURES PRÉSUMÉS : Pokola Baldé libéré, retour à la BR aujourd’hui",
+  "lien": "https://www.enqueteplus.com/content/coups-et-blessures-pr%C3%A9sum%C3%A9s-pokola-bald%C3%A9-lib%C3%A9r%C3%A9-retour-%C3%A0-la-br-aujourd%E2%80%99hui",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-10T13:49:42+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "COUPS ET BLESSURES PRÉSUMÉS Pokola Baldé libéré, retour à la BR aujourd’hui Entendu hier par la brigade de recherches de la gendarmerie de Keur Massar pour des faits présumés de coups et blessures volontaires, le lutteur Pokola Baldé a été libéré tard dans la nuit. Il est toutefois attendu à…"
+ },
+ {
+  "id": "49e78ab1da4e",
+  "titre": "Tchad: l'ancien directeur de la lutte contre la corruption revient sur la raison de son limogeage",
+  "lien": "https://www.rfi.fr/fr/afrique/20261210-tchad-l-ancien-directeur-de-la-lutte-contre-la-corruption-revient-sur-la-raison-de-son-limogeage",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-10T13:49:39+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien directeur de l’Agence indépendante de lutte contre la corruption, Ousmane Abderamane Djougourou, accuse le président Mahamat Idriss Déby d’avoir interféré dans une enquête avec l’aide des services de renseignement. Des accusations balayées d’un revers de la main par le gouvernement.",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "fbc8660c58aa",
+  "titre": "Marine Le Pen: l'onction de Giorgia Meloni",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/on-va-plus-loin/20261210-marine-le-pen-l-onction-de-giorgia-meloni",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-10T13:47:19+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "A la veille d'une année électorale en France et en Italie, Marine Le Pen vient à Rome recevoir le soutien de Giorgia Meloni. On va plus loin avec Anne Corpet, Marc Semo et Richard Werly.",
+  "categories": [
+   "On va plus loin"
+  ]
+ },
+ {
+  "id": "53af524ace61",
+  "titre": "Pape Djibril Fall rencontre les familles des 175 disparus, réclame la lumière sur Chérif Diène",
+  "lien": "https://senego.com/pape-djibril-fall-rencontre-les-familles-des-175-disparus-reclame-la-lumiere-sur-cherif-diene_2033505.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-10T13:46:48+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Yoff, le député Pape Djibril Fall a présenté ses condoléances à la famille de Chérif Diène et rencontré les proches des 175 personnes portées disparues en mer.",
+  "categories": [
+   "Dakar",
+   "Politique",
+   "Sénégal",
+   "Société",
+   "Chérif Diene"
+  ]
+ },
+ {
+  "id": "ee03851622fa",
+  "titre": "​Kédougou : Oriole Resources et Managem lancent une campagne de 43 500 mètres de forage à Senala",
+  "lien": "https://www.pressafrik.com/​Kedougou-Oriole-Resources-et-Managem-lancent-une-campagne-de-43-500-metres-de-forage-a-Senala_a315850.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-10T13:45:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La société minière Oriole Resources et son partenaire Managem on... www.pressafrik.com",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "33f79fa55cdc",
+  "titre": "Bargny menacée de disparition : Le Khalife général des Tidianes interpelle directement Diomaye Faye",
+  "lien": "https://senego.com/bargny-menacee-de-disparition-le-khalife-general-des-tidianes-interpelle-directement-diomaye-faye_2033499.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-10T13:44:57+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Face à l’avancée inquiétante de l’érosion côtière qui menace Bargny, le Khalife général des Tidianes, Serigne Babacar Sy, lance un appel pressant aux autorités étatiques. « Il est le président de tous les Sénégalais » : le rappel solennel du Khalife des Tidianes à Diomaye. Préoccupé par la…",
+  "categories": [
+   "Actualités",
+   "Religion",
+   "Sénégal",
+   "Société",
+   "Bargny"
+  ]
+ },
+ {
+  "id": "dc1fbb228875",
+  "titre": "Nécrologie : La presse en deuil, le Doyen Sidy Dieng est décédé",
+  "lien": "https://www.senenews.com/actualites/necrologie-la-presse-en-deuil-le-doyen-sidy-dieng-est-decede_609145.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-10T13:44:34+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La presse sénégalaise est en deuil. Le journaliste Sidy Dieng, doyen de la presse locale à Thiès, a été rappelé à Dieu ce jeudi 10 décembre 2023. Il est décédé au district sanitaire du 10e, à Thiès. La nouvelle de sa disparition plonge dans la tristesse sa famille, ses proches et ses confrères.…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "sidy dieng"
+  ]
+ },
+ {
+  "id": "a3f5e283fd29",
+  "titre": "« La Casamance a reçu une enveloppe de 350.000.000 Fcfa, pour la réalisation de 25 chantiers », selon Moussa Bala Fofana",
+  "lien": "https://lesoleil.sn/actualites/la-casamance-a-recu-une-enveloppe-de-350-000-000-fcfa-pour-la-realisation-de-25-chantiers-selon-moussa-bala-fofana/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-10T13:40:51+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministre de l’Urbanisme, des Collectivités territoriales et de l’Aménagement du territoire a procédé à une visite de chantier dans la région de Sédhiou. Moussa Bala Fofana a salué la bonne exécution des travaux. Il a réitéré la disponibilité de l’État à accompagner les collectivités…",
+  "categories": [
+   "Actualités",
+   "Régions"
+  ]
+ },
+ {
+  "id": "b87f169a34c3",
+  "titre": "DG de l’ONAS, Séni Diène : « Nous devons maintenant prendre en compte l’aléa climatique dans la construction des ouvrages d’eaux pluviales »",
+  "lien": "https://www.seneweb.com/fr/news/Societe/dg-de-lonas-seni-diene-nous-devons-maintenant-prendre-en-compte-lalea-climatique-dans-la-construction-des-ouvrages-deaux-pluviales_n_999006050.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-10T13:39:46+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La construction des ouvrages résilients aux conséquences des changements climatiques est de plus en plus posée"
+ },
+ {
+  "id": "3c6a13bcb926",
+  "titre": "Thiès : décès du journaliste Sidy Dieng, doyen de la presse locale",
+  "lien": "https://www.dakaractu.com/Thies-deces-du-journaliste-Sidy-Dieng-doyen-de-la-presse-locale_a279023.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-10T13:34:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Nous venons d’apprendre avec tristesse le rappel à Dieu du journaliste Sidy Dieng, doyen de la presse locale. Notre confrère était correspondant du quotidien Walf Quotidien dans les localités de Thiès et de Tivaouane. Le décès est survenu ce jeudi 10 décembre 2026 au district sanitaire du 10e à…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "1f94614913ba",
+  "titre": "Bambey : Un grand-père de 16 petits-fils condamné à 45 jours de prison ferme pour détention de chanvre indien",
+  "lien": "https://www.senenews.com/actualites/bambey-un-grand-pere-de-16-petits-fils-condamne-a-45-jours-de-prison-ferme-pour-detention-de-chanvre-indien_609143.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-10T13:33:51+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En plein marché hebdomadaire de Bambey, le 26 octobre dernier, les gendarmes ont interpellé S. Diop après l'avoir vu tenter de s'éloigner à leur vue. La fouille a permis de découvrir six cornets de chanvre indien dissimulés dans un sachet bleu, dans la poche de son pantalon, rapporte L'Observateur.…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "chanvre indien"
+  ]
+ },
+ {
+  "id": "807107f21962",
+  "titre": "800 kilomètres à pied pour dire stop au racisme",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier/20261210-800-kilom%C3%A8tres-%C3%A0-pied-pour-dire-stop-au-racisme",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-10T13:33:34+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Que veut dire marcher pour l'égalité en 2026 ? Depuis le 23 novembre, des marcheurs relient Marseille à Trappes et La Verrière, deux villes frappées par un attentat raciste meurtrier. Ils ont parcouru près de 300 kilomètres à pied, à la rencontre des habitants.",
+  "categories": [
+   "Pas 2 Quartier"
+  ]
+ },
+ {
+  "id": "37b597ba0f1b",
+  "titre": "Élevage : le collectif interpelle Diomaye Faye sur l’annulation du PNDIES-1",
+  "lien": "https://senego.com/elevage-le-collectif-interpelle-diomaye-faye-sur-lannulation-du-pndies-1_2033501.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-10T13:33:21+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le collectif des acteurs de l’élevage interpelle Bassirou Diomaye Faye et réclame le rétablissement des financements du PNDIES-1, dont dépendraient des milliers de ménages.",
+  "categories": [
+   "Agriculture",
+   "Économie",
+   "Sénégal",
+   "Société",
+   "Bassirou diomaye Faye"
+  ]
+ },
+ {
+  "id": "343a1378b58c",
+  "titre": "Premier League : Le coach de Nicolas Jackson et Ibrahima Mbaye prolonge avec Aston Villa",
+  "lien": "https://www.seneweb.com/fr/news/Sport/premier-league-le-coach-de-nicolas-jackson-et-ibrahima-mbaye-prolonge-avec-aston-villa_n_999006049.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-10T13:31:04+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Aston Villa mise sur la continuité"
+ },
+ {
+  "id": "8eee55741d13",
+  "titre": "Israël : le programme d’Eisenkot soumis au vote de la Knesset",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-le-programme-d-eisenkot-soumis-au-vote-de-la-knesset",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-10T13:30:51+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Gadi Eisenkot a présenté les grandes lignes du programme de coalition qu’il souhaite mettre en œuvre en Israël : commission d’enquête sur le 7-Octobre, réforme de la loi sur l’État-nation, élargissement du service militaire aux ultraorthodoxes et limitation du nombre de mandats du Premier ministre.…"
+ },
+ {
+  "id": "017b93bacbd1",
+  "titre": "Crise migratoire à Ceuta : l'Espagne suspecte une partie du gouvernement marocain d'être impliquée",
+  "lien": "https://www.france24.com/fr/afrique/20261210-crise-migratpoire-ceuta-espagne-suspecte-partie-gouvernement-marocain-impliqu%C3%A9",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-10T13:29:10+00:00",
+  "rubrique": "Afrique",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un rapport de la police espagnole affirme qu'\"une partie du gouvernement marocain aurait délibérément provoqué ou exploité la crise\" de cet été à Ceuta, durant laquelle plus de 70 000 migrants étaient entrés de force dans cette enclave espagnole dans le nord du Maroc.",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
+  "id": "a6d830e4b7cb",
+  "titre": "En Casamance, une nouvelle machine pour accélérer le déminage",
+  "lien": "https://www.seneweb.com/fr/news/Societe/en-casamance-une-nouvelle-machine-pour-accelerer-le-deminage_n_999006048.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-10T13:25:06+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La fondation suisse Digger a remis à Humanité & Inclusion (HI) une machine télécommandée capable de traiter entre 300 et 700 m2/h, selon son fabricant"
+ },
+ {
+  "id": "9a3eb9f886bd",
+  "titre": "Le khalife général des Tidianes plaide pour des réponses aux drames migratoires et à la précarité des jeunes",
+  "lien": "https://www.seneplus.com/article/le-khalife-general-des-tidianes-plaide-pour-des-reponses-aux-drames-migratoires-et-la",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-10T13:21:40+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le khalife général des Tidianes plaide pour des réponses aux drames migratoires et à la précarité des jeunes Alioune Diatta Thu, 12/10/2026 - 13:21"
+ },
+ {
+  "id": "ded91fa4e22a",
+  "titre": "​Réduction de la fracture numérique : un programme de 144,8 millions de FCFA lancé pour la jeunesse",
+  "lien": "https://www.pressafrik.com/​Reduction-de-la-fracture-numerique-un-programme-de-1448-millions-de-FCFA-lance-pour-la-jeunesse_a315857.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-10T13:19:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Simplon Sénégal a officiellement lancé, ce jeudi à Dakar, le projet CONNECTA, un programm... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "5b9928a61c98",
+  "titre": "Comprendre le jeu des subventions énergetiques dans le contexte sénégalais et la pertinance d’un ajustement progressif",
+  "lien": "https://www.enqueteplus.com/content/comprendre-le-jeu-des-subventions-%C3%A9nergetiques-dans-le-contexte-s%C3%A9n%C3%A9galais-et-la-pertinance",
+  "source": "EnQuête",
+  "site_source": "https://www.enqueteplus.com",
+  "date": "2026-12-10T13:16:29+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Comprendre le jeu des subventions énergetiques dans le contexte sénégalais et la pertinance d’un ajustement progressif Le Gouvernement du Sénégal a acté un ajustement des prix des carburants depuis le samedi 15 août 2026. Ainsi, le Supercarburant est vendu à 990 FCFA le litre, soit 70 F CFA de plus…"
+ },
+ {
+  "id": "125a01a7c625",
+  "titre": "Entreprises sénégalaises : Les obstacles au changement d’échelle, le défi de l'initiative présidentielle",
+  "lien": "https://www.seneweb.com/fr/news/Societe/entreprises-senegalaises-les-obstacles-au-changement-dechelle-le-defi-de-linitiative-presidentielle_n_999006047.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-10T13:15:41+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Gouvernance, lourdeurs administratives, accès aux marchés, insuffisance de fournisseurs locaux et incertitudes réglementaires"
+ },
+ {
+  "id": "902b30b059f7",
+  "titre": "Mondial U17 – Demi-finale Sénégal-Espagne, Faire tomber la Roja et conquérir le monde",
+  "lien": "https://senego.com/mondial-u17-demi-finale-senegal-espagne-faire-tomber-la-roja-et-conquerir-le-monde_2033488.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-10T13:14:01+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les Lionceaux du Sénégal défient à l’instant l’Espagne, en demi-finale de la Coupe du monde U17 au Qatar. Après leur remontada contre le Mali, les Lionceaux visent la tête de la Roja. Après leur formidable qualification face au Mali, les hommes de Lamine Sané veulent poursuivre leur rêve et…",
+  "categories": [
+   "Actualités",
+   "Football",
+   "Sénégal",
+   "Sports",
+   "Vedette"
+  ]
+ },
+ {
+  "id": "37e4abeaf90a",
+  "titre": "Entretien avec… Matar Ndao, Directeur général de l’Agence nationale de l’état civil (Anec) : «Notre ambition est d’atteindre 100% de digitalisation des centres d’état civil»",
+  "lien": "https://lequotidien.sn/entretien-avec-matar-ndao-directeur-general-de-lagence-nationale-de-letat-civil-anec-notre-ambition-est-datteindre-100-de-digitalisation-des-centres-d/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-10T13:13:19+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Digitalisation, lutte contre la fraude documentaire, appréciation du pouvoir Diomaye Faye et migration irrégulière : le Directeur général de l’Agence nationale de l’état civil...",
+  "categories": [
+   "Actualités",
+   "Entretien avec..."
+  ]
+ },
+ {
+  "id": "e2aca50f6b74",
+  "titre": "À Niayes Thioker, Cheikh Sylla meurt après une chute du quatrième étage",
+  "lien": "https://senego.com/a-niayes-thioker-cheikh-sylla-meurt-apres-une-chute-du-quatrieme-etage_2033496.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-10T13:08:58+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Cheikh Sylla, 45 ans, est mort après une chute du quatrième étage à Niayes Thioker. Une enquête a été ouverte pour établir les circonstances du drame.",
+  "categories": [
+   "Dakar",
+   "Faits Divers",
+   "Sénégal",
+   "Cheikh Sylla",
+   "faits-divers"
+  ]
+ },
+ {
+  "id": "4bed20dd16bd",
+  "titre": "Casser les dissidents",
+  "lien": "https://lequotidien.sn/casser-les-dissidents/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-10T13:06:19+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le champ politique sénégalais n’est pas une école de vertu, on s’en rend compte tous les jours. Hier, deux députés ont perdu leur siège...",
+  "categories": [
+   "La tasse au quotidien"
+  ]
+ },
+ {
   "id": "0c917faead53",
   "titre": "Aminata Touré dénonce l’exclusion des députés et espère qu’un recours leur rendra leur mandat",
   "lien": "https://senego.com/aminata-toure-denonce-lexclusion-des-deputes-et-espere-quun-recours-leur-rendra-leur-mandat_2033493.html",
