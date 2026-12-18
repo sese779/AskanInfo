@@ -1,5 +1,60 @@
 [
  {
+  "id": "6ac9b19bbb90",
+  "titre": "Non-lieu en faveur de l'avocat Juan Branco, poursuivi pour viols (sources proches du dossier à l'AFP)",
+  "lien": "https://www.seneweb.com/fr/news/Justice/non-lieu-en-faveur-de-lavocat-juan-branco-poursuivi-pour-viols-sources-proches-du-dossier-a-lafp_n_999006183.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-11T17:58:09+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un non-lieu a été prononcé en faveur de l'avocat parisien Juan Branco, qui avait été mis en examen pour viols sur deux femmes et..."
+ },
+ {
+  "id": "41486d22aa62",
+  "titre": "Crise du logement : une bombe sociale prête à exploser ?",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/la-semaine-de-l-%C3%A9co/20261211-crise-du-logement-une-bombe-sociale-pr%C3%AAte-%C3%A0-exploser",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-11T17:57:58+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La crise du logement en Espagne a fortement contribué à la chute du gouvernement de Pedro Sanchez. Au Portugal aussi, des milliers de manifestants se sont mobilisés contre des prix de loyers devenus excessifs. En France, l'exécutif fait face à une crise d'une ampleur jugée inédite, alors que son…",
+  "categories": [
+   "La semaine de l’éco"
+  ]
+ },
+ {
+  "id": "5932dfdd0bda",
+  "titre": "Face à la Chine, l’Europe peine à faire entendre ses doléances, malgré ses efforts diplomatiques",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/11/face-a-la-chine-l-europe-peine-a-faire-entendre-ses-doleances-malgre-ses-efforts-diplomatiques_6820753_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-11T17:55:45+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En une semaine, le premier ministre polonais, Donald Tusk, et les chefs de la diplomatie allemand et français se sont rendus à Pékin pour plaider la cause européenne au sujet de la menace russe et de la pression des exportations chinoises sur l’industrie du Vieux Continent. Ils préparent aussi des…"
+ },
+ {
+  "id": "f01e983800b0",
+  "titre": "EN DIRECT, guerre en Ukraine : Donald Trump affirme que Vladimir Poutine a accepté des cessez-le-feu pour les fêtes",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-des-cessez-le-feu-pour-les-fetes_6818765_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-11T17:54:51+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Deux trêves dans les combats en Ukraine auraient lieu « du 31 décembre au 2 janvier, puis du 6 au 8 janvier, chaque cessez-le-feu commençant une minute après minuit », a écrit le président américain sur Truth Social."
+ },
+ {
   "id": "1e669722d037",
   "titre": "Aller simple pour Goma : en RDC, des prisonniers échangés par Kinshasa racontent leur calvaire",
   "lien": "https://www.jeuneafrique.com/1869589/politique/aller-simple-pour-goma-en-rdc-des-prisonniers-echanges-par-kinshasa-racontent-leur-calvaire/",
