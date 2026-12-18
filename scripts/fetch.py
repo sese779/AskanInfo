@@ -363,7 +363,10 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         for items in pool.map(lambda s: lire_source(s, config), sources):
             for i in items:
-                par_id.setdefault(i["id"], i)
+                ancien = par_id.setdefault(i["id"], i)
+                # article déjà dans le fil : on complète seulement sa photo si le flux en donne une
+                if ancien is not i and i.get("image") and not ancien.get("image"):
+                    ancien["image"] = i["image"]
 
     # (re)classement de tous les articles, pour profiter des mots-clés à jour
     for i in par_id.values():
