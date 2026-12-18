@@ -1,5 +1,26 @@
 [
  {
+  "id": "da1ee80a0238",
+  "titre": "Khadim Bèye et Abdou Sylla déférés devant le procureur à Diourbel",
+  "lien": "https://senego.com/khadim-beye-et-abdou-sylla-deferes-devant-le-procureur-a-diourbel_2036317.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-18T15:04:45+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Khadim Bèye et Abdou Sylla, deux militants de Kiiraay, ont été déférés au procureur de Diourbel après des échanges houleux et des accusations mutuelles sur TikTok.",
+  "categories": [
+   "Faits Divers",
+   "Justice",
+   "Sénégal",
+   "Abdou Sylla",
+   "Khadim Bèye"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp5mqd8ihx.jpg?r=1"
+ },
+ {
   "id": "1d0d5e6bbb67",
   "titre": "Incendie au FIDAK : le CICES maintient la poursuite de la 34e édition",
   "lien": "https://www.xibaaru.sn/incendie-au-fidak-le-cices-maintient-la-poursuite-de-la-34e-edition/",
@@ -35,6 +56,20 @@
    "Paroles de Femmes"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/famew-2.jpg?r=1"
+ },
+ {
+  "id": "f1910914ecaa",
+  "titre": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-18T15:00:08+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Si l’Union européenne a fermé le robinet des importations de pétrole et de gaz russes après l’invasion à grande échelle de l’Ukraine, la coopération dans le domaine du nucléaire a été maintenue. Faute d’alternative, l’Europe peine à se départir de sa dépendance au combustible produit en Russie.",
+  "image": "https://img.lemde.fr/2026/12/18/66/0/7839/3919/644/322/60/0/9059453_upload-1-6cilz0z5wq4k-afp-20260225-98wq99e-v1-highres-russiapoliticssciencetechnology.jpg"
  },
  {
   "id": "84dd8b2f39f9",
@@ -82074,58 +82109,5 @@
   "categories": [
    "Texto"
   ]
- },
- {
-  "id": "89afc22fe515",
-  "titre": "Lutte sénégalaise : les cachets des lutteurs désormais soumis à une taxe de 10 %",
-  "lien": "https://senego.com/lutte-senegalaise-les-cachets-des-lutteurs-desormais-soumis-a-une-taxe-de-10_2033895.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-11T15:05:35+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le monde de la lutte sénégalaise entre dans une nouvelle ère fiscale. Le projet de Code général des impôts (CGI), adopté en Conseil des ministres le jeudi 10 décembre 2026, prévoit une retenue à la source de 10 % sur les cachets des lutteurs professionnels. Invité de l’édition spéciale d’Evenprod…",
-  "categories": [
-   "Société",
-   "sport",
-   "Cachets",
-   "lutte sénégalaise",
-   "taxe"
-  ]
- },
- {
-  "id": "0803d013903a",
-  "titre": "« Lonely » : les enfants de Carlou D annoncent leur nouveau clip pour le 13 décembre",
-  "lien": "https://senego.com/lonely-les-enfants-de-carlou-d-annoncent-leur-nouveau-clip-pour-le-13-decembre_2033899.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-11T15:05:31+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Les enfants de Carlou D annoncent un nouveau clip de « Lonely », remix du titre d’Akon, prévu le 13 décembre. Le projet doit révéler une autre facette de leur créativité.",
-  "categories": [
-   "Culture",
-   "Divertissement",
-   "People",
-   "Birane",
-   "Carlou D"
-  ]
- },
- {
-  "id": "64c0dacf5974",
-  "titre": "Bastien Renouil, correspondant au Kenya, raconte ses années de reportage",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261211-bastien-renouil-correspondant-au-kenya-raconte-ses-ann%C3%A9es-de-reportage",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-11T15:05:30+00:00",
-  "rubrique": "Afrique",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À l’occasion des 20 ans de France 24, Bastien Renouil, correspondant au Kenya, revient sur ses années de reportage en Afrique de l’Est. Il raconte ses souvenirs de terrain, les événements marquants qu’il a couverts et les coulisses de son métier de correspondant."
  }
 ]
