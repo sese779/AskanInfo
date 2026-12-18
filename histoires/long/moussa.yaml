@@ -1,0 +1,102 @@
+titre: "Mansa Moussa : l'histoire complète"
+serie: "Mansa Moussa"
+format: "long YouTube"
+sources:
+  - "Wikipédia, « Mansa Moussa » et « Empire du Mali »"
+  - "World History Encyclopedia, « Mansa Moussa »"
+  - "BBC, « Is Mansa Musa the richest man who ever lived? »"
+  - "National Geographic Education, « Mansa Musa (Musa I of Mali) »"
+  - "Hérodote, « Une puissance mondiale à la fin du Moyen Âge »"
+  - "ADF Magazine, « Le pèlerinage de Mansa Moussa » (2023)"
+  - "Ancient Origins, vérification de l'affirmation des 400 milliards de dollars"
+  - "Patrick Boucheron et Elikia M'Bokolo, cités par Wikipédia"
+plans:
+  - chapitre: "Introduction"
+    grand: "L'homme le plus riche de l'histoire ? Vrai ou légende."
+    haut: "Mansa Moussa · l'histoire complète"
+    photo: atlas-moussa
+    sans_sous_titres: true
+    voix: "Sur les réseaux sociaux, on le présente comme l'homme le plus riche de toute l'histoire. Mais que sait-on vraiment de lui ? Voici l'histoire complète de Mansa Moussa, l'empereur du Mali."
+  - voix: "Une précision avant de commencer : tout ce que nous savons de lui vient de quelques sources écrites, souvent des décennies après sa mort, et de traditions orales. Les chiffres varient beaucoup. Nous vous dirons, à chaque fois, ce qui est sûr, et ce qui ne l'est pas."
+    photo: atlas-catalan
+
+  - chapitre: "L'empire du Mali"
+    date: "Vers 1235"
+    voix: "Au treizième siècle, en Afrique de l'Ouest, un chef mandingue, Soundiata Keïta, l'emporte vers 1235 à la bataille de Kirina. Il fonde l'empire du Mali."
+  - voix: "Le souverain porte le titre de mansa, qui veut dire roi, ou empereur. L'empire s'étend autour du fleuve Niger."
+    photo: atlas-catalan
+  - voix: "Sa capitale reste mystérieuse. On a longtemps parlé de Niani, en Guinée actuelle. Mais cette idée remonte surtout aux historiens de l'époque coloniale, dans les années 1920, et elle est aujourd'hui discutée."
+
+  - chapitre: "Un empereur inattendu"
+    date: "1312"
+    voix: "Vers 1312, Moussa monte sur le trône. Il est le dixième mansa du Mali. Selon l'historien arabe Ibn Khaldoun, son grand-père était un frère de Soundiata."
+  - voix: "Comment est-il arrivé au pouvoir ? Selon le récit qu'il aurait lui-même fait au Caire, son prédécesseur était parti explorer l'océan Atlantique, avec une flotte, et n'était jamais revenu."
+  - voix: "L'histoire est célèbre. Mais l'existence même de ce prédécesseur est fortement remise en question. Certains historiens pensent que Moussa a pu prendre le pouvoir autrement, et inventer ce récit."
+    photo: atlas-moussa
+
+  - chapitre: "La puissance de l'or"
+    voix: "Sous son règne, l'empire s'étend des montagnes du Fouta-Djalon, en Guinée, jusqu'à Gao, sur le fleuve Niger, en passant par les anciens territoires de l'empire du Ghana."
+    photo: atlas-catalan
+  - date: "L'or"
+    voix: "Sa richesse vient surtout de l'or. Le Mali en extrait de grandes quantités, estimées à trois ou quatre tonnes par an. On le surnomme seigneur des mines de Wangara."
+  - voix: "L'or traverse le Sahara à dos de chameau, vers l'Afrique du Nord et la Méditerranée. En échange arrivent notamment le sel, et des marchandises d'Afrique du Nord."
+
+  - chapitre: "Le pèlerinage de 1324"
+    date: "1324"
+    voix: "En 1324, Mansa Moussa part en pèlerinage à La Mecque, comme le demande l'islam à ceux qui le peuvent."
+  - voix: "Il voyage avec des milliers de personnes : soldats, serviteurs et esclaves. Les historiens donnent des chiffres de huit mille à quatorze mille, mais les sources ne sont pas d'accord."
+    photo: atlas-moussa
+  - voix: "Il emporte une énorme quantité d'or. Là encore, les chiffres varient : on parle de dix à douze tonnes. Aucun ne peut être vérifié."
+
+  - chapitre: "Le Caire"
+    date: "Juillet 1324"
+    voix: "En juillet 1324, la caravane arrive aux portes du Caire, capitale du sultanat mamelouk. Elle y séjourne trois mois."
+  - voix: "Devant le sultan, deux versions s'opposent. Dans l'une, Mansa Moussa est contraint de se prosterner. Dans l'autre, il refuse, et s'incline seulement devant Dieu."
+  - grand: "L'or perd de sa valeur"
+    sans_sous_titres: true
+    voix: "Il distribue et dépense tant d'or que, selon les chroniqueurs arabes, son cours baisse au Caire pendant des années."
+  - voix: "Pourtant, à la fin du séjour, sa délégation doit emprunter de l'argent à des créanciers du Caire. Et selon l'historien Elikia M'Bokolo, une grande partie des esclaves du cortège aurait été vendue en Égypte et en Arabie."
+    photo: atlas-catalan
+  - voix: "Ce que nous savons de ce passage vient surtout de l'historien arabe al-Umari. Il recueille les témoignages au Caire quelques années plus tard, et classe le Mali parmi les grandes puissances du monde musulman."
+
+  - chapitre: "Tombouctou"
+    date: "1325"
+    voix: "En 1325, Mansa Moussa rentre au Mali. Il ramène avec lui des savants, et des architectes venus du Caire et d'Andalousie, dont le poète et architecte Abou Ishaq es-Sahéli, originaire de Grenade."
+  - haut: "Mosquée Djingareyber, Tombouctou, vers 1905"
+    photo: djingareyber-1905
+    voix: "À Tombouctou, il fait construire la grande mosquée de Djingareyber. Elle existe toujours, et elle est aujourd'hui inscrite au patrimoine mondial avec les autres mosquées de la ville."
+  - haut: "Plan de Tombouctou par Heinrich Barth, 1858"
+    photo: tombouctou-barth
+    voix: "Tombouctou devient une ville réputée pour son enseignement islamique, autour de la mosquée de Sankoré. On y copie, on y étudie, on y vend des livres."
+  - voix: "Des marchands venus de Venise, de Gênes ou de Grenade y échangent leurs produits contre l'or du Mali."
+    photo: djingareyber-1905
+
+  - chapitre: "L'Atlas catalan"
+    date: "Vers 1375"
+    voix: "Quelques décennies après sa mort, à Majorque, le cartographe Abraham Cresques dessine une grande carte du monde, l'Atlas catalan."
+  - haut: "Atlas catalan, vers 1375"
+    photo: atlas-moussa
+    voix: "Au cœur de l'Afrique, on y voit un souverain noir, couronné, assis sur un trône, une boule d'or à la main. La légende le nomme Musse Melly : Moussa du Mali."
+  - voix: "Sa réputation a traversé la Méditerranée. Pour l'Europe de l'époque, le Mali est le pays de l'or."
+    photo: atlas-catalan
+
+  - chapitre: "La fin du règne"
+    date: "1332 ou 1337"
+    voix: "Sa mort reste incertaine : en 1332, ou en 1337, selon les sources. Son fils Maghan lui succède."
+  - voix: "L'empire du Mali reste puissant plusieurs décennies encore, puis décline peu à peu, face notamment à l'essor de l'empire songhaï de Gao."
+
+  - chapitre: "La légende des 400 milliards"
+    grand: "400 milliards de dollars ?"
+    sans_sous_titres: true
+    voix: "Et le titre d'homme le plus riche de l'histoire ?"
+  - voix: "En 2012, un site américain consacré aux fortunes des célébrités estime sa richesse à quatre cents milliards de dollars. Le chiffre fait le tour du monde."
+  - voix: "Mais il n'a aucune base historique. Pour les historiens de l'économie, cette richesse ne peut tout simplement pas être chiffrée. Aucune donnée exacte n'existe."
+    photo: atlas-moussa
+  - voix: "Le médiéviste français Patrick Boucheron juge l'affirmation indémontrable. Selon lui, la légende a pu être construite par Mansa Moussa lui-même, lors de son pèlerinage, pour impressionner, et pour faire du commerce."
+  - grand: "Mansa Moussa, empereur du Mali"
+    photo: atlas-catalan
+    sans_sous_titres: true
+    voix: "Ce qui est sûr, c'est que l'empire du Mali était l'une des grandes puissances de son temps. Et que, sept siècles plus tard, le monde entier connaît encore le nom de Mansa Moussa."
+  - grand: "Abonnez-vous pour la prochaine histoire"
+    sans_sous_titres: true
+    voix: "C'était Askan Histoires. Si ce film vous a plu, abonnez-vous, et dites-nous en commentaire quelle histoire africaine vous voulez découvrir."

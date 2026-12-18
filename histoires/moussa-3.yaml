@@ -1,0 +1,34 @@
+titre: "Mansa Moussa (3/3) : Tombouctou et la légende"
+serie: "Mansa Moussa"
+partie: 3
+sources:
+  - "Wikipédia, « Mansa Moussa » et « Empire du Mali »"
+  - "World History Encyclopedia, « Mansa Moussa »"
+  - "BBC, « Is Mansa Musa the richest man who ever lived? »"
+  - "Ancient Origins, vérification de l'affirmation des 400 milliards de dollars"
+  - "Patrick Boucheron, cité par Wikipédia"
+plans:
+  - grand: "L'homme le plus riche de l'histoire ? La vérité."
+    haut: "Mansa Moussa · partie 3 sur 3"
+    photo: atlas-moussa
+    voix: "Tombouctou, une carte médiévale, et une légende. Voici la dernière partie de l'histoire de Mansa Moussa."
+    sans_sous_titres: true
+  - haut: "Plan de Tombouctou par Heinrich Barth, 1858"
+    photo: tombouctou-barth
+    voix: "De son pèlerinage, il ramène des savants et des architectes. L'un d'eux, Abou Ishaq es-Sahéli, venu de Grenade, en Andalousie."
+  - haut: "Mosquée Djingareyber, Tombouctou, vers 1905"
+    photo: djingareyber-1905
+    voix: "À Tombouctou, il fait construire la grande mosquée de Djingareyber. Elle existe toujours. La ville devient un centre réputé pour l'enseignement islamique, avec ses savants et ses manuscrits."
+  - haut: "Atlas catalan, vers 1375"
+    photo: atlas-moussa
+    voix: "Quelques décennies plus tard, sur l'Atlas catalan, une carte réalisée à Majorque, on le représente assis sur un trône, une boule d'or à la main. Sa réputation a traversé la Méditerranée."
+  - date: "1332 ou 1337"
+    voix: "Sa mort reste incertaine : en 1332, ou en 1337, selon les sources."
+  - date: "400 milliards ?"
+    voix: "En 2012, un site américain estime sa fortune à quatre cents milliards de dollars. Le chiffre fait le tour du monde. Mais il n'a aucune base historique."
+  - voix: "Pour les historiens, sa richesse ne peut pas être chiffrée. Le médiéviste Patrick Boucheron juge l'affirmation indémontrable. Elle a pu être construite par Mansa Moussa lui-même, pour impressionner."
+  - photo: atlas-catalan
+    voix: "Ce qui est sûr, c'est que l'empire du Mali était l'une des grandes puissances de son temps, et que le monde entier a retenu son nom."
+  - grand: "Abonnez-vous pour la prochaine histoire"
+    voix: "C'était Askan Histoires. Abonnez-vous pour ne pas manquer la prochaine histoire."
+    sans_sous_titres: true

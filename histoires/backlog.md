@@ -14,13 +14,14 @@ Légende : ✅ fait · ⚠️ sujet sensible (victimes, chiffres débattus, reli
 - ✅ Thomas Sankara (Burkina Faso)
 - ✅ Patrice Lumumba (RDC)
 - ✅ Nelson Mandela (Afrique du Sud)
+- ✅ Cheikh Anta Diop (Sénégal)
+- ✅ Mansa Moussa (Mali)
 
 ## Sénégal
 - Lat Dior, le damel du Cayor contre le chemin de fer
 - Ndaté Yalla Mbodj, reine du Waalo
 - Aline Sitoé Diatta, l'héroïne de Casamance
 - Blaise Diagne, premier député africain (1914)
-- Cheikh Anta Diop
 - La grève des cheminots du Dakar-Niger (1947-1948)
 - Valdiodio Ndiaye
 - Sénégal-France, Coupe du monde 2002
@@ -33,7 +34,6 @@ Légende : ✅ fait · ⚠️ sujet sensible (victimes, chiffres débattus, reli
 
 ## Afrique de l'Ouest
 - Soundiata Keïta et l'empire du Mali (épopée orale : signaler la part de tradition)
-- Mansa Moussa, l'homme le plus riche de l'histoire ?
 - Les manuscrits de Tombouctou
 - Samory Touré
 - Sékou Touré et le « non » de la Guinée (1958) ⚠️ (camp Boiro)

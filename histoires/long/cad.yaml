@@ -1,0 +1,112 @@
+titre: "Cheikh Anta Diop : l'histoire complète"
+serie: "Cheikh Anta Diop"
+format: "long YouTube"
+sources:
+  - "Wikipédia, « Cheikh Anta Diop » et « Université Cheikh-Anta-Diop »"
+  - "Encyclopædia Universalis, « Diop Cheikh Anta (1923-1986) »"
+  - "Musée des civilisations noires (MCN), biographie de Cheikh Anta Diop"
+  - "Senego, « Cheikh Anta Diop : 35 ans après sa disparition »"
+  - "SenePlus, « Cheikh Anta Diop, savant et politique »"
+  - "UNESCO, Histoire générale de l'Afrique, colloque du Caire (1974), via publications universitaires (Leiden) et UCAD"
+  - "Pascal Bianchini, Revue d'histoire contemporaine de l'Afrique : dissolution du BMS et du FNS"
+plans:
+  - chapitre: "Introduction"
+    grand: "Il voulait rendre à l'Afrique son histoire."
+    haut: "Cheikh Anta Diop · l'histoire complète"
+    photo: cad-paris
+    sans_sous_titres: true
+    voix: "Physicien, historien, linguiste, homme politique. Il a voulu rendre à l'Afrique son histoire, et son nom est aujourd'hui porté par la plus grande université du Sénégal. Voici l'histoire complète de Cheikh Anta Diop."
+  - voix: "Ses idées ont enthousiasmé des générations d'Africains. Elles ont aussi été vivement contestées par de nombreux spécialistes. Dans ce film, nous racontons les deux."
+    photo: ucad-bu
+
+  - chapitre: "Enfance au Baol"
+    date: "29 déc. 1923"
+    photo: cad-enfant
+    voix: "Cheikh Anta Diop naît le 29 décembre 1923 à Thieytou, un village du département de Bambey, dans la région de Diourbel. En wolof, sa langue maternelle, son nom s'écrit Seex Anta Jóob."
+  - haut: "Cheikh Anta Diop enfant, 1937"
+    photo: cad-enfant
+    voix: "Il grandit au Sénégal, alors colonie française, au sein de l'Afrique occidentale française. Il fait ses études jusqu'au lycée."
+  - haut: "Lycéen à Dakar"
+    photo: cad-lyceen
+    voix: "Très tôt, il s'intéresse à tout : aux sciences, à l'histoire, aux langues. Une curiosité qui ne le quittera jamais."
+
+  - chapitre: "Paris"
+    haut: "Étudiant à Paris, fin des années 1940"
+    photo: cad-paris
+    voix: "À vingt-trois ans, il part pour Paris. Il y étudie la physique et la chimie, mais aussi l'histoire et les sciences sociales."
+  - voix: "Il suit les cours de grands noms : le philosophe Gaston Bachelard, et le physicien Frédéric Joliot-Curie, prix Nobel de chimie."
+  - date: "1950 · 1953"
+    voix: "Il milite aussi pour l'indépendance africaine. Entre 1950 et 1953, il est le secrétaire général des étudiants du Rassemblement démocratique africain. Il rêve d'un grand État fédéral africain."
+
+  - chapitre: "La thèse et le livre"
+    date: "1951"
+    voix: "En 1951, il prépare une thèse de doctorat, sous la direction de l'ethnologue Marcel Griaule. Son idée centrale : l'Égypte des pharaons était une civilisation africaine, peuplée de Noirs."
+  - voix: "Pour l'époque, la thèse est explosive. Il ne parvient pas, d'abord, à réunir un jury pour la soutenir."
+  - date: "1954"
+    haut: "Paris, 31 rue des Écoles"
+    photo: cad-plaque
+    voix: "Alors il publie ses idées en livre. En 1954, Présence africaine édite Nations nègres et culture. Il le présente lui-même comme une simple esquisse."
+  - grand: "« Le livre le plus audacieux »"
+    haut: "Aimé Césaire"
+    sans_sous_titres: true
+    voix: "Le poète martiniquais Aimé Césaire salue le livre le plus audacieux qu'un Noir ait jamais écrit. L'ouvrage fait de Cheikh Anta Diop une figure de la pensée africaine."
+  - date: "1960"
+    voix: "En 1960, l'année des indépendances, il obtient enfin son doctorat ès lettres à Paris. La même année, il rentre au Sénégal."
+
+  - chapitre: "Le savant de Dakar"
+    haut: "Université de Dakar, 1962"
+    photo: ucad-1962
+    voix: "À Dakar, il devient maître de conférences à l'université. Il n'obtiendra le titre de professeur qu'en 1981."
+  - date: "Carbone 14"
+    voix: "À l'Institut fondamental d'Afrique noire, l'IFAN, alors dirigé par le naturaliste Théodore Monod, il entreprend à partir de 1961 de créer un laboratoire de datation au carbone 14."
+  - voix: "Cette technique permet de mesurer l'âge des objets anciens, d'os, de bois ou de charbon. Pour un chercheur africain, à Dakar, c'est une première."
+  - voix: "Il continue de publier. L'Unité culturelle de l'Afrique noire, en 1959. Les Fondements d'un futur État fédéral d'Afrique noire, en 1960. Antériorité des civilisations nègres, en 1967."
+    photo: ucad-bu
+  - date: "1977"
+    voix: "En 1977, il publie une étude sur la parenté entre l'égyptien des pharaons et les langues africaines actuelles, comme le wolof."
+
+  - chapitre: "Le colloque du Caire"
+    date: "Le Caire, 1974"
+    voix: "En 1974, l'UNESCO réunit au Caire des spécialistes du monde entier, pour préparer son Histoire générale de l'Afrique. Le sujet : le peuplement de l'Égypte ancienne."
+  - voix: "Cheikh Anta Diop y défend sa thèse. Le débat est vif. Une partie des égyptologues conteste ses conclusions, et le désaccord reste profond."
+  - voix: "Il rédige malgré tout le chapitre sur l'origine des anciens Égyptiens, pour l'Histoire générale de l'Afrique de l'UNESCO."
+    photo: cad-paris
+
+  - chapitre: "L'opposant à Senghor"
+    grand: "Face à Senghor, il choisit l'opposition."
+    sans_sous_titres: true
+    voix: "Le savant est aussi un homme politique. Face au président Léopold Sédar Senghor, il choisit l'opposition."
+  - voix: "Au début des années 1960, il fonde des partis d'opposition. Le pouvoir les dissout en 1963 et en 1964."
+  - date: "1976"
+    voix: "En 1976, il crée le Rassemblement national démocratique. Il lance un journal d'opposition, Siggi, rebaptisé Taxaw, et soutient un syndicat de paysans."
+  - date: "1981"
+    voix: "En 1981 paraît son dernier grand livre, Civilisation ou barbarie, sous-titré anthropologie sans complaisance."
+    photo: ucad-bu
+
+  - chapitre: "La mort et l'hommage"
+    date: "7 février 1986"
+    voix: "Cheikh Anta Diop meurt à Dakar, dans son sommeil, le 7 février 1986. Il a soixante-deux ans. Il est enterré dans son village natal, à Thieytou."
+  - haut: "Université Cheikh Anta Diop, Dakar"
+    photo: ucad-bu
+    voix: "En 1987, l'université de Dakar prend son nom. Elle devient l'université Cheikh Anta Diop, la plus grande du pays."
+  - date: "2008"
+    voix: "En 2008, un mausolée est inauguré à Thieytou. À Paris, une plaque rappelle qu'il a vécu et écrit au 31 rue des Écoles."
+  - haut: "Paris, 31 rue des Écoles"
+    photo: cad-plaque
+    voix: "Un livre posthume paraît en 1988, sur l'égyptien ancien et les langues africaines modernes."
+
+  - chapitre: "Le débat"
+    grand: "Que reste-t-il de ses thèses ?"
+    sans_sous_titres: true
+    voix: "Que reste-t-il, aujourd'hui, de ses thèses sur l'Égypte ?"
+  - voix: "La plupart des spécialistes les contestent. Certains de ses critiques ont été très durs. L'égyptologue français Jean Yoyotte est allé jusqu'à le traiter d'imposteur."
+  - voix: "Des études génétiques récentes, réalisées sur des momies égyptiennes, vont dans un autre sens que l'idée d'une Égypte exclusivement noire."
+  - voix: "Mais pour ses admirateurs, et ils sont nombreux, son apport est ailleurs. Il a été l'un des premiers à vouloir écrire l'histoire de l'Afrique d'avant la colonisation, par des Africains, et en partant de l'Afrique."
+    photo: cad-lyceen
+  - grand: "Cheikh Anta Diop, 1923-1986"
+    photo: cad-paris
+    sans_sous_titres: true
+    voix: "Physicien, historien, militant. Près de quarante ans après sa mort, Cheikh Anta Diop continue de faire débat, et d'inspirer."
+  - grand: "Abonnez-vous pour la prochaine histoire"
+    sans_sous_titres: true
+    voix: "C'était Askan Histoires. Si ce film vous a plu, abonnez-vous, et dites-nous en commentaire quelle histoire africaine vous voulez découvrir."

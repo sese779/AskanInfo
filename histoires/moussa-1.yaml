@@ -1,0 +1,28 @@
+titre: "Mansa Moussa (1/3) : l'empereur de l'or"
+serie: "Mansa Moussa"
+partie: 1
+sources:
+  - "Wikipédia, « Mansa Moussa » et « Empire du Mali »"
+  - "World History Encyclopedia, « Mansa Moussa »"
+  - "BBC, « Is Mansa Musa the richest man who ever lived? »"
+  - "National Geographic Education, « Mansa Musa (Musa I of Mali) »"
+plans:
+  - grand: "On le dit l'homme le plus riche de l'histoire. Vrai ou légende ?"
+    haut: "Mansa Moussa · partie 1 sur 3"
+    photo: atlas-moussa
+    voix: "On le présente souvent comme l'homme le plus riche de toute l'histoire. Vérité ou légende ? Voici l'histoire de Mansa Moussa, l'empereur du Mali."
+    sans_sous_titres: true
+  - date: "Vers 1235"
+    voix: "Tout commence avec Soundiata Keïta. Vers 1235, il fonde l'empire du Mali, en Afrique de l'Ouest. Mansa veut dire roi, ou empereur."
+  - date: "1312"
+    voix: "Vers 1312, Moussa, un descendant de la famille de Soundiata, monte sur le trône. Il est le dixième mansa du Mali."
+  - voix: "Selon un récit qu'il aurait lui-même fait plus tard au Caire, son prédécesseur était parti explorer l'océan Atlantique avec une flotte, et n'était jamais revenu. Des historiens doutent de cette histoire."
+  - haut: "Atlas catalan, vers 1375"
+    photo: atlas-catalan
+    voix: "Sous son règne, l'empire s'étend des montagnes du Fouta-Djalon, en Guinée, jusqu'à la ville de Gao, sur le fleuve Niger. Il réunit des peuples très divers."
+  - date: "L'or"
+    photo: atlas-moussa
+    voix: "Sa richesse vient surtout de l'or, extrait dans ses territoires, et du commerce à travers le Sahara. On le surnomme seigneur des mines de Wangara."
+  - grand: "En 1324, il part pour La Mecque."
+    voix: "En 1324, il part en pèlerinage à La Mecque. Ce voyage va faire sa légende. La suite dans la deuxième partie. Abonnez-vous pour ne pas la manquer."
+    sans_sous_titres: true

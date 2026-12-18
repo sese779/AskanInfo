@@ -339,3 +339,91 @@ Voix de synthèse.
 
 #NelsonMandela #AfriqueDuSud #Réconciliation #Afrique #Histoire #AskanHistoires #AskanInfo
 ```
+
+---
+
+## Cheikh Anta Diop (1/3) : de Thieytou à Paris
+
+**Titre YouTube :** Cheikh Anta Diop, de Thieytou à Paris (1/3) | Askan Histoires
+
+```
+Né en 1923 à Thieytou, étudiant en physique à Paris, élève de Joliot-Curie, militant de l'indépendance : en 1954, Cheikh Anta Diop publie « Nations nègres et culture ». Partie 1/3 🇸🇳
+
+Sources : Wikipédia, Encyclopædia Universalis, Musée des civilisations noires, Senego.
+Photos : domaine public ; Celette (CC BY-SA 4.0), via Wikimedia Commons.
+Voix de synthèse.
+
+#CheikhAntaDiop #Sénégal #Histoire #Afrique #Science #AskanHistoires #AskanInfo
+```
+
+## Cheikh Anta Diop (2/3) : le savant et l'Égypte
+
+**Titre YouTube :** Cheikh Anta Diop, le carbone 14 et l'Égypte (2/3) | Askan Histoires
+
+```
+De retour à Dakar en 1960, il crée un laboratoire de datation au carbone 14 et défend au Caire, en 1974, sa thèse sur l'Égypte ancienne africaine. Un débat qui divise encore les spécialistes. Partie 2/3 🇸🇳
+
+Sources : Wikipédia, Encyclopædia Universalis, UNESCO (Histoire générale de l'Afrique).
+Photos (Wikimedia Commons) : Leendert Adriaan van Es (CC BY-SA 4.0) ; Hibou Tranquille (CC BY-SA 3.0).
+Voix de synthèse.
+
+#CheikhAntaDiop #Sénégal #Égypte #Histoire #Afrique #AskanHistoires #AskanInfo
+```
+
+## Cheikh Anta Diop (3/3) : l'opposant et l'héritage
+
+**Titre YouTube :** Cheikh Anta Diop, l'opposant et son héritage (3/3) | Askan Histoires
+
+```
+Opposant à Senghor, fondateur de partis et de journaux, mort en 1986 : l'université de Dakar porte son nom depuis 1987. Ses thèses sont contestées, mais il reste un pionnier de l'histoire africaine écrite par des Africains. Partie 3/3 🇸🇳
+
+Sources : Wikipédia, Encyclopædia Universalis, SenePlus, Revue d'histoire contemporaine de l'Afrique.
+Photos : domaine public ; Hibou Tranquille (CC BY-SA 3.0), via Wikimedia Commons.
+Voix de synthèse.
+
+#CheikhAntaDiop #Sénégal #UCAD #Histoire #Afrique #AskanHistoires #AskanInfo
+```
+
+---
+
+## Mansa Moussa (1/3) : l'empereur de l'or
+
+**Titre YouTube :** Mansa Moussa, l'empereur de l'or du Mali (1/3) | Askan Histoires
+
+```
+On le dit l'homme le plus riche de l'histoire. Mais qui était vraiment Mansa Moussa, dixième empereur du Mali, monté sur le trône vers 1312 ? Partie 1/3
+
+Sources : Wikipédia, World History Encyclopedia, BBC, National Geographic.
+Image : Atlas catalan (vers 1375), Bibliothèque nationale de France (domaine public, Wikimedia Commons).
+Voix de synthèse.
+
+#MansaMoussa #Mali #Afrique #Histoire #EmpireDuMali #AskanHistoires #AskanInfo
+```
+
+## Mansa Moussa (2/3) : le pèlerinage de 1324
+
+**Titre YouTube :** Mansa Moussa au Caire : le voyage qui a fait baisser l'or (2/3) | Askan Histoires
+
+```
+1324 : Mansa Moussa traverse le Sahara vers La Mecque avec des milliers de personnes et des tonnes d'or. Au Caire, il en dépense tant que son cours baisse… avant de devoir emprunter. Partie 2/3
+
+Sources : Wikipédia, World History Encyclopedia, Hérodote, ADF Magazine.
+Image : Atlas catalan (vers 1375), BnF (domaine public, Wikimedia Commons).
+Voix de synthèse.
+
+#MansaMoussa #Mali #LeCaire #Histoire #Afrique #AskanHistoires #AskanInfo
+```
+
+## Mansa Moussa (3/3) : Tombouctou et la légende
+
+**Titre YouTube :** Mansa Moussa : 400 milliards, vrai ou faux ? (3/3) | Askan Histoires
+
+```
+La mosquée Djingareyber de Tombouctou, l'Atlas catalan… et le chiffre des 400 milliards de dollars, qui n'a aucune base historique. Ce que l'on sait vraiment de Mansa Moussa. Partie 3/3
+
+Sources : Wikipédia, World History Encyclopedia, BBC, Ancient Origins, Patrick Boucheron.
+Images (domaine public, Wikimedia Commons) : Atlas catalan (BnF) ; Edmond Fortier (vers 1905) ; Heinrich Barth (1858).
+Voix de synthèse.
+
+#MansaMoussa #Mali #Tombouctou #Histoire #Afrique #AskanHistoires #AskanInfo
+```
