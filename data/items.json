@@ -1,5 +1,72 @@
 [
  {
+  "id": "5782f12b1e0f",
+  "titre": "L’homme d’affaires sénégalais et la Nigériane : la rupture amoureuse explosive à Saly",
+  "lien": "https://www.rewmi.com/lhomme-daffaires-senegalais-et-la-nigeriane-la-rupture-amoureuse-explosive-a-saly/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-18T07:00:37+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après plus d’un an de vie commune, une ressortissante nigériane quitte l’homme d’affaires O. Faye. Cette rupture lance une affaire mêlant vengeance, diffamation et violences, rapporte L’Observateur. En effet, développe le journal, pour se venger et nuire à son activité, O. Faye partage des vidéos…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "ec3113c0d9d0",
+  "titre": "Enquête accablante : La vérité éclate sur l’«immeuble de la mort » à Grand-Yoff",
+  "lien": "https://www.senenews.com/actualites/enquete-accablante-la-verite-eclate-sur-limmeuble-de-la-mort-a-grand-yoff_609881.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-18T07:00:28+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Aly Guèye (66 ans), menuisier métallique, Makhtar Sarr (69 ans), retraité, et Harona Diallo (42 ans), agent immobilier, ont été déférés hier au parquet de Dakar pour homicide involontaire, blessures involontaires, mise en danger de la vie d’autrui et exécution de travaux sans autorisation préalable…",
+  "categories": [
+   "A-La-Une",
+   "Sénégal - Actualités",
+   "Société",
+   "grand-yoff"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/grand-yoff-1200x630.jpg"
+ },
+ {
+  "id": "5f89255676e1",
+  "titre": "Revue de presse du Sénégal : focus sur la dette extérieure et un drame tragique à Grand-Yoff",
+  "lien": "https://www.senenews.com/actualites/revue-de-presse-actualites/revue-de-presse-senegal-vendredi-18-decembre-2026_609882.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-18T07:00:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'essentiel de la revue de presse du jour Sport. Le Témoin rapporte qu'aborde le désaveu du Maroc par le TAS concernant la CAN 2025, un développement qui clôt le débat sur la finale, et met en lumière les défis rencontrés par les exposants de la FIDAK après un incendie dévastateur. Libération…",
+  "categories": [
+   "Revue de presse"
+  ],
+  "image": "https://www.senenews.com/static/img/og-image-1200x630.png"
+ },
+ {
+  "id": "c7598a58676a",
+  "titre": "Tanzanie : Dar es Salaam sous l'eau, les habitants désemparés",
+  "lien": "http://fr.africanews.com/2026/12/18/tanzanie-dar-es-salaam-sous-leau-les-habitants-desempares/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-18T06:58:47+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les autorités ont appelé les habitants des zones à risque à évacuer, alors que de nouvelles précipitations sont attendues jusqu'au 20 décembre."
+ },
+ {
   "id": "b0a0ee6ff0f7",
   "titre": "Les Canaries, nouvelle plateforme de tri migratoire pour les Ouest-Africains",
   "lien": "https://www.jeuneafrique.com/1870136/politique/les-canaries-nouvelle-plateforme-de-tri-migratoire-pour-les-ouest-africains/",
@@ -11,6 +78,123 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Face à l’arrivée de milliers de mineurs africains, dont beaucoup de Sénégalais, les Canaries peinent à assurer leur accueil. Entre blocages à Madrid, victoire électorale de l’extrême droite et inertie européenne, l’archipel craint de devenir un cul-de-sac migratoire."
+ },
+ {
+  "id": "013c5bbcca6b",
+  "titre": "Grand-Yoff : l’enquête révèle deux alertes sur des fuites avant l’effondrement",
+  "lien": "https://senego.com/grand-yoff-lenquete-revele-deux-alertes-sur-des-fuites-avant-leffondrement_2036167.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-18T06:57:33+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’enquête sur l’effondrement à Grand-Yoff met au jour deux alertes concernant des fuites et l’absence d’autorisation de construire retrouvée en mairie.",
+  "categories": [
+   "Dakar",
+   "Faits Divers",
+   "Justice",
+   "Sénégal",
+   "autorisation de construire"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpxf8n6bb4.jpg?r=1"
+ },
+ {
+  "id": "4e5e27ec4bee",
+  "titre": "«Immeuble de la mort»: les graves révélations de l’enquête sur le drame de Grand-Yoff",
+  "lien": "https://www.rewmi.com/immeuble-de-la-mort-les-graves-revelations-de-lenquete-sur-le-drame-de-grand-yoff/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-18T06:55:59+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’enquête ouverte par le commissariat de Grand-Yoff, à la suite de l’effondrement d’un immeuble ayant fait sept morts et plusieurs blessés, révèle de graves manquements dans la gestion et le suivi du bâtiment. Les investigations mettent notamment en lumière des alertes sur des fuites d’eau restées…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "63f1e339b698",
+  "titre": "«Momo Lèvres roses» : d’autres arrestations en vue",
+  "lien": "https://www.seneweb.com/fr/news/Justice/momo-levres-roses-dautres-arrestations-en-vue_n_999006774.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-18T06:55:39+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ndiaga Niang, alias « Momo lèvres roses », et Cheikh Seck, dit « Cheikh osé », ont été placés sous mandat de dépôt ce jeudi par le doyen des juges du premier...",
+  "image": "https://image.seneweb.com/content/news/2026-51-18//thumb_1260x800_6b24d9565a4e5_O6KQoqR9fX.jpg"
+ },
+ {
+  "id": "fbe4864bec70",
+  "titre": "Bonne nouvelle pour Kabirou Mbodj, graves révélations sur l’«immeuble de la mort», Nicolas Jackson, suite et pas fin de l’affaire «Momo lèvres roses», … : 5 infos à ne pas manquer sur Seneweb ce matin",
+  "lien": "https://www.seneweb.com/fr/news/Lupourvous/bonne-nouvelle-pour-kabirou-mbodj-graves-revelations-sur-limmeuble-de-la-mort-nicolas-jackson-suite-et-pas-fin-de-laffaire-momo-levres-roses-5-infos-a-ne-pas-manquer-sur-seneweb-ce-matin_n_999006772.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-18T06:31:30+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Découvrez l’essentiel de l’actualité traitée par les quotidiens d’information ce vendredi 18 décembre.",
+  "image": "https://image.seneweb.com/content/news/2026-51-18//thumb_1260x800_6b24d34111318_MN0MoTjAFv.jpg"
+ },
+ {
+  "id": "32d6c6078484",
+  "titre": "Diaspora : Thiongane évoque le retour conditionnel d’ouvriers qualifiés du BTP",
+  "lien": "https://senego.com/diaspora-thiongane-evoque-le-retour-conditionnel-douvriers-qualifies-du-btp_2036165.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-18T06:16:54+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Pour la Journée nationale de la diaspora, Cheikh Tidiane Thiongane a mis en avant les ouvriers sénégalais du BTP en Afrique du Nord et leur volonté de rentrer sous conditions.",
+  "categories": [
+   "Diaspora",
+   "Sénégal",
+   "Société",
+   "Afrique du Nord",
+   "Cheikh Tidiane Thiongane"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpdd3kuqw2.jpg?r=1"
+ },
+ {
+  "id": "837637e93bca",
+  "titre": "Candidature émirienne à l'ONU: «Une bataille pour l'âme des Nations unies», alerte Human Rights Watch",
+  "lien": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261218-candidature-%C3%A9miratie-%C3%A0-l-onu-une-bataille-pour-l-%C3%A2me-des-nations-unies-alerte-human-rights-watch",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2026-12-18T06:09:59+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le mandat de l'actuel secrétaire général de l'ONU arrive à son terme à la fin du mois. Le 31 décembre prochain, Antonio Guterres quitte ses fonctions après deux mandats de cinq ans. Qui lui succèdera ? Le Conseil de sécurité de l'ONU n'est pas parvenu à se mettre d'accord autour d'une candidature.…",
+  "categories": [
+   "Le grand invité Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/14a35e46-faa6-11f1-8a90-b345180e84f4/w:1024/p:16x9/Lana-Nusseibeh-alors-ministre-adjointe-charg%C3%A9e-des-Affaires-politiques-des-%C3%89mirats-arabes-unis-et-envoy%C3%A9e-sp%C3%A9ciale-du-ministre-des-Affaires-%C3%A9trang%C3%A8res-s-adresse-%C3%A0-l-Assembl%C3%A9e-g%C3%A9n%C3%A9rale-des-Nations-unies-au-si%C3%A8ge-de-l.jpg"
+ },
+ {
+  "id": "0051cb9adbc8",
+  "titre": "Revue de la presse SenePlus du vendredi 18 décembre 2026",
+  "lien": "https://www.seneplus.com/article/revue-de-la-presse-seneplus-du-vendredi-18-decembre-2026",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-18T06:07:15+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Revue de la presse SenePlus du vendredi 18 décembre 2026 Daouda Toumbou Fri, 12/18/2026 - 06:07"
  },
  {
   "id": "df1325473271",
@@ -55,6 +239,19 @@
   "image": "https://senego.com/wp-content/uploads/2026/12/la-matinale-senego-aly-tandian-alerte-abass-fall-temoigne-cheikh-bara-ndiaye-porte-plainte_thumbnail.jpg?r=1"
  },
  {
+  "id": "7179ffdb02ca",
+  "titre": "De Dakar à la Coupe du monde : les moments sportifs marquants de l'Afrique en 2026 [Revue sportive]",
+  "lien": "http://fr.africanews.com/2026/12/18/de-dakar-a-la-coupe-du-monde-les-moments-sportifs-marquants-de-lafrique-en-2026-revue-spor/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-18T06:01:35+00:00",
+  "rubrique": "Sport",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le sport africain a occupé le devant de la scène en 2026, le continent entrant dans l'histoire tant sur le terrain qu'en dehors. Un nombre record de dix nations africaines se sont qualifiées pour la Coupe du monde de la FIFA, tandis que le Sénégal et le Maroc se sont retrouvés au cœur d'une finale"
+ },
+ {
   "id": "f24bf700f53e",
   "titre": "Voix de femmes avec Fatou N'Diaye, première influenceuse beauté et mode noire en France",
   "lien": "https://www.rfi.fr/fr/podcasts/8-milliards-de-voisins/20261218-voix-de-femmes-avec-fatou-n-diaye-premi%C3%A8re-influenceuse-beaut%C3%A9-et-mode-noire-en-france",
@@ -86,6 +283,20 @@
   "image": "https://image.seneweb.com/content/news/2026-51-18//thumb_1260x800_6b24cb1be74ee_ucCvQKwsxL.jpg"
  },
  {
+  "id": "1a64b60a8ec5",
+  "titre": "L'homme d'affaires sénégalais et la Nigériane : vidéos intimes, sida, bagarre..., l'histoire d'une rupture amoureuse explosive à Saly",
+  "lien": "https://www.seneweb.com/fr/news/Faits-Divers/lhomme-daffaires-senegalais-et-la-nigeriane-videos-intimes-sida-bagarre-lhistoire-dune-rupture-amoureuse-explosive-a-saly_n_999006771.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-18T05:56:44+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après plus d’un an de vie commune, une ressortissante nigériane quitte l’homme d’affaires O. Faye.",
+  "image": "https://image.seneweb.com/content/news/2026-51-18//thumb_1260x800_6b24cb1be74ee_ucCvQKwsxL.jpg"
+ },
+ {
   "id": "bc5a6325e287",
   "titre": "Sénégal–Maroc : ce que prépare Serigne Saliou Dia",
   "lien": "https://www.seneweb.com/fr/news/Sport/senegal-maroc-ce-que-prepare-serigne-saliou-dia_n_999006770.html",
@@ -98,6 +309,22 @@
   "secondaire": false,
   "extrait": "De l’électricité dans l’air. Les 22 et 30 mars prochain, le Sénégal et le Maroc se retrouvent pour le dernier tour des éliminatoires de la CAN U23 en Égypte.",
   "image": "https://image.seneweb.com/content/news/2026-51-18//thumb_1260x800_6b24c9da71901_S5E7Ho9OqY.jpg"
+ },
+ {
+  "id": "a7fed784ddff",
+  "titre": "Revue de presse du 18 décembre 2026 : Diomaye Faye, la diaspora et la dette à la une",
+  "lien": "http://www.ndarinfo.com/Revue-de-presse-du-18-decembre-2026-Diomaye-Faye-la-diaspora-et-la-dette-a-la-une_a47583.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-18T05:49:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La deuxième Journée nationale de la diaspora, présidée jeudi par Bassirou Diomaye Faye, domine les unes des quotidiens sénégalai...",
+  "categories": [
+   "Revue de presse"
+  ]
  },
  {
   "id": "9e22a34eaa34",
@@ -82097,190 +82324,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Les autorités n’ont pour l’heure pas fait mention d’éventuelles victimes. Quelque 5 000 habitants de 30 îlots avaient été évacués en lieu sûr avant l’arrivée de la perturbation."
- },
- {
-  "id": "bf3890b7cb02",
-  "titre": "Crise au Mucem : le président du musée, Pierre-Olivier Costa, démis de ses fonctions",
-  "lien": "https://www.france24.com/fr/info-en-continu/20261211-crise-au-mucem-le-pr%C3%A9sident-du-mus%C3%A9e-pierre-olivier-costa-d%C3%A9mis-de-ses-fonctions",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-11T07:05:38+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président du Mucem, Pierre-Olivier Costa, mis en cause pour des faits de harcèlement moral et sexuel qu'il conteste, a été démis de ses fonctions à la tête du musée marseillais, a annoncé le ministère de la Culture vendredi."
- },
- {
-  "id": "0254e9175591",
-  "titre": "Mis en cause pour harcèlement moral et sexuel, le président du Mucem démis de ses fonctions",
-  "lien": "https://www.france24.com/fr/culture/20261211-mis-en-cause-pour-harc%C3%A8lement-moral-et-sexuel-le-pr%C3%A9sident-du-mucem-d%C3%A9mis-de-ses-fonctions",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-11T07:05:38+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Mis en cause depuis cet été pour des faits de harcèlement moral et sexuel qu'il conteste, Pierre-Olivier Costa, président du Musée des civilisations de l'Europe et de la Méditerranée (Mucem) a été démis de ses fonctions vendredi, selon le ministère de la Culture. Les équipes du musée étaient…",
-  "categories": [
-   "Culture"
-  ]
- },
- {
-  "id": "3d28e09779e4",
-  "titre": "Officiel : Les 32 dernières nominations du président Bassirou Diomaye Faye",
-  "lien": "https://www.senenews.com/actualites/officiel-les-32-dernieres-nominations-du-president-bassirou-diomaye-faye_609178.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-11T07:00:43+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Président de la République a procédé à plusieurs nominations au titre des mesures individuelles. Les décisions concernent les ministères des Finances, de la Justice, de la Communication, de l'Agriculture, de la Jeunesse et des Sports ainsi que de l'Emploi, avec notamment d'importants changements…",
-  "categories": [
-   "A-La-Une",
-   "Politique",
-   "Sénégal - Actualités",
-   "Société",
-   "nominations"
-  ]
- },
- {
-  "id": "d3a71eaf4941",
-  "titre": "Revue de presse du Sénégal : les Unes des journaux du vendredi 11 décembre 2026",
-  "lien": "https://www.senenews.com/actualites/revue-de-presse-actualites/revue-de-presse-senegal-vendredi-11-decembre-2026_609179.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-11T07:00:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'essentiel de la revue de presse du jour Impôts. L'As rapporte que cette pression internationale s'ajoute aux défis internes, où Diomaye Faye maintient le cap malgré les menaces des agents de la DGID. Libération indique que l'affaire du surveillant de prison en fuite, El Hadji Dieng, fait la une.…",
-  "categories": [
-   "Revue de presse"
-  ]
- },
- {
-  "id": "5c2ac9461a1c",
-  "titre": "Israël : Gadi Eisenkot succède à Benjamin Netanyahu après un vote serré au Parlement",
-  "lien": "http://fr.africanews.com/2026/12/11/israel-gadi-eisenkot-succede-a-benjamin-netanyahu-apres-un-vote-serre-au-parlement/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-11T06:57:23+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Israël tourne une nouvelle page politique. Le général à la retraite Gadi Eisenkot a été investi Premier ministre jeudi 10 décembre, après avoir remporté de justesse un vote de confiance à la Knesset. Il succède à Benjamin Netanyahu, écarté du pouvoir après plusieurs années à la tête du gouvernement."
- },
- {
-  "id": "2b8d4f02b02a",
-  "titre": "Attendu aux Antilles, Macron reconnaît un bilan \"pas à la hauteur\"",
-  "lien": "https://www.france24.com/fr/info-en-continu/20261211-attendu-aux-antilles-macron-reconna%C3%AEt-un-bilan-pas-%C3%A0-la-hauteur",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-11T06:47:40+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Emmanuel Macron a reconnu que ses résultats aux Antilles, où il est attendu vendredi pour une tournée-bilan avant de quitter l'Elysée, n'étaient \"pas à la hauteur\" face à la multitude de crises non réglées en dix ans."
- },
- {
-  "id": "d324f82aaf27",
-  "titre": "Macron attendu aux Antilles pour une tournée-bilan, sur fond de crises non réglées",
-  "lien": "https://www.france24.com/fr/france/20261211-macron-attendu-aux-antilles-pour-une-tourn%C3%A9e-bilan-sur-fond-de-crises-non-r%C3%A9gl%C3%A9es",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-11T06:47:40+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Suelques heures avant son arrivée en Martinique, Emmanuel Macron a reconnu que son bilan aux Antilles n'était \"pas à la hauteur\" des attentes. Attendu dans plusieurs collectivités ultramarines pour une tournée-bilan, le président français admet que \"beaucoup reste à faire\", notamment face à la vie…",
-  "categories": [
-   "France"
-  ]
- },
- {
-  "id": "4fdf0bf4a722",
-  "titre": "Dans le sud de l'Inde, la grande traque d'un tigre en cavale",
-  "lien": "https://www.france24.com/fr/info-en-continu/20261211-dans-le-sud-de-l-inde-la-grande-traque-d-un-tigre-en-cavale",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-11T06:41:40+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'insaisissable tigre court toujours. Près d'une semaine après s'être évadé d'un zoo du sud de l'Inde, un félin réputé dangereux continue à narguer les centaines de chasseurs, les drones et autres éléphants lancés à ses trousses, au grand dam des autorités."
- },
- {
-  "id": "39953997ccf3",
-  "titre": "En Inde, un tigre évadé d'un zoo traqué par des éléphants et des drones",
-  "lien": "https://www.france24.com/fr/asie-pacifique/20261211-en-inde-un-tigre-%C3%A9vad%C3%A9-d-un-zoo-traqu%C3%A9-par-des-%C3%A9l%C3%A9phants-et-des-drones",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-11T06:41:40+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un tigre réputé dangereux échappe toujours aux centaines de personnes mobilisées pour le retrouver dans le sud de l'Inde, près d'une semaine après son évasion d'un zoo. Drones, chiens renifleurs, caméras thermiques et même deux éléphants ont été déployés pour tenter de le capturer.",
-  "categories": [
-   "Asie-Pacifique"
-  ]
- },
- {
-  "id": "e294234d50d0",
-  "titre": "\"GTA VI\" sacré jeu de l'année lors de la cérémonie géante des Game Awards",
-  "lien": "https://www.france24.com/fr/culture/20261211-gta-vi-sacr%C3%A9-jeu-de-l-ann%C3%A9e-lors-de-la-c%C3%A9r%C3%A9monie-g%C3%A9ante-des-game-awards",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-11T06:31:40+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "\"Grand Theft Auto VI\" a été sacré jeu de l'année dans la nuit de jeudi à vendredi aux Game Awards de Los Angeles, l'équivalent des Oscars du jeu vidéo. Le sixième opus de la série emblématique dans le monde entier a fait patienter les fans 13 ans depuis la sortie du non moins renommé \"GTA V\".",
-  "categories": [
-   "Culture"
-  ]
- },
- {
-  "id": "e17238f1e026",
-  "titre": "FMI : le budget 2027 du Sénégal doit entrer en vigueur avant l’examen du programme",
-  "lien": "https://senego.com/fmi-le-budget-2027-du-senegal-doit-entrer-en-vigueur-avant-lexamen-du-programme_2033761.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-11T06:29:40+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le FMI attend l’entrée en vigueur du budget 2027 avant l’examen de son programme de 2,2 milliards de dollars. La date du conseil d’administration doit être confirmée prochainement.",
-  "categories": [
-   "Assemblée nationale",
-   "Économie",
-   "Politique",
-   "Sénégal",
-   "budget 2027"
-  ]
- },
- {
-  "id": "e959d2dc5283",
-  "titre": "Adji Sarr repart au combat, la surprise Marième Faye, une plainte contre Khaby Lame, «Macky Sall, Ousmane Sonko et le protocole…», … : 5 infos à ne pas manquer sur Seneweb ce matin",
-  "lien": "https://www.seneweb.com/fr/news/Lupourvous/adji-sarr-repart-au-combat-la-surprise-marieme-faye-une-plainte-contre-khaby-lame-macky-sall-ousmane-sonko-et-le-protocole-5-infos-a-ne-pas-manquer-sur-seneweb-ce-matin_n_999006123.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-11T06:18:02+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Découvrez l’essentiel de l’actualité traitée par les quotidiens d’information ce vendredi 11 décembre."
  }
 ]
