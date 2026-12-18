@@ -284,3 +284,74 @@ Voix de synthèse. Askan Histoires, par AskanInfo.
 
 #ThomasSankara #BurkinaFaso #Afrique #Histoire #Documentaire #AskanHistoires #AskanInfo
 ```
+
+---
+
+## Cheikh Anta Diop : l'histoire complète (film long, 5 min)
+
+**Titre :** Cheikh Anta Diop : l'histoire complète du savant sénégalais | Askan Histoires
+
+```
+De Thieytou à Paris, de Nations nègres et culture au laboratoire de carbone 14 de Dakar, du colloque du Caire à l'opposition à Senghor : la vie de Cheikh Anta Diop (1923-1986), ses thèses sur l'Égypte ancienne et le débat qu'elles suscitent encore.
+
+Chapitres :
+0:00 Introduction
+0:22 Enfance au Baol
+0:51 Paris
+1:19 La thèse et le livre
+2:07 Le savant de Dakar
+2:57 Le colloque du Caire
+3:24 L'opposant à Senghor
+3:58 La mort et l'hommage
+4:32 Le débat
+
+Sources :
+- Wikipédia, « Cheikh Anta Diop » et « Université Cheikh-Anta-Diop » ; Encyclopædia Universalis
+- Musée des civilisations noires (biographie) ; Senego ; SenePlus
+- UNESCO, Histoire générale de l'Afrique (colloque du Caire, 1974)
+- Pascal Bianchini, Revue d'histoire contemporaine de l'Afrique
+
+Photos (Wikimedia Commons) :
+- domaine public (Cheikh Anta Diop enfant, lycéen, étudiant)
+- Leendert Adriaan van Es (CC BY-SA 4.0) ; Hibou Tranquille (CC BY-SA 3.0) ; Celette (CC BY-SA 4.0)
+
+Voix de synthèse. Askan Histoires, par AskanInfo.
+
+#CheikhAntaDiop #Sénégal #Afrique #Histoire #Égypte #Documentaire #AskanHistoires #AskanInfo
+```
+
+---
+
+## Mansa Moussa : l'histoire complète (film long, 5 min)
+
+**Titre :** Mansa Moussa : l'homme le plus riche de l'histoire ? L'histoire complète | Askan Histoires
+
+```
+L'empire du Mali, l'or du Sahel, le pèlerinage de 1324, le Caire, Tombouctou, l'Atlas catalan… et la vérité sur les « 400 milliards de dollars ». Ce que l'on sait vraiment de Mansa Moussa, et ce qui relève de la légende.
+
+Chapitres :
+0:00 Introduction
+0:24 L'empire du Mali
+0:53 Un empereur inattendu
+1:25 La puissance de l'or
+1:54 Le pèlerinage de 1324
+2:22 Le Caire
+3:10 Tombouctou
+3:47 L'Atlas catalan
+4:12 La fin du règne
+4:28 La légende des 400 milliards
+
+Sources :
+- Wikipédia, « Mansa Moussa » et « Empire du Mali »
+- World History Encyclopedia ; BBC ; National Geographic ; Hérodote ; ADF Magazine ; Ancient Origins
+- Patrick Boucheron et Elikia M'Bokolo (cités par Wikipédia)
+
+Images (domaine public, Wikimedia Commons) :
+- Atlas catalan d'Abraham Cresques (vers 1375), Bibliothèque nationale de France
+- Edmond Fortier, mosquée Djingareyber (vers 1905)
+- Heinrich Barth, plan de Tombouctou (1858)
+
+Voix de synthèse. Askan Histoires, par AskanInfo.
+
+#MansaMoussa #Mali #EmpireDuMali #Tombouctou #Afrique #Histoire #Documentaire #AskanHistoires #AskanInfo
+```

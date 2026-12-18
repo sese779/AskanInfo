@@ -126,7 +126,7 @@ def main(modele, episode, sortie):
             if nom:   # une illustration IA est signalée comme telle, une photo porte son auteur
                 c = CREDITS.get(nom, "")
                 credit = "Illustration IA · scène reconstituée" if c.startswith("IA") else f"Photo : {c}"
-            parts = [None] if plan.get("sans_sous_titres") else morceaux(plan["voix"])
+            parts = [None] if plan.get("sans_sous_titres") else [m.lstrip(" :;,") or m for m in morceaux(plan["voix"])]
             total = sum(len(p or "x") for p in parts)
             couches, t = [], 0.0
             for i, p in enumerate(parts):
