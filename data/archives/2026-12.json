@@ -1,5 +1,93 @@
 [
  {
+  "id": "6d025e784458",
+  "titre": "Découvrez les Unes des journaux sénégalais du samedi 12 décembre 2026",
+  "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-samedi-12-decembre-2026_2034052.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-12T05:05:39+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Découvrez les Unes des journaux sénégalais du samedi 12 décembre 2026",
+  "categories": [
+   "Actualités",
+   "Revue de presse",
+   "Sénégal",
+   "samedi 12 décembre 2026",
+   "Unes des journaux sénégalais"
+  ]
+ },
+ {
+  "id": "1bc04e6e3214",
+  "titre": "Carles Puigdemont, le retour en Catalogne d’un indépendantiste en quête de revanche",
+  "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T05:00:40+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Définitivement amnistié par la justice, le leader indépendantiste, qui était poursuivi pour sa tentative avortée de sécession de la catalogne en 2017, revient en Espagne. Il compte bien reprendre le combat alors que son parti a obtenu un piètre résultat lors des élections législatives du 29…"
+ },
+ {
+  "id": "44f6536b3678",
+  "titre": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
+  "lien": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T05:00:30+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les nouvelles restrictions émises le 19 novembre par l’administration Trump sur les centres de données de Malaisie, de Singapour, Thaïlande et d’Indonésie freinent un secteur en surchauffe, alors que les gouvernements peinaient à limiter les retombées négatives en termes d’environnement, de…"
+ },
+ {
+  "id": "5cf06bcf2aed",
+  "titre": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax",
+  "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/epidemie-de-rougeole-aux-etats-unis-chez-les-amish-les-ravages-du-virus-et-des-antivax_6821110_4500055.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T05:00:13+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La rougeole est de retour aux Etats-Unis, où elle a fait une vingtaine de morts depuis 2025. La Pennsylvanie est en première ligne de cette flambée de l’épidémie. Les communautés amish qui y vivent sont pointées du doigt alors que leur résistance à la vaccination s’explique moins par des raisons…"
+ },
+ {
+  "id": "5c9d73cff5f0",
+  "titre": "Guerre en Ukraine : A Zaporijia, où le bourdonnement mortel des drones va croissant, « on comprend à quel point les Russes veulent nous détruire »",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/12/guerre-en-ukraine-a-zaporijia-ou-le-bourdonnement-mortel-des-drones-va-croissant-on-comprend-a-quel-point-les-russes-veulent-nous-detruire_6821106_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T04:30:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "A la tête de cette ville du sud de l’Ukraine distante de vingt kilomètres du front et peuplée de 700 000 habitants, Rehina Kharchenko raconte au « Monde » comment Moscou intensifie son offensive en faisant survoler par ces engins les civils. Vingt-cinq sont morts dans les transports en commun,…"
+ },
+ {
+  "id": "d0048c0db05b",
+  "titre": "Est de la RDC: les combats récents ont déplacé 150 000 personnes, selon Ocha",
+  "lien": "https://www.rfi.fr/fr/afrique/20261212-est-de-la-rdc-les-combats-r%C3%A9cents-ont-d%C3%A9plac%C3%A9-150-000-personnes-selon-ocha",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-12T04:09:03+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans l’est de la République démocratique du Congo, la situation humanitaire continue de se dégrader dans la plaine de la Ruzizi, au Sud-Kivu. Au moins 156 000 personnes, soit plus de 26 000 ménages, ont été déplacées depuis le 20 novembre en raison de l’intensification des affrontements armés. Dans…",
+  "categories": [
+   "Afrique"
+  ]
+ },
+ {
   "id": "1187f33ab116",
   "titre": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
   "lien": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html",
