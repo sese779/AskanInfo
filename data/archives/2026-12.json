@@ -1,5 +1,260 @@
 [
  {
+  "id": "f31055dc1151",
+  "titre": "Drame de Grand-Yoff : Le message de Amadou Ba",
+  "lien": "https://www.seneweb.com/fr/news/Reactions/drame-de-grand-yoff-le-message-de-amadou-ba_n_999006291.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-13T00:00:34+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’effondrement d’un immeuble dans le quartier Arafat, à Grand-Yoff, continue de susciter des réactions."
+ },
+ {
+  "id": "dbfd878ca4d8",
+  "titre": "Ponctions salariales : le MNAS-KIIRAAY de Dr Mallé Sarr appelle au dialogue social",
+  "lien": "https://senego.com/ponctions-salariales-le-mnas-kiiraay-de-dr-malle-sarr-appelle-au-dialogue-social_2034374.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-12T23:55:07+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Mbour, le MNAS-KIIRAAY dénonce les ponctions sur les salaires des agents de santé et appelle le ministère à renouer le dialogue avec les syndicats.",
+  "categories": [
+   "Santé",
+   "Sénégal",
+   "Société",
+   "dialogue social",
+   "Dr Mallé Sarr"
+  ]
+ },
+ {
+  "id": "bde447624076",
+  "titre": "Viet Vo Dao : deuxième derrière l’Algérie, le Sénégal doit mieux préparer ses athlètes",
+  "lien": "https://senego.com/viet-vo-dao-deuxieme-derriere-lalgerie-le-senegal-doit-mieux-preparer-ses-athletes_2034372.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-12T23:55:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Deuxième derrière l’Algérie avec 13 médailles d’or, le Sénégal doit mieux préparer ses athlètes avant le Championnat du monde de Viet Vo Dao à Alger en 2027.",
+  "categories": [
+   "Afrique",
+   "Autres sports",
+   "Sénégal",
+   "Sports",
+   "Alger"
+  ]
+ },
+ {
+  "id": "8dbbaded5887",
+  "titre": "Protection des enfants : les « Ndeyou Daara » plaident pour une meilleure prise en charge sanitaire des Ndongo Daara à Bignona",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/protection-des-enfants-les-ndeyou-daara-plaident-pour-une-meilleure-prise-en-charge-sanitaire-des-ndongo-daara-a-bignona/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-12T23:54:58+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Réunies autour de la question de la santé des enfants talibés, les Ndeyou Daara de Bignona entendent renforcer leur engagement aux côtés des maîtres coraniques, des familles et des pouvoirs publics pour garantir aux apprenants du Coran un meilleur accès aux soins, à l’alimentation et à l’hygiène.…",
+  "categories": [
+   "Société / Fait divers",
+   "Bignona",
+   "Ndeyou Daara",
+   "plaidoyer",
+   "protection"
+  ]
+ },
+ {
+  "id": "ff601b24d716",
+  "titre": "G20 : Trump accueille les dirigeants mondiaux dans son golf à Miami, Poutine présent à distance",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261212-g20-trump-accueille-les-dirigeants-mondiaux-dans-son-golf-%C3%A0-miami-poutine-pr%C3%A9sent-%C3%A0-distance",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-12T23:53:39+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les dirigeants du G20 se retrouvent dimanche à Miami, dans le golf privé de Donald Trump. Au cœur des discussions : la guerre en Ukraine et les relations avec la Chine. Le président russe Vladimir Poutine participera au sommet par visioconférence, tandis que son homologue ukrainien n'a pas été…",
+  "categories": [
+   "Amériques"
+  ]
+ },
+ {
+  "id": "2fcc2c9fe133",
+  "titre": "Idrissa Seck refuse de détailler les fonds de la Casamance et met en garde sur le FMI",
+  "lien": "https://senego.com/idrissa-seck-refuse-de-detailler-les-fonds-de-la-casamance-et-met-en-garde-sur-le-fmi_2034370.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-12T23:48:19+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Idrissa Seck refuse de détailler les fonds destinés à la Casamance, met en garde contre des déclarations pouvant fragiliser les négociations avec le FMI et critique les détentions sans jugement.",
+  "categories": [
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "Détention préventive",
+   "FMI"
+  ]
+ },
+ {
+  "id": "45f4bc628c4c",
+  "titre": "Viet vo dao – Championnats d’afrique : L’USV tire un bilan positif de la compétition",
+  "lien": "https://lesoleil.sn/actualites/sports/viet-vo-dao-championnats-dafrique-lusv-tire-un-bilan-positif-de-la-competition/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-12T23:44:19+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Organisés à Dakar du 25 au 29 novembre 2026, les Championnats d’Afrique de Viet Vo Dao se sont achevés sur une deuxième place du Sénégal, derrière l’Algérie, avec 13 médailles d’or. Au terme de la compétition, l’Union sénégalaise de Vovinam (USV) dresse un bilan positif, tant sur le plan des…",
+  "categories": [
+   "Sports",
+   "bilan positif",
+   "Championnats d'Afrique",
+   "compétition",
+   "USV"
+  ]
+ },
+ {
+  "id": "733a6ba7b4b6",
+  "titre": "Bara Ndiaye : le Bureau juge recevable la proposition de suspendre les poursuites pénales",
+  "lien": "https://senego.com/bara-ndiaye-le-bureau-juge-recevable-la-proposition-de-suspendre-les-poursuites-penales_2034368.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-12T23:41:45+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Bureau de l’Assemblée nationale a jugé recevable la résolution de Pastef demandant la suspension des poursuites contre Bara Ndiaye. La plénière est prévue dimanche 13 décembre.",
+  "categories": [
+   "Assemblée nationale",
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "Bara Ndiaye"
+  ]
+ },
+ {
+  "id": "9c93e3a9db79",
+  "titre": "Clôture de la 15e édition des Atlantic Dialogues à Rabat : le président exécutif du Policy Center for the New South (PCNS), Karim El Aynaoui, lance un appel à la curiosité et à la transmission",
+  "lien": "https://www.dakaractu.com/Cloture-de-la-15e-edition-des-Atlantic-Dialogues-a-Rabat-le-president-executif-du-Policy-Center-for-the-New-South-PCNS-_a279139.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-12T23:38:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La 15e édition des Atlantic Dialogues s’est achevée à Rabat avec le discours de clôture de Karim El Aynaoui, président exécutif du Policy Center for the New South (PCNS), vice-président exécutif de l’Université Mohammed VI Polytechnique (UM6P) et doyen de la Faculté de gouvernance, sciences…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "2339b4a33b9e",
+  "titre": "Affaire Cheikh Bara Ndiaye : Ousmane Sonko convoque les députés en plénière dimanche à 16 h",
+  "lien": "https://www.dakaractu.com/Affaire-Cheikh-Bara-Ndiaye-Ousmane-Sonko-convoque-les-deputes-en-pleniere-dimanche-a-16-h_a279138.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-12T23:32:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les députés sont convoqués en séance plénière le dimanche 13 décembre 2026 à 16 h, heure de Dakar, pour examiner la proposition de résolution demandant la suspension des poursuites pénales engagées contre le député Cheikh Bara Ndiaye. La convocation, datée du 12 décembre et signée par Ousmane…",
+  "categories": [
+   "Texto"
+  ]
+ },
+ {
+  "id": "907c2c1d5c2e",
+  "titre": "Sénégal-France : où regarder le match pour la 3e place de la Coupe du monde U17 ?",
+  "lien": "https://www.afrik-foot.com/senegal-france-ou-regarder-le-match-pour-la-3e-place-de-la-coupe-du-monde-u17",
+  "source": "Afrik-Foot",
+  "site_source": "https://www.afrik-foot.com",
+  "date": "2026-12-12T23:28:04+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal s’oppose à la France ce dimanche pour la troisième place de la Coupe du monde U17. Heure, chaîne et enjeux du match dans ce programme TV. Stoppé en demi-finales, le Sénégal bénéficie d’une occasion ultime de remporter une médaille de bronze historique à la Coupe du monde U17 ce dimanche…",
+  "categories": [
+   "News",
+   "Coupe du monde U17",
+   "France",
+   "Sénégal"
+  ]
+ },
+ {
+  "id": "84f0f70d2a0a",
+  "titre": "Thiaroye 44 : arrêter les confusions !",
+  "lien": "https://www.seneplus.com/article/thiaroye-44-arreter-les-confusions",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-12T23:22:58+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Thiaroye 44 : arrêter les confusions ! Farid Akele Sat, 12/12/2026 - 23:22"
+ },
+ {
+  "id": "c3b745cf2452",
+  "titre": "Madagascar: la brique, patrimoine et danger environnemental à Antananarivo",
+  "lien": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261212-madagascar-la-brique-patrimoine-et-danger-environnemental-%C3%A0-antananarivo",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-12T23:17:52+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À Madagascar, les maisons d'Antananarivo doivent leur charme à la brique cuite. La capitale se construit en brique depuis la fin du XIXe siècle, et elle s'étend vite. Mais cette brique pèse sur l'environnement. Les fours des briqueteries artisanales enfument la plaine autour de la ville. L'argile,…",
+  "categories": [
+   "Reportage Afrique"
+  ]
+ },
+ {
+  "id": "d4774922ef7b",
+  "titre": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-12T23:12:42+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cet accord commercial doit plus que doubler les échanges entre les deux pays et raviver leurs relations diplomatiques, qui s’étaient abîmées en 2023 à la suite d’un incident en lien avec la communauté sikh, très implantée au Canada."
+ },
+ {
+  "id": "387fe4d046b7",
+  "titre": "Déchéance de deux députés : comment verrouiller le droit face aux abus des majorités ?",
+  "lien": "https://www.seneplus.com/article/decheance-de-deux-deputes-comment-verrouiller-le-droit-face-aux-abus-des-majorites",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-12T23:10:58+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Déchéance de deux députés : comment verrouiller le droit face aux abus des majorités ? Farid Akele Sat, 12/12/2026 - 23:10"
+ },
+ {
   "id": "2f899f2e0c1e",
   "titre": "Festival Zamane: Bassekou Kouyaté fait du ngoni un passeport pour la paix",
   "lien": "https://www.rfi.fr/fr/podcasts/les-p%C3%A9pites-musicales-de-rfi/20261212-festival-zamane-bassekou-kouyat%C3%A9-fait-du-ngoni-un-passeport-pour-la-paix",
