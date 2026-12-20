@@ -22,7 +22,8 @@ concurrency:
 
 env:
   VOIX: fr_FR-siwis-medium
-  VOIX_URL: https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium
+  # version figée du dépôt de voix (pas de remplacement silencieux du fichier téléchargé)
+  VOIX_URL: https://huggingface.co/rhasspy/piper-voices/resolve/c6f97394e50f7b497d4c739188a49a0f1b532767/fr/fr_FR/siwis/medium
 
 jobs:
   episode:

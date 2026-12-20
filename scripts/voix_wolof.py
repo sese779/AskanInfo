@@ -22,6 +22,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MODELE = "bilalfaye/speecht5_tts-wolof-v0.2"
 VOCODEUR = "microsoft/speecht5_hifigan"
+# versions figées : un modèle modifié chez Hugging Face ne peut pas être chargé à notre insu
+REVISION_MODELE = "2aa573f5ca20e226d93a2d7d99a5ebf8929bfb53"
+REVISION_VOCODEUR = "bb6f429406e86a9992357a972c0698b22043307d"
 TAUX = 16000
 HOP = 256          # échantillons par trame du spectrogramme
 AMORCE = 20        # trames de silence données au vocodeur de chaque côté (0,3 s)
@@ -38,9 +41,10 @@ def _charger():
         voix = json.loads((ROOT / "assets" / "voix-wolof.json").read_text(encoding="utf-8"))
         _cache.update(
             torch=torch,
-            proc=SpeechT5Processor.from_pretrained(MODELE),
-            modele=SpeechT5ForTextToSpeech.from_pretrained(MODELE),
-            vocodeur=SpeechT5HifiGan.from_pretrained(VOCODEUR),
+            proc=SpeechT5Processor.from_pretrained(MODELE, revision=REVISION_MODELE),
+            modele=SpeechT5ForTextToSpeech.from_pretrained(MODELE, revision=REVISION_MODELE,
+                                                           use_safetensors=True),
+            vocodeur=SpeechT5HifiGan.from_pretrained(VOCODEUR, revision=REVISION_VOCODEUR),
             timbre=torch.tensor(voix["xvector"]).unsqueeze(0),
         )
     return _cache
