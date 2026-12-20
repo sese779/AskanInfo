@@ -1,5 +1,100 @@
 [
  {
+  "id": "0124d0d94cec",
+  "titre": "Dans la Genève internationale",
+  "lien": "https://www.rfi.fr/fr/podcasts/si-loin-si-proche/20261220-dans-la-gen%C3%A8ve-internationale",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2026-12-20T02:00:36+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En 2026, on célèbre 80 ans de présence onusienne à Genève dans son Palais des Nations, où vient d’ouvrir une nouvelle expérience immersive le « Portail des Nations ». L’occasion de partir à la découverte des différents sites de ce haut-lieu de la coopération multilatérale.",
+  "categories": [
+   "Si loin si proche"
+  ],
+  "image": "https://s.rfi.fr/media/display/678bf862-fa5a-11f1-9266-c96e65c7c051/w:1024/p:16x9/PHOTO-UNE-GENEVE-INTERNATIONALE.jpg"
+ },
+ {
+  "id": "d07833cefc36",
+  "titre": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-20T01:46:06+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour le deuxième samedi consécutif, des milliers de manifestants de droite et d’extrême droite ont contesté, à Tel-Aviv, la légitimité d’un exécutif soutenu par des députés arabes, lors d’un rassemblement qui a donné lieu à de violents heurts.",
+  "image": "https://img.lemde.fr/2026/12/20/699/0/8385/4192/644/322/60/0/1756e0c_ftp-1-7cwfutbdghue-a1408e16e9e14164816a0d37af166dc3-3-1fe19bae13db480b98c17ae6f139a91a.jpg"
+ },
+ {
+  "id": "5c69fc2caecc",
+  "titre": "Développement local : Moussa Bala Fofana annonce un dispositif pour assurer le suivi des recommandations",
+  "lien": "https://www.leral.net/Developpement-local-Moussa-Bala-Fofana-annonce-un-dispositif-pour-assurer-le-suivi-des-recommandations_a413815.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-20T01:19:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l’ouverture de la troisième édition des Journées du développement local à Ndiédieng, le ministre Moussa Bala Fofana a annonc...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "7ecb9add9e28",
+  "titre": "Gambie : DJ Frazzer condamné à mort après sa reconnaissance de culpabilité dans une affaire de meurtre",
+  "lien": "https://www.leral.net/Gambie-DJ-Frazzer-condamne-a-mort-apres-sa-reconnaissance-de-culpabilite-dans-une-affaire-de-meurtre_a413813.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-20T01:15:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La Haute Cour de Gambie a condamné vendredi l’animateur Omar Frazer, connu sous le nom de DJ Frazzer, à la peine capitale. Il...",
+  "categories": [
+   "Fait divers"
+  ]
+ },
+ {
+  "id": "0d426e56301c",
+  "titre": "Football sénégalais : Abdoulaye Sow dément les rumeurs de quatre mois d’arriérés de salaire de Patrick Vieira",
+  "lien": "https://www.leral.net/Football-senegalais-Abdoulaye-Sow-dement-les-rumeurs-de-quatre-mois-d-arrieres-de-salaire-de-Patrick-Vieira_a413810.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-20T01:04:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le secrétaire général de la Fédération sénégalaise de football (FSF), Abdoulaye Sow, a rejeté les informations faisant état d...",
+  "categories": [
+   "Sport"
+  ]
+ },
+ {
+  "id": "a21c30250b8c",
+  "titre": "Tensions Washington-La Havane : Cuba promet une riposte sans concession face aux menaces américaines",
+  "lien": "https://www.leral.net/Tensions-Washington-La-Havane-Cuba-promet-une-riposte-sans-concession-face-aux-menaces-americaines_a413809.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-20T00:57:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président cubain Miguel Díaz-Canel a averti samedi que toute tentative d’invasion américaine transformerait l’île en « enfe...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
   "id": "afcfdbd5bdd6",
   "titre": "FIDAK 2026 : Abass Fall mise sur l’artisanat local pour freiner l’émigration irrégulière",
   "lien": "https://www.leral.net/FIDAK-2026-Abass-Fall-mise-sur-l-artisanat-local-pour-freiner-l-emigration-irreguliere_a413808.html",
@@ -80297,77 +80392,6 @@
    "Sénégal",
    "Société",
    "Bamba Mboup"
-  ]
- },
- {
-  "id": "a76c84a7c095",
-  "titre": "Sous le choc après une explosion meurtrière, la Serbie entre en deuil national",
-  "lien": "https://www.france24.com/fr/europe/20261213-sous-le-choc-apr%C3%A8s-une-explosion-meurtri%C3%A8re-la-serbie-entre-en-deuil-national",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-13T01:33:46+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Serbie observe trois jours de deuil national, de dimanche à mardi, au lendemain des explosions meurtrières survenues dans une usine d'explosifs à Baric, près de Belgrade. Au moins 11 personnes sont mortes et 1 800 autres blessées, selon les autorités. Le président serbe par intérim a convoqué…",
-  "categories": [
-   "Europe"
-  ]
- },
- {
-  "id": "6bdfe5b449c3",
-  "titre": "Real Madrid : Vinicius Jr poussé vers la sortie ?",
-  "lien": "https://www.seneweb.com/fr/news/Sport/real-madrid-vinicius-jr-pousse-vers-la-sortie_n_999006297.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-13T01:30:15+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’avenir de Vinicius Junior au Real Madrid semble de plus en plus incertain. Après plusieurs années passées sous le maillot madrilène, l’attaquant brésilien pourrait envisager un départ."
- },
- {
-  "id": "504dadd94295",
-  "titre": "Ligue 1 sénégalaise, Gorée retrouve la victoire et conserve la tête",
-  "lien": "https://www.seneplus.com/article/ligue-1-senegalaise-goree-retrouve-la-victoire-et-conserve-la-tete",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-13T01:19:05+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ligue 1 sénégalaise, Gorée retrouve la victoire et conserve la tête Alioune Diatta Sun, 12/13/2026 - 01:19"
- },
- {
-  "id": "a58dc4428088",
-  "titre": "Affaire Cheikh Bara Ndiaye : Les éclairages de l'expert parlementaire Alioune Souaré",
-  "lien": "https://www.seneweb.com/fr/news/Justice/affaire-cheikh-bara-ndiaye-les-eclairages-de-lexpert-parlementaire-alioune-souare_n_999006296.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-13T01:08:39+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’interpellation du député Cheikh Bara Ndiaye continue de susciter des réactions."
- },
- {
-  "id": "464dbfe9a917",
-  "titre": "Miss France 2027 : Shana Mendes offre une cinquième couronne au Nord-Pas-de-Calais",
-  "lien": "https://www.france24.com/fr/france/20261213-miss-france-2027-shana-mendes-offre-une-cinqui%C3%A8me-couronne-au-nord-pas-de-calais",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-13T01:07:39+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Shana Mendes, 19 ans, a été élue Miss France 2027 dans la nuit de samedi à dimanche, parmi 31 candidates réunies à l'Arena Futuroscope, près de Poitiers. Elle devient la cinquième Miss du Nord-Pas-de-Calais à être couronnée lors des 12 dernières éditions du concours.",
-  "categories": [
-   "France"
   ]
  }
 ]
