@@ -12,10 +12,9 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# Droits minimaux par défaut ; chaque étape reçoit seulement ce dont elle a besoin
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 # Une seule mise à jour à la fois : évite les conflits sur data/items.json
 concurrency:
@@ -26,12 +25,15 @@ jobs:
   verifier:
     runs-on: ubuntu-latest
     timeout-minutes: 2
+    permissions:
+      contents: read
     outputs:
       lancer: ${{ steps.age.outputs.lancer }}
     steps:
       - uses: actions/checkout@v7
         with:
           ref: main
+          persist-credentials: false
       - id: age
         name: Dernière mise à jour il y a moins de 50 minutes ?
         run: |
@@ -48,6 +50,10 @@ jobs:
     if: needs.verifier.outputs.lancer == 'oui'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: write   # enregistrer le fil et les synthèses dans main
+      pages: write      # publier sur GitHub Pages
+      id-token: write   # authentification de la publication Pages
     environment:
       name: github-pages
       url: ${{ steps.deploiement.outputs.page_url }}
