@@ -1,5 +1,22 @@
 [
  {
+  "id": "81eaefe4f75f",
+  "titre": "Grèves en série : des ministres jugés inaccessibles par Khadim Dème",
+  "lien": "https://www.pressafrik.com/Greves-en-serie-des-ministres-juges-inaccessibles-par-Khadim-Deme_a316394.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-20T18:02:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le politiste et enseignant-chercheur à l’UCAD, Khadim Dème, a invité ce dimanche 20 décembre 2026... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99110393-69357853.jpg?v=1797789950"
+ },
+ {
   "id": "ab335f86c55d",
   "titre": "Lutte contre l’orpaillage clandestin : quatre individus interpellés et du matériel saisi à Hermakho",
   "lien": "https://senego.com/lutte-contre-lorpaillage-clandestin-quatre-individus-interpelles-et-du-materiel-saisi-a-hermakho_2036868.html",
@@ -40,6 +57,22 @@
    "Energie"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/tmpcw_0ql1q.jpg?r=1"
+ },
+ {
+  "id": "a5e808b65436",
+  "titre": "1ère journée « Jootayou Bargny » : L’approche bottom-up privilégiée pour l’identification des pistes de solution",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/1ere-journee-jootayou-bargny-lapproche-bottom-up-privilegiee-pour-lidentification-des-pistes-de-solution/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-20T18:00:18+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une assise de 48 heures consacrée à l’avenir de la jeunesse, aux opportunités économiques locales et aux défis climatiques et de gouvernance s’est tenue ce week-end à la médiathèque Abass Ndione de Bargny. L’objectif est d’ouvrir un espace de dialogue entre les communautés, la jeunesse et les…",
+  "categories": [
+   "Société / Fait divers"
+  ]
  },
  {
   "id": "a6ed30e69366",
@@ -436,6 +469,19 @@
   "secondaire": false,
   "extrait": "Ses débuts dans l’entreprenariat, Showbiz, Remariage: Dabaye Barre sans filtre...",
   "image": "https://image.seneweb.com/content/news/2026-51-20//thumb_1260x800_6b28041f6f9fe_pQ90k5wtDZ.jpg"
+ },
+ {
+  "id": "7a94e3ba5217",
+  "titre": "And Gueusseum annonce une grève de 72 heures",
+  "lien": "https://www.seneplus.com/article/and-gueusseum-annonce-une-greve-de-72-heures",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-20T16:35:56+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "And Gueusseum annonce une grève de 72 heures Alioune Diatta Sun, 12/20/2026 - 16:35"
  },
  {
   "id": "4c54fcc86b92",
@@ -79086,31 +79132,5 @@
    "Société",
    "BATAILLE DE L’OPINION"
   ]
- },
- {
-  "id": "5eae062a2108",
-  "titre": "«Le Sénégal attend de vous de plus… »: Diomaye Faye félicite les Lionceaux après leur médaille de bronze au Mondial U17",
-  "lien": "https://www.seneweb.com/fr/news/Sport/le-senegal-attend-de-vous-de-plus-diomaye-faye-felicite-les-lionceaux-apres-leur-medaille-de-bronze-au-mondial-u17_n_999006338.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-13T18:05:18+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président de la République, Bassirou Diomaye Faye, a adressé un message de félicitations aux Lionceaux du Sénégal, après leur parcours à la Coupe du monde U17 disputée au Qatar, où ils ont décroché…"
- },
- {
-  "id": "edd80865ddaa",
-  "titre": "Le palais de Buckingham s’était inquiété en 2019 des liens financiers de l’ex-prince Andrew, selon la BBC",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/13/le-palais-de-buckingham-s-etait-inquiete-en-2019-des-liens-financiers-de-l-ex-prince-andrew-selon-la-bbc_6821409_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-13T18:03:11+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Selon le groupe audiovisuel britannique, le palais a alerté le premier ministre luxembourgeois de l’époque après avoir appris que David Rowland, homme d’affaires et banquier proche d’Andrew, s’était rendu en Corée du Nord pour discuter d’opérations financières, alors que le pays est soumis à…"
  }
 ]
