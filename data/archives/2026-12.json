@@ -1,5 +1,940 @@
 [
  {
+  "id": "789737bb7aa0",
+  "titre": "À Miami, 20 000 peluches pour dénoncer la déportation d'enfants ukrainiens",
+  "lien": "http://fr.africanews.com/2026/12/14/a-miami-20-000-nounours-symbolisent-des-enfants-ukrainiens-accuses-detre-enleves-par-la-ru/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-14T12:06:13+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À la veille du G20 de Miami, 20 000 ours en peluche ont été disposés devant une église ukrainienne pour attirer l'attention des dirigeants mondiaux sur le sort des enfants déportés ou déplacés de force par la Russie."
+ },
+ {
+  "id": "90a8a384ee7d",
+  "titre": "​Karang : 5 kg de haschich saisis dans la roue de secours d’une voiture",
+  "lien": "https://www.pressafrik.com/​Karang-5-kg-de-haschich-saisis-dans-la-roue-de-secours-d-une-voiture_a316054.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-14T12:06:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La brigade commerciale des Douanes de Karang a saisi 5 kg de haschich, d’une contre-valeur estimé... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "3200ff4e524b",
+  "titre": "Mémoire et Élégance : Saint-Louis accueillera la quatrième édition du Dione Fashion Show",
+  "lien": "https://www.leral.net/Memoire-et-Elegance-Saint-Louis-accueillera-la-quatrieme-edition-du-Dione-Fashion-Show_a413255.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-14T12:04:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La ville de Saint-Louis accueillera, le 19 décembre 2026, de 20 h à 23 h, la quatrième édition d...",
+  "categories": [
+   "People"
+  ]
+ },
+ {
+  "id": "672375ceb2d1",
+  "titre": "Accident mortel à Matam : une collision entre deux motos fait un mort et un blessé à Dondou",
+  "lien": "https://www.senenews.com/actualites/accident-mortel-a-matam-une-collision-entre-deux-motos-fait-un-mort-et-un-blesse-a-dondou_609519.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-14T12:02:20+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un grave accident de la circulation a coûté la vie à un jeune homme et fait un blessé, dimanche après-midi, à Dondou, un village de la commune de Bokidiawé, dans la région de Matam, au nord du Sénégal. Selon APS, qui cite la famille de l'une des victimes, le drame s'est produit à la suite d'une…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "accident"
+  ]
+ },
+ {
+  "id": "8c2f9c522016",
+  "titre": "RDC : à Goma, la mode devient un outil de sensibilisation contre Ebola",
+  "lien": "http://fr.africanews.com/2026/12/14/rdc-a-goma-la-mode-devient-un-outil-de-sensibilisation-contre-ebola/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-14T12:02:14+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À Goma, dans l’est de la République démocratique du Congo, la mode s’est invitée dans la lutte contre Ebola. Dimanche, à l’occasion de la cinquième édition de la Kivu Fashion Week, des mannequins ont défilé dans des tenues portant des messages de prévention contre le virus."
+ },
+ {
+  "id": "29368044b03c",
+  "titre": "Arrêt sur images du 14 décembre 2026 : Trump pousse l'Arabie saoudite vers Israël",
+  "lien": "http://fr.africanews.com/2026/12/14/arret-sur-images-du-14-decembre-2026-trump-pousse-larabie-saoudite-vers-israel/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-14T12:00:33+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président Donald Trump a une nouvelle fois exhorté l’Arabie saoudite à normaliser ses relations avec Israël, sans toutefois réitérer les avertissements précédents de la Maison Blanche selon lesquels les États-Unis ne donneraient pas suite à un accord nucléaire."
+ },
+ {
+  "id": "72b5eec7f4c9",
+  "titre": "Déchéance du mandat parlementaire : Babacar Ndiogou plaide pour une clarification du cadre constitutionnel",
+  "lien": "https://www.xibaaru.sn/decheance-du-mandat-parlementaire-babacar-ndiogou-plaide-pour-une-clarification-du-cadre-constitutionnel/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-14T12:00:32+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La question de la déchéance du mandat parlementaire suscite de nouvelles interrogations. Dans une contribution intitulée « Déchéance du mandat parlementaire : pour une clarification du cadre constitutionnel et une application impartiale…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "83a7118dd0eb",
+  "titre": "Affaire Cheikh Bara Ndiaye : les députés investissent le Tribunal de Dakar (vidéo)",
+  "lien": "https://senego.com/affaire-cheikh-bara-ndiaye-les-deputes-investissent-le-tribunal-de-dakar-video_2034755.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-14T12:00:05+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les députés se sont fortement mobilisés ce lundi devant le Tribunal de grande instance de Dakar, où leur collègue Cheikh Bara Ndiaye doit être présenté au procureur de la République. Pour rappel, le député sénégalais a été arrêté à l’Aéroport international Blaise-Diagne (AIBD), alors qu’il…",
+  "categories": [
+   "Politique",
+   "Vidéos",
+   "cheikh bara ndiaye",
+   "tribunal de dakar"
+  ]
+ },
+ {
+  "id": "924969d6c802",
+  "titre": "Australie : une minute de silence un an après l'attaque antisémite meurtrière",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261214-australie-une-minute-de-silence-un-an-apr%C3%A8s-l-attaque-antis%C3%A9mite-meurtri%C3%A8re",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-14T11:59:53+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La foule s'est rassemblée lundi 14 décembre pour faire une minute de silence sur la célèbre plage de Bondi à Sydney, tout juste un an après l'attentat antisémite qui y avait fait 16 morts le 14 décembre 2025. Dans la matinée, des centaines de sauveteurs, qui avaient porté secours aux victimes, se…"
+ },
+ {
+  "id": "8b63947bdfc1",
+  "titre": "Affaire Cheikh Bara Ndiaye, Seydina Gassama déchire le communique du procureur",
+  "lien": "https://www.seneplus.com/article/affaire-cheikh-bara-ndiaye-seydina-gassama-dechire-le-communique-du-procureur",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-14T11:59:09+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Affaire Cheikh Bara Ndiaye, Seydina Gassama déchire le communique du procureur Daouda Toumbou Mon, 12/14/2026 - 11:59"
+ },
+ {
+  "id": "e57e1e416ed0",
+  "titre": "Pape Thiaw consterné : « Dans mon propre pays, ils n’ont pas… »",
+  "lien": "https://www.seneweb.com/fr/news/Sport/pape-thiaw-consterne-dans-mon-propre-pays-ils-nont-pas_n_999006399.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-14T11:58:04+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien sélectionneur de l’équipe du Sénégal était l’invité de Daniel Riolo, sur RMC Sport."
+ },
+ {
+  "id": "aa0ae4d82082",
+  "titre": "G20 : pourquoi ce sommet prend place dans les résidences privées de Trump ?",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261214-g20-pourquoi-ce-sommet-prend-place-dans-les-r%C3%A9sidences-priv%C3%A9es-de-trump",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-14T11:55:39+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président américain ⁠sera lundi 14 décembre au centre ​du jeu à l'occasion du sommet du G20, lors duquel il va accueillir, dans l'un de ses domaines en Floride, des dirigeants mondiaux pour deux jours de discussions qui devraient porter notamment sur le commerce. Les dirigeants européens restent…"
+ },
+ {
+  "id": "20339a3b377b",
+  "titre": "«Flagrant délit» de diffamation et de diffusion de fausses nouvelles : Bara Ndiaye déféré au Parquet aujourd’hu",
+  "lien": "https://lequotidien.sn/flagrant-delit-de-diffamation-et-de-diffusion-de-fausses-nouvelles-bara-ndiaye-defere-au-parquet-aujourdhu/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-14T11:55:02+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’immunité parlementaire du député Cheikh Bara Ndiaye a-t-elle été violée lors de son arrestation à l’Aibd ? Pour le procureur de la République, il n’en...",
+  "categories": [
+   "A la une",
+   "arrestation Cheikh Bara Ndiaye",
+   "Assemblee nationale",
+   "Bara Ndiaye",
+   "Flagrant délit"
+  ]
+ },
+ {
+  "id": "11bc86df8a98",
+  "titre": "Mbougar Sarr sur les traces d'un recruteur des zoos humains",
+  "lien": "https://www.seneplus.com/article/mbougar-sarr-sur-les-traces-dun-recruteur-des-zoos-humains",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-14T11:55:01+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Mbougar Sarr sur les traces d'un recruteur des zoos humains Farid Akele Mon, 12/14/2026 - 11:55"
+ },
+ {
+  "id": "b633ec655313",
+  "titre": "Norvège : Tobias Moi termine la saison sur une première réalisation en championnat",
+  "lien": "https://wiwsport.com/2026/12/14/norvege-tobias-moi-termine-la-saison-sur-une-premiere-realisation-en-championnat/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-14T11:52:20+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Tobias Moi a enfin trouvé le chemin des filets en championnat. Le milieu sénégalais de Viking FK a inscrit son premier but de la saison en Eliteserien ce dimanche lors de la victoire de son équipe face à HamKam (3-0), à l’occasion de la 30e et dernière journée. Titularisé par Morten…",
+  "categories": [
+   "Buts des Lions",
+   "Football",
+   "Gaindés Football"
+  ]
+ },
+ {
+  "id": "8b6043340090",
+  "titre": "​Féminicide au Sénégal :« La répression à tout-va ne peut pas régler le problème », estime Marie Selbé Diouf",
+  "lien": "https://www.pressafrik.com/​Feminicide-au-Senegal-La-repression-a-tout-va-ne-peut-pas-regler-le-probleme--estime-Marie-Selbe-Diouf_a316052.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-14T11:52:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les féminicides continuent de faire l’actualité et de susciter l’inquiétude, après l... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "74c6f89498a4",
+  "titre": "Hajj 2027 : la Délégation générale au Pèlerinage fixe le package à 4 450 000 FCFA",
+  "lien": "http://www.ndarinfo.com/Hajj-2027-la-Delegation-generale-au-Pelerinage-fixe-le-package-a-4-450-000-FCFA_a47543.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-14T11:52:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le package du pèlerinage aux Lieux saints de l'Islam pour l'année 2027 est fixé à 4 450 000 francs CFA, a annoncé lundi la Délégatio...",
+  "categories": [
+   "Actualité nationale"
+  ]
+ },
+ {
+  "id": "a243e32a1023",
+  "titre": "Présidentielle 2027 : quand l'intelligence artificielle s'invite en campagne",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-quand-l-intelligence-artificielle-s-invite-en-campagne",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-14T11:49:36+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’intelligence artificielle fait son entrée dans la course à la présidence, marquée par la prolifération de vidéos détournées sur les réseaux sociaux. Cette technologie a-t-elle un impact sur la propagation d'idées politiques spécifiques ?"
+ },
+ {
+  "id": "3a815309e280",
+  "titre": "Libération de Cheikh Bara Ndiaye : Ousmane Sonko est officiellement passé à l’action (documents)",
+  "lien": "https://www.senenews.com/actualites/liberation-de-cheikh-bara-ndiaye-ousmane-sonko-est-officiellement-passe-a-laction-documents_609513.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-14T11:49:35+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de l'Assemblée nationale, Ousmane Sonko, a fait transmettre ce lundi 14 décembre 2026 à l'ensemble de la chaîne judiciaire la résolution n° 10/2026 requérant la suspension des poursuites pénales visant le député Cheikh Bara Ndiaye. Cinq courriers estampillés « URGENT », que nous avons…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Cheikh Bara Ndiaye"
+  ]
+ },
+ {
+  "id": "2f225e68e613",
+  "titre": "Mondial u17 & DAFCON2026 : Les Lions sur le podium, Victorieux face Gris Bordeaux, Diop 2 voit grand …",
+  "lien": "https://wiwsport.com/2026/12/14/mondial-u17-dafcon2026-les-lions-sur-le-podium-victorieux-face-gris-bordeaux-diop-2-voit-grand/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-14T11:49:23+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Des podiums, des buts à la pelle, des retours de blessure et même des ambitions de choc dans l’arène. Installez-vous, on fait le tour de l’actualité sportive ! wiwsport.com Cet article a été initialement publié sur wiwsport : site n°1 de l'actualité sportive du Sénégal…",
+  "categories": [
+   "Revue d'actu"
+  ]
+ },
+ {
+  "id": "aa8f7f3c2fcc",
+  "titre": "Le droit de décevoir",
+  "lien": "https://lequotidien.sn/le-droit-de-decevoir/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-14T11:48:26+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "«Tu m’as déçue.» Cette phrase fait partie de celles qui font parfois plus mal qu’une gifle. Surtout lorsqu’elle vient d’un parent, ou d’une personne...",
+  "categories": [
+   "Le Regard de Warkha"
+  ]
+ },
+ {
+  "id": "bf4bb80b28ce",
+  "titre": "MMA – PFL Africa 2026 : L’incroyable victoire de Mor Dieye par étranglement face au Nigérian Cornel Thompson (vidéo)",
+  "lien": "https://wiwsport.com/2026/12/14/mma-pfl-africa-2026-lincroyable-victoire-de-mor-dieye-par-etranglement-face-au-nigerian-cornel-thompson-video/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-14T11:48:13+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Mor Dieye n’a pas eu besoin de s’éterniser dans la cage pour marquer les esprits. Le combattant sénégalais a signé une entrée remarquée au PFL Africa en dominant le Nigérian Cornel Thompson par soumission, samedi 12 décembre, à la BK Arena de Kigali, au Rwanda. Engagé dans la…",
+  "categories": [
+   "MMA"
+  ]
+ },
+ {
+  "id": "d0a92e18cb44",
+  "titre": "Présidentielle 2027 : le candidat de droite libérale David Lisnard, cible LFI",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-le-candidat-de-droite-lib%C3%A9rale-david-lisnard-cible-lfi",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-14T11:48:10+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le candidat de la droite libérale à la présidentielle, David Lisnard a fustigé dimanche 13 décembre les \"néofascistes\" de LFI et ciblé Jean-Luc Mélenchon devant 15 000 personnes à Lyon. Jean-Luc Mélenchon a répondu depuis la Martinique au maire de Cannes qui l'avait ciblé quelques heures plus tôt,…"
+ },
+ {
+  "id": "875231802f80",
+  "titre": "Un séisme de magnitude 5,8 fait au moins 62 morts et 129 blessés dans le nord-ouest de la Chine",
+  "lien": "https://www.senenews.com/actualites/societe/un-seisme-fait-62-morts-dans-le-nord-ouest-de-la-chine_609511.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-14T11:47:11+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "\"Notre maison s'est effondrée\", raconte un habitant : un séisme de magnitude 5,8 a frappé lundi le nord-ouest de la Chine , faisant au moins 62 morts et 129 blessés, les recherches perturbées par le froid étant quasi terminées, selon les médias d'Etat. Des images de la télévision publique CCTV…",
+  "categories": [
+   "International",
+   "Société",
+   "chine"
+  ]
+ },
+ {
+  "id": "68abe6f4aeaf",
+  "titre": "Affaire Bara Ndiaye : Sonko transmet au Procureur général et à la Cour suprême la résolution de suspension des poursuites",
+  "lien": "https://www.pressafrik.com/Affaire-Bara-Ndiaye-Sonko-transmet-au-Procureur-general-et-a-la-Cour-supreme-la-resolution-de-suspension-des-poursuites_a316051.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-14T11:47:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de l’Assemblée nationale du Sénégal, Ousmane Sonko, a transmis ce lundi 14 décembre a... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "c523aee6e1cb",
+  "titre": "La Serbie toujours sous le choc après l'explosion meurtrière d'une usine à Baric",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261214-la-serbie-toujours-sous-le-choc-apr%C3%A8s-l-explosion-meurtri%C3%A8re-d-une-usine-%C3%A0-baric",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-14T11:42:47+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La solidarité s'organise en Serbie, toujours sous le choc lundi 14 décembre de l'impressionnante déflagration d'origine indéterminée qui a rasé une usine d'explosifs près de Belgrade, causant au moins 14 morts et près de 1 800 blessés. Au deuxième jour du deuil national, les secours poursuivent…"
+ },
+ {
+  "id": "12f580ed90f7",
+  "titre": "Cheikh Bara Ndiaye déféré au parquet de Dakar pour trois chefs de poursuite",
+  "lien": "https://senego.com/cheikh-bara-ndiaye-defere-au-parquet-de-dakar-pour-trois-chefs-de-poursuite_2034762.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-14T11:41:17+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Déféré au parquet de Dakar, le député Cheikh Bara Ndiaye est poursuivi pour diffamation, diffusion de fausses nouvelles et diffusion publique de propos par voie électronique.",
+  "categories": [
+   "Dakar",
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "Aibd"
+  ]
+ },
+ {
+  "id": "2ecbd5d36f49",
+  "titre": "Aïssata Tall Sall accuse Malick Ndiaye de « forfaiture » dans l’affaire Bara Ndiaye",
+  "lien": "https://senego.com/aissata-tall-sall-accuse-malick-ndiaye-de-forfaiture-dans-laffaire-bara-ndiaye_2034760.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-14T11:41:12+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La présidente du groupe Takku Wallu Sénégal conteste le pouvoir de l’Assemblée nationale d’apprécier la procédure du procureur contre Cheikh Bara Ndiaye.",
+  "categories": [
+   "Assemblée nationale",
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "aissata tall sall"
+  ]
+ },
+ {
+  "id": "7ab3ec63c9fe",
+  "titre": "Viol présumé sur une fille de 12 ans chez un maire : Le verdict du tribunal de Thiès",
+  "lien": "https://www.seneweb.com/fr/news/Justice/viol-presume-sur-une-fille-de-12-ans-chez-un-maire-le-verdict-du-tribunal-de-thies_n_999006398.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-14T11:40:41+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La chambre criminelle du tribunal de grande instance de Thiès a acquitté Y. Diédhiou, un menuisier marié et père de famille, poursuivi pour viol, pédophilie et détournement de mineure."
+ },
+ {
+  "id": "4013cfa0410a",
+  "titre": "« La flagrance ne se présume pas, elle doit être juridiquement caractérisée », selon Me El Amath Thiam sur l’affaire Bara Ndiaye",
+  "lien": "https://www.seneplus.com/article/la-flagrance-ne-se-presume-pas-elle-doit-etre-juridiquement-caracterisee-selon-me-el-amath",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-14T11:39:49+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« La flagrance ne se présume pas, elle doit être juridiquement caractérisée », selon Me El Amath Thiam sur l’affaire Bara Ndiaye Daouda Toumbou Mon, 12/14/2026 - 11:39"
+ },
+ {
+  "id": "eac76fd956a4",
+  "titre": "EGC à Foth : 293 patients consultés et des médicaments distribués gratuitement lors d’une journée médicale",
+  "lien": "https://www.seneweb.com/fr/news/Sante/egc-a-foth-293-patients-consultes-et-des-medicaments-distribues-gratuitement-lors-dune-journee-medicale_n_999006397.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-14T11:37:58+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Organisée ce week-end au poste de santé de Foth, dans la commune de Darou Khoudoss (département de Tivaouane), une journée de consultations médicales gratuites initiée par Éramet Grande Côte (EGC) en…"
+ },
+ {
+  "id": "a8b38dd84911",
+  "titre": "J'ai essayé de rajeunir mon âge biologique de 10 ans en 10 semaines - voici comment j'ai procédé",
+  "lien": "https://www.bbc.com/afrique/articles/crwy80zd64yjo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-14T11:37:54+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Rejoignez Chloe Hayward de la BBC dans sa quête pour savoir si elle peut ralentir le processus de vieillissement."
+ },
+ {
+  "id": "d733ca8657bc",
+  "titre": "Matam : un jeune perd la vie dans une collision entre deux motos à Dondou",
+  "lien": "https://www.seneweb.com/fr/news/Societe/matam-un-jeune-perd-la-vie-dans-une-collision-entre-deux-motos-a-dondou_n_999006396.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-14T11:36:13+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un tragique accident de la circulation a coûté la vie à un jeune et fait un blessé, dimanche après-midi, à Dondou, un village de la commune de Bokidiawé, dans la région de Matam.Selon l’Agence de Pres…"
+ },
+ {
+  "id": "32b823e26ae0",
+  "titre": "Nestlé Sénégal clôture la deuxième édition de Sensi-Écoles et mise sur l’éducation environnementale",
+  "lien": "https://senego.com/nestle-senegal-cloture-la-deuxieme-edition-de-sensi-ecoles-et-mise-sur-leducation-environnementale_2034752.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-14T11:34:39+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Nestlé Sénégal a organisé, samedi 12 décembre, à l’école Malick Diop 2 de Thiaroye, la cérémonie de clôture de la deuxième édition du programme Sensi-Écoles, initié en 2025 en partenariat avec la Société nationale de gestion intégrée des déchets (SONAGED). Cette initiative vise à sensibiliser les…",
+  "categories": [
+   "Actualités",
+   "Environnement",
+   "Sénégal",
+   "Senego TV",
+   "Société"
+  ]
+ },
+ {
+  "id": "64dc09f8856b",
+  "titre": "Dialyse au Sénégal : la Fondation Ida Bass Kidney alerte sur près d’un million par mois",
+  "lien": "https://senego.com/dialyse-au-senegal-la-fondation-ida-bass-kidney-alerte-sur-pres-dun-million-par-mois_2034757.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-14T11:33:42+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une marche solidaire de 10 km a mobilisé des centaines de personnes à Dakar. Un membre de la Fondation Ida Bass Kidney alerte sur le coût de la dialyse.",
+  "categories": [
+   "Dakar",
+   "Santé",
+   "Sénégal",
+   "Société",
+   "Aïda Bass"
+  ]
+ },
+ {
+  "id": "1df4c6a68514",
+  "titre": "CEDEAO : les enjeux d’intégration régionale et l'AES au menu du 70e Sommet",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261214-cedeao-les-enjeux-d-int%C3%A9gration-r%C3%A9gionale-et-l-aes-au-menu-du-70e-sommet",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-14T11:33:13+00:00",
+  "rubrique": "Actualité",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "🇳🇬 À Abuja, la CEDEAO tient son 70ᵉ sommet ordinaire, dominé par la crise en Guinée-Bissau, le rapprochement avec l’AES et les enjeux d’intégration régionale. Force d’intervention et monnaie unique figurent également à l’ordre du jour. Le général sénégalais Birame Diop prend ses fonctions à la tête…"
+ },
+ {
+  "id": "bafbc52b1998",
+  "titre": "En meeting depuis la Martinique, Jean-Luc Mélenchon adresse un \"0/20\" à Lisnard",
+  "lien": "https://www.france24.com/fr/france/20261214-france-presidentielle-2027-meeting-martinique-jean-luc-melenchon-repond-a-david-lisnard",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-14T11:32:21+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Actuellement en déplacement aux Antilles, le candidat à l'élection présidentielle de La France insoumise, Jean-Luc Mélenchon, a répondu dimanche soir à David Lisnard, qui avait qualifié les insoumis de \"néofascistes\" quelques heures plus tôt lors de son meeting à Lyon et affirmé que \"la…",
+  "categories": [
+   "France"
+  ]
+ },
+ {
+  "id": "e569505bf638",
+  "titre": "Procès de Ndiaga Seck : Abdou Karim Gueye présent à Louga pour l’audience",
+  "lien": "https://www.senenews.com/actualites/proces-ndiaga-seck-lactiviste-abdou-karim-gueye-a-louga_609509.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-14T11:30:21+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le procès de Ndiaga Seck s'ouvre ce lundi à Louga, marquant une étape cruciale dans une affaire aux ramifications complexes impliquant 32 accusés poursuivis pour des crimes graves, dont association de malfaiteurs et harcèlement sexuel. Parmi les observateurs de cette audience très attendue figure…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "abdou karim gueye"
+  ]
+ },
+ {
+  "id": "2ade0b6fc449",
+  "titre": "Le Royaume-Uni accuse Moscou d’une cyberattaque « inédite » sur son secteur énergétique",
+  "lien": "https://www.senenews.com/actualites/politique/londres-accuse-moscou-dune-cyberattaque-inedite-contre-son-secteur-energetique_609508.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-14T11:30:12+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Royaume-Uni a accusé lundi Moscou d'avoir mené une cyberattaque inédite contre son secteur énergétique et de se préparer à intensifier ces attaques en 2027, au moment où son Premier ministre Andy Burnham s'est engagé à \"interpeller\" Vladimir Poutine au sommet du G20 en Floride. Le Kremlin a…",
+  "categories": [
+   "International",
+   "Politique",
+   "moscou"
+  ]
+ },
+ {
+  "id": "45d0bee7032c",
+  "titre": "El Malick Ndiaye : Cheikh Bara Ndiaye « doit immédiatement recouvrer sa liberté »",
+  "lien": "http://www.ndarinfo.com/El-Malick-Ndiaye-Cheikh-Bara-Ndiaye-doit-immediatement-recouvrer-sa-liberte_a47542.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-14T11:28:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le premier vice-président de l'Assemblée nationale, El Malick Ndiaye, a affirmé que le député Cheikh Bara Ndiaye devait...",
+  "categories": [
+   "Actualité nationale"
+  ]
+ },
+ {
+  "id": "a1e8a199e85a",
+  "titre": "Affaire Bara Ndiaye : Iba Barry Camara, enseignant-chercheur, explique pourquoi le «procureur est obligé de le libérer»",
+  "lien": "https://kewoulo.info/affaire-bara-ndiaye-iba-barry-camara-enseignant-chercheur-explique-pourquoi-le-procureur-est-oblige-de-le-liberer/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-14T11:24:05+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Affaire Bara Ndiaye : Iba Barry Camara, enseignant-chercheur, explique pourquoi le «procureur est obligé de le libérer»",
+  "categories": [
+   "A LA UNE",
+   "Faits divers & Insolites",
+   "Société",
+   "«procureur est obligé de le libérer»",
+   "Affaire Bara Ndiaye"
+  ]
+ },
+ {
+  "id": "dcd6a3980f79",
+  "titre": "Affaire Bara Ndiaye : «Ibrahima Ndoye a-t-il perdu son droit ou a-t-il éte contraint ?», s’interroge l’ex-Procureur Alioune Ndao",
+  "lien": "https://www.pressafrik.com/Affaire-Bara-Ndiaye-Ibrahima-Ndoye-a-t-il-perdu-son-droit-ou-a-t-il-ete-contraint--s-interroge-l-ex-Procureur-Alioune_a316050.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-14T11:24:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’arrestation du député sénégalais Cheikh Bara Ndiaye (membre du parti Pastef), intervenue l... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "13eff7f028b7",
+  "titre": "Wemby encore frustré, le PSG roi de Paris, United s'enfonce : les infos sport du week-end",
+  "lien": "https://www.france24.com/fr/sports/20261214-wemby-encore-frustr%C3%A9-psg-roi-paris-united-s-enfonce-infos-sport-du-week-end",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-14T11:23:45+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Victor Wembanyama qui perd encore une finale, le PSG qui remporte le derby de Paris et Manchester United qui ne finit plus de perdre. Bienvenue dans le Récap sports.",
+  "categories": [
+   "Sports"
+  ]
+ },
+ {
+  "id": "37e770b33695",
+  "titre": "Accident mortel sur un pont à Matam : l’un a succombé…",
+  "lien": "https://senego.com/accident-mortel-sur-un-pont-a-matam-lun-a-succombe_2034749.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-14T11:23:17+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un grave accident de la circulation a coûté la vie à un jeune homme et fait un blessé, dimanche après-midi, à Dondou, un village de la commune de Bokidiawé, dans la région de Matam, au nord du Sénégal. Selon APS, qui cite la famille de l’une des victimes, le drame s’est produit à la suite […]",
+  "categories": [
+   "Faits Divers",
+   "Accident mortel",
+   "Matam"
+  ]
+ },
+ {
+  "id": "6c933b633433",
+  "titre": "Des archéologues soudanais et polonais découvrent une église médiévale séculaire",
+  "lien": "http://fr.africanews.com/2026/12/11/des-archeologues-soudanais-et-polonais-decouvrent-une-eglise-medievale-seculaire/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-14T11:20:37+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les travaux pourraient prendre encore trois à cinq ans, l’équipe devra essentiellement extraire de l’ensablement, cette église dont la taille est comparable à celle de la Maison Blanche."
+ },
+ {
+  "id": "bee40e3d0172",
+  "titre": "Togo : l'opposition réclame toute la lumière sur l'affaire de corruption présumée impliquant Bolloré",
+  "lien": "http://fr.africanews.com/2026/12/14/togo-lopposition-reclame-toute-la-lumiere-sur-laffaire-de-corruption-presumee-impliquant-b/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-14T11:18:44+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'affaire Vincent Bolloré continue de susciter des réactions au Togo. Alors que le milliardaire français comparaît devant la justice à Paris pour des soupçons de corruption liés à l'attribution de contrats portuaires, des figures de l'opposition togolaise réclament des explications."
+ },
+ {
+  "id": "d161f3b759e8",
+  "titre": "Matam : un mort et un blessé dans une collision entre deux motos à Dondou",
+  "lien": "http://www.ndarinfo.com/Matam-un-mort-et-un-blesse-dans-une-collision-entre-deux-motos-a-Dondou_a47541.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-14T11:18:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un jeune homme a perdu la vie et un autre a été blessé dans une collision entre deux motos, dimanche après-midi, sur un pont de l'ax...",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "0a39436be6c3",
+  "titre": "Escroquerie à la vente de véhicules sur TikTok : deux suspects interpellés pour un préjudice de près de 63 millions de F Cfa",
+  "lien": "https://actusen.sn/escroquerie-a-la-vente-de-vehicules-sur-tiktok-deux-suspects-interpelles-pour-un-prejudice-de-pres-de-63-millions-de-f-cfa/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-14T11:14:27+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Commissariat d’arrondissement de Reubeuss a procédé à l’interpellation de deux individus pour association de malfaiteurs, escroquerie et abus de confiance. Selon la police, cette opération fait suite à une plainte déposée par une victime ayant pris contact, courant novembre 2026, avec une…",
+  "categories": [
+   "News",
+   "UNE"
+  ]
+ },
+ {
+  "id": "be80c7263fe4",
+  "titre": "​ Migration irrégulière : Pape Mahawa Diouf mise sur le développement des territoires",
+  "lien": "https://www.pressafrik.com/​-Migration-irreguliere-Pape-Mahawa-Diouf-mise-sur-le-developpement-des-territoires_a316053.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-14T11:14:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Face au défi de la migration irrégulière et à la forte concentration de la population à Dakar, Pap... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "3fec190d9cec",
+  "titre": "Kenya : à Nairobi, le gospel descend dans la rue pour toucher la jeunesse",
+  "lien": "http://fr.africanews.com/2026/12/14/kenya-a-nairobi-le-gospel-descend-dans-la-rue-pour-toucher-la-jeunesse/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-14T11:13:39+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Chaque mercredi soir, le centre-ville de Nairobi se transforme en une immense scène gospel à ciel ouvert. Baptisé « Pulpit in the Streets », ce rendez-vous hebdomadaire rassemble des milliers de jeunes venus chanter, danser et célébrer leur foi dans une ambiance festive."
+ },
+ {
+  "id": "2035c15fc995",
+  "titre": "​Kolda : la SONACOS vise une collecte de 45 000 tonnes d’arachide cette année dans la région",
+  "lien": "https://www.pressafrik.com/​Kolda-la-SONACOS-vise-une-collecte-de-45-000-tonnes-d-arachide-cette-annee-dans-la-region_a316049.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-14T11:13:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Société nationale de commercialisation des oléagineux du Sénégal (SONACOS) ambitionne d... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "5f9408e778b8",
+  "titre": "Affaire Cheikh Bara Ndiaye : le colonel Sankoug Faty défend la légalité de l’interpellation du député et recadre les parlementaires",
+  "lien": "https://www.seneweb.com/fr/news/Justice/affaire-cheikh-bara-ndiaye-le-colonel-sankoug-faty-defend-la-legalite-de-linterpellation-du-depute-et-recadre-les-parlementaires_n_999006395.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-14T11:11:39+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que l’interpellation et le placement en garde à vue du député Cheikh Bara Ndiaye suscitent une vive controverse autour de l’immunité parlementaire, le colonel de gendarmerie à la retraite Sankoug Faty apporte sa lecture juridique de l’affaire."
+ },
+ {
+  "id": "a207ff1f1ba2",
+  "titre": "Catastrophe en Serbie : 14 morts et près de 1.800 blessés après une série d’explosions",
+  "lien": "https://www.senenews.com/actualites/societe/deux-jours-apres-les-explosions-en-serbie-ce-que-lon-sait_609500.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-14T11:11:34+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Serbie observe un deuil national de trois jours après la déflagration dans la nuit de vendredi à samedi dans une usine d'explosifs qui a fait au moins 14 morts et près de 1.800 blessés, selon le dernier bilan provisoire. Voici ce que l'on sait, 48 heures après. Mais aussi ce que l'on ne sait…",
+  "categories": [
+   "International",
+   "Société",
+   "Serbie"
+  ]
+ },
+ {
+  "id": "8cb4d426ea67",
+  "titre": "« Brick Generation » : Le nouvel EP d’Akhlou Brick qui fédère les jeunes talents du rap",
+  "lien": "https://www.senenews.com/senenews-people/brick-generation-le-nouvel-ep-dakhlou-brick-qui-federe-les-jeunes-talents-du-rap_609504.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-14T11:09:36+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Quelles inspirations et quelles ambitions accompagnent le nouvel EP d'Akhlou Brick ? Avec « Brick Generation », le duo revient sur son parcours musical et partage les grandes lignes du projet. Les deux artistes évoquent la réalisation de l'EP et les idées qui ont guidé ce travail, présenté comme un…",
+  "categories": [
+   "SeneNews People",
+   "Sénégal - Actualités"
+  ]
+ },
+ {
+  "id": "0c71500169b6",
+  "titre": "Bilan de l’effondrement d’un immeuble à Grand Yoff : sept morts et un rescapé",
+  "lien": "https://actusen.sn/bilan-de-leffondrement-dun-immeuble-a-grand-yoff-sept-morts-et-un-rescape/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-14T11:09:07+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le bilan de l’effondrement d’un immeuble R+4 à usage d’habitation, survenu à Grand-Yoff, s’est alourdi à sept morts. Une personne a été extraite vivante des décombres et évacuée à l’hôpital Idrissa Pouye. Selon le lieutenant-colonel Sada Dia, commandant du Groupement d’incendie et de secours n°1 de…",
+  "categories": [
+   "Actualité",
+   "News"
+  ]
+ },
+ {
+  "id": "d122bd75d503",
+  "titre": "À Mbour, une inondation suit l’incendie et bloque une avenue du marché",
+  "lien": "https://senego.com/a-mbour-une-inondation-suit-lincendie-et-bloque-une-avenue-du-marche_2034751.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-14T11:08:53+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après l’incendie qui a touché plusieurs cantines, une inondation a frappé le marché central de Mbour. L’écoulement d’eau a empêché la circulation sur une avenue.",
+  "categories": [
+   "Faits Divers",
+   "Sénégal",
+   "Société",
+   "avenue Basile Diogoye Senghor",
+   "Incendié"
+  ]
+ },
+ {
+  "id": "cdbf9a952b4b",
+  "titre": "Détention : Du nouveau autour de l’immunité parlementaire du député Cheikh Bara Ndiaye",
+  "lien": "https://www.senenews.com/actualites/detention-du-nouveau-autour-de-limmunite-parlementaire-du-depute-cheikh-bara-ndiaye_609506.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-14T11:08:48+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'affaire Cheikh Bara Ndiaye connaît un nouveau rebondissement. L'ancien procureur et député Alioune Ndao a publiquement interpellé le procureur Ibrahima Ndoye, au lendemain du vote par l'Assemblée nationale d'une résolution de suspension des poursuites visant leur collègue. Pour Alioune Ndao, ce…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Cheikh Bara Ndiaye"
+  ]
+ },
+ {
+  "id": "3afe63e5e605",
+  "titre": "Explosion dans une usine en Turquie : \"Les entreprises peuvent tuer parce que ça ne coute pas cher\"",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261214-explosion-dans-une-usine-en-turquie-les-entreprises-peuvent-tuer-parce-que-%C3%A7a-ne-coute-pas-cher",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-14T11:07:12+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 9 novembre 2026, une explosion dans une usine de sidérurgie en Turquie fait 19 morts. Ce drame met en lumière les enjeux liés à la sécurité des travailleurs du pays. Le 13 Novembre, au moins 2 014 morts au travail avaient déjà été recensés en 2026.",
+  "categories": [
+   "Les Observateurs"
+  ]
+ },
+ {
+  "id": "06cee3f623af",
+  "titre": "Lutte contre le trafic de produits illicites : du haschich, du chanvre indien et des médicaments saisis par les unités douanières du Centre",
+  "lien": "https://actusen.sn/lutte-contre-le-trafic-de-produits-illicites-du-haschich-du-chanvre-indien-et-des-medicaments-saisis-par-les-unites-douanieres-du-centre/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-14T11:07:03+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Communiqué ! Du haschich et de l’ecstasy interceptés à Karang La Brigade commerciale des Douanes de Karang, relevant de la Subdivision de Fatick, Direction régionale du Centre a opéré, ce 12 décembre 2026, vers 8 heures, une saisie de 50 plaquettes de Haschich d’un poids total de 05kg. La drogue…",
+  "categories": [
+   "A LA UNE",
+   "News",
+   "Société"
+  ]
+ },
+ {
   "id": "4d4c0dd27448",
   "titre": "Serbie : les images avant et après l'explosion d’une usine d'explosifs",
   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261214-serbie-les-images-avant-et-apr%C3%A8s-l-explosion-d-une-usine-d-explosifs",
