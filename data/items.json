@@ -1,5 +1,54 @@
 [
  {
+  "id": "ada1cb7789f4",
+  "titre": "« Trump, le début de la fin » (1/7) : Donald Trump, un Américain comme les autres",
+  "lien": "https://www.lemonde.fr/podcasts/article/2026/12/21/trump-le-debut-de-la-fin-1-7-donald-trump-un-americain-comme-les-autres_6823911_5463015.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-21T04:00:26+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Huit journalistes du « Monde » décryptent l’ère Trump en podcast. Dans ce premier épisode, l’éditorialiste Alain Frachon tente de répondre à une question essentielle : qui est vraiment Donald Trump ?",
+  "image": "https://img.lemde.fr/2026/12/11/0/0/1800/900/644/322/60/0/d4ad6ff_upload-1-d2b2dlndc9jj-trump.jpeg"
+ },
+ {
+  "id": "5fddae5582f8",
+  "titre": "Le sort d’Eleni, retraitée de 91 ans expulsée de son logement, émeut la Grèce",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/21/le-sort-d-eleni-retraitee-de-91-ans-expulsee-de-son-logement-emeut-la-grece_6823876_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-21T03:30:09+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Chassée de son appartement alors qu’elle dormait, Eleni Vasilaki a trouvé refuge dans un centre municipal pour sans-abri avant d’être prise en charge par une fondation privée. Son histoire, qui a suscité l’indignation, fait écho à celle de Maria del Carmen Abascal en Espagne.",
+  "image": "https://img.lemde.fr/2026/12/21/32/0/1020/510/644/322/60/0/56db2b1_upload-1-g6throw2lmiv-16-91xroni-exosi-patisia-xaris-doukas.jpg"
+ },
+ {
+  "id": "c6719a7d3cc3",
+  "titre": "Découvrez les Unes des journaux sénégalais du lundi 21 décembre 2026",
+  "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-lundi-21-decembre-2026_2036934.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T03:07:24+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Découvrez les Unes des journaux sénégalais du lundi 21 décembre 2026",
+  "categories": [
+   "Actualités",
+   "Revue de presse",
+   "Sénégal",
+   "lundi 21 décembre 2026",
+   "revue de presse sénégalaise"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-21-at-02.42.57.jpeg?r=1"
+ },
+ {
   "id": "dc1962638d8b",
   "titre": "Pastef juge l’effort fiscal inéquitable et pointe des taxes en hausse pour les ménages",
   "lien": "https://senego.com/pastef-juge-leffort-fiscal-inequitable-et-pointe-des-taxes-en-hausse-pour-les-menages_2036937.html",
@@ -21,6 +70,23 @@
   "image": "https://senego.com/wp-content/uploads/2026/12/tmpmjx6tf54.jpg?r=1"
  },
  {
+  "id": "6d7722c95f87",
+  "titre": "El Niño en Équateur : à San Vicente, des inondations meurtrières emportent le cimetière",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261221-el-ni%C3%B1o-en-%C3%A9quateur-%C3%A0-san-vicente-des-inondations-meurtri%C3%A8res-emportent-le-cimeti%C3%A8re",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-21T02:43:45+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Quatre cours d'eau ont débordé vendredi à San Vicente, un village du Pacifique en Équateur, provoquant des torrents de boue qui ont emporté maisons, véhicules et même le cimetière. Le bilan s'est alourdi à 19 morts et un disparu. Le pays déplore au total 85 morts depuis l'alerte liée à El Niño…",
+  "categories": [
+   "Amériques"
+  ],
+  "image": "https://s.france24.com/media/display/56deaf92-fce8-11f1-ad0c-93f4f5b28d02/w:1024/p:16x9/e4c02d3d82df03fce34bf669b586469ce0a940e4.jpg"
+ },
+ {
   "id": "e4036b95ea87",
   "titre": "Cybersécurité : l’UEMOA lancera la rédaction d’une stratégie régionale en 2027",
   "lien": "https://senego.com/cybersecurite-luemoa-lancera-la-redaction-dune-strategie-regionale-en-2027_2036933.html",
@@ -40,6 +106,23 @@
    "cybersécurité"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/tmps8o0r908.jpg?r=1"
+ },
+ {
+  "id": "12f6f446271e",
+  "titre": "Moyen-Orient en direct : Emmanuel Macron attendu au Liban pour fêter Noël avec les troupes",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261221-moyen-orient-en-direct-emmanuel-macron-attendu-liban-noel-finul-ormuz-iran",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-21T01:43:51+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Emmanuel Macron doit se rendre lundi auprès des Casques bleus français déployés au Liban pour célébrer les fêtes de fin d'année, dans un climat de fortes tensions entre le mouvement pro-iranien Hezbollah et les autorités déterminées à le désarmer. Dans le détroit d'Ormuz, deux navires ont signalé…",
+  "categories": [
+   "Moyen-Orient"
+  ],
+  "image": "https://s.france24.com/media/display/d180c5ae-fcdf-11f1-af5e-dda51d11c6f2/w:1024/p:16x9/AP26351431558436.jpg"
  },
  {
   "id": "ba03efe21cb5",
@@ -78651,84 +78734,6 @@
   "extrait": "Un tremblement de terre est survenu lundi à l'aube dans la province chinoise du Gansu, qui compte au moins 37 morts et 88 blessés, et dans la région voisine du Ningxia, où deux personnes sont mortes. Le président Xi Jinping, actuellement aux États-Unis pour le G20, a ordonné que \"tout soit mis en…",
   "categories": [
    "Asie-Pacifique"
-  ]
- },
- {
-  "id": "5223e06d6369",
-  "titre": "Le PAM, la FAO et la Croix-Rouge internationale s'inquiètent d'un risque de famine en Afrique de l'Est",
-  "lien": "https://www.rfi.fr/fr/afrique/20261214-le-pam-la-fao-et-la-croix-rouge-internationale-s-inqui%C3%A8tent-d-un-risque-de-famine-en-afrique-de-l-est",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-14T04:03:16+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Plusieurs millions de personnes s'y trouvent en situation d'insécurité alimentaire aiguë, affirme les organisations, qui soulignent que près de 150 000 habitants du Soudan et du Soudan du Sud se trouvent même en situation de famine à risque « catastrophique ». En cause : la sécheresse qui a touché…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "7f4d38264f8a",
-  "titre": "Hongrie: la justice enquête sur le déploiement avorté de soldats au Tchad en 2023",
-  "lien": "https://www.rfi.fr/fr/afrique/20261214-hongrie-la-justice-enqu%C3%AAte-sur-le-d%C3%A9ploiement-avort%C3%A9-de-soldats-au-tchad-en-2023",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-14T04:02:57+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le parquet hongrois a indiqué, vendredi 11 décembre, que des investigations étaient en cours depuis le mois de mai dernier pour des « soupçons d'abus de fonction et d'autres infractions pénales » dans le cadre d'un projet de déploiement militaire au Tchad - finalement abandonné - impliquant le fils…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "e010a08dd404",
-  "titre": "En Serbie, après l’explosion, l’ampleur des dévastations sidère : « c’était comme une tempête orange avec des objets volants dans les airs »",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/14/en-serbie-apres-l-explosion-l-ampleur-des-devastations-sidere-c-etait-comme-une-tempete-orange-avec-des-objets-volants-dans-les-airs_6821501_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-14T04:00:13+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un village situé immédiatement aux abords d’une usine d’explosifs a été soufflé, samedi, par une série de puissantes déflagrations. L’enquête officielle évoque trois pistes : une panne technique, une erreur humaine ou un sabotage."
- },
- {
-  "id": "8f5fcf6ccc78",
-  "titre": "Un séisme de magnitude 5,8 fait au moins 39 morts dans le nord-ouest de la Chine",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-14T03:48:48+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le tremblement de terre, qui s’est produit dans la province du Gansu, tôt lundi, a aussi fait des dizaines de blessés. Le président Xi Jinping a donné l’ordre que « tout soit mis en œuvre » pour porter secours aux personnes affectées par la catastrophe."
- },
- {
-  "id": "b1e1701da570",
-  "titre": "Découvrez les Unes des journaux sénégalais du lundi 14 décembre 2026",
-  "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-lundi-14-decembre-2026_2034616.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-14T03:44:41+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Découvrez les Unes des journaux sénégalais du lundi 14 décembre 2026",
-  "categories": [
-   "Actualités",
-   "Revue de presse",
-   "Sénégal",
-   "lundi 14 décembre 2026",
-   "revue de presse sénégalaise"
   ]
  }
 ]
