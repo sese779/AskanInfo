@@ -1,5 +1,65 @@
 [
  {
+  "id": "86c4964f748a",
+  "titre": "Incendie à la FIDAK : Lucien Samba Guèye promet un suivi aux exposants touchés",
+  "lien": "https://senego.com/incendie-a-la-fidak-lucien-samba-gueye-promet-un-suivi-aux-exposants-touches_2037193.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T18:03:08+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après l’incendie du Pavillon Vert à la FIDAK, le directeur général du CICES promet un suivi et un accompagnement aux exposants touchés par le sinistre.",
+  "categories": [
+   "Dakar",
+   "Évènement",
+   "Sénégal",
+   "Cices",
+   "exposants"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "c4c8eb9b8286",
+  "titre": "Zarco bat Bébé Diène et revendique le titre d’« Empereur de Dakar »",
+  "lien": "https://senego.com/zarco-bat-bebe-diene-et-revendique-le-titre-d-empereur-de-dakar_2037192.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T18:03:01+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Vainqueur de Bébé Diène, Zarco retrouve le succès après sa défaite contre Sa Thiès et revendique désormais le titre d’« Empereur de Dakar ».",
+  "categories": [
+   "Lutte sénégalaise",
+   "Sénégal",
+   "Sports",
+   "Bébé Diène",
+   "Empereur de Dakar"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpbqntpgli.jpg?r=1"
+ },
+ {
+  "id": "75bfa29406d8",
+  "titre": "Grand Théâtre : le Dg Lass Badiane octroie une subvention de 9,5 millions de F Cfa aux travailleurs",
+  "lien": "https://actusen.sn/grand-theatre-le-directeur-general-lass-badiane-octroie-une-subvention-de-95-millions-de-f-cfa-aux-travailleurs/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-21T18:02:52+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le cadre de sa politique de promotion du dialogue social et d’amélioration des conditions de vie du personnel, le Directeur général du Grand Théâtre National Doudou Ndiaye Coumba Rose, Ibrahima Lass Badiane a procédé, vendredi 18 décembre, à l’octroi d’une subvention globale d’un montant de…",
+  "categories": [
+   "News",
+   "Politique",
+   "UNE"
+  ]
+ },
+ {
   "id": "3d02d87c0ce9",
   "titre": "« Esprit d’Étienne Tshisekedi, es-tu là ? » : au Kasaï-Oriental, l’héritage discret de l’emblématique opposant",
   "lien": "https://www.jeuneafrique.com/1870526/politique/esprit-detienne-tshisekedi-es-tu-la-au-kasai-oriental-lheritage-discret-de-lemblematique-opposant/",
@@ -28,6 +88,33 @@
    "Société"
   ],
   "image": "https://www.xibaaru.sn/wp-content/uploads/2026/11/Amy-Mara-Dieye.jpg"
+ },
+ {
+  "id": "9cb020d8a2a7",
+  "titre": "Sous Senghor, l'« ennemi de l'extérieur » servait à faire taire l'opposition",
+  "lien": "https://www.seneplus.com/article/sous-senghor-l-ennemi-de-lexterieur-servait-faire-taire-lopposition",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-21T18:00:31+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sous Senghor, l'« ennemi de l'extérieur » servait à faire taire l'opposition Farid Akele Mon, 12/21/2026 - 18:00"
+ },
+ {
+  "id": "73cedc708aa8",
+  "titre": "Au Danemark, la réforme du service militaire, désormais obligatoire pour les femmes, n’a pas fait ses preuves",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/21/au-danemark-la-reforme-du-service-militaire-desormais-obligatoire-pour-les-femmes-n-a-pas-fait-ses-preuves_6824123_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-21T18:00:08+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Entrée en vigueur en 2026, la réforme de la conscription vise à accroître la capacité opérationnelle du royaume, en la rendant obligatoire pour les femmes comme les hommes et en portant sa durée à onze mois. Seulement 34 % des Danois se disent prêts à défendre leur pays.",
+  "image": "https://img.lemde.fr/2026/12/21/738/0/7280/3640/644/322/60/0/48d1a45_upload-1-pgbrzysdahdr-garderkasernen-15.jpg"
  },
  {
   "id": "7bb0c9abda60",
@@ -135,6 +222,20 @@
    "Economie"
   ],
   "image": "https://www.pressafrik.com/photo/art/default/99119875-69369338.jpg?v=1797875311"
+ },
+ {
+  "id": "e7f53c64a127",
+  "titre": "Liban : Emmanuel Macron va fêter Noël avec des soldats de la Finul",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-liban-emmanuel-macron-va-f%C3%AAter-no%C3%ABl-avec-des-soldats-de-la-finul",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-21T17:46:45+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour la dernière fois de son mandat, Emmanuel Macron s'est rendu auprès des Casques bleus français déployés au Liban pour célébrer les fêtes de fin d'année.",
+  "image": "https://s.france24.com/media/display/50d9f614-fd66-11f1-8836-dda51d11c6f2/w:1024/p:16x9/Macron-Liban.jpg"
  },
  {
   "id": "80418eb8acdf",
@@ -77616,49 +77717,5 @@
   "categories": [
    "Actu"
   ]
- },
- {
-  "id": "044d4f14bca1",
-  "titre": "La CEDEAO tend la main à l'Alliance des Etats du Sahel [Africanews Today]",
-  "lien": "http://fr.africanews.com/2026/12/14/la-cedeao-tend-la-main-a-lalliance-des-etats-du-sahel-africanews-today/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-14T18:05:50+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Réunis dimanche 13 décembre à Abuja, au Nigeria, les dirigeants de la Communauté économique des États de l’Afrique de l’Ouest"
- },
- {
-  "id": "d3bc6f9b70c3",
-  "titre": "Trafic de drogue à Touba : 1,5 kg de chanvre indien et 20 000 francs CFA saisis",
-  "lien": "https://senego.com/trafic-de-drogue-a-touba-15-kg-de-chanvre-indien-et-20-000-francs-cfa-saisis_2034912.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-14T18:05:27+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Un marchand de 24 ans, identifié sous le nom de D. Ly, a été interpellé à Touba dans la nuit par la brigade de recherches du commissariat d’arrondissement de Touba-Tawfekh. Soupçonné d’offre et de cession de chanvre indien, il a été placé en garde à vue. Les faits remontent à ce lundi 14 décembre…",
-  "categories": [
-   "Société",
-   "Touba",
-   "trafic drogue"
-  ]
- },
- {
-  "id": "892a71dca1b0",
-  "titre": "Égypte : l'ONU inspecte le processus d'acheminement de l'aide vers Gaza",
-  "lien": "http://fr.africanews.com/2026/12/14/egypte-lonu-inspecte-le-processus-dacheminement-de-laide-vers-gaza/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-14T18:02:38+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le coordinateur résident des Nations unies en Égypte, Gianluca Rampolla del Tindaro, s’est rendu lundi au poste-frontière de Rafah."
  }
 ]
