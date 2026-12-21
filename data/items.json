@@ -1,5 +1,72 @@
 [
  {
+  "id": "605d1b3de397",
+  "titre": "Pastef met en garde le FMI et le pouvoir",
+  "lien": "https://www.seneplus.com/article/pastef-met-en-garde-le-fmi-et-le-pouvoir",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-21T00:40:34+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pastef met en garde le FMI et le pouvoir Farid Akele Mon, 12/21/2026 - 00:40"
+ },
+ {
+  "id": "2d8eb7481aa5",
+  "titre": "Effondrement du pont de Laly : le nouveau pont ouvert progressivement à la circulation",
+  "lien": "https://www.pressafrik.com/Effondrement-du-pont-de-Laly-le-nouveau-pont-ouvert-progressivement-a-la-circulation_a316407.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T00:33:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après l'effondrement du pont de Laly, dans le département de Bakel, à Tambacounda, survenu dans l... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99112179-69358794.jpg?v=1797813300"
+ },
+ {
+  "id": "f003884308af",
+  "titre": "L’emploi des jeunes au Sénégal : anatomie d’un chiffre politique, réalité d’une crise structurelle ( Par Dr. Seydina Oumar Seye.)",
+  "lien": "https://kewoulo.info/lemploi-des-jeunes-au-senegal-anatomie-dun-chiffre-politique-realite-dune-crise-structurelle-par-dr-seydina-oumar-seye/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-21T00:12:13+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’emploi des jeunes au Sénégal : anatomie d’un chiffre politique, réalité d’une crise structurelle ( Par Dr. Seydina Oumar Seye.)",
+  "categories": [
+   "A LA UNE",
+   "Contribution",
+   "Enquête",
+   "Faits divers & Insolites",
+   "Société"
+  ]
+ },
+ {
+  "id": "6c99e0593bbd",
+  "titre": "Les concerts, une économie ivoirienne qui se porte bien pendant les fêtes",
+  "lien": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261221-les-concerts-une-%C3%A9conomie-ivoirienne-qui-se-porte-bien-pendant-les-f%C3%AAtes",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-21T00:06:34+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Côte d’Ivoire, les concerts se multiplient en cette fin d’année 2026 à Abidjan, la capitale économique. Himra, Les Patrons, Fally Ipupa ou encore Tiakola, des artistes ivoiriens aux grandes stars internationales, les affiches promettent de grands moments de musique. Mais derrière les projecteurs…",
+  "categories": [
+   "Afrique économie"
+  ],
+  "image": "https://s.rfi.fr/media/display/8c272848-fcaa-11f1-9ac0-c96e65c7c051/w:1024/p:16x9/AFP-20190408-1FG9RM-v4-HighRes-IcoastMusicFoundation.jpg"
+ },
+ {
   "id": "1bd47dfe3f59",
   "titre": "À Tivaouane, AyeFba a transformé une chambre en studio de musique urbaine",
   "lien": "https://senego.com/a-tivaouane-ayefba-a-transforme-une-chambre-en-studio-de-musique-urbaine_2036927.html",
@@ -19,6 +86,36 @@
    "FDCUIC"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/tmpvsekzjbu.webp?r=1"
+ },
+ {
+  "id": "b1a74660c612",
+  "titre": "Pastef, Kiiraay et la révolution du 24 mars",
+  "lien": "https://www.seneplus.com/article/pastef-kiiraay-et-la-revolution-du-24-mars",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-20T23:40:28+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pastef, Kiiraay et la révolution du 24 mars Farid Akele Sun, 12/20/2026 - 23:40"
+ },
+ {
+  "id": "67374f7099c5",
+  "titre": "Cameroun: à Yaoundé en Fête, des loisirs accessibles à toutes les bourses",
+  "lien": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261220-cameroun-%C3%A0-yaound%C3%A9-en-f%C3%AAte-des-loisirs-accessibles-%C3%A0-toutes-les-bourses",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-20T23:38:06+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Cameroun, la 21ᵉ édition de Yaoundé en Fête (YA-FE) a ouvert ses portes au Palais des Congrès. Jusqu’au 3 janvier, quelque 250 exposants accueillent le public pour 17 jours de festivités placés sous le thème « La fête des familles ». Parmi les attractions, des manèges à 500 francs CFA, moins de…",
+  "categories": [
+   "Reportage Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/caab193e-fca6-11f1-81c6-b345180e84f4/w:1024/p:16x9/IMG-6699-1.jpeg"
  },
  {
   "id": "44aa025c96b4",
@@ -78585,42 +78682,6 @@
   "extrait": "Un incendie s’est déclaré au marché central de Mbour dans la nuit du dimanche 13 au lundi 1... www.pressafrik.com",
   "categories": [
    "Société"
-  ]
- },
- {
-  "id": "9f995098f654",
-  "titre": "Le sommet du G20 s'ouvre à Miami sous haute sécurité, la Maison Blanche tempère les attentes",
-  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261214-le-sommet-du-g20-s-ouvre-%C3%A0-miami-sous-haute-s%C3%A9curit%C3%A9-la-maison-blanche-temp%C3%A8re-les-attentes",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-14T00:35:40+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Donald Trump accueille à partir de lundi le sommet du G20, en présence notamment de Xi Jinping, Lula ou encore Emmanuel Macron. Le président russe Vladimir Poutine, lui, participera par visioconférence, tandis que son homologue ukrainien Volodymyr Zelensky n'a pas été invité. La Maison Blanche a…",
-  "categories": [
-   "Amériques"
-  ]
- },
- {
-  "id": "3b0cac6dc642",
-  "titre": "Abdou Mbow réclame à la majorité Pastef une résolution express pour Farba Ngom et Moustapha Diop",
-  "lien": "https://senego.com/abdou-mbow-reclame-a-la-majorite-pastef-une-resolution-express-pour-farba-ngom-et-moustapha-diop_2034615.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-14T00:21:05+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après le vote sur Cheikh Bara Ndiaye, Abdou Mbow demande à la majorité Pastef une résolution express pour suspendre les poursuites contre Farba Ngom et Moustapha Diop.",
-  "categories": [
-   "Assemblée nationale",
-   "Politique",
-   "Sénégal",
-   "Abdou Mbow",
-   "Farba Ngom"
   ]
  }
 ]
