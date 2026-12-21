@@ -1,5 +1,47 @@
 [
  {
+  "id": "dc1962638d8b",
+  "titre": "Pastef juge l’effort fiscal inéquitable et pointe des taxes en hausse pour les ménages",
+  "lien": "https://senego.com/pastef-juge-leffort-fiscal-inequitable-et-pointe-des-taxes-en-hausse-pour-les-menages_2036937.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T02:43:46+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "El Hadji Malick Ndiaye a exposé les réserves de Pastef sur le FMI, le budget, la fiscalité, la BRM et l’industrie de défense, en réclamant des précisions.",
+  "categories": [
+   "Assemblée nationale",
+   "Défense",
+   "Économie",
+   "Politique",
+   "BRM"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpmjx6tf54.jpg?r=1"
+ },
+ {
+  "id": "e4036b95ea87",
+  "titre": "Cybersécurité : l’UEMOA lancera la rédaction d’une stratégie régionale en 2027",
+  "lien": "https://senego.com/cybersecurite-luemoa-lancera-la-redaction-dune-strategie-regionale-en-2027_2036933.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T02:10:03+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au SIPEN de Dakar, l’UEMOA prévoit de rédiger une stratégie régionale de cybersécurité en 2027. Les experts ont aussi pointé le manque de profils opérationnels.",
+  "categories": [
+   "Afrique",
+   "Dakar",
+   "Éducation",
+   "High Tech",
+   "cybersécurité"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmps8o0r908.jpg?r=1"
+ },
+ {
   "id": "ba03efe21cb5",
   "titre": "Les Aigles de la Médina dominent Ziguinchor 9-0 et virent en tête",
   "lien": "https://senego.com/les-aigles-de-la-medina-dominent-ziguinchor-9-0-et-virent-en-tete_2036931.html",
@@ -527,6 +569,23 @@
    "News",
    "UNE"
   ]
+ },
+ {
+  "id": "98aa66c3b7d5",
+  "titre": "Bakel : ouverture progressive du nouveau pont de Laly, les poids lourds encore à l’arrêt",
+  "lien": "https://www.dakaractu.com/Bakel-ouverture-progressive-du-nouveau-pont-de-Laly-les-poids-lourds-encore-a-l-arret_a279421.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-20T21:24:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le gouvernement annonce l’ouverture progressive du nouvel ouvrage. Les véhicules légers et les poids lourds devront attendre la fin des travaux de raccordement à la route. Le nouveau pont de Laly, dans le département de Bakel, est accessible dès à présent aux piétons et aux motocyclistes, selon un…",
+  "categories": [
+   "Actu"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99111502-69358473.jpg?v=1797817512"
  },
  {
   "id": "c60a59072ec1",
@@ -78670,70 +78729,6 @@
    "Sénégal",
    "lundi 14 décembre 2026",
    "revue de presse sénégalaise"
-  ]
- },
- {
-  "id": "298a6ce6fb8f",
-  "titre": "CEDEAO : le général Birame Diop prête serment et dévoile ses priorités pour 2027",
-  "lien": "https://www.leral.net/CEDEAO-le-general-Birame-Diop-prete-serment-et-devoile-ses-priorites-pour-2027_a413188.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T02:36:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le général sénégalais Birame Diop a officiellement prêté serment, dimanche 13 décembre 2026, à Abuja, au Nigeria, en qualité d...",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "b0013538340a",
-  "titre": "Budget : Sébastien Lecornu affronte quatre nouvelles motions de censure",
-  "lien": "https://www.france24.com/fr/france/20261214-budget-2027-s%C3%A9bastien-lecornu-affronte-quatre-nouvelles-motions-de-censure-lundi",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-14T02:17:41+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Premier ministre doit affronter quatre motions de censure de la gauche lundi. Dès 9 h, l'Assemblée nationale doit se prononcer sur deux motions en réponse à l'utilisation du 49.3 pour faire passer sans vote la partie \"recettes\" du budget de la Sécurité sociale. À la mi-journée, deux autres…",
-  "categories": [
-   "France"
-  ]
- },
- {
-  "id": "ca8bf5fa053c",
-  "titre": "Les Douanes saisissent du haschich, du chanvre indien et des faux médicaments dans le Centre",
-  "lien": "https://www.leral.net/Les-Douanes-saisissent-du-haschich-du-chanvre-indien-et-des-faux-medicaments-dans-le-Centre_a413187.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T02:15:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Les unités douanières de la Direction régionale du Centre ont multiplié les opérations contre les trafics illicites. Entr...",
-  "categories": [
-   "Fait divers"
-  ]
- },
- {
-  "id": "afa3352476db",
-  "titre": "Marché central de Mbour : un incendie en cours, les sapeurs-pompiers sur place",
-  "lien": "https://www.pressafrik.com/Marche-central-de-Mbour-un-incendie-en-cours-les-sapeurs-pompiers-sur-place_a316037.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-14T02:10:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un incendie s’est déclaré au marché central de Mbour dans la nuit du dimanche 13 au lundi 1... www.pressafrik.com",
-  "categories": [
-   "Société"
   ]
  }
 ]
