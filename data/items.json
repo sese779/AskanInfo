@@ -1,5 +1,940 @@
 [
  {
+  "id": "ec2a1bb872d1",
+  "titre": "Détention de Moussa Kaka au Niger: «Trois mois et demi au secret, c'est une disparition forcée»",
+  "lien": "https://www.rfi.fr/fr/afrique/20261221-d%C3%A9tention-de-moussa-kaka-au-niger-trois-mois-et-demi-au-secret-c-est-une-disparition-forc%C3%A9e",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-21T10:04:03+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cela fait 112 jours, lundi 21 décembre, que notre confrère Moussa Kaka est détenu au Niger. Le journaliste a été interpellé le soir du 31 août 2026 à Niamey alors qu'il quittait les locaux de son média et rentrait chez lui. Il y a un peu plus de deux mois, le ministre nigérien de la Justice avait…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/0afbc9ec-b0c2-11f1-a08f-005056a97e36/w:1024/p:16x9/000-Par1759224.jpg"
+ },
+ {
+  "id": "25b42cdf4658",
+  "titre": "Kiiraay : La nouvelle décision de Bassirou Diomaye Faye pour son premier congrès",
+  "lien": "https://www.senenews.com/actualites/kiiraay-la-nouvelle-decision-de-bassirou-diomaye-faye-pour-son-premier-congres_610181.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-21T10:03:32+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le parti présidentiel a arrêté les nouvelles dates de son grand rendez-vous. Initialement prévu les 15 et 16 janvier 2027, le premier congrès national de Kiiraay - Les Patriotes républicains se tiendra finalement les 22 et 23 janvier au stade Maître Abdoulaye Wade de Diamniadio. Dans un communiqué…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Kiiraay"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/07/kiiraay-diomaye-1200x630.jpg"
+ },
+ {
+  "id": "75e738228a3b",
+  "titre": "Campagne arachidière : L’alerte de Cissé Kane Ndao",
+  "lien": "https://www.xibaaru.sn/campagne-arachidiere-lalerte-de-cisse-kane-ndao/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-21T10:00:39+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "CAMPAGNE ARACHIDIERE : VERS UN DÉSASTRE ECONOMIQUE ET SOCIAL DANS LE MONDE PAYSAN La campagne de commercialisation 2025-2026 de l’arachide a démarré. Cette année, le prix du kilogramme est fixé à 305…",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2026/12/Gemini_Generated_Image_fd5e0bb41c2cfed4-1200x675.jpeg"
+ },
+ {
+  "id": "2b892ed6a7be",
+  "titre": "Revue Presse : Les moutons à l’honneur, l’ECO en discussion et les députés au travail",
+  "lien": "https://senego.com/revue-presse-les-moutons-a-lhonneur-leco-en-discussion-et-les-deputes-au-travail_2037052.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T10:00:25+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les quotidiens de ce lundi 21 décembre 2026 mettent en exergue divers sujets dont la 10e Journée nationale de l’élevage célébrée à Sédhiou (sud), le report du lancement de la monnaie unique de la CEDEAO à 2030 et l’examen des projets de loi déposés par l’Exécutif qui se heurtent à des réserves du…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Députés",
+   "Eco",
+   "Elevage"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2021/05/revue-presse-nouveau-5.jpg?r=1"
+ },
+ {
+  "id": "a96d3e2d1c28",
+  "titre": "Lassana Diabaté remporte le concours régional de slam et représentera Matam à Dakar",
+  "lien": "https://senego.com/lassana-diabate-remporte-le-concours-regional-de-slam-et-representera-matam-a-dakar_2037054.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T10:00:09+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Élève au lycée de Soringho, Lassana Diabaté a remporté le concours régional de slam scolaire à Matam. Il représentera la région à la compétition nationale de Dakar.",
+  "categories": [
+   "Culture",
+   "Éducation",
+   "Sénégal",
+   "Lassana Diabaté",
+   "lycée de Soringho"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp3vjz4rgu.avif?r=1"
+ },
+ {
+  "id": "c8e2c8e99a01",
+  "titre": "Israël : la fuite en avant de Benyamin Nétanyahou",
+  "lien": "https://www.lemonde.fr/idees/article/2026/12/21/israel-la-fuite-en-avant-de-benyamin-netanyahou_6824063_3232.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-21T10:00:08+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Incapable d’accepter son rejet par une majorité de votants lors des élections du 27 octobre, l’ancien premier ministre entend désormais prendre sa revanche dans la rue. Les débordements survenus dans les rues de Tel-Aviv, samedi, prouvent que le pari est particulièrement dangereux.",
+  "image": "https://img.lemde.fr/2026/12/19/203/0/5000/2500/644/322/60/0/1d1b9ca_ftp-1-xtryuvabsbok-2026-12-19t202954z-384486654-rc27bpaet4uf-rtrmadp-3-israel-protests.JPG"
+ },
+ {
+  "id": "c01dd3b2309d",
+  "titre": "« Rien ne me déstabilise » : Aida, sœur d’Aziz Dabala, réagit à la libération de Nabou Leye",
+  "lien": "https://www.senenews.com/senenews-people/aida-la-soeur-daziz-dabala-reagit-a-la-liberation-de-nabou-leye-rien-ne-me-destabilise-video_610176.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-21T09:56:46+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En plein live, des internautes ont annoncé à Aida, la sœur d'Aziz Dabala, que Nabou Leye avait été libérée. La réaction de cette dernière a été inattendue. Avec le sourire et un mental fort, elle a estimé qu'elle était là pour vendre ses articles, mais pas pour l'actualité. Avec le sourire et un…",
+  "categories": [
+   "SeneNews People",
+   "Sénégal - Actualités",
+   "SeneNews TV",
+   "Aïda",
+   "la sœur d'Aziz Dabala"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/7yuiui-1200x630.jpg"
+ },
+ {
+  "id": "68a42f061947",
+  "titre": "Boxe : le français Tony Yoka subit son premier KO en carrière professionnelle (vidéo)",
+  "lien": "https://www.seneweb.com/fr/news/Sport/boxe-le-francais-tony-yoka-subit-son-premier-ko-en-carriere-professionnelle-video_n_999007023.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T09:56:24+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Boxe : le français Tony Yoka subit son premier KO en carrière professionnelle",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b28f7c7e82cb_5oymrPEOjk.jpg"
+ },
+ {
+  "id": "a4d21c9173cc",
+  "titre": "Thiès : Le meeting de Kiiraay tourne au cauchemar, plusieurs blessés, des machettes sorties",
+  "lien": "https://www.senenews.com/actualites/thies-le-meeting-de-kiiraay-tourne-au-cauchemar-plusieurs-blesses-des-machettes-sorties_610178.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-21T09:52:44+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Venu mobiliser ses militants, Moussa Sarr a dû quitter les lieux sous la protection de ses gardes du corps. À Chérif Lo, dans la région de Thiès, le meeting que le responsable de Kiiraay et président du Conseil d'administration (PCA) du Fonds de développement des cultures urbaines et des industries…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Kiiraay"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/thumb_1260x800_6b2846eea6cff_dhodnrrnjg-1200x630.jpg"
+ },
+ {
+  "id": "6b4b652721de",
+  "titre": "REVUE DE PRESSE RFM AVEC MAMADOU MOUHAMED NDIAYE - 21 DÉCEMBRE 2026",
+  "lien": "https://www.seneweb.com/fr/news/Revue%20Presse/revue-de-presse-rfm-avec-mamadou-mouhamed-ndiaye-21-decembre-2026_n_999007022.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T09:52:37+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "REVUE DE PRESSE RFM AVEC MAMADOU MOUHAMED NDIAYE - 21 DÉCEMBRE 2026",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b28f6e4b9470_bJ4vkqv8l6.jpg"
+ },
+ {
+  "id": "c150c57db077",
+  "titre": "La justice turque rouvre l’enquête sur l’assassinat du journaliste Hrant Dink, de nouveaux éléments ayant été présentés par la famille",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/21/la-justice-turque-rouvre-l-enquete-sur-l-assassinat-du-journaliste-hrant-dink-de-nouveaux-elements-ayant-ete-presentes-par-la-famille_6824060_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-21T09:48:18+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Hrant Dink, rédacteur en chef du journal bilingue en turc et en arménien « Agos », avait été tué en 2007 de deux balles dans la tête devant le siège de sa publication, à Istanbul.",
+  "image": "https://img.lemde.fr/2026/12/16/375/0/4500/2250/644/322/60/0/ba02b0b_ftp-1-0bxjctkwuxdv-afp-e2nu7zq.jpg"
+ },
+ {
+  "id": "f46550431991",
+  "titre": "Nécrologie : Modou Lo en deuil, les dessous de la mort de Moussé Yacine Mbaye",
+  "lien": "https://www.senenews.com/actualites/necrologie-modou-lo-en-deuil-les-dessous-de-la-mort-de-mousse-yacine-mbaye_610175.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-21T09:48:11+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ses tambours accompagnaient l'écurie des Parcelles Assainies et son chef de file, Modou Lô. Ils se sont tus. Moussé Yacine Mbaye est mort à l'âge de 35 ans à son domicile de l'Unité 07, où son épouse l'a trouvé inanimé au matin du samedi 19 décembre 2026. La veille au soir, rien ne laissait…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Moussé Yacine Mbaye"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/modou-1200x630.jpg"
+ },
+ {
+  "id": "079b19a5eff6",
+  "titre": "Amadou Bâ réclame des garanties d’indépendance pour réformer le Pool judiciaire financier",
+  "lien": "https://senego.com/amadou-ba-reclame-des-garanties-dindependance-pour-reformer-le-pool-judiciaire-financier_2037051.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T09:48:11+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le député Amadou Bâ demande des garanties sur l’indépendance du Pool judiciaire financier et réclame des explications sur les versions du Code de la publicité.",
+  "categories": [
+   "Assemblée nationale",
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "amadou Ba"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpndsxww5b.jpg?r=1"
+ },
+ {
+  "id": "e87943d91940",
+  "titre": "Mobiliser la Diaspora : un levier stratégique pour réussir la transformation économique du Sénégal (Par Demba Talibé Mbaye)",
+  "lien": "https://www.seneweb.com/fr/news/Contribution/mobiliser-la-diaspora-un-levier-strategique-pour-reussir-la-transformation-economique-du-senegal-par-demba-talibe-mbaye_n_999007021.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T09:48:03+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal dispose, à travers sa diaspora, d’un potentiel humain, financier et intellectuel considérable.",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b28f5d2c7651_KYgXoL2ths.jfif"
+ },
+ {
+  "id": "c38124bab7ad",
+  "titre": "Dak’Art 2026-Clap de fin sur la 16e Biennale de l’art contemporain africain, Entre rayonnement artistique et recul de l’affluence populaire",
+  "lien": "https://www.seneplus.com/article/dakart-2026-clap-de-fin-sur-la-16e-biennale-de-lart-contemporain-africain-entre-rayonnement",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-21T09:46:19+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dak’Art 2026-Clap de fin sur la 16e Biennale de l’art contemporain africain, Entre rayonnement artistique et recul de l’affluence populaire Daouda Toumbou Mon, 12/21/2026 - 09:46"
+ },
+ {
+  "id": "5a1b8e825533",
+  "titre": "KIIRAAY : le premier congrès national prévu les 22 et 23 janvier 2027 à Diamniadio",
+  "lien": "https://lesoleil.sn/actualites/politique/kiiraay-le-premier-congres-national-prevu-les-22-et-23-janvier-2027-a-diamniadio/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-21T09:46:09+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le parti KIIRAAY – Les Patriotes Républicains tiendra son premier congrès national les 22 et 23 janvier 2027 au Stade Maître Abdoulaye Wade de Diamniadio. À travers ce rendez-vous, la formation politique entend franchir une nouvelle étape dans son développement, consolider son organisation et…",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "7c3efced0ea7",
+  "titre": "Basket – WBLA 2026 : Cheikh Sarr conduit REG à une troisième place historique",
+  "lien": "https://wiwsport.com/2026/12/21/basket-wbla-2026-cheikh-sarr-conduit-reg-a-une-troisieme-place-historique/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-21T09:44:33+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Le technicien sénégalais Cheikh Sarr a marqué l’histoire du Rwanda Energy Group (REG) à la Women’s Basketball League Africa (WBLA) 2026. Sous sa direction, le club rwandais a décroché la troisième place de la compétition, signant ainsi le meilleur résultat de son histoire dans le…",
+  "categories": [
+   "Equipe nationale Basket",
+   "Gaindés Basket"
+  ]
+ },
+ {
+  "id": "d4590ddcbeb8",
+  "titre": "Législatives au Cameroun: quel avenir pour le MRC après l'invalidation de la liste de Maurice Kamto?",
+  "lien": "https://www.rfi.fr/fr/afrique/20261221-l%C3%A9gislatives-au-cameroun-quel-avenir-pour-le-mrc-apr%C3%A8s-l-invalidation-de-la-liste-de-maurice-kamto",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-21T09:42:03+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Cameroun, alors que le Conseil constitutionnel va trancher sur plusieurs dizaines de dossiers en litige, le rejet de la liste de Maurice Kamto à Yaoundé pour les législatives de février 2027 continue d'alimenter les débats. Le parti d'opposition avait décidé de boycotter les élections…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/564cedbc-6b5f-11f0-905f-005056bf30b7/w:1024/p:16x9/000-67XD4KE.jpg"
+ },
+ {
+  "id": "ffe97589497b",
+  "titre": "Sekouna Diatta qualifie de « trahison » les ralliements à Kiiraay",
+  "lien": "https://senego.com/sekouna-diatta-qualifie-de-trahison-les-ralliements-a-kiiraay_2037049.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T09:41:31+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le maire de Mangagoulack reproche à Bassirou Diomaye Faye de privilégier d’anciens adversaires et estime que Yankhoba Diémé est au cœur des ralliements à Kiiraay.",
+  "categories": [
+   "Bignona",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "Kiiraay"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp45xs3yl4.jpg?r=1"
+ },
+ {
+  "id": "bd2164788011",
+  "titre": "EN DIRECT, guerre en Ukraine : la circulation ferroviaire sur le pont de Crimée rétablie au lendemain d’une attaque ukrainienne",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-la-circulation-ferroviaire-sur-le-pont-de-crimee-retablie-au-lendemain-d-une-attaque-ukrainienne_6823647_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-21T09:41:13+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Ukraine a ciblé ce pont dimanche avec plus de 200 drones et missiles, revendiquant avoir endommagé les voies ferrées. Les autorités russes avaient annoncé avoir suspendu le trafic le temps des réparations.",
+  "image": "https://img.lemde.fr/2026/12/21/75/0/1330/665/644/322/60/0/8c5f529_ftp-1-kfyfvkqjnc1f-2026-12-21t082406z-1630205835-rc2jbpawdluf-rtrmadp-3-ukraine-crisis-russia-crimea.JPG"
+ },
+ {
+  "id": "00d5a22017dd",
+  "titre": "Abdou Fall appelle à la refondation",
+  "lien": "https://www.seneplus.com/article/abdou-fall-appelle-la-refondation",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-21T09:40:09+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Abdou Fall appelle à la refondation Paap Seen Mon, 12/21/2026 - 09:40"
+ },
+ {
+  "id": "45615e54b1e7",
+  "titre": "Mariage des enfants : de Linguère à Keur Massar, des destins confisqués, des rêves brisés (1/3)",
+  "lien": "https://www.seneweb.com/fr/news/Dossier/mariage-des-enfants-de-linguere-a-keur-massar-des-destins-confisques-des-reves-brises-13_n_999007020.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T09:37:38+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À travers ce dossier en trois volets consacré au mariage des enfants au Sénégal, Seneweb donne la parole aux survivantes, aux acteurs de terrain et aux spécialistes pour mesurer l’ampleur et le coût h…",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b28f3621dde3_IrSdmWdZvi.jpg"
+ },
+ {
+  "id": "f7589f967586",
+  "titre": "Retours de parquet : Bientôt la fin des prolongations judiciaires ?",
+  "lien": "https://senego.com/retours-de-parquet-bientot-la-fin-des-prolongations-judiciaires_2037039.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T09:34:44+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les députés sont convoqués ce lundi 21 décembre 2026, à 16 heures, à l’Assemblée nationale pour examiner le projet de loi n° 18/2026 portant modification du Code de procédure pénale. Une réforme qui intervient dans un contexte marqué par les débats sur les libertés individuelles, les conditions de…",
+  "categories": [
+   "Actualités",
+   "Assemblée nationale",
+   "Code de procédure pénale",
+   "libertés individuelles"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/code-procedure-penale-justice-tribunal.jpg?r=1"
+ },
+ {
+  "id": "98153918cf91",
+  "titre": "Faux médecin, comment Birahim Dieng a été arrêté en pleine consultation dans son cabinet",
+  "lien": "https://www.senenews.com/actualites/faux-medecin-comment-birahim-dieng-a-ete-arrete-en-pleine-consultation-dans-son-cabinet_610174.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-21T09:34:22+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 19 décembre, les éléments de la brigade de recherches du commissariat de Touba Tawfekh ont arrêté un individu pour exercice illégal de la médecine et mise en danger de la vie d'autrui. Il s'agit de Birahim Dieng, 49 ans, assistant social domicilié à Mbacké. Informés qu'un individu exerçait…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Birahim Dieng"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2025/06/medecins-1200x630.jpg"
+ },
+ {
+  "id": "73c783423010",
+  "titre": "Senghor",
+  "lien": "https://www.seneplus.com/article/senghor-1",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-21T09:34:12+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Senghor Daouda Toumbou Mon, 12/21/2026 - 09:34"
+ },
+ {
+  "id": "da4846d53d9a",
+  "titre": "​Migration irrégulière : 43 migrants partis de Mbour, dont six enfants, arrivent sains et saufs aux Canaries",
+  "lien": "https://www.pressafrik.com/​Migration-irreguliere-43-migrants-partis-de-Mbour-dont-six-enfants-arrivent-sains-et-saufs-aux-Canaries_a316420.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T09:33:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une pirogue transportant 43 migrants en provenance de Mbour... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99115098-69363383.jpg?v=1797845849"
+ },
+ {
+  "id": "38fb060e29b5",
+  "titre": "Drame à Touba : un garçon de 6 ans périt dans un bassin, une enquête ouverte",
+  "lien": "https://www.pressafrik.com/Drame-a-Touba-un-garcon-de-6-ans-perit-dans-un-bassin-une-enquete-ouverte_a316421.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T09:33:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un garçon de 6 ans, identifié sous les initiales C. Mbacké, a été retrouvé mort noyé dans un bassi... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99115099-69363385.jpg?v=1797845798"
+ },
+ {
+  "id": "d23ad0aa9ad6",
+  "titre": "Cérémonie de chants religieux : Pape Samba Camara (6 ans) meurt dans d’atroces circonstances",
+  "lien": "https://www.senenews.com/actualites/ceremonie-de-chants-religieux-pape-samba-camara-6-ans-meurt-dans-datroces-circonstances_610173.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-21T09:32:25+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 18 décembre, le commissariat central de Saint-Louis a été informé du décès par électrocution d'une personne au quartier Ndioloffène. Le transport sur les lieux a permis d'établir qu'il s'agissait du jeune Pa. S. Camara, âgé de 6 ans et domicilié dans ce quartier. Selon son père, A. Camara,…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Pape Samba Camara"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/98037209-68255837-1200x630.jpg"
+ },
+ {
+  "id": "053663e8e39d",
+  "titre": "Sénégalais pour la police, Gambien devant le juge : Le surprenant dossier d’un multirécidiviste à Bordeaux",
+  "lien": "https://www.dakaractu.com/Senegalais-pour-la-police-Gambien-devant-le-juge-Le-surprenant-dossier-d-un-multirecidiviste-a-Bordeaux_a279434.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-21T09:31:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Condamné à six reprises depuis 2023, un homme de 34 ans identifié sous les initiales M. G. a vu sa rétention administrative prolongée de trente jours par la Cour d’appel de Bordeaux. Enregistré comme Sénégalais dans les fichiers administratifs français, il affirme désormais être de nationalité…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99115071-69363375.jpg?v=1797845593"
+ },
+ {
+  "id": "ad60273050df",
+  "titre": "Mercato : Massiré Sylla, le défenseur sénégalais qui suscite l’intérêt du Milan AC",
+  "lien": "https://emedia.sn/mercato-massire-sylla-le-defenseur-senegalais-qui-suscite-linteret-du-milan-ac/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-21T09:30:43+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Milan AC pourrait-il miser sur un nouveau talent sénégalais ? Massiré Sylla, défenseur central de l’Union Saint-Gilloise, ne serait pas insensible à l’intérêt du club italien. Dans une récente interview accordée à Circus Daily, le joueur de 21 ans a ouvert la porte à une éventuelle arrivée chez…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Massiré Sylla"
+  ]
+ },
+ {
+  "id": "87ea194190a8",
+  "titre": "Scandale dans l’administration pénitentiaire : Ce que les enquêteurs de la DIC ont encore trouvé",
+  "lien": "https://www.senenews.com/actualites/scandale-dans-ladministration-penitentiaire-ce-que-les-enqueteurs-de-la-dic-ont-encore-trouve_610172.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-21T09:30:32+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Selon Libération, deux premiers responsables ont été arrêtés dans le cadre de l'enquête ouverte sur instruction du parquet financier. Khadim Cissé, 45 ans, et El Hadji Saliou Guèye, 44 ans, tous deux agents administratifs de l'administration pénitentiaire, ont été placés en garde à vue samedi à la…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Administration pénitentiaire"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2024/02/reubeuss-rebeuss-1200x630.jpg"
+ },
+ {
+  "id": "a05cde17e134",
+  "titre": "ONU : Catherine Pollard pressentie pour assurer deux mois d’intérim après Guterres",
+  "lien": "https://lesoleil.sn/international/onu-catherine-pollard-pressentie-pour-assurer-deux-mois-dinterim-apres-guterres/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-21T09:30:11+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La succession d’António Guterres à la tête des Nations unies pourrait passer par une période de transition de deux mois. Faute d’accord sur le choix de son successeur, Catherine Pollard est pressentie pour assurer l’intérim du secrétariat général du 1er janvier au 28 février 2027. Une option qui…",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "90efe6df863f",
+  "titre": "En Chine, la sortie du film « Dune. Troisième partie » compromise à cause d’une référence au dalaï-lama",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/21/en-chine-la-sortie-du-film-dune-troisieme-partie-compromise-a-cause-d-une-reference-au-dalai-lama_6824058_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-21T09:30:04+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après la parution d’interviews de la cheffe costumière évoquant la figure honnie du régime chinois comme source d’inspiration pour les tenues de Timothée Chalamet, des avant-premières du film ont été annulées.",
+  "image": "https://img.lemde.fr/2026/12/19/481/0/5772/2886/644/322/60/0/3e12553_ftp-1-qikxpodd3vwt-afp-e2zq3fc.jpg"
+ },
+ {
+  "id": "ddf8d464014b",
+  "titre": "Explosion dans le port de Beyrouth : quatre hauts gradés arrêtés ; l’enquête relancée après des années de blocage",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-quatre-hauts-grades-arretes-l-enquete-relancee-apres-des-annees-de-blocage_6824057_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-21T09:28:37+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le magistrat Tarek Bitar, dont l’enquête a été entravée pendant des années par des pressions politiques, avait délivré, le 14 décembre, des citations à comparaître à 30 personnes.",
+  "image": "https://img.lemde.fr/2021/02/19/214/0/3864/1932/644/322/60/0/f432694_633074587-489429.jpg"
+ },
+ {
+  "id": "b8f53f7106a8",
+  "titre": "Bargny : Ousmane Sonko décaisse pour les familles des victimes, la somme dévoilée",
+  "lien": "https://www.senenews.com/actualites/bargny-ousmane-sonko-decaisse-pour-les-familles-des-victimes-la-somme-devoilee_610171.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-21T09:28:29+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Conduite par Mouhamadou Thiombane et le député Salihou Ndione, une délégation s'est rendue auprès du maire Djibril Faye pour présenter les condoléances officielles de l'Assemblée nationale aux familles endeuillées. Mandatée par le président de l'Assemblée nationale, Ousmane Sonko, la délégation est…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Ousmane Sonko"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/ousmane-sonko-1-e1797062516177-1200x630.jpg"
+ },
+ {
+  "id": "047c69e81541",
+  "titre": "Recherché pour des faits graves, Ousmane Diallo boit de l’acide à la vue des enquêteurs",
+  "lien": "https://www.senenews.com/actualites/recherche-pour-des-faits-graves-ousmane-diallo-boit-de-lacide-a-la-vue-des-enqueteurs_610169.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-21T09:26:22+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ousmane Diallo (prénom d'meprunt, infirmier de 58 ans, mis en cause dans une affaire présumée d'escroquerie immobilière, a été secouru par les gendarmes à son domicile après une tentative de suicide. La Brigade de recherches de Saint-Louis avait été saisie d'une plainte d'O. Wilane contre Ousmane…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Ousmane Diallo"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/10/bip-1200x630.jpg"
+ },
+ {
+  "id": "fe4b04b55980",
+  "titre": "Pool judiciaire financier et Code de la publicité : Amadou Bâ exige des garanties du gouvernement",
+  "lien": "https://www.seneweb.com/fr/news/Justice/pool-judiciaire-financier-et-code-de-la-publicite-amadou-ba-exige-des-garanties-du-gouvernement_n_999007019.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T09:25:28+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Face à la presse, le député Amadou Bâ a consacré son intervention à deux projets de loi sensibles : la réforme du Pool judiciaire financier et le Code de la publicité.",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b28f0881876f_MRuIL4fY9g.jpg"
+ },
+ {
+  "id": "4a2bcf8c2d2f",
+  "titre": "Al khayri – De Mme Diop à Mme Guèye : Dieynaba Tall tourne la page et se remarie",
+  "lien": "https://www.senenews.com/senenews-people/al-khayri-de-mme-diop-a-mme-gueye-dieynaba-tall-tourne-la-page-et-se-remarie_610168.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-21T09:24:43+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Son divorce était jusque-là resté discret aux yeux du grand public. L'actrice Dieynaba Tall, connue auparavant sous le nom de Mme Diop, puis devenue Mme Guèye, a surpris ses fans en partageant des images de son mariage. Révélée notamment dans la série Bété Bété, elle semble ainsi ouvrir un nouveau…",
+  "categories": [
+   "SeneNews People",
+   "Sénégal - Actualités",
+   "SeneNews TV",
+   "Dieynaba Tall"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/4ghh-1200x630.jpg"
+ },
+ {
+  "id": "75efde86d43e",
+  "titre": "Ramata de « Bété Bété » s’est mariée, réception dans un hôtel de Dakar",
+  "lien": "https://senego.com/ramata-de-bete-bete-sest-mariee-reception-dans-un-hotel-de-dakar_2037044.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T09:23:14+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Ramata, actrice de la série « Bété Bété », s’est mariée dimanche. La réception s’est déroulée dans un hôtel de Dakar, avec plusieurs de ses collègues parmi les invités.",
+  "categories": [
+   "Culture",
+   "Dakar",
+   "People",
+   "BÉTÉ BÉTÉ",
+   "mariage"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpzpartl78.jpg?r=1"
+ },
+ {
+  "id": "74ab54a062ed",
+  "titre": "Wakhinane-Nimzatt : Un septuagénaire secouru après une tentative de suicide, son fils donne l’alerte",
+  "lien": "https://www.dakaractu.com/Wakhinane-Nimzatt-Un-septuagenaire-secouru-apres-une-tentative-de-suicide-son-fils-donne-l-alerte_a279432.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-21T09:23:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un ancien menuisier ébéniste de 70 ans a été évacué en urgence à l’hôpital Dalal Jamm de Guédiawaye après une tentative de suicide survenue à son domicile, au quartier Thione Samb. Alertés par son fils, les policiers et les sapeurs-pompiers sont intervenus. Une enquête a été ouverte. Un drame a été…",
+  "categories": [
+   "Actu"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99114943-69363296.jpg?v=1797846439"
+ },
+ {
+  "id": "7f918352b41a",
+  "titre": "Ralliements à Kiiraay : Dr Sekouna Diatta dénonce une « trahison » du président Diomaye",
+  "lien": "https://emedia.sn/ralliements-a-kiiraay-dr-sekouna-diatta-denonce-une-trahison-du-president-diomaye/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-21T09:20:14+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le maire de Mangagoulack, ancien directeur de l’Agence sénégalaise de la reforestation et de la Grande Muraille verte et responsable de Pastef à Bignona, Dr Sekouna Diatta, ne cache pas sa déception face aux choix politiques du président de la République, Bassirou Diomaye Faye. Interpellé sur le…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Kiiraay",
+   "Yankoba Diémé"
+  ]
+ },
+ {
+  "id": "14c9757a2c50",
+  "titre": "Diamniadio : le parti Kiiraay tiendra au Stade Abdoulaye Wade son premier Congrès national les 22 et 23 janvier",
+  "lien": "https://www.pressafrik.com/Diamniadio-le-parti-Kiiraay-tiendra-au-Stade-Abdoulaye-Wade-son-premier-Congres-national-les-22-et-23-janvier_a316418.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T09:18:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Kiiraay - Les Patriotes Républicains, le nouveau parti présidentiel du président Diomaye Faye... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99114887-69363239.jpg?v=1797844707"
+ },
+ {
+  "id": "e9de8d2400d1",
+  "titre": "​Crise migratoire : malgré la surveillance renforcée, les arrivées aux Canaries bondissent de 83,6 % avec le Sénégal en tête des départs",
+  "lien": "https://www.pressafrik.com/​Crise-migratoire-malgre-la-surveillance-renforcee-les-arrivees-aux-Canaries-bondissent-de-836-avec-le-Senegal-en_a316419.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T09:18:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le nombre de migrants arrivés aux îles Canaries en 2026 a conn... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99114892-69363247.jpg?v=1797845057"
+ },
+ {
+  "id": "3b5edf6b3032",
+  "titre": "Emigration clandestine : Amadou Ly Fondation lance le Forum de Bargny pour des solutions et des actions en faveur des jeunes",
+  "lien": "https://www.seneweb.com/fr/news/Video/emigration-clandestine-amadou-ly-fondation-lance-le-forum-de-bargny-pour-des-solutions-et-des-actions-en-faveur-des-jeunes_n_999007018.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T09:17:03+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Emigration clandestine : Amadou Ly Fondation lance le Forum de Bargny pour des solutions et des actions en faveur des jeunesy.",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b28ee8f8e772_bywYRBbsBS.jpg"
+ },
+ {
+  "id": "0b4b5474904d",
+  "titre": "Le RUR veut faire du « Mackysme » une pensée pour guider les choix stratégiques à long terme",
+  "lien": "https://senego.com/le-rur-veut-faire-du-mackysme-une-pensee-pour-guider-les-choix-strategiques-a-long-terme_2037042.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T09:16:49+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Réseau des Universitaires Républicains entend théoriser le « Mackysme » autour du pragmatisme, de l’équité territoriale et de la rigueur dans la gestion publique.",
+  "categories": [
+   "Administration",
+   "Politique",
+   "Sénégal",
+   "équité territoriale",
+   "Gestion Sobriété"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "b08e27ba8d4c",
+  "titre": "Kiiraay tiendra son premier congrès national à Diamniadio les 22 et 23 janvier 2027",
+  "lien": "https://senego.com/kiiraay-tiendra-son-premier-congres-national-a-diamniadio-les-22-et-23-janvier-2027_2037041.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T09:16:45+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le parti KIIRAAY réunira ses militants à Diamniadio pour son premier Congrès national. Le comité préparatoire a annoncé les dates des 22 et 23 janvier 2027.",
+  "categories": [
+   "Politique",
+   "Sénégal",
+   "congrès national",
+   "Diamniadio",
+   "Kiiraay"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp84slfw4k.jpg?r=1"
+ },
+ {
+  "id": "4f18e538a4a0",
+  "titre": "Lettre à Coumba Gawlo",
+  "lien": "https://www.seneplus.com/article/lettre-coumba-gawlo",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-21T09:11:37+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Lettre à Coumba Gawlo Daouda Toumbou Mon, 12/21/2026 - 09:11"
+ },
+ {
+  "id": "bc59006da053",
+  "titre": "Thies : Alioune Sarr, président de l’Alliance pour le Sénégal / Àndando Ngir Senegaal, dévoile six projets structurants pour transformer la ville à l’horizon 2035",
+  "lien": "https://www.seneweb.com/fr/news/Politique/thies-alioune-sarr-president-de-lalliance-pour-le-senegal-andando-ngir-senegaal-devoile-six-projets-structurants-pour-transformer-la-ville-a-lhorizon-2035_n_999007017.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T09:11:30+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Logement, agroforesterie, artisanat, industries culturelles et cinématographiques, corridor énergétique et domaine industriel : l’ancien ministre, maire de Notto Diobasse et président du parti Allianc…",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b28ed42abfbe_c9npanDv8m.jfif"
+ },
+ {
+  "id": "1e78d138efaa",
+  "titre": "Gabon: confusion autour de la très populaire huile de palme Cuisin’Or",
+  "lien": "https://www.rfi.fr/fr/afrique/20261221-gabon-confusion-autour-de-la-tr%C3%A8s-populaire-huile-de-palme-cuisin-or",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-21T09:10:50+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Gabon, c’est une situation rocambolesque autour de Cuisin’Or, une huile de palme très consommée dans le pays. Produite localement, cette huile a un monopole de fait du marché gabonais. Selon des analyses réalisées par l’Agence gabonaise pour la sécurité alimentaire (AGASA), cette huile serait…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/388fc150-c59f-11f1-9c51-3774aeac812a/w:1024/p:16x9/000-33AB6PK.jpg"
+ },
+ {
+  "id": "ad4df08e8245",
+  "titre": "MASAE : CALYPSO GROUP attributaire provisoire du matériel laitier des UTL",
+  "lien": "https://www.leral.net/MASAE-CALYPSO-GROUP-attributaire-provisoire-du-materiel-laitier-des-UTL_a413944.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-21T09:10:16+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Ministère de l'Agriculture, de la Souveraineté alimentaire et de l'Elevage (MASAE) a attribué provisoirement à CALYPSO GROU...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "fbeb4e6f10f7",
+  "titre": "Politique : KIIRAAY annonce son premier Congrès national les 22 et 23 janvier 2027 à Diamniadio",
+  "lien": "https://emedia.sn/politique-kiiraay-annonce-son-premier-congres-national-les-22-et-23-janvier-2027-a-diamniadio/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-21T09:10:13+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le parti KIIRAAY – Les Patriotes Républicains tiendra son premier Congrès national les 22 et 23 janvier 2027 au stade Maître Abdoulaye Wade de Diamniadio. L’annonce a été faite ce dimanche 20 décembre 2026 à Dakar par le comité national préparatoire du congrès, sur instruction du président du…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "congrès",
+   "Kiiraay"
+  ]
+ },
+ {
+  "id": "e2b1f1faa4fe",
+  "titre": "​Darou Marnane : un faux médecin arrêté en pleine \"consultation\"",
+  "lien": "https://www.pressafrik.com/​Darou-Marnane-un-faux-medecin-arrete-en-pleine-consultation_a316416.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T09:10:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un homme de 49 ans a été arrêté le 19 décembre à Darou Marnane, dans le département de Mbacké, pou... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99114745-69363189.jpg?v=1797844644"
+ },
+ {
+  "id": "39bba6cd33f6",
+  "titre": "Gestion de la Sonacos : Modou Diagne Fada devant la Cour des comptes, les dessous d’une affaire aux multiples ramifications",
+  "lien": "https://www.dakaractu.com/Gestion-de-la-Sonacos-Modou-Diagne-Fada-devant-la-Cour-des-comptes-les-dessous-d-une-affaire-aux-multiples_a279429.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-21T09:09:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Marchés exécutés sans dossiers, prestations récurrentes attribuées sans mise en concurrence, frais de mission à l’étranger, indemnités de bagages et avantages financiers contestés… L’ancien directeur général de la Société nationale de commercialisation des oléagineux du Sénégal (Sonacos), Modou…",
+  "categories": [
+   "Actu"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99114744-69363188.jpg?v=1797844540"
+ },
+ {
+  "id": "2981b9374505",
+  "titre": "Migration irrégulière : 32 candidats interceptés en Gambie, dont 2 Sénégalais et 9 mineurs",
+  "lien": "https://www.seneweb.com/fr/news/Immigration/migration-irreguliere-32-candidats-interceptes-en-gambie-dont-2-senegalais-et-9-mineurs_n_999007016.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T09:05:16+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Département gambien de l’Immigration (GID) a intercepté, ce dimanche 20 décembre, 32 candidats à l’émigration irrégulière à Galoyaa, dans la région de la Côte ouest.Le groupe est composé de ressort…",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b28ebcc30fb4_FvZFPn8pix.jpg"
+ },
+ {
+  "id": "e5cd23e97684",
+  "titre": "Libye : un accord met fin à la grève des enseignants",
+  "lien": "http://fr.africanews.com/2026/12/21/libye-un-accord-met-fin-a-la-greve-des-enseignants/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-21T09:04:17+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Depuis la mi-septembre, des milliers d’enseignants avaient cessé le travail et organisé des manifestations pour réclamer, notamment, une revalorisation des salaires, le règlement des arriérés de paiement et une couverture maladie."
+ },
+ {
   "id": "453fc00e22e5",
   "titre": "Cheikh Oumar Diagne relie la posture des députés Pastef au limogeage de Sonko",
   "lien": "https://senego.com/cheikh-oumar-diagne-relie-la-posture-des-deputes-pastef-au-limogeage-de-sonko_2037038.html",
@@ -105,6 +1040,23 @@
   "image": "https://senego.com/wp-content/uploads/2026/12/assemblee-projets.jpg?r=1"
  },
  {
+  "id": "b8eb708c7d99",
+  "titre": "​53 % des décès liés aux maladies non transmissibles : le Sénégal veut renforcer la prévention",
+  "lien": "https://www.pressafrik.com/​53-des-deces-lies-aux-maladies-non-transmissibles-le-Senegal-veut-renforcer-la-prevention_a316415.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T08:57:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministère de la Santé et de l’Hygiène publique a organisé à Dakar le 5e colloque sur le... www.pressafrik.com",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99114687-69363081.jpg?v=1797843620"
+ },
+ {
   "id": "3f8fb23980ed",
   "titre": "Neega Mass: \"REWMI AMNA\"",
   "lien": "https://www.seneweb.com/fr/news/Video/neega-mass-rewmi-amna_n_999007015.html",
@@ -201,6 +1153,23 @@
    "Alioune Badara Keïta"
   ],
   "image": "https://www.senenews.com/wp-content/uploads/2026/12/disparu-1200x630.jpg"
+ },
+ {
+  "id": "67ca9463d051",
+  "titre": "Moussa Bala Fofana (ministre) : «Nous voulons 50 ans du parti Kiiraay» au pouvoir",
+  "lien": "https://www.pressafrik.com/Moussa-Bala-Fofana-ministre-Nous-voulons-50-ans-du-parti-Kiiraay-au-pouvoir_a316413.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T08:50:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À Diourbel, au centre-ouest du Sénégal, une mobilisation en faveur du chef de l'État Diomaye Faye... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99114652-69362999.jpg?v=1797844072"
  },
  {
   "id": "68c425367083",
@@ -927,6 +1896,23 @@
   "categories": [
    "Politique"
   ]
+ },
+ {
+  "id": "53807fa191ab",
+  "titre": "Amadou Ba face à des turbulences…un premier coup dure pour la Nouvelle Responsabilité",
+  "lien": "https://www.xibaaru.sn/amadou-ba-face-a-des-turbulences-un-premier-coup-dure-pour-la-nouvelle-responsabilite/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-21T08:00:16+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le grand retour politique d’Amadou Ba semblait se dessiner progressivement. Mais une première secousse vient déjà perturber cette perspective. La démission du Dr Cheikh Oumar Anne de son poste de coordonnateur général…",
+  "categories": [
+   "Exclusivités"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2023/10/amadou-ba-base.jpg"
  },
  {
   "id": "3f96e9f0b1bf",
@@ -1680,6 +2666,22 @@
   "secondaire": false,
   "extrait": "Seuls les trains circulaient encore depuis les précédentes attaques de novembre contre ce pont inauguré en 2018 par le président russe, Vladimir Poutine, et que l’armée ukrainienne veut voir finir « au fond de la mer Noire ».",
   "image": "https://img.lemde.fr/2026/12/19/0/0/9765/4882/644/322/60/0/094ffa9_ftp-1-6ropfdalbqpw-2026-12-19t180433z-1801676764-rc2xapa3np8u-rtrmadp-3-ukraine-crisis-russia-crimea.JPG"
+ },
+ {
+  "id": "316499eb647d",
+  "titre": "TGI de Dakar – Référés : SALL parmi les 28 dossiers",
+  "lien": "https://www.leral.net/TGI-de-Dakar-Referes-SALL-parmi-les-28-dossiers_a413916.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-21T05:31:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "28 affaires sont inscrites au rôle de l'audience (référés) du vendredi 18 décembre 2026 devant le Tribunal de Grande Instanc...",
+  "categories": [
+   "Au Tribunal ..."
+  ]
  },
  {
   "id": "3306f9179a08",
@@ -77594,1021 +78596,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Les informations selon lesquelles l'intelligence artificielle aurait résolu deux des problèmes les plus célèbres ont déclenché une crise existentielle parmi les professionnels de ce domaine."
- },
- {
-  "id": "83f9def77aa6",
-  "titre": "Tribunal de Louga : Jour de vérité pour Ndiaga Seck et Cie",
-  "lien": "https://www.seneweb.com/fr/news/Justice/tribunal-de-louga-jour-de-verite-pour-ndiaga-seck-et-cie_n_999006386.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-14T10:06:47+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le tribunal correctionnel de Louga s’apprête à évoquer l’affaire Ndiaga Seck, membre du parti Pastef, et ses 31 co-prévenus, arrêtés pour association de malfaiteurs, actes contre nature, transmission…"
- },
- {
-  "id": "2ecb1b6670e0",
-  "titre": "EN DIRECT, guerre en Ukraine : le Kremlin annonce une prochaine déclaration sur la possibilité d’une trêve de Noël en Ukraine",
-  "lien": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-le-kremlin-annonce-une-prochaine-declaration-sur-la-possibilite-d-une-treve-de-noel-en-ukraine_6821338_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-14T10:06:18+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le porte-parole du Kremlin, Dmitri Peskov, a également annoncé que le président russe, Vladimir Poutine, s’exprimerait par visioconférence au sommet du G20, à Miami, après 18 heures (16 heures à Paris). Il n’est toutefois pas prévu qu’il participe aux échanges entre les dirigeants."
- },
- {
-  "id": "750adc3105cc",
-  "titre": "Mondial U17 : Séga Fall Mbodji, meilleur buteur de l’édition et star de la piste de danse",
-  "lien": "https://www.senenews.com/actualites/mondial-u17-sega-fall-mbodji-meilleur-buteur-de-ledition-et-star-de-la-piste-de-danse_609496.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-14T10:04:33+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Il n'a marqué aucun but à la CAN U17, mais il s'est révélé au Mondial. Séga Fall Mbodji, l'attaquant de Génération Foot, vient de porter son total à huit buts au Qatar et intègre le podium des meilleurs buteurs de l'histoire de la Coupe du monde U17. Le Sénégalais est l'actuel meilleur buteur de…",
-  "categories": [
-   "Football",
-   "Sénégal - Actualités",
-   "SeneNews Sport",
-   "SeneNews TV",
-   "Séga Fall Mbodji"
-  ]
- },
- {
-  "id": "5f566cc99559",
-  "titre": "Ziguinchor : La région abrite un forum régional des collectivités territoriales pour un marketing territorial",
-  "lien": "https://www.igfm.sn/ziguinchor-la-region-abrite-un-forum-regional-des-collectivites-territoriales-pour-un-marketing-territorial",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-12-14T10:04:07+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "719fbd0e1b95",
-  "titre": "Effondrement mortel à Grand-Yoff : les premiers éléments de l’enquête révèlent une surélévation du bâtiment",
-  "lien": "https://kewoulo.info/effondrement-mortel-a-grand-yoff-les-premiers-elements-de-lenquete-revelent-une-surelevation-du-batiment/",
-  "source": "Kewoulo",
-  "site_source": "https://www.kewoulo.info",
-  "date": "2026-12-14T10:03:57+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Effondrement mortel à Grand-Yoff : les premiers éléments de l’enquête révèlent une surélévation du bâtiment",
-  "categories": [
-   "A LA UNE",
-   "Faits divers & Insolites",
-   "Société",
-   "batiment",
-   "Effondrement mortel"
-  ]
- },
- {
-  "id": "1c5c6f5f92e2",
-  "titre": "Jiu-jitsu brésilien : une discipline qui prend ses marques au Sénégal",
-  "lien": "https://www.leral.net/Jiu-jitsu-bresilien-une-discipline-qui-prend-ses-marques-au-Senegal_a413038.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T10:01:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Discipline fondée sur le combat au sol et la maîtrise technique, le jiu-jitsu brésilien poursuit tranquillement son implantatio...",
-  "categories": [
-   "Sport"
-  ]
- },
- {
-  "id": "6b290986251a",
-  "titre": "Modou Lô vs Diop 2 : le choc des générations qui fait saliver l’arène",
-  "lien": "https://lesoleil.sn/actualites/sports/modou-lo-vs-diop-2-le-choc-des-generations-qui-fait-saliver-larene/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-14T10:00:56+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La victoire sur Gris Bordeaux a ouvert de nouvelles perspectives à Diop 2. À 14 succès en 15 combats, le jeune lutteur visiblement deux cibles pour la suite de sa carrière. Après Liss Ndiago et le troisième Tigre de Fass, deux adversaires de renom tombés sous ses coups, la question de son prochain…",
-  "categories": [
-   "Sports"
-  ]
- },
- {
-  "id": "61d198984e30",
-  "titre": "Affaire Bara Ndiaye : Me Ciré Clédor Ly conteste le « flagrant délit continu » et exige sa libération",
-  "lien": "https://www.xibaaru.sn/affaire-bara-ndiaye-me-cire-cledor-ly-conteste-le-flagrant-delit-continu-et-exige-sa-liberation/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-12-14T10:00:48+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "L’arrestation et le placement en garde à vue du député Cheikh Bara Ndiaye continuent de susciter des réactions. Dans un droit de réponse rendu public le 13 décembre 2026, Me Ciré Clédor…",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "931e871a9f19",
-  "titre": "Santé mentale au Sénégal : Ansoumana Dione dénonce les insuffisances de la prise en charge",
-  "lien": "https://www.xibaaru.sn/sante-mentale-au-senegal-ansoumana-dione-denonce-les-insuffisances-de-la-prise-en-charge/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-12-14T10:00:26+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le président fondateur de l’Association sénégalaise pour le suivi et l’assistance aux malades mentaux (ASSAMM), Ansoumana Dione, a dressé un diagnostic critique de la situation de la santé mentale au Sénégal. Dans…",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "931ed9015764",
-  "titre": "50 ans fondation Konrad Adenauer",
-  "lien": "https://www.enqueteplus.com/content/50-ans-fondation-konrad-adenauer",
-  "source": "EnQuête",
-  "site_source": "https://www.enqueteplus.com",
-  "date": "2026-12-14T09:58:19+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "50 ans fondation Konrad Adenauer Le représentant résident de la Fondation Konrad Adenauer, a annoncé avant-hier lors du dîner de gala marquant les cinquante ans de présence de l'institution au Sénégal, Dès 1978, une coopération de longue durée s’est développée autour de la décentralisation et de la…"
- },
- {
-  "id": "06bc78dc0fbb",
-  "titre": "Linguère de Saint-Louis : Bamba Bâ maintenu à la tête du club, une réforme de la gouvernance en préparation",
-  "lien": "https://www.leral.net/Linguere-de-Saint-Louis-Bamba-Ba-maintenu-a-la-tete-du-club-une-reforme-de-la-gouvernance-en-preparation_a413236.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:56:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Reconduit à l’unanimité par le comité directeur jusqu’à la prochaine assemblée générale ordinaire, Bamba Bâ devra accompagne...",
-  "categories": [
-   "Sport"
-  ]
- },
- {
-  "id": "146088543c4e",
-  "titre": "Nicolas Jackson signe un triplé et devient le Lion sénégalais le plus en vue du week-end",
-  "lien": "https://senego.com/nicolas-jackson-signe-un-triple-et-devient-le-lion-senegalais-le-plus-en-vue-du-week-end_2034731.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-14T09:54:07+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Nicolas Jackson a inscrit trois buts avec Aston Villa. D’autres Sénégalais ont marqué ou délivré des passes décisives en Angleterre, en Espagne, en France et ailleurs.",
-  "categories": [
-   "Football",
-   "Sports",
-   "Football européen",
-   "Iliman Ndiaye",
-   "Lions sénégalais"
-  ]
- },
- {
-  "id": "be089b3079ba",
-  "titre": "Séga Fall Mbodji décroche le bronze avec 8 buts au Mondial U17",
-  "lien": "https://senego.com/sega-fall-mbodji-decroche-le-bronze-avec-8-buts-au-mondial-u17_2034729.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-14T09:54:01+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Auteur du but contre la France lors de la petite finale, Séga Fall Mbodji termine le Mondial U17 avec huit réalisations et une médaille de bronze pour le Sénégal.",
-  "categories": [
-   "Football",
-   "Sénégal",
-   "Sports",
-   "Génération Foot",
-   "médaille de bronze"
-  ]
- },
- {
-  "id": "ecef26188c87",
-  "titre": "Grand-Yoff : La dernière rescapée de l’effondrement de l’immeuble R+4 a succombé à ses blessures",
-  "lien": "https://www.leral.net/Grand-Yoff-La-derniere-rescapee-de-l-effondrement-de-l-immeuble-R-4-a-succombe-a-ses-blessures_a413233.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:54:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le bilan de l’effondrement d’un immeuble R+4 survenu vendredi soir à Grand-Yoff s’est alourdi. Dernière personne extrait...",
-  "categories": [
-   "Fait divers"
-  ]
- },
- {
-  "id": "c93d1d77c638",
-  "titre": "Sénégal : Pape Thiaw a recalé la proposition du Maroc un mois avant la CAN 2025",
-  "lien": "https://www.afrik-foot.com/senegal-pape-thiaw-a-recale-la-proposition-du-maroc-un-mois-avant-la-can-2025",
-  "source": "Afrik-Foot",
-  "site_source": "https://www.afrik-foot.com",
-  "date": "2026-12-14T09:53:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Près d’un an après la finale mouvementée de la CAN 2025, Pape Thiaw livre quelques secrets sur le sacre continental du Sénégal. Le désormais ex-sélectionneur des Lions de la Teranga a notamment révélé avoir décliné une proposition émanant du Maroc à quelques semaines du tournoi. Avec, à l’époque,…",
-  "categories": [
-   "News",
-   "Maroc",
-   "Sénégal"
-  ]
- },
- {
-  "id": "06705521c084",
-  "titre": "Bourses sociales et pouvoir d'achat : l'inspecteur du travail Demba Diop appelle à valoriser les emplois",
-  "lien": "https://www.pressafrik.com/Bourses-sociales-et-pouvoir-d-achat-l-inspecteur-du-travail-Demba-Diop-appelle-a-valoriser-les-emplois_a316045.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-14T09:53:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’inspecteur du travail Demba Diop et l’ingénieur des systèmes de formation Sanoussi Diakité on... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "23911df5a934",
-  "titre": "Ligue 1 : (Officiel) Walid Regragui devient l’entraîneur du Stade Rennais de Boulaye Dia !",
-  "lien": "https://wiwsport.com/2026/12/14/ligue-1-officiel-walid-regragui-devient-lentraineur-du-stade-rennais-de-boulaye-dia/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-12-14T09:49:58+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Le Stade Rennais a officialisé la nomination de Walid Regragui au poste d’entraîneur principal du club. L’ancien sélectionneur du Maroc remplace ainsi Sébastien Tambouret qui jusqu’ici assurait l’intérim. C’était dans les tuyaux depuis quelques jours mais c’est désormais officiel.…",
-  "categories": [
-   "Football",
-   "Gaindés Football"
-  ]
- },
- {
-  "id": "011b753ff69d",
-  "titre": "USA : le Sommet du G20 va se tenir sans l'Afrique du Sud",
-  "lien": "http://fr.africanews.com/2026/12/12/usa-le-sommet-du-g20-va-se-tenir-sans-lafrique-du-sud/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-14T09:49:51+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les dirigeants mondiaux et les délégations ont commencé à arriver à Doral, dans le sud de la Floride, avant le sommet des dirigeants du G20, organisé sur deux jours par le président américain Donald Trump."
- },
- {
-  "id": "3637084730dc",
-  "titre": "Du Texas à Ziguinchor : Roger Boissy, le technocrate qui veut bousculer l’échiquier casamançais",
-  "lien": "https://www.seneweb.com/fr/news/Portrait/du-texas-a-ziguinchor-roger-boissy-le-technocrate-qui-veut-bousculer-lechiquier-casamancais_n_999006385.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-14T09:48:06+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Pur produit de l’école casamançaise, diplômé des universités américaines et figure influente des milieux d’affaires au Texas, Roger Roland Boissy nourrit de solides ambitions pour la capitale du Sud."
- },
- {
-  "id": "757dc681d7f2",
-  "titre": "Mondial U17 : Sega Fall Mbodj intègre un podium historique aux côtés de Victor Osimhen",
-  "lien": "https://lesoleil.sn/actualites/sports/mondial-u17-sega-fall-mbodj-integre-un-podium-historique-aux-cotes-de-victor-osimhen/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-14T09:47:39+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Il n’a marqué aucun but à la CAN U17, mais il s’est révélé au Mondial. Séga Fall Mbodji, l’attaquant de Génération Foot, vient de porter son total à huit buts au Qatar, et intègre le podium des meilleurs buteurs de l’histoire de la Coupe du monde U17. A noter que le Sénégalais est l’actuel meilleur…",
-  "categories": [
-   "Sports"
-  ]
- },
- {
-  "id": "472f0d709f27",
-  "titre": "Coupe du Danemark : Ousmane Diao buteur à l’aller comme au retour face à Copenhague",
-  "lien": "https://wiwsport.com/2026/12/14/coupe-du-danemark-ousmane-diao-buteur-a-laller-comme-au-retour-face-a-copenhague/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-12-14T09:46:59+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Déjà buteur lors du match aller, Ousmane Diao a de nouveau trouvé le chemin des filets face à Copenhague. Le défenseur sénégalais a participé au succès de Midtjylland (3-0), dimanche, en quart de finale retour de la Coupe du Danemark. Une victoire qui permet à son équipe de décrocher…",
-  "categories": [
-   "Buts des Lions",
-   "Football",
-   "Gaindés Football"
-  ]
- },
- {
-  "id": "cdb4dfe5c88a",
-  "titre": "Mondial U17 : Diomaye Faye félicite les Lionceaux pour leur médaille de bronze au Qatar",
-  "lien": "https://www.leral.net/Mondial-U17-Diomaye-Faye-felicite-les-Lionceaux-pour-leur-medaille-de-bronze-au-Qatar_a413230.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:46:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le président de la République, Bassirou Diomaye Faye, a adressé ses félicitations aux Lionceaux du Sénégal, médaillés de bronz...",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "a24b163e8abd",
-  "titre": "Lutte sénégalaise : Gris Bordeaux toujours en panne de victoire depuis 2015 après sa défaite contre Diop 2",
-  "lien": "https://www.leral.net/Lutte-senegalaise-Gris-Bordeaux-toujours-en-panne-de-victoire-depuis-2015-apres-sa-defaite-contre-Diop-2_a413231.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:45:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le troisième Tigre de Fass a subi un nouveau revers face au jeune Diop 2, dimanche 13 décembre 2026. Une défaite qui prolong...",
-  "categories": [
-   "Lutte"
-  ]
- },
- {
-  "id": "7bb2b05ff236",
-  "titre": "Brésil, Canada : le faux milliardaire qui a piégé des dizaines de candidats à l’émigration…",
-  "lien": "https://senego.com/bresil-canada-le-faux-milliardaire-qui-a-piege-des-dizaines-de-candidats-a-lemigration_2034721.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-14T09:44:45+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Une affaire présumée d’escroquerie secoue plusieurs localités de la région de Louga. Un individu identifié sous les initiales de M. M. Ndiaye est accusé d’avoir collecté près de 100 millions de FCFA auprès de candidats à l’émigration, à qui il aurait promis des emplois au Brésil et au Canada. Selon…",
-  "categories": [
-   "Faits Divers",
-   "émigration",
-   "faux milliardaire",
-   "Piégé"
-  ]
- },
- {
-  "id": "4c6c2560b4a1",
-  "titre": "CAF Awards 2026 : Pape Thiaw déçu par le vote du Sénégal et réclame toujours ses indemnités",
-  "lien": "https://www.leral.net/CAF-Awards-2026-Pape-Thiaw-decu-par-le-vote-du-Senegal-et-reclame-toujours-ses-indemnites_a413229.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:43:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Deuxième du classement du meilleur entraîneur africain de l’année, l’ancien sélectionneur des Lions est revenu sur son absenc...",
-  "categories": [
-   "Sport"
-  ]
- },
- {
-  "id": "144ef0b9daba",
-  "titre": "Mbour : Un nouvel incendie ravage le marché central dans la nuit",
-  "lien": "https://www.senenews.com/actualites/mbour-un-nouvel-incendie-ravage-le-marche-central-dans-la-nuit_609494.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-14T09:42:29+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un incendie s'est déclaré au marché central de Mbour dans la nuit du dimanche 13 au lundi 14 décembre, vers une heure du matin. Les flammes ont atteint plusieurs cantines. Les sapeurs-pompiers se sont rendus sur place et étaient mobilisés pour combattre le feu, qui n'était pas encore maîtrisé au…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "incendie"
-  ]
- },
- {
-  "id": "8a5947cda844",
-  "titre": "À Abuja, la Cedeao veut un nouveau cadre de relations avec les juntes du Sahel",
-  "lien": "https://senego.com/a-abuja-la-cedeao-veut-un-nouveau-cadre-de-relations-avec-les-juntes-du-sahel_2034723.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-14T09:41:32+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Abuja, les dirigeants de la Cedeao ont plaidé pour un nouveau cadre de relations avec le Burkina Faso, le Mali et le Niger, malgré leurs divergences avec l’AES.",
-  "categories": [
-   "Afrique",
-   "Diplomatie",
-   "Politique",
-   "Abuja",
-   "AES"
-  ]
- },
- {
-  "id": "ea3596c765cf",
-  "titre": "DAFCON 2026 : Harona Seck et Malick Diédhiou récompensés",
-  "lien": "https://wiwsport.com/2026/12/14/dafcon-2026-harona-seck-et-malick-diedhiou-recompenses/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-12-14T09:40:44+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Le Sénégal ne quitte pas le Championnat d’Afrique des Nations de football des sourds (DAFCON 2026) sans récompenses individuelles. À l’issue de la compétition disputée en Éthiopie, Harona Seck a été désigné meilleur buteur avec quatre réalisations, tandis que Malick Diédhiou a…",
-  "categories": [
-   "Equipe nationale Football",
-   "Football"
-  ]
- },
- {
-  "id": "c314192bc2d1",
-  "titre": "Médina Gounass : Le Mouvement Taxawu Diomaye mobilise la jeunesse pour un cadre de vie sain",
-  "lien": "https://kewoulo.info/medina-gounass-le-mouvement-taxawu-diomaye-mobilise-la-jeunesse-pour-un-cadre-de-vie-sain/",
-  "source": "Kewoulo",
-  "site_source": "https://www.kewoulo.info",
-  "date": "2026-12-14T09:40:32+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Médina Gounass : Le Mouvement Taxawu Diomaye mobilise la jeunesse pour un cadre de vie sain",
-  "categories": [
-   "A LA UNE",
-   "Enquête",
-   "Faits divers & Insolites",
-   "Société"
-  ]
- },
- {
-  "id": "bc9fc2c48a16",
-  "titre": "Al Badri, le poids de l'influence, la force du message !",
-  "lien": "https://www.seneweb.com/fr/news/Chronique/al-badri-le-poids-de-linfluence-la-force-du-message_n_999006384.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-14T09:38:42+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Il fallait bien que l'influence finisse par déborder de l’écran ! Prévu ce dimanche 13 décembre 2026 à Dakar Arena, le rendez-vous Nafar Qurân 2026 a finalement été annulé pour des raisons de sécurité."
- },
- {
-  "id": "7eb2c3bfe0f6",
-  "titre": "REWMI : Le cabinet d’Idrissa Seck dément des propos attribués à son président et exige le retrait d’un visuel",
-  "lien": "https://www.leral.net/REWMI-Le-cabinet-d-Idrissa-Seck-dement-des-propos-attribues-a-son-president-et-exige-le-retrait-d-un-visuel_a413232.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:36:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Cabinet du président de REWMI, Idrissa Seck, a publié un communiqué de démenti pour désavouer un visuel intitulé « Le Sénéga...",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "66cc9fa4ea9c",
-  "titre": "Les Piques de L'AS de ce lundi 14 décembre 2026",
-  "lien": "https://www.seneplus.com/article/les-piques-de-las-de-ce-lundi-14-decembre-2026",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-14T09:35:03+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les Piques de L'AS de ce lundi 14 décembre 2026 Daouda Toumbou Mon, 12/14/2026 - 09:35"
- },
- {
-  "id": "db2476d1c7c5",
-  "titre": "Arnaque à la vente de véhicules sur TikTok : Deux individus arrêtés pour un préjudice de près de 63 millions FCFA",
-  "lien": "https://www.leral.net/Arnaque-a-la-vente-de-vehicules-sur-TikTok-Deux-individus-arretes-pour-un-prejudice-de-pres-de-63-millions-FCFA_a413227.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:35:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "",
-  "categories": [
-   "Fait divers"
-  ]
- },
- {
-  "id": "c6493812faeb",
-  "titre": "Affaire Cheikh Bara Ndiaye : La Commission ad hoc adopte à l’unanimité la demande de suspension",
-  "lien": "https://kewoulo.info/affaire-cheikh-bara-ndiaye-la-commission-ad-hoc-adopte-a-lunanimite-la-demande-de-suspension/",
-  "source": "Kewoulo",
-  "site_source": "https://www.kewoulo.info",
-  "date": "2026-12-14T09:33:54+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Affaire Cheikh Bara Ndiaye : La Commission ad hoc adopte à l’unanimité la demande de suspension",
-  "categories": [
-   "A LA UNE",
-   "Société",
-   "Cheikh Bara Ndiaye",
-   "commission Ad hoc",
-   "unanimité"
-  ]
- },
- {
-  "id": "c19ef1820a65",
-  "titre": "APR : Abdou Khafor Touré mise sur une alliance élargie pour relancer la conquête du pouvoir",
-  "lien": "https://www.leral.net/APR-Abdou-Khafor-Toure-mise-sur-une-alliance-elargie-pour-relancer-la-conquete-du-pouvoir_a413228.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:33:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À l’occasion du 18e anniversaire de l’Alliance pour la République, célébré à Saint-Louis, le responsable du pôle communicatio...",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "2b4fed53c73d",
-  "titre": "Annulation du concours Nafar Al Quran : El Malick Ndiaye exprime ses regrets et soutient Al Badri",
-  "lien": "https://www.senenews.com/actualites/annulation-du-concours-nafar-al-quran-el-malick-ndiaye-exprime-ses-regrets-et-soutient-al-badri_609492.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-14T09:32:56+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'annulation du concours Nafar Al Quran, prévu ce dimanche 13 décembre 2026 à la Dakar Arena, continue de susciter des réactions. Le premier vice-président de l'Assemblée nationale, El Malick Ndiaye, a exprimé ses regrets face à cette décision motivée par des raisons de sécurité. Dans une…",
-  "categories": [
-   "Politique",
-   "Sénégal - Actualités",
-   "Al Badri",
-   "el malick ndiaye"
-  ]
- },
- {
-  "id": "ef20028ed051",
-  "titre": "Inde : une explosion dans une mine de charbon fait au moins deux morts, une cinquantaine de mineurs bloqués",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/14/inde-une-explosion-dans-une-mine-de-charbon-fait-au-moins-deux-morts-une-cinquantaine-de-mineurs-bloques_6821545_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-14T09:32:18+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’explosion a eu lieu dimanche 13 décembre, et les secours ne pouvaient, lundi, toujours pas accéder sous le 13ᵉ niveau de l’installation pour extraire les 28 mineurs retenus au fond de la mine, en raison de la présence de fortes concentrations de monoxyde de carbone, toxique."
- },
- {
-  "id": "8e1381792941",
-  "titre": "Espagne : 452 000 euros dissimulés dans les bagages d’un Sénégalais lors d’un contrôle",
-  "lien": "https://www.leral.net/Espagne-452-000-euros-dissimules-dans-les-bagages-d-un-Senegalais-lors-d-un-controle_a413226.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:32:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Un ressortissant sénégalais résidant en Galice a été intercepté au port de Ceuta avec une importante somme d’argent liquide dan...",
-  "categories": [
-   "Fait divers"
-  ]
- },
- {
-  "id": "94f3396768b4",
-  "titre": "Al Badri et Nafar Qurân : quand le Coran mobilise une jeunesse en quête de repères",
-  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/religion/al-badri-et-nafar-quran-quand-le-coran-mobilise-une-jeunesse-en-quete-de-reperes/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-14T09:30:38+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’image est suffisamment forte pour interpeller. Des milliers de jeunes venus des régions, des familles et des fidèles convergeant vers la Dakar Arena pour un rendez-vous consacré au Saint Coran. Prévue ce dimanche 13 décembre 2026, la quatrième édition de Nafar Qurân, à l’initiative d’Alioune…",
-  "categories": [
-   "Religion"
-  ]
- },
- {
-  "id": "96df0a3e511e",
-  "titre": "APR, Macky Sall, Doudou Ka : Mamadou Libasse Basse* justifie son nouveau choix politique",
-  "lien": "https://senego.com/apr-macky-sall-doudou-ka-mamadou-libasse-basse-justifie-son-nouveau-choix-politique_2034716.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-14T09:30:15+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "En politique, changer de trajectoire ne signifie pas renier son histoire. C’est parfois simplement faire le choix d’une nouvelle évolution, portée par l’expérience, la réflexion et la conviction. Après plusieurs années d’engagement au sein de l’Alliance pour la République (APR), j’ai décidé de…",
-  "categories": [
-   "Actualités",
-   "Opinion",
-   "Politique",
-   "doudou ka",
-   "Macky Sall"
-  ]
- },
- {
-  "id": "61ca35ac81e2",
-  "titre": "Au Cameroun, les élections législatives dans le Mfoundi se jouent devant le Conseil constitutionnel",
-  "lien": "https://www.pressafrik.com/Au-Cameroun-les-elections-legislatives-dans-le-Mfoundi-se-jouent-devant-le-Conseil-constitutionnel_a316044.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-14T09:30:00+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le ministre de l’Administration territoriale, Paul Atanga Nji, a déposé devant le Consei... www.pressafrik.com",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "897074103b3f",
-  "titre": "Sydney : l’Australie rend hommage aux victimes de la tuerie antisémite de la plage de Bondi",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/14/sydney-l-australie-rend-hommage-aux-victimes-de-la-tuerie-antisemite-de-la-plage-de-bondi_6821543_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-14T09:29:53+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un an après l’attentat qui a fait 16 morts, le pays se recueille. Les services de renseignements australiens avertissent que les citoyens de confession juive sont toujours confrontés à une menace persistante, notamment celle d’attaques par imitation."
- },
- {
-  "id": "a0db2db1db69",
-  "titre": "Série noire pour Gris Bordeaux : onze ans sans victoire et une nouvelle chute face à Diop 2",
-  "lien": "https://www.seneweb.com/fr/news/Sport/serie-noire-pour-gris-bordeaux-onze-ans-sans-victoire-et-une-nouvelle-chute-face-a-diop-2_n_999006383.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-14T09:28:57+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La carrière de Gris Bordeaux dans l’arène est-elle arrivée à un tournant décisif ?"
- },
- {
-  "id": "a3aa2aedf2f8",
-  "titre": "Camp pénal de Liberté 6 : 17 boulettes de haschich découvertes sur un détenu condamné à 15 ans",
-  "lien": "https://www.leral.net/Camp-penal-de-Liberte-6-17-boulettes-de-haschich-decouvertes-sur-un-detenu-condamne-a-15-ans_a413225.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:26:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Une opération de contrôle menée au Camp pénal a permis aux agents pénitentiaires de découvrir des produits assimilés à d...",
-  "categories": [
-   "Fait divers"
-  ]
- },
- {
-  "id": "e09ba1b72b91",
-  "titre": "Miami : une action d’Oxfam tourne en dérision les dirigeants du G20 sur les inégalités",
-  "lien": "http://fr.africanews.com/2026/12/14/miami-une-action-doxfam-tourne-en-derision-les-dirigeants-du-g20-sur-les-inegalites/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-14T09:25:48+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "De gigantesques caricatures de Donald Trump et d'autres dirigeants mondiaux ont été installées sur une plage de Miami, tandis qu'Oxfam organisait une protestation satirique pour dénoncer la montée des inégalités et la crise mondiale du coût de la vie avant le sommet du G20."
- },
- {
-  "id": "57364f4b34f1",
-  "titre": "Espagne : le Sénégalais et la valise contenant 300 millions F CFA",
-  "lien": "https://www.seneweb.com/fr/news/Societe/espagne-le-senegalais-et-la-valise-contenant-300-millions-f-cfa_n_999006382.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-14T09:24:52+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Tout semblait normal lors d’un contrôle de routine effectué par la Guardia Civil au port de Ceuta, enclave espagnole située au nord du Maroc."
- },
- {
-  "id": "729280412c9b",
-  "titre": "Ligue 1 : Marseille domine Lyon et consolide sa deuxième place",
-  "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261214-ligue-1-marseille-domine-lyon-et-consolide-sa-deuxi%C3%A8me-place",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-14T09:23:35+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Portée par un doublé de l'international algérien Amine Gouiri, ancien Lyonnais, l'Olympique de Marseille s'est imposé sur la pelouse de l'Olympique lyonnais (2-1) dimanche, en clôture de la 14e journée de Ligue 1. L'OM est dauphin du PSG, à huit points du leader.",
-  "categories": [
-   "Sports"
-  ]
- },
- {
-  "id": "d8b43fcde4e5",
-  "titre": "Programme de désenclavement : 95,46 milliards versés et 66,6 millions d’écart",
-  "lien": "https://senego.com/programme-de-desenclavement-9546-milliards-verses-et-666-millions-decart_2034718.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-14T09:22:30+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Une mission sur le Programme spécial de désenclavement relève 66,6 millions FCFA d’écart sans justificatifs et 16,2 milliards d’intérêts déjà payés à MUFG Bank.",
-  "categories": [
-   "Administration",
-   "Économie",
-   "Sénégal",
-   "AGEROUTE",
-   "Déthié Fall"
-  ]
- },
- {
-  "id": "a44151618451",
-  "titre": "DER à Kolda",
-  "lien": "https://www.enqueteplus.com/content/der-%C3%A0-kolda",
-  "source": "EnQuête",
-  "site_source": "https://www.enqueteplus.com",
-  "date": "2026-12-14T09:21:14+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "DER à Kolda Le Délégué général à l’Entreprenariat rapide des Femmes et des Jeunes (DER/FJ), Dr Abdoulaye Niane, a effectué ce samedi une importante visite de terrain dans le département de Kolda. Selon un communiqué, ladite journée a débuté par une cérémonie de remise de financements à des femmes…"
- },
- {
-  "id": "9710613bc0a1",
-  "titre": "Programme spécial de désenclavement : un rapport révèle des écarts financiers et 16,2 milliards FCFA d’intérêts payés",
-  "lien": "https://www.leral.net/Programme-special-de-desenclavement-un-rapport-revele-des-ecarts-financiers-et-162-milliards-FCFA-d-interets-payes_a413224.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:21:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La mission d’inspection menée dans le cadre du Programme spécial de désenclavement (PSD) met en évidence plusieurs irrégularité...",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "50c033b60948",
-  "titre": "Somali Airlines reprend ses vols 35 ans après le début de la guerre civile",
-  "lien": "http://fr.africanews.com/2026/12/14/somalie-somali-airlines-reprend-ses-vols-35-ans-apres-avoir-cesse-ses-activites/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-14T09:18:26+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La compagnie aérienne nationale somalienne, Somali Airlines, reprend ses vols 35 ans après avoir cessé ses activités à la suite du déclenchement de la guerre civile dans le pays."
- },
- {
-  "id": "b682bc58dda9",
-  "titre": "Mort d’un livreur à Diamniadio : la gendarmerie enquête après un malaise sur le pont",
-  "lien": "https://senego.com/mort-dun-livreur-a-diamniadio-la-gendarmerie-enquete-apres-un-malaise-sur-le-pont_2034715.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-14T09:15:45+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Un livreur de 25 ans originaire des Parcelles Assainies est mort après un malaise sur le pont de Diamniadio. La gendarmerie a ouvert une enquête.",
-  "categories": [
-   "Faits Divers",
-   "Religion",
-   "Sénégal",
-   "Diamniadio",
-   "gendarmerie"
-  ]
- },
- {
-  "id": "38bdf6d46207",
-  "titre": "Sept morts à Grand-Yoff : comment les locataires ont été piégés",
-  "lien": "https://www.rewmi.com/sept-morts-a-grand-yoff-comment-les-locataires-ont-ete-pieges/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-12-14T09:14:52+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Sept morts, douze blessés et une rescapée : tel est le bilan de l’effondrement d’un immeuble R+4 survenu vendredi soir à Grand-Yoff. La catastrophe a semé la panique dans le quartier. « On a entendu un bruit. On a vu le bâtiment s’affaisser et les gens fuir », raconte Gora Sarr, un commerçant…",
-  "categories": [
-   "Actualité",
-   "UNE"
-  ]
- },
- {
-  "id": "49854f5d58b8",
-  "titre": "Port de Dakar : Doune Pathé Mbengue récompensé par deux distinctions continentales",
-  "lien": "https://www.leral.net/Port-de-Dakar-Doune-Pathe-Mbengue-recompense-par-deux-distinctions-continentales_a413223.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:14:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le directeur général du Port autonome de Dakar, Doune Pathé Mbengue, a reçu le Prix Jambar et le Prix d’excellence du leadershi...",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "696d6247e79f",
-  "titre": "Voici le jeune homme décédé après un malaise en se rendant à l’événement d’Al Badri (photo)",
-  "lien": "https://www.senenews.com/actualites/voici-le-jeune-homme-decede-apres-un-malaise-en-se-rendant-a-levenement-dal-badri-photo_609490.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-14T09:13:06+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Sur cette image, un jeune homme de 25 ans, livreur de profession, que ses proches des Parcelles Assainies pleurent désormais. Identifié par ses initiales M. T., il est mort dimanche 13 décembre, alors qu'il se rendait à pied à Dakar Arena pour le concours de récitation du Coran Nafar Al Quran,…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "Al Badri"
-  ]
- },
- {
-  "id": "9522e5bfdceb",
-  "titre": "Procès de Ndiaga Seck et 31 co-prévenus : Le tribunal de Louga examine la demande de huis clos",
-  "lien": "https://www.rewmi.com/proces-de-ndiaga-seck-et-31-co-prevenus-le-tribunal-de-louga-examine-la-demande-de-huis-clos/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-12-14T09:12:54+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le tribunal correctionnel de Louga se penche, ce lundi 14 décembre 2026, sur le dossier de Ndiaga Seck et de ses 31 coaccusés. Avant tout examen des faits qui leur sont reprochés, les juges devront trancher une question de procédure : la demande de tenue des audiences à huis clos introduite par les…",
-  "categories": [
-   "Actualité",
-   "GRANDE UNE"
-  ]
- },
- {
-  "id": "b0ca957a1131",
-  "titre": "REVUE DE PRESSE RFM AVEC MAMADOU MOUHAMED NDIAYE - 14 DÉCEMBRE 2026",
-  "lien": "https://www.seneweb.com/fr/news/Revue%20Presse/revue-de-presse-rfm-avec-mamadou-mouhamed-ndiaye-14-decembre-2026_n_999006381.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-14T09:10:56+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "REVUE DE PRESSE RFM AVEC MAMADOU MOUHAMED NDIAYE - 14 DÉCEMBRE 2026"
- },
- {
-  "id": "a955ada9d538",
-  "titre": "Affaire Al Badri : La vérité sur la mort annoncée d’un jeune homme à Diamniadio",
-  "lien": "https://www.senenews.com/actualites/affaire-al-badri-la-verite-sur-la-mort-annoncee-dun-jeune-homme-a-diamniadio_609488.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-14T09:10:29+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un jeune homme est bel et bien mort dimanche 13 décembre à Diamniadio, mais pas dans les circonstances que la rumeur a colportées. Contrairement à ce qui a circulé sur les réseaux sociaux, aucun décès lié à des bousculades n'a été enregistré à Dakar Arena ni aux alentours. Selon les informations…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Al Badri"
-  ]
- },
- {
-  "id": "8daae6130b59",
-  "titre": "Marchés publics : trois attributions définitives publiées, dont un marché de santé à Ouarkhokh",
-  "lien": "https://www.leral.net/Marches-publics-trois-attributions-definitives-publiees-dont-un-marche-de-sante-a-Ouarkhokh_a413221.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-14T09:10:20+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Trois attributions définitives figurent parmi les derniers avis publiés sur le portail officiel des marchés publics, pour u...",
-  "categories": [
-   "Economie"
-  ]
- },
- {
-  "id": "738d5b52a0e9",
-  "titre": "Madagascar: l'ex-président Andry Rajoelina conteste les poursuites engagées à son encontre",
-  "lien": "https://www.pressafrik.com/Madagascar-l-ex-president-Andry-Rajoelina-conteste-les-poursuites-engagees-a-son-encontre_a316043.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-14T09:09:00+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Quelques jours seulement après l'émission de plusieurs mandats d'arrêt internationaux à so... www.pressafrik.com",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "f3de50321922",
-  "titre": "Kolda : Kiiraay réussit son pari et affiche ses ambitions dans le Fouladou",
-  "lien": "https://www.seneweb.com/fr/news/Politique/kolda-kiiraay-reussit-son-pari-et-affiche-ses-ambitions-dans-le-fouladou_n_999006380.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-14T09:08:59+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Une mobilisation d’envergure, une unité saluée par Aminata Touré et une forte présence des responsables politiques et institutionnels : le grand meeting du 12 décembre marque une étape décisive dans l…"
- },
- {
-  "id": "df129a1824aa",
-  "titre": "Programme spécial de désenclavement : les chiffres d’un gros scandale",
-  "lien": "https://www.rewmi.com/programme-special-de-desenclavement-les-chiffres-dun-gros-scandale/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-12-14T09:08:53+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "« Accablants » : tel est l’adjectif employé par L’Observateur pour qualifier les chiffres et les écarts relevés par la mission du ministre des Infrastructures, Déthié Fall, dans le cadre du Programme spécial de désenclavement (PSD) du Sénégal. D’après le rapport de 15 pages consulté par le…",
-  "categories": [
-   "Actualité",
-   "GRANDE UNE"
-  ]
- },
- {
-  "id": "609b18eb0019",
-  "titre": "​Camp pénal : un détenu malien condamné à 15 ans de prison pour viol sur mineure surpris avec 17 boulettes de haschich",
-  "lien": "https://www.pressafrik.com/​Camp-penal-un-detenu-malien-condamne-a-15-ans-de-prison-pour-viol-sur-mineure-surpris-avec-17-boulettes-de-haschich_a316042.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-14T09:08:00+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le détenu Ibrahima Maiga, de nationalité malienne et âgé de 40 ans, condamné à 15 ans de réclusio... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ]
  }
 ]
