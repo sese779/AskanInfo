@@ -1,5 +1,69 @@
 [
  {
+  "id": "1bd47dfe3f59",
+  "titre": "À Tivaouane, AyeFba a transformé une chambre en studio de musique urbaine",
+  "lien": "https://senego.com/a-tivaouane-ayefba-a-transforme-une-chambre-en-studio-de-musique-urbaine_2036927.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T00:04:46+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après 22 ans de carrière, AyeFba a installé le studio Mut dans une chambre de sa maison à Tivaouane, grâce au financement du Fdcuic et à son apport personnel.",
+  "categories": [
+   "Culture",
+   "Économie",
+   "Sénégal",
+   "AyeFba",
+   "FDCUIC"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpvsekzjbu.webp?r=1"
+ },
+ {
+  "id": "44aa025c96b4",
+  "titre": "Djoloff Expo mise sur le savoir-faire local et appelle à renforcer le Made in Sénégal",
+  "lien": "https://www.seneplus.com/article/djoloff-expo-mise-sur-le-savoir-faire-local-et-appelle-renforcer-le-made-senegal",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-20T23:30:43+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Djoloff Expo mise sur le savoir-faire local et appelle à renforcer le Made in Sénégal Alioune Diatta Sun, 12/20/2026 - 23:30"
+ },
+ {
+  "id": "4b7d88476da2",
+  "titre": "Drame migratoire, un observatoire pour sortir du flou des chiffres",
+  "lien": "https://www.seneplus.com/article/drame-migratoire-un-observatoire-pour-sortir-du-flou-des-chiffres",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-20T23:22:24+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Drame migratoire, un observatoire pour sortir du flou des chiffres Farid Akele Sun, 12/20/2026 - 23:22"
+ },
+ {
+  "id": "5da5f7fc83ac",
+  "titre": "Bete Bete – Saison 4 – Episode 27",
+  "lien": "https://senego.com/bete-bete-saison-4-episode-27_2036923.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-20T23:19:07+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "BÉTÉ BÉTÉ – Saison 4 – Episode 27",
+  "categories": [
+   "Actualités"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/04/bete-bete-serie.jpg?r=1"
+ },
+ {
   "id": "e7247db730ab",
   "titre": "Attaque de son cortège à Chérif Lô : Moussa Sarr dénonce les faits et appelle ses militants à ne pas céder à la provocation",
   "lien": "https://www.dakaractu.com/Attaque-de-son-cortege-a-Cherif-Lo-Moussa-Sarr-denonce-les-faits-et-appelle-ses-militants-a-ne-pas-ceder-a-la_a279424.html",
@@ -197,6 +261,23 @@
    "Oumy Thiaré"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/tmpdlxji2oy.jpg?r=1"
+ },
+ {
+  "id": "d80f772568cd",
+  "titre": "RDC: intenses combats à Sange, au nord d'Uvira, entre l'armée et les rebelles du FRN",
+  "lien": "https://www.rfi.fr/fr/afrique/20261220-rdc-intenses-combats-%C3%A0-sange-au-nord-d-uvira-entre-l-arm%C3%A9e-et-les-rebelles-du-frn",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-20T21:43:01+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "De violents combats ont opposé dimanche 20 décembre l'armée congolaise, appuyée par les Wazalendo, aux rebelles du FRN, soutenus par le Rwanda, dans la cité de Sange et ses environs, à 38 km au nord d'Uvira, dans le Sud-Kivu. De nombreux habitants ont fui vers Uvira et le Burundi. L'armée dément la…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/ac97a1d0-fcb3-11f1-a818-93f4f5b28d02/w:1024/p:16x9/AFP-20251213-882H8Z8-v1-HighRes-DrcongoConflict.jpg"
  },
  {
   "id": "daaa634b943a",
@@ -638,6 +719,23 @@
   "categories": [
    "Lutte"
   ]
+ },
+ {
+  "id": "f55486a69ad9",
+  "titre": "Ligue des champions CAF: Colombe Sportive ne gagne toujours pas, Wiliete arrache sa première victoire",
+  "lien": "https://www.rfi.fr/fr/afrique-foot/20261220-ligue-des-champions-caf-colombe-sportive-ne-gagne-toujours-pas-wiliete-arrache-sa-premi%C3%A8re-victoire",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-20T20:22:49+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Colombe Sportive a chuté à domicile contre Orlando Pirates ce dimanche 20 décembre et court toujours derrière sa première victoire dans cette phase de groupes de la Ligue des champions CAF. Les Angolais de Wiliete, eux, ont débloqué leur compteur avec une victoire arrachée contre Nouadhibou.",
+  "categories": [
+   "Afrique foot"
+  ],
+  "image": "https://s.rfi.fr/media/display/8c517bf6-fcb0-11f1-a5e5-c96e65c7c051/w:1024/p:16x9/Capture-d-e%CC%81cran-2026-12-20-a%CC%80-21-03-39.png"
  },
  {
   "id": "51c3cef63280",
@@ -78524,279 +78622,5 @@
    "Abdou Mbow",
    "Farba Ngom"
   ]
- },
- {
-  "id": "0041cc8577ee",
-  "titre": "En Colombie, six militaires tués dans une nouvelle attaque de drones chargés d’explosifs",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-14T00:05:29+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ces engins piégés, dont l’utilisation est de plus en plus fréquente, « constituent l’un des plus grands défis pour la sécurité nationale », a écrit le président Abelardo de la Espriella, ajoutant que son gouvernement allait se doter « de toute la technologie nécessaire pour contrer ces attaques »."
- },
- {
-  "id": "391abb3c2f23",
-  "titre": "Filière des ferrailles : Serigne Momar Sokhna interpelle le ministre du Commerce…",
-  "lien": "https://senego.com/filiere-des-ferrailles-serigne-momar-sokhna-interpelle-le-ministre-du-commerce_2034606.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-13T23:59:42+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le président des Exportateurs Métal du Sénégal ne lâche pas le ministre du Commerce, Serigne Guèye Diop. Serigne Momar Sokhna demande au ministre de convoquer les principaux acteurs du secteur. « Après les multiples sorties que j’ai effectuées dans la presse sénégalaise pour interpeller le ministre…",
-  "categories": [
-   "Actualités",
-   "président des Exportateurs Métal du Séné",
-   "Serigne Guèye Diop",
-   "Serigne Momar Sokhna"
-  ]
- },
- {
-  "id": "341930400ecc",
-  "titre": "Bassirou Diomaye Faye préside la session de la CEDEAO à Abuja, sans nouvelle décision sur l’Eco",
-  "lien": "https://senego.com/bassirou-diomaye-faye-preside-la-session-de-la-cedeao-a-abuja-sans-nouvelle-decision-sur-leco_2034610.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-13T23:57:17+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Abuja, Bassirou Diomaye Faye conduit la 70e session de la CEDEAO. L’objectif de lancer l’Eco en 2027 reste porté par la Commission, sans nouvelle décision des chefs d’État.",
-  "categories": [
-   "Afrique",
-   "Économie",
-   "Politique",
-   "Abuja",
-   "Bassirou diomaye Faye"
-  ]
- },
- {
-  "id": "74a096a7deca",
-  "titre": "Cheikh Tidiane Dièye qualifie d’historique l’accord sur l’eau avec la Mauritanie",
-  "lien": "https://senego.com/cheikh-tidiane-dieye-qualifie-dhistorique-laccord-sur-leau-avec-la-mauritanie_2034608.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-13T23:57:14+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après la Conférence des Nations unies sur l’eau à Abou Dhabi, Cheikh Tidiane Dièye met en avant l’accord conclu avec la Mauritanie et le qualifie d’historique.",
-  "categories": [
-   "Afrique",
-   "Diplomatie",
-   "Sénégal",
-   "Cheikh Tidiane dieye",
-   "eau"
-  ]
- },
- {
-  "id": "4d2716fd75dc",
-  "titre": "Yoro Dia estime que Macky Sall devra revenir aux affaires en 2029, à la RFM le 13 décembre 2026",
-  "lien": "https://senego.com/yoro-dia-estime-que-macky-sall-devra-revenir-aux-affaires-en-2029-a-la-rfm-le-13-decembre-2026_2034607.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-13T23:57:10+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Invité du « Grand Jury » de la RFM le 13 décembre 2026, Yoro Dia a défendu un retour de Macky Sall aux responsabilités et évoqué le bilan de son dernier mandat.",
-  "categories": [
-   "Politique",
-   "Sénégal",
-   "Apr",
-   "Macky Sall",
-   "présidentielle 2029"
-  ]
- },
- {
-  "id": "437a6861e858",
-  "titre": "Prix E-jicom 2026 – Claude-Anne Gauthier (IRD) : « La confiance entre chercheurs et journalistes est essentielle »",
-  "lien": "https://www.dakaractu.com/Prix-E-jicom-2026-Claude-Anne-Gauthier-IRD-La-confiance-entre-chercheurs-et-journalistes-est-essentielle_a279169.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-13T23:56:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Partenaire des Prix E-jicom de Journalisme, l’Institut de recherche pour le développement (IRD) réaffirme son engagement en faveur d’une meilleure diffusion des connaissances scientifiques auprès du grand public. À l’occasion de la 9e édition, prévue le samedi 19 décembre 2026, Claude-Anne…",
-  "categories": [
-   "Télévision"
-  ]
- },
- {
-  "id": "d8698b0ffe12",
-  "titre": "Prix E-jicom 2026 : Brooke appelle les journalistes à défendre la cause des équidés",
-  "lien": "https://www.dakaractu.com/Prix-E-jicom-2026-Brooke-appelle-les-journalistes-a-defendre-la-cause-des-equides_a279168.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-13T23:55:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Partenaire des Prix E-jicom de Journalisme, l’ONG britannique Brooke Afrique de l’Ouest renouvelle son engagement aux côtés de cette initiative en faveur d’un journalisme de qualité. À l’occasion de la 9e édition, prévue le samedi 19 décembre 2026, Emmanuel Bouré Sarr, directeur régional de…",
-  "categories": [
-   "Télévision"
-  ]
- },
- {
-  "id": "6e52678e8b93",
-  "titre": "Pourquoi les compagnies minières hésitent à investir à long terme",
-  "lien": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261213-pourquoi-les-compagnies-mini%C3%A8res-h%C3%A9sitent-%C3%A0-investir-%C3%A0-long-terme",
-  "source": "RFI Monde",
-  "site_source": "https://www.rfi.fr/fr/monde/",
-  "date": "2026-12-13T23:45:13+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "De nombreux pays cherchent à réduire leur dépendance à l'égard de la Chine en matière de minéraux critiques, mais ils se heurtent à un obstacle de taille. Dans un rapport publié début décembre, l'Organisation de coopération et de développement économiques (OCDE) déplore un manque de financements…",
-  "categories": [
-   "Chronique des matières premières"
-  ],
-  "image": "https://s.rfi.fr/media/display/acb23ef2-bcd8-11f1-b78e-ddce071186a9/w:1024/p:16x9/Une-campagne-d-exploration-du-lithium-%C3%A0-Manono-dans-le-sud-est-de-la-R%C3%A9publique-d%C3%A9mocratique-du-Congo-le-9-septembre-2026.jpg"
- },
- {
-  "id": "def3d9e68221",
-  "titre": "Le secteur aérien africain en forte croissance en 2026, mais peu rentable",
-  "lien": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261213-le-secteur-a%C3%A9rien-africain-en-forte-croissance-en-2026-mais-peu-rentable",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-13T23:34:09+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le secteur aérien a été durement touché par le conflit au Moyen-Orient. Mais dans ce paysage contrasté, le continent africain tire son épingle du jeu et affiche en 2026 la plus forte croissance mondiale (6,8%) devant l'Amérique latine (4,6%), selon le dernier rapport de l'Association du transport…",
-  "categories": [
-   "Afrique économie"
-  ]
- },
- {
-  "id": "df95ae8c722a",
-  "titre": "Fin des récoltes de ses champs à Thièl : Cheikh Bassirou Abdou Khadr délivre un message à...",
-  "lien": "https://www.seneweb.com/fr/news/Actualites/fin-des-recoltes-de-ses-champs-a-thiel-cheikh-bassirou-abdou-khadr-delivre-un-message-a_n_999006363.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-13T23:34:08+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Fin des récoltes de ses champs à Thièl : Cheikh Bassirou Abdou Khadr délivre un message à..."
- },
- {
-  "id": "03e802f7f28b",
-  "titre": "Escroquerie à la vente de véhicules sur TikTok : le Commissariat d'arrondissement de Reubeuss interpelle deux suspects pour un préjudice de près de 63 millions de FCFA",
-  "lien": "https://www.dakaractu.com/Escroquerie-a-la-vente-de-vehicules-sur-TikTok-le-Commissariat-d-arrondissement-de-Reubeuss-interpelle-deux-suspects_a279167.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-13T23:32:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Commissariat d’arrondissement de Reubeuss a procédé à l’interpellation de deux individus pour association de malfaiteurs, escroquerie et abus de confiance. Cette opération fait suite à une plainte déposée par une victime ayant pris contact, courant novembre 2026, avec une utilisatrice du réseau…",
-  "categories": [
-   "Texto"
-  ]
- },
- {
-  "id": "28eeb2a63005",
-  "titre": "Présidentielle 2027 : \"Pour l'instant David Lisnard a tout intérêt à rester flou\"",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-pr%C3%A9sidentielle-2027-pour-l-instant-david-lisnard-a-tout-int%C3%A9r%C3%AAt-%C3%A0-rester-flou",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-13T23:31:55+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dans Présidentielle 2027, nos invités Emilie Zapalski, Stéphane Vernay et Richard Werly reviennent sur le premier grand meeting de campagne de David Lisnard à Lyon. Ils commentent également le déplacement de Jean-Luc Mélenchon et Marine Le Pen dans les outre-mer."
- },
- {
-  "id": "e1bef2b0b39c",
-  "titre": "Gare des Beaux-Maraîchers : un homme de 59 ans retrouvé mort dans les toilettes",
-  "lien": "https://senego.com/gare-des-beaux-maraichers-un-homme-de-59-ans-retrouve-mort-dans-les-toilettes_2034603.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-13T23:21:06+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Arrivé à la gare des Beaux-Maraîchers le 12 décembre, L. Diagana, 59 ans, a été retrouvé sans vie dans les toilettes. Une enquête a été ouverte.",
-  "categories": [
-   "Dakar",
-   "Drame",
-   "Faits Divers",
-   "Justice",
-   "beaux maraichers"
-  ]
- },
- {
-  "id": "4aefceacbf3d",
-  "titre": "A Table ! Un repas de Noël avec le chef étoilé Jean-François Rouquette",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-a-table-un-repas-de-no%C3%ABl-avec-le-chef-%C3%A9toil%C3%A9-jean-fran%C3%A7ois-rouquette",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-13T23:19:06+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "A l'occasion des fêtes de fin d'année, France 24 reçoit le chef étoilé Jean-François Rouquette. Il officie depuis près de 20 ans dans le restaurant gastronomique du Park Hyatt, Pur'. Aujourd'hui il nous livre quelques secrets de cuisine."
- },
- {
-  "id": "e82338981db6",
-  "titre": "VTT : il danse avec la peur ! Nicolas Fleury saute sur les toits de Paris",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-vtt-il-danse-avec-la-peur-nicolas-fleury-saute-sur-les-toits-de-paris",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-13T23:13:57+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'ancien champion du monde junior de VTT Trial Nicolas Fleury a réalisé un défi exceptionnel: sauter sur les toits de Paris avec son VTT, 26 mètres au-dessus du vide. Un exploit qu'il raconte dans son film \"Danse avec la peur\". Il ouvre une réflexion sur la capacité de cette émotion à nous guider…"
- },
- {
-  "id": "3eccc9ebd04d",
-  "titre": "En Namibie, les plus pauvres sont les premiers touchés par la sécheresse [1/2]",
-  "lien": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261213-en-namibie-les-plus-pauvres-sont-les-premiers-touch%C3%A9s-par-la-s%C3%A9cheresse-1-2",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-13T23:08:28+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Namibie est l'un des pays les plus arides du continent africain. Elle doit faire face au changement climatique et s'apprête à affronter le phénomène El Niño, qui se fait déjà sentir, entre une vague de chaleur inhabituelle et une saison des pluies qui tarde à s'installer. Selon les dernières…",
-  "categories": [
-   "Reportage Afrique"
-  ]
- },
- {
-  "id": "1629da3d5e3f",
-  "titre": "Bruno Braquehais, le photographe de la Commune",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-bruno-braquehais-premier-photoreporter-photojournaliste-photographe-commune-paris-france-photographie-histoire-culture-prime",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-13T23:08:02+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Il a produit les photographies les plus célèbres de l’un des plus grands événements de l’Histoire de France. Voici Bruno Braquehais, premier photoreporter français, et témoin de la Commune."
  }
 ]
