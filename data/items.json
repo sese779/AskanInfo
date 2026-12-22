@@ -1,5 +1,82 @@
 [
  {
+  "id": "ef79341d2463",
+  "titre": "Le Sénégal achève le rapatriement de ses ressortissants depuis le Maroc",
+  "lien": "https://senego.com/le-senegal-acheve-le-rapatriement-de-ses-ressortissants-depuis-le-maroc_2037331.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T06:04:46+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le gouvernement sénégalais a achevé le rapatriement de ses ressortissants hébergés dans le sud du Maroc. Les personnes rentrées bénéficient d’un accueil et d’un suivi à leur arrivée.",
+  "categories": [
+   "Afrique",
+   "Diaspora",
+   "Sénégal",
+   "Dakhla",
+   "Maroc"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpiiw9yhvi.jpg?r=1"
+ },
+ {
+  "id": "f10578ab0b63",
+  "titre": "CAN 2025 : un documentaire montre les réactions des supporters après le verdict du TAS",
+  "lien": "https://senego.com/can-2025-un-documentaire-montre-les-reactions-des-supporters-apres-le-verdict-du-tas_2037329.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T06:04:41+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un documentaire diffusé le 17 décembre rapproche le soulagement de supporters sénégalais et l’envie de ressortir le trophée après la décision du TAS.",
+  "categories": [
+   "Football",
+   "Sénégal",
+   "Sports",
+   "can 2025",
+   "Dakar"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "7dc590d7c9b0",
+  "titre": "La Matinale Senego : le FMI débloque des fonds, Me Moussa Sarr répond",
+  "lien": "https://senego.com/la-matinale-senego-le-fmi-debloque-des-fonds-me-moussa-sarr-repond_2037327.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T06:03:22+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Bonjour et bienvenue dans la matinale de Senego du mardi 22 décembre 2026. Le FMI a approuvé un nouveau programme de financement pour le Sénégal, tandis que Me Moussa Sarr s’est exprimé sur un audio viral et sur l’affaire Cheikh Bara Ndiaye. Dans cette édition également : un décès à Wakhinane…",
+  "categories": [
+   "Actualités",
+   "La Matinale",
+   "Sénégal",
+   "Vedette",
+   "Vidéos"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/la-matinale-senego-le-fmi-debloque-des-fonds-me-moussa-sarr-repond_thumbnail.jpg?r=1"
+ },
+ {
+  "id": "94fdccde9060",
+  "titre": "Le futur musée Trump en passe d’acquérir le siège de la Croix-Rouge, selon le « Washington Post »",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/22/le-futur-musee-trump-en-passe-d-acquerir-le-siege-de-la-croix-rouge-selon-le-washington-post_6824437_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-22T05:27:42+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Si elle était confirmée, cette vente, qualifiée d’illégale par l’organisation humanitaire et des parlementaires, donnerait au républicain une implantation durable au cœur de la capitale américaine.",
+  "image": "https://img.lemde.fr/2026/12/21/0/0/8122/4061/644/322/60/0/9e5a33d_ftp-1-rsa7jxif6yfy-afp-e36z4au.jpg"
+ },
+ {
   "id": "5757d8f9d0b8",
   "titre": "Centrafrique: l'insécurité en hausse à Bangui à l'approche des fêtes de fin d'année",
   "lien": "https://www.rfi.fr/fr/afrique/20261222-centrafrique-l-ins%C3%A9curit%C3%A9-en-hausse-%C3%A0-bangui-%C3%A0-l-approche-des-f%C3%AAtes-de-fin-d-ann%C3%A9e",
@@ -64,6 +141,23 @@
   "secondaire": false,
   "extrait": "L’île affronte une pénurie alimentaire et une crise énergétique dans le cadre d’un blocus imposé par Washington. Le président américain, Donald Trump, entretient le flou sur l’avenir du pays.",
   "image": "https://img.lemde.fr/2026/12/17/278/0/3500/1750/644/322/60/0/f8334ba_ftp-1-heiwpzhoxe0v-afp-e2h38vt.jpg"
+ },
+ {
+  "id": "50fa2634e759",
+  "titre": "\"Dune\" en Chine:\"Pourquoi flatter un dirigeant qui a peur d'un moine?\"",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261222-dune-en-chine-pourquoi-flatter-un-dirigeant-qui-a-peur-d-un-moine",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-22T04:53:44+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "A la une de la presse, ce mardi 22 décembre, trois femmes à l’honneur de cette dernière Revue de presse de l’année. Le blocage de l’ONU, dans un contexte de fortes tensions et de grandes incertitudes géopolitiques. Et les questions posées par l’essor de l’IA.",
+  "categories": [
+   "Dans la presse"
+  ],
+  "image": "https://s.france24.com/media/display/6c04e3f6-fdc3-11f1-ac73-dda51d11c6f2/w:1024/p:16x9/20-WSJ-DUNE-DALAI-LAMA.png"
  },
  {
   "id": "ad8e7850bf88",
@@ -76610,161 +76704,6 @@
   "extrait": "Le procureur de la République de Saint-Louis, Baye Thiam, a été nommé à la tête du parquet de Pikine-Guédiawaye lors du Consei...",
   "categories": [
    "Actualité nationale"
-  ]
- },
- {
-  "id": "2a21520962df",
-  "titre": "Chômage des jeunes : le courage ne suffit pas !",
-  "lien": "https://www.seneplus.com/article/chomage-des-jeunes-le-courage-ne-suffit-pas",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-15T06:05:08+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Chômage des jeunes : le courage ne suffit pas ! Daouda Toumbou Tue, 12/15/2026 - 06:05"
- },
- {
-  "id": "978590bf59a7",
-  "titre": "La Matinale Senego : Cheikh Bara Ndiaye libéré, Diomaye signe le budget 2027",
-  "lien": "https://senego.com/la-matinale-senego-cheikh-bara-ndiaye-libere-diomaye-signe-le-budget-2027_2035083.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-15T06:03:23+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Bonjour et bienvenue dans la matinale de Senego du mardi 15 décembre 2026. Au menu de cette nuit : la libération de Cheikh Bara Ndiaye après la mobilisation de l’Assemblée nationale, la mise en vigueur du budget 2027 par décret présidentiel et les explications du parquet sur la suspension des…",
-  "categories": [
-   "Actualités",
-   "La Matinale",
-   "Sénégal",
-   "Vedette",
-   "Vidéos"
-  ]
- },
- {
-  "id": "41f9ce74d5de",
-  "titre": "EN DIRECT, G20 de Miami : l’IA et sa régulation, le sujet du jour en présence de leaders mondiaux et de patrons de la tech américaine",
-  "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-l-ia-et-sa-regulation-le-sujet-du-jour-en-presence-de-leaders-mondiaux-et-de-patrons-de-la-tech-americaine_6821562_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-15T06:01:44+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Donald Trump reçoit pendant deux jours, dans un de ses golfs de Floride, 35 dirigeants issus des pays membres du G20 et de 15 pays invités. Retrouvez les dernières informations et réactions."
- },
- {
-  "id": "d387104bbb6c",
-  "titre": "EN DIRECT, guerre en Ukraine : des bombardements sur Zaporijia font au moins neuf blessés",
-  "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-des-bombardements-sur-zaporijia-font-au-moins-neuf-blesses_6821338_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-15T05:58:52+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les armées russe et ukrainienne vont observer trois trêves à Noël, pour le jour de l’An et à l’occasion du Noël orthodoxe russe, dans le prolongement des annonces de Donald Trump faites la semaine dernière."
- },
- {
-  "id": "88c631f98142",
-  "titre": "Revue de presse du 15 décembre 2026 : Diomaye Faye, Sonko et Saliou Dicko à la une",
-  "lien": "http://www.ndarinfo.com/Revue-de-presse-du-15-decembre-2026-Diomaye-Faye-Sonko-et-Saliou-Dicko-a-la-une_a47552.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-15T05:57:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La mise en vigueur par décret du budget 2027, la libération du député Cheikh Bara Ndiaye et le vaste mouvement dans la magistratur...",
-  "categories": [
-   "Actualité nationale"
-  ]
- },
- {
-  "id": "40acbf583871",
-  "titre": "La dépouille du chef Raoni entame son dernier voyage",
-  "lien": "https://www.france24.com/fr/info-en-continu/20261215-la-d%C3%A9pouille-du-chef-raoni-entame-son-dernier-voyage",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-15T05:55:40+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La dépouille du cacique Raoni, grand défenseur de l'Amazonie dont la mort à 94 ans suscite de vifs hommages à travers le monde, doit être acheminée mardi dans son village en vue de son inhumation.",
-  "image": "https://s.france24.com/media/display/2800bfda-f84c-11f1-8d18-69cf48cc74da/w:1024/p:16x9/d8fef2add119d0a023040a524573bbdfba19fbb3.jpg"
- },
- {
-  "id": "d9693c7d73b8",
-  "titre": "La dépouille du chef Raoni entame son dernier voyage, deuil officiel de trois jours",
-  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261215-la-d%C3%A9pouille-du-chef-raoni-entame-son-dernier-voyage-deuil-officiel-de-trois-jours",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-15T05:55:40+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La dépouille du cacique Raoni, grand défenseur de l'Amazonie dont la mort à 94 ans suscite de vifs hommages à travers le monde, doit être acheminée mardi dans son village en vue de son inhumation.",
-  "categories": [
-   "Amériques"
-  ],
-  "image": "https://s.france24.com/media/display/2800bfda-f84c-11f1-8d18-69cf48cc74da/w:1024/p:16x9/d8fef2add119d0a023040a524573bbdfba19fbb3.jpg"
- },
- {
-  "id": "af2e0ac9d6a2",
-  "titre": "Au Royaume-Uni, face à la menace russe, « l’appel aux armes » d’une défense britannique affaiblie",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/15/au-royaume-uni-face-a-la-menace-russe-l-appel-aux-armes-d-une-defense-britannique-affaiblie_6821788_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-15T05:35:10+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au cours de son discours annuel, lundi 14 décembre, le chef d’état-major, Richard Knighton, a fait le constat d’une armée diminuée par des décennies de sous-financement et un manque de vision. Un état des lieux partagé par les parlementaires qui s’alarment dans un rapport de l’incapacité du pays à…"
- },
- {
-  "id": "89a508a68c0f",
-  "titre": "Ziguinchor: Une clinique d’avortements clandestins démantelée, 15 personnes dont des sages femmes et le directeur arrêtés",
-  "lien": "https://kewoulo.info/ziguinchor-une-clinique-davortements-clandestins-demantelee-15-personnes-dont-des-sages-femmes-et-le-directeur-arretes/",
-  "source": "Kewoulo",
-  "site_source": "https://www.kewoulo.info",
-  "date": "2026-12-15T05:31:20+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "C’est une affaire aussi lucrative que troublante que viennent de mettre au jour les hommes du commandant Diouck, de la Section de recherches de Ziguinchor. Selon des informations…",
-  "categories": [
-   "Enquête",
-   "Faits divers & Insolites",
-   "Justice",
-   "Société",
-   "Avortements clandestins"
-  ]
- },
- {
-  "id": "5273c72c15ec",
-  "titre": "Tribunal de Commerce Hors Classe de Dakar – Contentieux : Sonatel parmi les 153 dossiers",
-  "lien": "https://www.leral.net/Tribunal-de-Commerce-Hors-Classe-de-Dakar-Contentieux-Sonatel-parmi-les-153-dossiers_a413309.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-15T05:31:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "153 affaires sont inscrites au rôle de l'audience (contentieux) du mardi 15 décembre 2026 devant le Tribunal de Commerce Hor...",
-  "categories": [
-   "Au Tribunal ..."
   ]
  }
 ]

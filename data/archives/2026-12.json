@@ -1,5 +1,160 @@
 [
  {
+  "id": "2a21520962df",
+  "titre": "Chômage des jeunes : le courage ne suffit pas !",
+  "lien": "https://www.seneplus.com/article/chomage-des-jeunes-le-courage-ne-suffit-pas",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-15T06:05:08+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Chômage des jeunes : le courage ne suffit pas ! Daouda Toumbou Tue, 12/15/2026 - 06:05"
+ },
+ {
+  "id": "978590bf59a7",
+  "titre": "La Matinale Senego : Cheikh Bara Ndiaye libéré, Diomaye signe le budget 2027",
+  "lien": "https://senego.com/la-matinale-senego-cheikh-bara-ndiaye-libere-diomaye-signe-le-budget-2027_2035083.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-15T06:03:23+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Bonjour et bienvenue dans la matinale de Senego du mardi 15 décembre 2026. Au menu de cette nuit : la libération de Cheikh Bara Ndiaye après la mobilisation de l’Assemblée nationale, la mise en vigueur du budget 2027 par décret présidentiel et les explications du parquet sur la suspension des…",
+  "categories": [
+   "Actualités",
+   "La Matinale",
+   "Sénégal",
+   "Vedette",
+   "Vidéos"
+  ]
+ },
+ {
+  "id": "41f9ce74d5de",
+  "titre": "EN DIRECT, G20 de Miami : l’IA et sa régulation, le sujet du jour en présence de leaders mondiaux et de patrons de la tech américaine",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-l-ia-et-sa-regulation-le-sujet-du-jour-en-presence-de-leaders-mondiaux-et-de-patrons-de-la-tech-americaine_6821562_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-15T06:01:44+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Donald Trump reçoit pendant deux jours, dans un de ses golfs de Floride, 35 dirigeants issus des pays membres du G20 et de 15 pays invités. Retrouvez les dernières informations et réactions."
+ },
+ {
+  "id": "d387104bbb6c",
+  "titre": "EN DIRECT, guerre en Ukraine : des bombardements sur Zaporijia font au moins neuf blessés",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-des-bombardements-sur-zaporijia-font-au-moins-neuf-blesses_6821338_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-15T05:58:52+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les armées russe et ukrainienne vont observer trois trêves à Noël, pour le jour de l’An et à l’occasion du Noël orthodoxe russe, dans le prolongement des annonces de Donald Trump faites la semaine dernière."
+ },
+ {
+  "id": "88c631f98142",
+  "titre": "Revue de presse du 15 décembre 2026 : Diomaye Faye, Sonko et Saliou Dicko à la une",
+  "lien": "http://www.ndarinfo.com/Revue-de-presse-du-15-decembre-2026-Diomaye-Faye-Sonko-et-Saliou-Dicko-a-la-une_a47552.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-15T05:57:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La mise en vigueur par décret du budget 2027, la libération du député Cheikh Bara Ndiaye et le vaste mouvement dans la magistratur...",
+  "categories": [
+   "Actualité nationale"
+  ]
+ },
+ {
+  "id": "40acbf583871",
+  "titre": "La dépouille du chef Raoni entame son dernier voyage",
+  "lien": "https://www.france24.com/fr/info-en-continu/20261215-la-d%C3%A9pouille-du-chef-raoni-entame-son-dernier-voyage",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-15T05:55:40+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La dépouille du cacique Raoni, grand défenseur de l'Amazonie dont la mort à 94 ans suscite de vifs hommages à travers le monde, doit être acheminée mardi dans son village en vue de son inhumation.",
+  "image": "https://s.france24.com/media/display/2800bfda-f84c-11f1-8d18-69cf48cc74da/w:1024/p:16x9/d8fef2add119d0a023040a524573bbdfba19fbb3.jpg"
+ },
+ {
+  "id": "d9693c7d73b8",
+  "titre": "La dépouille du chef Raoni entame son dernier voyage, deuil officiel de trois jours",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261215-la-d%C3%A9pouille-du-chef-raoni-entame-son-dernier-voyage-deuil-officiel-de-trois-jours",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-15T05:55:40+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La dépouille du cacique Raoni, grand défenseur de l'Amazonie dont la mort à 94 ans suscite de vifs hommages à travers le monde, doit être acheminée mardi dans son village en vue de son inhumation.",
+  "categories": [
+   "Amériques"
+  ],
+  "image": "https://s.france24.com/media/display/2800bfda-f84c-11f1-8d18-69cf48cc74da/w:1024/p:16x9/d8fef2add119d0a023040a524573bbdfba19fbb3.jpg"
+ },
+ {
+  "id": "af2e0ac9d6a2",
+  "titre": "Au Royaume-Uni, face à la menace russe, « l’appel aux armes » d’une défense britannique affaiblie",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/15/au-royaume-uni-face-a-la-menace-russe-l-appel-aux-armes-d-une-defense-britannique-affaiblie_6821788_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-15T05:35:10+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au cours de son discours annuel, lundi 14 décembre, le chef d’état-major, Richard Knighton, a fait le constat d’une armée diminuée par des décennies de sous-financement et un manque de vision. Un état des lieux partagé par les parlementaires qui s’alarment dans un rapport de l’incapacité du pays à…"
+ },
+ {
+  "id": "89a508a68c0f",
+  "titre": "Ziguinchor: Une clinique d’avortements clandestins démantelée, 15 personnes dont des sages femmes et le directeur arrêtés",
+  "lien": "https://kewoulo.info/ziguinchor-une-clinique-davortements-clandestins-demantelee-15-personnes-dont-des-sages-femmes-et-le-directeur-arretes/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-15T05:31:20+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "C’est une affaire aussi lucrative que troublante que viennent de mettre au jour les hommes du commandant Diouck, de la Section de recherches de Ziguinchor. Selon des informations…",
+  "categories": [
+   "Enquête",
+   "Faits divers & Insolites",
+   "Justice",
+   "Société",
+   "Avortements clandestins"
+  ]
+ },
+ {
+  "id": "5273c72c15ec",
+  "titre": "Tribunal de Commerce Hors Classe de Dakar – Contentieux : Sonatel parmi les 153 dossiers",
+  "lien": "https://www.leral.net/Tribunal-de-Commerce-Hors-Classe-de-Dakar-Contentieux-Sonatel-parmi-les-153-dossiers_a413309.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-15T05:31:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "153 affaires sont inscrites au rôle de l'audience (contentieux) du mardi 15 décembre 2026 devant le Tribunal de Commerce Hor...",
+  "categories": [
+   "Au Tribunal ..."
+  ]
+ },
+ {
   "id": "c252c87d9302",
   "titre": "Affaire du viol présumé dans un Yango : l’accusatrice passe aux aveux et Kaliphone Sall cité dans l’affaire",
   "lien": "https://kewoulo.info/affaire-du-viol-presume-dans-un-yango-laccusatrice-passe-aux-aveux-et-kaliphone-sall-cite-dans-laffaire/",
