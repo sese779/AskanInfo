@@ -1,5 +1,113 @@
 [
  {
+  "id": "3bccad47e6f9",
+  "titre": "« Trump, le début de la fin » (2/7) : le grotesque au pouvoir",
+  "lien": "https://www.lemonde.fr/podcasts/article/2026/12/22/trump-le-debut-de-la-fin-2-7-le-grotesque-au-pouvoir_6824309_5463015.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-22T04:00:28+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Huit journalistes du « Monde » décryptent l’ère Trump en podcast. Dans ce deuxième épisode, Valentine Faure, journaliste au service Idées, interroge la part grotesque du président américain.",
+  "image": "https://img.lemde.fr/2026/12/11/0/0/1800/900/644/322/60/0/d4ad6ff_upload-1-d2b2dlndc9jj-trump.jpeg"
+ },
+ {
+  "id": "a2014a873c91",
+  "titre": "Sénégal : 365 millions du FMI annoncés par le parti présidentiel, sous réserve de confirmation",
+  "lien": "https://senego.com/senegal-365-millions-du-fmi-annonces-par-le-parti-presidentiel-sous-reserve-de-confirmation_2037321.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T03:59:07+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le parti présidentiel annonce l’approbation du programme du FMI, mais les décaissements restent soumis à des évaluations. Le redressement des finances publiques demeure l’enjeu.",
+  "categories": [
+   "Économie",
+   "Finance",
+   "Politique",
+   "Sénégal",
+   "créanciers"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpix2cx_5d.jpg?r=1"
+ },
+ {
+  "id": "640667c26f3a",
+  "titre": "Assemblée nationale : la réforme du Pool judiciaire financier renvoyée en commission",
+  "lien": "https://senego.com/assemblee-nationale-la-reforme-du-pool-judiciaire-financier-renvoyee-en-commission_2037319.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T03:36:04+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le renvoi en commission de la réforme du Pool judiciaire financier intervient dans un contexte de désaccords entre la présidence et l’Assemblée nationale.",
+  "categories": [
+   "Assemblée nationale",
+   "Économie",
+   "Justice",
+   "Politique",
+   "budget 2027"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpsf808xkr.jpg?r=1"
+ },
+ {
+  "id": "3702b52cc3ce",
+  "titre": "Riz au Sénégal : un atelier de Dakar revoit le contrat-programme et la stratégie 2026-2030",
+  "lien": "https://senego.com/riz-au-senegal-un-atelier-de-dakar-revoit-le-contrat-programme-et-la-strategie-2026-2030_2037317.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T03:29:54+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Dakar, le ministère chargé de l’Agriculture et les riziculteurs réexaminent le contrat-programme riz et la stratégie nationale de développement de la riziculture 2026-2030.",
+  "categories": [
+   "Agriculture",
+   "Économie",
+   "Sénégal",
+   "CIRIZ",
+   "Dakar"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpamsn8e4_.jpg?r=1"
+ },
+ {
+  "id": "b99a09f94268",
+  "titre": "En direct : Emmanuel Macron attendu à Beyrouth pour soutenir le président libanais",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-22T03:15:42+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après un déplacement hautement symbolique auprès des Casques bleus français au Liban, Emmanuel Macron est attendu mardi à Beyrouth pour préparer l’après-Finul et apporter son soutien au président Joseph Aoun, mis sous pression par le Hezbollah qui refuse de se laisser désarmer. L'armée koweïtienne…",
+  "categories": [
+   "Moyen-Orient"
+  ],
+  "image": "https://s.france24.com/media/display/eec1fe18-fdb5-11f1-a90a-dda51d11c6f2/w:1024/p:16x9/AP26355546095964.jpg"
+ },
+ {
+  "id": "053063353551",
+  "titre": "2 milliards de dollars du FMI : Ce que le gouvernement compte faire du premier décaissement",
+  "lien": "https://www.seneweb.com/fr/news/Actualites/2-milliards-de-dollars-du-fmi-ce-que-le-gouvernement-compte-faire-du-premier-decaissement_n_999007100.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-22T03:14:37+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À la suite de l’approbation du nouveau programme de 2 milliards de dollars par le Conseil d’administration du Fonds monétaire international (FMI), le ministère de l’Économie, des Finances et du Plan a…",
+  "image": "https://image.seneweb.com/content/news/2026-52-22//thumb_1260x800_6b29eb1c7941d_bLody0KJdb.png"
+ },
+ {
   "id": "9f6787ef0bca",
   "titre": "Découvrez les Unes des journaux sénégalais du mardi 22 décembre 2026",
   "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-mardi-22-decembre-2026_2037312.html",
@@ -29,6 +137,23 @@
   "secondaire": false,
   "extrait": "Dans le royaume scandinave, s’inscrire dans le privé ou le public est gratuit. Financés par les municipalités, les établissements scolaires reçoivent une enveloppe pour chaque élève. Ce système concurrentiel, aux nombreux effets pervers, est aujourd’hui très débattu.",
   "image": "https://img.lemde.fr/2026/12/22/581/0/7150/3575/644/322/60/0/fd0cecd_upload-1-gvfo1gbvjdav-afp-20220908-32hr4eg-v1-highres-focusonswedensprofitablefreeschools.jpg"
+ },
+ {
+  "id": "9e7b1a32b03c",
+  "titre": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
+  "lien": "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-22T02:20:04+00:00",
+  "rubrique": "Économie",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Fonds monétaire international (FMI) a annoncé lundi 22 décembre 2026 l'approbation finale, par son conseil d'administration, d'une aide de 2 milliards de dollars pour le Sénégal, une étape attendue depuis longtemps pour soutenir le pays très endetté.",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/f48af62a-390b-11f1-8497-005056bf30b7/w:1024/p:16x9/62927.jpg"
  },
  {
   "id": "a189bd078ef2",
@@ -76538,105 +76663,5 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Réunis à Miami sous la houlette de Donald Trump, les dirigeants des puissances européennes ont réfuté à tour de rôle, lundi, le discours prononcé en visioconférence par le président russe, dans lequel il a tenté de faire porter sur ses voisins la responsabilité de la guerre en Ukraine."
- },
- {
-  "id": "ec75a8872b0c",
-  "titre": "Au G20 à Miami, l'IA et sa régulation au programme de mardi",
-  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261215-au-g20-%C3%A0-miami-l-ia-et-sa-r%C3%A9gulation-au-programme-de-mardi",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-15T03:55:39+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le sommet du G20 à Miami aborde, mardi, le sujet délicat de l'intelligence artificielle. Nombre de dirigeants des plus grandes puissances mondiales ont alerté dès le premier jour, lundi, sur l'impératif de réguler sa croissance rapide.",
-  "categories": [
-   "Amériques"
-  ]
- },
- {
-  "id": "751b02d60137",
-  "titre": "Ouganda: le fils du président Museveni favorable à l'abrogation de la loi anti-homosexualité",
-  "lien": "https://www.rfi.fr/fr/afrique/20261215-ouganda-le-fils-du-pr%C3%A9sident-museveni-favorable-%C3%A0-l-abrogation-de-la-loi-anti-homosexualit%C3%A9",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-15T03:55:34+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le fils du président Yoweri Museveni prend le contre-pied de son père sur la question de l'homosexualité. Le général Muhoozi Kainerugaba, chef de l'armée ougandaise, s'est prononcé dimanche 13 décembre en faveur de l'abrogation de la loi anti-homosexualité promulguée en 2023 par son père. L'Ouganda…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "4ab22bb692fe",
-  "titre": "Bénin: le président Romuald Wadagni prononce son premier discours sur l'état de la nation",
-  "lien": "https://www.rfi.fr/fr/afrique/20261215-b%C3%A9nin-le-pr%C3%A9sident-romuald-wadagni-prononce-son-premier-discours-sur-l-%C3%A9tat-de-la-nation",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-15T03:53:20+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Élu à la tête du Bénin lors de la présidentielle du 12 avril dernier, Romuald Wadagni s'est pour la première fois livré à cet exercice imposé chaque année au président par la Constitution, lundi 14 décembre. Dans son intervention, celui-ci a fixé au pays quatre priorités : la lutte contre la…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "15adc9360cc1",
-  "titre": "Sénégal: le président Bassirou Diomaye Faye fait adopter par décret le budget 2027 rejeté par les députés",
-  "lien": "https://www.rfi.fr/fr/afrique/20261215-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-bassirou-diomaye-faye-fait-adopter-par-d%C3%A9cret-le-budget-2027-rejet%C3%A9-par-les-d%C3%A9put%C3%A9s",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-15T03:52:55+00:00",
-  "rubrique": "Politique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après le rejet de la première partie du texte par les députés du Pastef, majoritaires à l'Assemblée, le 18 novembre, le chef de l'État a décidé de passer en force pour promulguer le projet de loi de finance 2027, lundi 14 décembre. Le FMI avait fait de son adoption une condition sine qua non du…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "9e1d8c060f2a",
-  "titre": "Pour la première fois de son histoire, le Maroc nomme une ambassadrice en Israël",
-  "lien": "https://www.rfi.fr/fr/afrique/20261215-pour-la-premi%C3%A8re-fois-de-son-histoire-le-maroc-nomme-une-ambassadrice-en-isra%C3%ABl",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-15T03:52:30+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le poste sera occupé par Zineb Bentahila, une diplomate de carrière jusqu'alors en poste à Washington où elle était la numéro deux de l'ambassade du Maroc aux États-Unis. À travers cette nomination, Rabat et Tel Aviv poursuivent leur rapprochement diplomatique initié en 2020 sous l'égide des…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "b24c5b807729",
-  "titre": "Découvrez les Unes des journaux sénégalais du mardi 15 décembre 2026",
-  "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-mardi-15-decembre-2026_2035027.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-15T03:33:18+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Découvrez les Unes des journaux sénégalais du mardi 15 décembre 2026",
-  "categories": [
-   "Actualités",
-   "Revue de presse",
-   "Sénégal",
-   "mardi 15 décembre 2026",
-   "revue de presse sénégalaise"
-  ]
  }
 ]
