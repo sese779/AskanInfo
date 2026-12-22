@@ -296,14 +296,14 @@ De Thieytou à Paris, de Nations nègres et culture au laboratoire de carbone 14
 
 Chapitres :
 0:00 Introduction
-0:22 Enfance au Baol
+0:23 Enfance au Baol
 0:51 Paris
 1:19 La thèse et le livre
 2:07 Le savant de Dakar
-2:57 Le colloque du Caire
-3:24 L'opposant à Senghor
-3:58 La mort et l'hommage
-4:32 Le débat
+2:59 Le colloque du Caire
+3:25 L'opposant à Senghor
+3:59 La mort et l'hommage
+4:33 Le débat
 
 Sources :
 - Wikipédia, « Cheikh Anta Diop » et « Université Cheikh-Anta-Diop » ; Encyclopædia Universalis
@@ -332,12 +332,12 @@ L'empire du Mali, l'or du Sahel, le pèlerinage de 1324, le Caire, Tombouctou, l
 Chapitres :
 0:00 Introduction
 0:24 L'empire du Mali
-0:53 Un empereur inattendu
-1:25 La puissance de l'or
-1:54 Le pèlerinage de 1324
+0:54 Un empereur inattendu
+1:26 La puissance de l'or
+1:55 Le pèlerinage de 1324
 2:22 Le Caire
-3:10 Tombouctou
-3:47 L'Atlas catalan
+3:11 Tombouctou
+3:48 L'Atlas catalan
 4:12 La fin du règne
 4:28 La légende des 400 milliards
 
