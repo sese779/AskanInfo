@@ -45,7 +45,7 @@ sources:
     url: https://senego.com/senegal-fmi-laccord-valide-vise-un-amenagement-des-remboursements-de-la-dette_2037249.html
 ---
 
-C'est fait. Lundi 21 décembre, le Conseil d'administration du FMI a validé le nouveau programme du Sénégal, rapportent PressAfrik et Dakaractu. Senenews y voit l'issue d'un « marathon » de discussions sur la dette.
+C'est fait. Les administrateurs du Fonds ont entériné lundi 21 décembre le nouveau programme du Sénégal, rapportent PressAfrik et Dakaractu. Senenews y voit l'issue d'un « marathon » de discussions sur la dette.
 
 Le programme court sur 36 mois et représente 1 537,1 millions de DTS, l'unité de compte du Fonds, selon Dakaractu et Ndarinfo. Sa conversion diffère d'un média à l'autre. RFI et Rewmi parlent d'environ 2 milliards de dollars, PressAfrik, Ndarinfo et Le Soleil de 2,1 milliards. En francs CFA, Dakaractu avance près de 1 287 milliards dans un article et environ 1 251 milliards dans un autre ; il atteindrait 1 243 milliards selon Senego.
 
