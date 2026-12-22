@@ -1,5 +1,828 @@
 [
  {
+  "id": "57444ceecc56",
+  "titre": "Rémunération des artistes :la Sodav met en paiement 150,8 millions de FCFA dès ce mercredi 16 décembre",
+  "lien": "https://www.seneweb.com/fr/news/Societe/remuneration-des-artistes-la-sodav-met-en-paiement-1508-millions-de-fcfa-des-ce-mercredi-16-decembre_n_999006547.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-15T17:53:08+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Bonne nouvelle pour les créateurs et ayants-droit membres de la Société sénégalaise du droit d’auteur et des droits voisins (Sodav)",
+  "image": "https://image.seneweb.com/content/news/2026-51-15//thumb_1260x800_6b217e8423241_lpXvvNFuZv.jpg"
+ },
+ {
+  "id": "61cbfad0d42a",
+  "titre": "Biennale de Dakar 2026 : Youssou Ndour célèbre la musique traditionnelle avec « Ndoumbé Fatma »",
+  "lien": "https://www.leral.net/Biennale-de-Dakar-2026-Youssou-Ndour-celebre-la-musique-traditionnelle-avec-Ndoumbe-Fatma_a413372.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-15T17:48:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l’occasion de la Biennale de Dakar 2026, Youssou Ndour et le Super Étoile ont revisité le patrimoine musical sénégalais...",
+  "categories": [
+   "People"
+  ]
+ },
+ {
+  "id": "4d3cfa2d3383",
+  "titre": "Chemins de fer italiens : 200 milliards d’euros d’investissement sur dix ans pour moderniser le réseau et ouvrir de nouvelles lignes",
+  "lien": "https://www.lemonde.fr/economie/article/2026/12/15/chemins-de-fer-italiens-200-milliards-d-euros-d-investissement-sur-dix-ans-pour-moderniser-le-reseau-et-ouvrir-de-nouvelles-lignes_6821894_3234.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-15T17:44:11+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le détail des dépenses reste encore flou, mais une grande partie sera affectée à la rénovation du réseau et à la modernisation des stations. L’entreprise prévoit aussi l’ouverture de plusieurs lignes dont Milan-Munich et Paris-Londres.",
+  "image": "https://img.lemde.fr/2026/12/15/369/0/5538/2769/644/322/60/0/e77c6b1_upload-1-txgcm3fspivm-afp-20250926-76w23au-v2-highres-italysnewfrecciarossa1000trainmakesfirstjourney.jpg"
+ },
+ {
+  "id": "2b721f913fd4",
+  "titre": "L'Europe est submergée par un \"tsunami\" de cocaïne",
+  "lien": "https://www.seneweb.com/fr/news/International/leurope-est-submergee-par-un-tsunami-de-cocaine_n_999006546.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-15T17:41:56+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Europe est confrontée à un \"tsunami de cocaïne\" transportée à bord de vedettes rapides ou de semi-submersibles difficiles à détecter et intercepter...",
+  "image": "https://image.seneweb.com/content/news/2026-51-15//thumb_1260x800_6b217be44b5e8_qcE1cdmUI9.jpg"
+ },
+ {
+  "id": "c16c65b20007",
+  "titre": "Inondations : l'École polytechnique de Thiès plaide pour des solutions fondées sur la nature",
+  "lien": "https://www.leral.net/Inondations-l-Ecole-polytechnique-de-Thies-plaide-pour-des-solutions-fondees-sur-la-nature_a413365.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-15T17:41:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L'École polytechnique de Thiès (EPT), en collaboration avec l'ONG Practical Action, a organisé lundi un forum sous-régiona...",
+  "categories": [
+   "Science et Environnement"
+  ]
+ },
+ {
+  "id": "c78bd38c84fc",
+  "titre": "ONU : Antonio Guterres fait ses adieux à l'Assemblée générale",
+  "lien": "http://fr.africanews.com/2026/12/15/onu-antonio-guterres-fait-ses-adieux-a-lassemblee-generale/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-15T17:40:01+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À quelques semaines de la fin de son mandat, le secrétaire général des Nations unies a prononcé lundi son discours d'adieu devant l'Assemblée générale"
+ },
+ {
+  "id": "0791bdb60052",
+  "titre": "« 1933 ! » : le discours d’Ulrich Siegmund interrompu en Allemagne",
+  "lien": "https://www.lemonde.fr/international/video/2026/12/15/1933-le-discours-d-ulrich-siegmund-interrompu-en-allemagne_6821893_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-15T17:39:30+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministre-président de la Saxe-Anhalt, appartenant au parti d’extrême droite Alternative für Deutschland, a annoncé la création d’un service chargé de la « remigration » dans son Land.",
+  "image": "https://img.lemde.fr/2026/12/15/464/0/5568/2784/644/322/60/0/df200d8_ftp-1-qpe8uwbt13fj-02b869fd63734a76abf37cc565b5932f-0-c04de1d068de4086af61f22ae0950b50.jpg"
+ },
+ {
+  "id": "7e085b6862e4",
+  "titre": "Kaja Kallas, en visite en Israël, demande que les Palestiniens « voient la différence sur le terrain » après le départ du gouvernement Netanyahou",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/15/le-nouveau-gouvernement-d-israel-promet-d-agir-contre-les-violences-des-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-kaja-kallas-attend-des-actes_6821834_3211.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-15T17:38:51+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministre des affaires étrangères israélien, Yaïr Lapid, a promis de mettre fin aux nombreuses violences de colons commises envers les Palestiniens en Cisjordanie occupée, affirmant que ceux qui les avaient critiquées avaient « raison ».",
+  "image": "https://img.lemde.fr/2026/12/15/241/0/2900/1450/644/322/60/0/7860560_ftp-1-ivhpa8xy44uk-0c57abdc4cd94257809f79c10ac6dbf7-1-b28834ccb9e744cbae48dffa8fc70088.jpg"
+ },
+ {
+  "id": "52b4a3573fb7",
+  "titre": "Jean-Pierre Fabre : « Une condamnation de Bolloré ne suffirait pas » aux Togolais",
+  "lien": "https://www.jeuneafrique.com/1870812/politique/jean-pierre-fabre-une-condamnation-de-bollore-ne-suffirait-pas-aux-togolais/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-15T17:37:51+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Partie civile au procès de Vincent Bolloré, l’opposant togolais entend que toute la lumière soit faite sur le financement de la campagne présidentielle de Faure Essozimna Gnassingbé en 2010 et sur les contreparties qu’aurait obtenues le milliardaire français. Entretien."
+ },
+ {
+  "id": "7da0e3306714",
+  "titre": "L’explosion de l’usine en Serbie, une menace sur les munitions pour Ukraine ?",
+  "lien": "https://www.france24.com/fr/europe/20261215-l-explosion-de-l-usine-en-serbie-une-menace-sur-les-munitions-pour-ukraine",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-15T17:36:32+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La tragédie qui a coûté la vie à 13 personnes lors d’un accident à l’usine d’explosifs Prva Iskra, en Serbie, risque d’avoir des conséquences bien au-delà du pays. Rares sont en effet les fabricants de ces explosifs pourtant essentiels à la production de munitions, dont la demande a subi une forte…",
+  "categories": [
+   "Europe"
+  ],
+  "image": "https://s.france24.com/media/display/6af7213e-f8a7-11f1-a6b4-dda51d11c6f2/w:1024/p:16x9/serbiaplantTNT.jpg"
+ },
+ {
+  "id": "ebfc035369f8",
+  "titre": "Constitution de 2001 : un juriste plaide pour des ajustements malgré sa résilience",
+  "lien": "https://www.leral.net/Constitution-de-2001-un-juriste-plaide-pour-des-ajustements-malgre-sa-resilience_a413366.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-15T17:36:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "A Saint-Louis, le professeur Abdou Khadre Diop, président de l'Association sénégalaise de droit constitutionnel, a livré un...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "7d49b8876fa5",
+  "titre": "Tunisair Dakar : 45 millions siphonnés de l’intérieur, un agent sous mandat de dépôt",
+  "lien": "https://www.seneweb.com/fr/news/Societe/tunisair-dakar-45-millions-siphonnes-de-linterieur-un-agent-sous-mandat-de-depot_n_999006545.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-15T17:34:52+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "M. Sène, agent polyvalent de Tunisair à Dakar, est accusé d’avoir transformé le système informatique de la compagnie en une machine à fraude",
+  "image": "https://image.seneweb.com/content/news/2026-51-15//thumb_1260x800_6b217a3c0e719_v6ejMbxAE0.jpg"
+ },
+ {
+  "id": "a87320da4184",
+  "titre": "Crise économique : Le secteur privé à découvert",
+  "lien": "https://lequotidien.sn/crise-economique-le-secteur-prive-a-decouvert/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-15T17:34:11+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’entreprise sénégalaise suffoque. La dette intérieure assèche les trésoreries. Les investissements étrangers reculent. Le patronat tire la sonnette d’alarme. Les 18 et 19 décembre,...",
+  "categories": [
+   "Economie",
+   "Baïdy Agne",
+   "Bassirou Diomaye Faye",
+   "Cnp",
+   "Conseil national du patronat"
+  ]
+ },
+ {
+  "id": "a657cb295a99",
+  "titre": "Sante – 4e Journée de gastroentérologie et 26es Journée de la Sahge : Les spécialistes croisent le fer contre les «fléaux du 21e siècle»",
+  "lien": "https://lequotidien.sn/sante-4e-journee-de-gastroenterologie-et-26es-journee-de-la-sahge-les-specialistes-croisent-le-fer-contre-les-fleaux-du-21e-siecle/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-15T17:34:02+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Réunis pendant 72 heures à Dakar, plus de 320 praticiens et chercheurs d’Afrique francophone et d’Europe ont passé au crible la montée inquiétante des...",
+  "categories": [
+   "Actualités",
+   "Journée de gastroentérologie",
+   "Journées de la Sahge",
+   "Sahge",
+   "Sante"
+  ]
+ },
+ {
+  "id": "27da3c4a7c36",
+  "titre": "Code minier : Cheikhou Oumar Seck vise une transmission à l’Assemblée en janvier 2027",
+  "lien": "https://senego.com/code-minier-cheikhou-oumar-seck-vise-une-transmission-a-lassemblee-en-janvier-2027_2035283.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-15T17:33:34+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le ministre Cheikhou Oumar Seck espère présenter le projet de Code minier en Conseil des ministres avant fin 2026, puis le transmettre aux députés en janvier 2027.",
+  "categories": [
+   "Assemblée nationale",
+   "Économie",
+   "Sénégal",
+   "Cheikhou Oumar Seck",
+   "code minier"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpnk76kh9m.avif?r=1"
+ },
+ {
+  "id": "3061a3708fc4",
+  "titre": "Affaire Sonko-Adji Sarr : le CSM affecte trois magistrats dans deux cours d’appel",
+  "lien": "https://senego.com/affaire-sonko-adji-sarr-le-csm-affecte-trois-magistrats-dans-deux-cours-dappel_2035281.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-15T17:33:27+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Conseil supérieur de la magistrature affecte Mamadou Seck et Oumar Maham Diallo à Kaolack, et Abdou Karim Diop à Saint-Louis, après leur passage à Tambacounda.",
+  "categories": [
+   "Actualités",
+   "Justice",
+   "Sénégal",
+   "Abdou Karim Diop",
+   "Conseil supérieur de la magistrature"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp9o9iwb_o.jpg?r=1"
+ },
+ {
+  "id": "7db10dc02e0e",
+  "titre": "Moyen-Orient : des navires bloqués dans le détroit d'Ormuz, les négociations dans l'impasse",
+  "lien": "http://fr.africanews.com/2026/12/15/moyen-orient-des-navires-bloques-dans-le-detroit-dormuz-les-negociations-dans-limpasse/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-15T17:32:02+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dimanche, un navire émirati a été touché par un missile dans le détroit, au large d’Oman, blessant trois membres d’équipage indiens et en laissant deux autres portés disparus."
+ },
+ {
+  "id": "0e9b9b213d05",
+  "titre": "Dr Baba Tall (COSAMA) plaide pour une véritable capacité maritime nationale",
+  "lien": "https://www.leral.net/Dr-Baba-Tall-COSAMA-plaide-pour-une-veritable-capacite-maritime-nationale_a413367.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-15T17:32:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dans un entretien accordé au quotidien Le Soleil, le Dr Baba Tall, directeur général du Consortium sénégalais d'activité...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "5f58d2b566ac",
+  "titre": "La Justice à l’honneur",
+  "lien": "https://lequotidien.sn/la-justice-a-lhonneur/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-15T17:31:46+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Avant même de connaître l’ampleur des changements dans la Magistrature, Dakar a commencé à bruire de plusieurs spéculations. On a même un moment pensé...",
+  "categories": [
+   "La tasse au quotidien"
+  ]
+ },
+ {
+  "id": "4451df4d99f0",
+  "titre": "Invitée d’honneur de la Fidak : L’Algérie mise sur un partenariat commercial gagnant avec l’Afrique",
+  "lien": "https://lequotidien.sn/invitee-dhonneur-de-la-fidak-lalgerie-mise-sur-un-partenariat-commercial-gagnant-avec-lafrique/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-15T17:30:22+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "A la Fidak 2026, l’Algérie ambitionne de renforcer ses échanges avec l’Afrique en misant sur l’implantation de ses entreprises et des partenariats commerciaux mutuellement...",
+  "categories": [
+   "Actualités",
+   "Algerie",
+   "Fidak",
+   "Fidak 2026"
+  ]
+ },
+ {
+  "id": "fb285625706e",
+  "titre": "Le système de conduite assistée de Tesla devrait être fonctionnel en France en janvier 2027",
+  "lien": "https://www.lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-15T17:30:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le comité technique des véhicules à moteur a validé, mardi 15 décembre, le système de Tesla qui permet la conduite assistée, mais oblige le conducteur à rester vigilant. La décision sera publiée en janvier et Tesla pourra alors activer la fonctionnalité dans les pays comme la France où elle ne…",
+  "image": "https://img.lemde.fr/2026/12/15/277/0/4000/2000/644/322/60/0/1c583fd_ftp-1-apewjod64ira-afp-e2kf8wf.jpg"
+ },
+ {
+  "id": "12649a91ecf2",
+  "titre": "Gestion des recettes locales : À Kaolack, le Forum civil mise sur la transparence",
+  "lien": "https://lesoleil.sn/non-classe/gestion-des-recettes-locales-a-kaolack-le-forum-civil-mise-sur-la-transparence/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-15T17:28:54+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après Bignona, le Forum civil a posé ses valises à Kaolack, mardi 15 décembre, à l’occasion d’un atelier de renforcement des capacités destiné aux acteurs de la gouvernance locale. Mise en œuvre avec l’appui technique et financier d’Oxfam et de l’Agence française de développement (AFD), dans le…",
+  "categories": [
+   "Non classé"
+  ]
+ },
+ {
+  "id": "3a0f710798fa",
+  "titre": "RELAX TIME : Le phénomène de l’homosexualité, quel avenir pour les enfants de demain ?",
+  "lien": "https://www.seneweb.com/fr/news/EN%20DIRECT/relax-time-le-phenomene-de-lhomosexualite-quel-avenir-pour-les-enfants-de-demain_n_999006544.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-15T17:28:22+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "RELAX TIME : Le phénomène de l’homosexualité, quel avenir pour les enfants de demain ?",
+  "image": "https://image.seneweb.com/content/news/2026-51-15//thumb_1260x800_6b21791d11a1d_8dwUzCGsI1.jpg"
+ },
+ {
+  "id": "8dd938a0a3eb",
+  "titre": "Quatre plaintes, un seul suspect : un faux courtier sous les verrous",
+  "lien": "https://senego.com/quatre-plaintes-un-seul-suspect-un-faux-courtier-sous-les-verrous_2035276.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-15T17:28:20+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le poste de police de Wakhinane Nimzatt a mis fin aux agissements présumés de D. Sissokho, alias Baye Fall, alias Bina, un faux courtier de 39 ans, placé en garde à vue pour abus de confiance et escroquerie au logement après les plaintes de quatre victimes. Saisi par quatre plaignants, I. Diaw, I.…",
+  "categories": [
+   "Actualités",
+   "Société",
+   "Arrestation",
+   "faux courtier",
+   "Plainte"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/11/prisonnier-.jpg?r=1"
+ },
+ {
+  "id": "2d15473df62c",
+  "titre": "Transformation numérique : Le Dakar Business Analysis forum met le citoyen au centre du débat",
+  "lien": "https://lequotidien.sn/transformation-numerique-le-dakar-business-analysis-forum-met-le-citoyen-au-centre-du-debat/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-15T17:27:55+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La première édition du Dakar Business Analysis Forum s’est tenue samedi 12 décembre à Dakar. Plus de 100 participants étaient attendus à ce rendez-vous...",
+  "categories": [
+   "Actualités",
+   "Dakar Business Analysis Forum",
+   "transformation numérique"
+  ]
+ },
+ {
+  "id": "50ec57aae68d",
+  "titre": "Affaire Sonko – Adji Sarr : Le Conseil Supérieur de la Magistrature touche à plusieurs figures du dossier",
+  "lien": "https://www.senenews.com/actualites/affaire-sonko-adji-sarr-le-conseil-superieur-de-la-magistrature-touche-a-plusieurs-figures-du-dossier_609669.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-15T17:27:53+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Conseil supérieur de la magistrature (CSM) a procédé à un nouveau mouvement qui change la carte judiciaire du pays, et trois noms y retiennent particulièrement l'attention. Mamadou Seck, Oumar Maham Diallo et Abdou Karim Diop quittent Tambacounda, où ils avaient été affectés en 2024, dans le…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "magistrature"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/adji-sarr-ousmane-sonko-1200x630.jpg"
+ },
+ {
+  "id": "a28f2529ff81",
+  "titre": "LE PATRIARCHE BOCAR SAMBA DIÈYE, 93 ANS : UN APPEL À LA JUSTICE ET À LA SOLIDARITÉ NATIONALE (Alioune Aw)*",
+  "lien": "https://senego.com/le-patriarche-bocar-samba-dieye-93-ans-un-appel-a-la-justice-et-a-la-solidarite-nationale-alioune-aw_2035277.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-15T17:25:35+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": ". Reconnaître son parcours économique, veiller au respect de ses droits et mobiliser la solidarité de ses compatriotes. .…………… Il est des situations qui devraient réveiller la conscience d’un pays. Celle que traverse aujourd’hui le Patriarche Bocar Samba Dièye en est une. Dans un contexte national…",
+  "categories": [
+   "Opinion"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2021/08/bocar-samba-dieye-operateur-economique-1.jpg?r=1"
+ },
+ {
+  "id": "7c47292e0119",
+  "titre": "Mansour Faye : L’autorité sans l'ostentation",
+  "lien": "https://www.igfm.sn/mansour-faye-l-autorite-sans-l-ostentation",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-15T17:25:18+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "9f258348c2c3",
+  "titre": "Itie – Rapport de l’année fiscale 2025 : Cajust dénonce le faible montant versé au Fadl",
+  "lien": "https://lequotidien.sn/itie-rapport-de-lannee-fiscale-2025-cajust-denonce-le-faible-montant-verse-au-fadl/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-15T17:24:27+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cajust (Citoyens actifs pour la justice sociale) regrette le faible nombre de compagnies ayant effectué un versement au Fonds d’appui au développement local. Analysant...",
+  "categories": [
+   "Actualités",
+   "Cajust",
+   "Citoyens actifs pour la justice sociale",
+   "Cn-Itie",
+   "Fadl"
+  ]
+ },
+ {
+  "id": "fcea265238bd",
+  "titre": "EN DIRECT, guerre en Ukraine : le plus important échange de prisonniers entre Moscou et Kiev depuis le début de la guerre en 2022 a débuté",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-le-plus-important-echange-de-prisonniers-entre-moscou-et-kiev-depuis-le-debut-de-la-guerre-en-2022-a-debute_6821338_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-15T17:23:35+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Moscou a annoncé, mardi après-midi, un premier échange de 500 prisonniers de guerre avec Kiev. L’opération, qui a lieu jusqu’à mercredi en Biélorussie, doit permettre la libération de 3 404 prisonniers, soit 1 702 de chaque côté, selon les chiffres annoncés par Donald Trump.",
+  "image": "https://img.lemde.fr/2026/12/15/340/0/3500/1750/644/322/60/0/a2ba4cf_ftp-1-ikvyzu9n69e1-afp-e2kx6zq.jpg"
+ },
+ {
+  "id": "4baa4d3e3c54",
+  "titre": "Annette Mbaye d’Erneville, 100 ans : un siècle de journalisme, de culture et d’engagement au féminin",
+  "lien": "https://www.seneweb.com/fr/news/Portrait/annette-mbaye-derneville-100-ans-un-siecle-de-journalisme-de-culture-et-dengagement-au-feminin_n_999006543.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-15T17:23:34+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 15 décembre 1926 à Sokone, est née une pionnière: Annette Mbaye d’Erneville",
+  "image": "https://image.seneweb.com/content/news/2026-51-15//thumb_1260x800_6b217795d49ef_47wSY9I17u.jpg"
+ },
+ {
+  "id": "fa8b7971d7e0",
+  "titre": "Gingembre littéraire à Diass : la cérémonie de clôture de la 8ᵉ édition",
+  "lien": "https://www.dakaractu.com/Gingembre-litteraire-a-Diass-la-ceremonie-de-cloture-de-la-8ᵉ-edition_a279238.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-15T17:23:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La 8ᵉ édition du Gingembre littéraire s’est achevée mardi 15 décembre au centre socioculturel de Diass. Les échanges ont porté sur la place de la culture et du patrimoine dans le développement des territoires. Retrouvez la cérémonie de clôture en vidéo. www.dakaractu.com",
+  "categories": [
+   "Actu"
+  ]
+ },
+ {
+  "id": "c84f668dda27",
+  "titre": "Rapatriement de Sénégalais bloqués au Maroc : six rotations aériennes programmées entre Dakhla et Diass",
+  "lien": "https://www.leral.net/Rapatriement-de-Senegalais-bloques-au-Maroc-six-rotations-aeriennes-programmees-entre-Dakhla-et-Diass_a413369.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-15T17:23:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le ministère de l'Intégration africaine, des Affaires étrangères et des Sénégalais de l'Extérieur a annoncé, dans un communiqu...",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "8fc9af2a8b81",
+  "titre": "ENA : Le Président Bassirou Diomaye Faye invite les récipiendaires à faire de « Jub, Jubal, Jubanti » leur boussole",
+  "lien": "https://www.pressafrik.com/ENA-Le-President-Bassirou-Diomaye-Faye-invite-les-recipiendaires-a-faire-de-Jub-Jubal-Jubanti-leur-boussole_a316133.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-15T17:22:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, a présidé, ce mardi 15 décembre 2026, a... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99028019-69233911.jpg?v=1797360642"
+ },
+ {
+  "id": "7f57165ec26f",
+  "titre": "En Syrie, SpaceX autorisé à fournir Internet par Starlink à partir du début de 2027",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/15/en-syrie-spacex-autorise-a-fournir-internet-par-starlink-a-partir-du-debut-de-2027_6821888_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-15T17:21:52+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ce réseau sera dans un premier temps réservé aux institutions publiques ainsi qu’aux entreprises privées, avant d’être proposé aux particuliers.",
+  "image": "https://img.lemde.fr/2026/12/15/682/0/6000/3000/644/322/60/0/2a71983_upload-1-zehwntn5at0n-afp-20220925-32k46jj-v1-highres-ukrainerussiaconflictwar.jpg"
+ },
+ {
+  "id": "f5aa0ccbc972",
+  "titre": "SODAV, plus de 150 millions de FCFA à répartir entre les ayants droit",
+  "lien": "https://www.seneplus.com/article/sodav-plus-de-150-millions-de-fcfa-repartir-entre-les-ayants-droit",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-15T17:21:29+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "SODAV, plus de 150 millions de FCFA à répartir entre les ayants droit Alioune Diatta Tue, 12/15/2026 - 17:21"
+ },
+ {
+  "id": "ca1f7b74561c",
+  "titre": "Ouakam – Communauté léboue : Intronisé Jaaraaf, Momar Youssou Ndoye interpelle l’Etat et brandit la menace d’un vote sanction",
+  "lien": "https://lequotidien.sn/ouakam-communaute-leboue-intronise-jaaraaf-momar-youssou-ndoye-interpelle-letat-et-brandit-la-menace-dun-vote-sanction/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-15T17:20:43+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Officiellement intronisé Jaaraaf de Ouakam devant des notables de la communauté léboue venus de différents horizons, Momar Youssou Ndoye a placé son installation sous...",
+  "categories": [
+   "Actualités",
+   "communauté léboue",
+   "Jaaraaf",
+   "Momar Youssou Ndoye",
+   "Ouakam"
+  ]
+ },
+ {
+  "id": "fb3e71273d59",
+  "titre": "Russie : les multinationales étrangères ont versé 80 milliards de dollars d'impôts depuis 2022",
+  "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261215-russie-multinationales-%C3%A9trang%C3%A8res-ont-vers%C3%A9-80-milliards-dollars-imp%C3%B4ts-depuis-2022",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-15T17:20:30+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans un rapport publié la semaine dernière, l'organisation B4Ukraine et le KSE Institute dressent le bilan de la présence des entreprises étrangères en Russie. Malgré les sanctions et les appels au retrait, une majorité de multinationales continuent d'y exercer leurs activités et ont versé 80…",
+  "categories": [
+   "Éco/Tech"
+  ],
+  "image": "https://s.france24.com/media/display/fb814588-f869-11f1-a9f0-a9ed2c28c102/w:1024/p:16x9/AFP-20230403-33CK74L-v1-HighRes-RussiaUkraineConflictBanking.jpg"
+ },
+ {
+  "id": "0cd76492f6ce",
+  "titre": "Conseil supérieur de la magistrature : de nouvelles nominations dans les juridictions sénégalaises",
+  "lien": "https://www.leral.net/Conseil-superieur-de-la-magistrature-de-nouvelles-nominations-dans-les-juridictions-senegalaises_a413370.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-15T17:19:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Conseil supérieur de la magistrature (CSM) s'est réuni le lundi 14 décembre 2026 sous la présidence du chef de l'État. Cett...",
+  "categories": [
+   "Au Tribunal ..."
+  ]
+ },
+ {
+  "id": "805238b8a4bf",
+  "titre": "[Contribution] Pour le respect des droits des agents de santé, le dialogue social et la préservation du service public de santé (Par Mady CISSE)",
+  "lien": "https://lesoleil.sn/actualites/sante/contribution-pour-le-respect-des-droits-des-agents-de-sante-le-dialogue-social-et-la-preservation-du-service-public-de-sante-par-mady-cisse/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-15T17:17:18+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Monsieur le Ministre, La santé est un droit fondamental, un pilier essentiel de la dignité humaine et un levier incontournable du développement de notre Sénégal, que nous partageons. Elle repose avant tout sur l’engagement quotidien des prestataires de soins, tant médicaux que paramédicaux, qui,…",
+  "categories": [
+   "Point de vue",
+   "Santé"
+  ]
+ },
+ {
+  "id": "16e916fc22ea",
+  "titre": "Diourbel : le gouvernement débloque 1,7 milliard de francs CFA pour achever l'hôtel Baobab",
+  "lien": "https://www.leral.net/Diourbel-le-gouvernement-debloque-17-milliard-de-francs-CFA-pour-achever-l-hotel-Baobab_a413373.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-15T17:17:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "En visite à Diourbel ce mardi, le ministre de l'Urbanisme, des Collectivités territoriales et de l'Aménagement des territoires...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "074eef1d22a0",
+  "titre": "Tamba: un enseignant meurt dans un accident de moto en se rendant à son poste",
+  "lien": "https://senego.com/tambacounda-un-enseignant-meurt-dans-un-accident-de-moto-en-se-rendant-a-son-poste_2035272.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-15T17:16:55+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La communauté éducative de Tambacounda est en deuil. L’enseignant Makhang Cissé est décédé ce lundi 14 décembre 2026 dans un accident de la circulation entre Sinthiou Malème et Koussanar, alors qu’il se rendait à son lieu de travail à moto. En service à l’école Maka 2, située dans la commune de…",
+  "categories": [
+   "Drame"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/20261215-171548-3a4c-capture.gif?r=1"
+ },
+ {
+  "id": "9b861ef1bacc",
+  "titre": "Cancer du col de l’utérus : plus de 7000 femmes dépistées lors d’une campagne nationale",
+  "lien": "https://www.pressafrik.com/Cancer-du-col-de-l-uterus-plus-de-7000-femmes-depistees-lors-d-une-campagne-nationale_a316132.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-15T17:15:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Du 13 novembre au 4 décembre 2026, la Société sénégalaise de colposcopie et de pathologie liée a... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99027690-69233423.jpg?v=1797355247"
+ },
+ {
+  "id": "51d2b359a2ab",
+  "titre": "Arm – Fonds de commercialisation des produits horticoles : L’Etat veut faire passer le fonds de 1 à 2 milliards",
+  "lien": "https://lequotidien.sn/arm-fonds-de-commercialisation-des-produits-horticoles-letat-veut-faire-passer-le-fonds-de-1-a-2-milliards/",
+  "source": "Le Quotidien",
+  "site_source": "https://lequotidien.sn",
+  "date": "2026-12-15T17:14:25+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Faire passer le fonds de commercialisation des produits horticoles de 1 à 2 milliards de francs Cfa, c’est l’ambition du gouvernement du Sénégal. Pour...",
+  "categories": [
+   "Economie",
+   "Agence de régulation des marchés",
+   "agriculture",
+   "Arm",
+   "fonds de commercialisation des produits "
+  ]
+ },
+ {
+  "id": "da0e341813e9",
+  "titre": "Annette Mbaye d’Erneville fête ses 100 ans : retour sur un destin pionnier entre radio et lettres",
+  "lien": "https://www.pressafrik.com/Annette-Mbaye-d-Erneville-fete-ses-100-ans-retour-sur-un-destin-pionnier-entre-radio-et-lettres_a316131.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-15T17:14:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Née le 15 décembre 1926 à Sokone, dans le Sine-Saloum, Annette Mbaye d’Erneville célèbre ce mard... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99027595-69233282.jpg?v=1797355021"
+ },
+ {
+  "id": "1bc2e0dc976b",
+  "titre": "Sénégal – ONU Femmes : vers une coopération plus ciblée pour l’autonomisation et la couverture maladie des femmes",
+  "lien": "https://www.seneweb.com/fr/news/Video/senegal-onu-femmes-vers-une-cooperation-plus-ciblee-pour-lautonomisation-et-la-couverture-maladie-des-femmes_n_999006542.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-15T17:12:05+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l’occasion de la revue du portefeuille de coopération entre le Sénégal et ONU Femmes, tenue ce mardi 15 décembre 2026 à Dakar, l’État et ses partenaires ont entrepris de corriger les...",
+  "image": "https://image.seneweb.com/content/news/2026-51-15//thumb_1260x800_6b2174e52b157_eM9K0s7olB.jpg"
+ },
+ {
+  "id": "d2d10c0dfa4a",
+  "titre": "Ngoundiane : Mbaye Dione réceptionne du matériel informatique, de reprographie et roulant d’une valeur de 22 millions de FCFA, dans le cadre de la RSE",
+  "lien": "https://www.dakaractu.com/Ngoundiane-Mbaye-Dione-receptionne-du-materiel-informatique-de-reprographie-et-roulant-d-une-valeur-de-22-millions-de_a279237.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-15T17:09:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le maire de Ngoundiane, Mbaye Dione, a présidé aujourd’hui une cérémonie de réception de matériel acquis dans le cadre de la Responsabilité sociétale des entreprises (RSE), au profit de sa commune. Il s’agit, selon l’édile local, d’un important lot de matériel roulant, informatique et de…",
+  "categories": [
+   "Télévision"
+  ]
+ },
+ {
+  "id": "5fd8dda2d54f",
+  "titre": "Thiès : dénoncé par un conducteur de Jakarta , un voleur présumé de moutons déféré au parquet",
+  "lien": "https://www.pressafrik.com/Thies-denonce-par-un-conducteur-de-Jakarta--un-voleur-presume-de-moutons-defere-au-parquet_a316130.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-15T17:09:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un individu soupçonné d'avoir dérobé cinq moutons au foirail des Champs de Course de Thiès a ét... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99027391-69232910.jpg?v=1797354646"
+ },
+ {
+  "id": "a2684af545d2",
+  "titre": "Grande Muraille verte : la BAD presse l’Agence de réformer son fonctionnement",
+  "lien": "https://senego.com/grande-muraille-verte-la-bad-presse-lagence-de-reformer-son-fonctionnement_2035271.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-15T17:08:47+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Dakar, la BAD pointe les faiblesses humaines, financières et organisationnelles de l’Agence panafricaine de la Grande Muraille verte et appelle à agir.",
+  "categories": [
+   "Afrique",
+   "Économie",
+   "Environnement",
+   "Agence panafricaine",
+   "Bad"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpc2o38h1s.jpg?r=1"
+ },
+ {
+  "id": "8bed31b924a7",
+  "titre": "Affaire Cheikh Bara Ndiaye : Toussaint Manga dénonce la persistance des méthodes de l’ancien régime dans l’actuel pouvoir",
+  "lien": "https://senego.com/affaire-cheikh-bara-ndiaye-toussaint-manga-denonce-la-persistance-des-methodes-de-lancien-regime-dans-lactuel-pouvoir_2035268.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-15T17:07:28+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Toussaint Manga critique ce qu’il considère comme une continuité des méthodes politiques et judiciaires de l’ancien régime au sein du pouvoir actuel. Dans un post publié sur sa page Facebook,, il dénonce notamment l’utilisation de dossiers judiciaires pour neutraliser des adversaires politiques et…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Sénégal",
+   "Société",
+   "Affaire Cheikh Bara Ndiaye"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2024/05/toussaint-manga.jpg?r=1"
+ },
+ {
   "id": "e97ba0c4eca3",
   "titre": "L’UE veut interdire les licenciements par l’IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim",
   "lien": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html",
