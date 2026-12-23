@@ -1,5 +1,54 @@
 [
  {
+  "id": "450521f4f8b8",
+  "titre": "Entre Gadi Eisenkot, le nouveau premier ministre israélien, et Donald Trump, un premier terrain d’entente",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-23T04:30:28+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le chef du gouvernement de l’Etat hébreu a été reçu par le président américain, mardi, en Floride, alors que la relation entre les deux pays n’a jamais paru aussi fragilisée. Au menu de leur rencontre, l’Iran, la bande de Gaza et la Syrie, notamment.",
+  "image": "https://img.lemde.fr/2026/12/23/79/0/5120/2560/644/322/60/0/17b57dc_ftp-1-ppzv4eabe5ux-afp-e39p4eg.jpg"
+ },
+ {
+  "id": "3a2bb65148e6",
+  "titre": "Abdourahmane Sarr vise un déficit à 3 % du PIB en 2027 pour redresser le Sénégal",
+  "lien": "https://senego.com/abdourahmane-sarr-vise-un-deficit-a-3-du-pib-en-2027-pour-redresser-le-senegal_2037712.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T04:29:46+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Abdourahmane Sarr défend une trajectoire de redressement compatible avec la transformation économique du Sénégal et propose un déficit à 3 % du PIB en 2027.",
+  "categories": [
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "Abdourahmane Sarr",
+   "Déficit budgétaire"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmplt2wwlk9.avif?r=1"
+ },
+ {
+  "id": "f2f4675914bb",
+  "titre": "A Eilat, sur les traces de Gadi Eisenkot, l’enfant des périphéries d’Israël devenu premier ministre",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/23/a-eilat-sur-les-traces-de-gadi-eisenkot-l-enfant-des-peripheries-d-israel-devenu-premier-ministre_6824806_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-23T04:15:03+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Rien ne prédestinait ce fils d’immigrés juifs marocains élevé dans un quartier populaire d’Eilat, dans l’extrême sud d’Israël, à diriger le gouvernement israélien. L’ancien chef d’état-major incarne l’ascension sociale et politique des Mizrahis, longtemps marginalisés par les élites ashkénazes.",
+  "image": "https://img.lemde.fr/2026/12/22/685/0/5778/2889/644/322/60/0/f6d87d2_upload-1-2ietj2pgdzir-ll-eilat-eisenkot-55.jpg"
+ },
+ {
   "id": "d6b2ab53fc37",
   "titre": "Babacar Abba Mbaye : ses alertes passées éclairent le nouvel accord du FMI",
   "lien": "https://senego.com/babacar-abba-mbaye-ses-alertes-passees-eclairent-le-nouvel-accord-du-fmi_2037710.html",
@@ -47,6 +96,40 @@
   "secondaire": false,
   "extrait": "Huit journalistes du « Monde » décryptent l’ère Trump en podcast. Dans ce troisième épisode, Nabil Wakim, animateur du podcast sur le climat « Chaleur humaine », raconte le boom pétrolier aux Etats-Unis et l’obsession du président américain pour cet « or liquide ».",
   "image": "https://img.lemde.fr/2023/03/05/114/0/375/187/644/322/60/0/aefe5da_1678053566114-a662318-1663870742897-c2dd64a-658617485-6f0077a-982836230-c61b0d9-778608651-a8e154a-968227022-6c2f32d-701449914-podcasts-new-version-heuredumonde-matinale4.png"
+ },
+ {
+  "id": "fa5f94b02952",
+  "titre": "Niger: deux ONG dénoncent l'ordre d'expulsion visant les nomades arabes Mahamid",
+  "lien": "https://www.rfi.fr/fr/afrique/20261223-niger-deux-ong-d%C3%A9noncent-l-ordre-d-expulsion-visant-les-nomades-arabes-mahamid",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-23T03:48:48+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Niger, une communauté entière est sommée de partir depuis plusieurs semaines. Les Mahamid, des éleveurs arabes installés depuis des générations dans les régions du Sahel, ont reçu l'ordre de quitter le pays avant le 31 décembre. Selon Human Rights Watch et l'Observatoire Kisal, qui ont publié…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/0cdaa330-149f-11ea-bc5d-005056bf7c53/w:1024/p:16x9/000_Par990369_0.jpg"
+ },
+ {
+  "id": "bb22bfd0ef2b",
+  "titre": "Expulsée vers le Ghana par l'ICE, une femme d'origine guinéenne bientôt de retour aux États-Unis",
+  "lien": "https://www.rfi.fr/fr/afrique/20261223-%C3%A9tats-unis-la-justice-ordonne-le-retour-d-une-guin%C3%A9enne-expuls%C3%A9e-vers-le-ghana-par-l-ice",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-23T03:40:03+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Aux États-Unis, une femme d'origine guinéenne expulsée vers le Ghana par la police de l'immigration américaine (ICE) est sur le point de rentrer chez elle. I.D., désignée par ses initiales dans les documents judiciaires, est mère de trois enfants. Arrêtée en septembre dernier, puis expulsée vers un…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/a2ceef18-8d1b-11f0-ae26-005056a97e36/w:1024/p:16x9/2025-09-08T203609Z-1150333190-RC2VNGANJYEE-RTRMADP-3-USA-TRUMP-CHICAGO.jpg"
  },
  {
   "id": "a75353849014",
@@ -78285,124 +78368,5 @@
   "secondaire": false,
   "extrait": "Les deux émissaires américains étaient en partance, mardi soir, pour la Biélorussie, « afin d’obtenir la libération de 3 400 prisonniers de guerre », selon une interview donnée par Jared Kushner à CNN, avant son départ.",
   "image": "https://img.lemde.fr/2026/12/01/133/0/3634/1817/644/322/60/0/59dbacc_ftp-1-sfrj2cl4qlje-2026-12-01t191656z-638928743-rc27zoa6swk2-rtrmadp-3-ukraine-crisis-usa-congress.JPG"
- },
- {
-  "id": "42fdddf1a81d",
-  "titre": "Aux Etats-Unis, le crépuscule des « malls », ou la fin d’un modèle de consommation",
-  "lien": "https://www.lemonde.fr/economie/article/2026/12/16/aux-etats-unis-le-crepuscule-des-malls-ou-la-fin-d-un-modele-de-consommation_6822143_3234.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-16T05:00:27+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ils ont incarné la puissance de la société de consommation américaine. Ils ferment aujourd’hui par dizaines. Partout en Amérique, des centres commerciaux sont rasés, transformés, voire abandonnés. Parmi ceux qui résistent, une petite frange prospère grâce à une nouvelle offre de loisirs et…",
-  "image": "https://img.lemde.fr/2026/12/15/2/0/7974/3987/644/322/60/0/fd70033_upload-1-wgupjqvnpwtq-gettyimages-2268018856.jpg"
- },
- {
-  "id": "e3a96b8d9c65",
-  "titre": "La société de Jeffrey Epstein et Caroline Lang a été dans le viseur de la Deutsche Bank pour risques de blanchiment et d’exploitation sexuelle",
-  "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/la-societe-de-jeffrey-epstein-et-caroline-lang-a-ete-dans-le-viseur-de-la-deutsche-bank-pour-risques-de-blanchiment-et-d-exploitation-sexuelle_6822142_4355770.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-16T05:00:24+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dès 2019, la banque allemande s’interrogeait sur plusieurs virements adressés à des artistes par Prytanee, la société de Caroline Lang et Jeffrey Epstein. Selon un document confidentiel obtenu par « Le Monde », l’établissement craignait notamment que ces paiements ne puissent être liés à de…",
-  "image": "https://img.lemde.fr/2026/12/11/250/0/3000/1500/644/322/60/0/db7af80_upload-1-or6l31rf2t0y-db-09-epstein-lang-artwork.jpg"
- },
- {
-  "id": "3f32223be314",
-  "titre": "Pétition des salariés des JOJ : le COJOJ a jusqu’au 17 décembre pour payer leur dû",
-  "lien": "https://senego.com/petition-des-salaries-des-joj-le-cojoj-a-jusquau-17-decembre-pour-payer-leur-du_2035432.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-16T04:46:11+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Les salariés des Jeux olympiques de la jeunesse réclament salaires et indemnités. Leur pétition donne deux jours au COJOJ avant une possible saisine de l’inspection du travail.",
-  "categories": [
-   "Actualités",
-   "Sénégal",
-   "Société",
-   "COJOJ",
-   "inspection du travail"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
- },
- {
-  "id": "b73fa0c7b2fc",
-  "titre": "Au G20 de Miami, Donald Trump fait étalage de sa proximité avec Vladimir Poutine, au grand dam des Européens",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/16/au-g20-de-miami-donald-trump-fait-etalage-de-sa-proximite-avec-vladimir-poutine_6822135_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-16T04:31:29+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après avoir offert une tribune au chef du Kremlin lors du rendez-vous des puissances économiques, le président américain a clôturé « son » sommet, mardi, en clouant au pilori son homologue ukrainien, Volodymyr Zelensky, qu’il a accusé de faire obstacle à la paix.",
-  "image": "https://img.lemde.fr/2026/12/14/219/0/5616/2808/644/322/60/0/365f9a5_ftp-1-t1rilmbg1l2r-2dea5a1875254e1c97bb9a4ba8716674-1-bbd23ac51cab4ecc90db2389e5b24e05.jpg"
- },
- {
-  "id": "525fa1b46c77",
-  "titre": "Découvrez les Unes des journaux sénégalais du mercredi 16 décembre 2026",
-  "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-mercredi-16-decembre-2026_2035377.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-16T04:29:15+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Découvrez les Unes des journaux sénégalais du mercredi 16 décembre 2026",
-  "categories": [
-   "Actualités",
-   "Revue de presse",
-   "Sénégal",
-   "mercredi 16 décembre 2026",
-   "revue de presse sénégalaise"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-16-at-04.04.49.jpeg?r=1"
- },
- {
-  "id": "300c81087960",
-  "titre": "RDC : un rapprochement Tshisekedi-Kabila envisagé dans une initiative en Afrique du Sud",
-  "lien": "https://senego.com/rdc-un-rapprochement-tshisekedi-kabila-envisage-dans-une-initiative-en-afrique-du-sud_2035388.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-16T04:11:55+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après une rencontre à Saly entre majorité, opposition et société civile, une initiative est prévue en Afrique du Sud pour faciliter le dialogue politique en RDC.",
-  "categories": [
-   "Afrique",
-   "International",
-   "Politique",
-   "dialogue politique",
-   "Félix Tshisekedi"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
- },
- {
-  "id": "43655e18ead2",
-  "titre": "Argent liquide et « plan familial » : face aux risques de cyberattaques, le Canada recommande à ses citoyens de se préparer",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/16/argent-liquide-et-plan-familial-face-aux-risques-de-cyberattaques-le-canada-recommande-a-ses-citoyens-de-se-preparer_6822131_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-16T04:10:17+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En plus d’une liste de conseils à suivre, le gouvernement a publié un nouveau « plan d’action pour renforcer la cyberrésilience du Canada », qui regroupe d’autres initiatives destinées à protéger le pays des attaques informatiques.",
-  "image": "https://img.lemde.fr/2026/01/22/250/0/3000/1500/644/322/60/0/b319776_upload-1-9c9iqytzxxzi-fond-12.jpg"
  }
 ]
