@@ -62,4 +62,4 @@ Sur la souveraineté, le ministre a rejeté toute « mise sous tutelle » du pay
 
 L'État compte régler ses arriérés auprès des fournisseurs et préserver l'épargne en francs CFA, rapporte Rewmi. La dette libellée dans cette monnaie « reste exclue de ce traitement », a-t-il insisté selon PressAfrik, qui annonce aussi la mise en place prochaine de comités de créanciers.
 
-Une réforme progressive des subventions énergétiques se prépare pour les carburants, l'électricité et le gaz butane, selon Seneweb. Un tarif social de l'électricité serait prévu, sans barème précisé, d'après Senego. Quant aux prix du riz, de l'huile et d'autres denrées de base, leur évolution n'aurait « pas de lien avec cet accord », a affirmé le ministre, cité par Ndarinfo.
+Une réforme progressive des subventions énergétiques se prépare pour les carburants, l'électricité et le gaz butane, selon Seneweb. Un tarif social de l'électricité serait prévu, sans barème précisé, d'après Senego. Quant à ce que coûtent le riz, l'huile et d'autres produits de base, cette évolution n'aurait « pas de lien avec cet accord », a affirmé le ministre, cité par Ndarinfo.
