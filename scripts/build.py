@@ -290,14 +290,22 @@ def ecrire_videos(env, contenus, commun):
                 continue
             rub = re.sub(r"[^\wÀ-ÿ]", "", c["rubrique"])
             sujets.append({"id": f"{f.stem}-{i}", "titre": c["titre"], "video": video_locale(court),
+                           "image": c.get("image") or commun["image_defaut"],
+                           "lien": f"{URL_SITE}/article/{c['slug']}.html",
                            "legende": "\n".join([f"📰 {c['titre']}", "",
                                                  "Toutes les sources sur askaninfo.com (lien dans la bio)",
                                                  "Voix de synthèse.", "",
                                                  f"#Sénégal #{rub} #AskanInfo"])})
+        # aperçu Facebook : la photo de l'article du premier sujet
+        premier = next((contenus[s["synthese"]] for s in spec.get("sujets", [])
+                        if s.get("synthese") in contenus), None)
         videos.append({"slug": f.stem, "titre": spec.get("titre", f.stem), "video": video,
-                       "legende": legende, "sujets": sujets})
+                       "legende": legende, "sujets": sujets,
+                       "image": (premier or {}).get("image") or commun["image_defaut"],
+                       "lien": f"{URL_SITE}/article/{premier['slug']}.html" if premier else URL_SITE})
     (OUT / "video.html").write_text(env.get_template("video.html").render(
-        racine="", chemin="video.html", titre_page="Vidéo du jour", videos=videos, **commun),
+        racine="", chemin="video.html", titre_page="Vidéo du jour", videos=videos,
+        **({"image_partage": videos[0]["image"]} if videos else {}), **commun),
         encoding="utf-8")
 
 
@@ -484,6 +492,10 @@ def main():
         if c["photo"]:
             # aperçu de partage : la photo choisie pour l'article
             c["image"] = URL_SITE + (c["photo"].get("carte") or c["photo"]["image"])
+        elif (c.get("illustration") or {}).get("type") == "media" and lien_valide(c["illustration"].get("image")):
+            # pas de photo propre : la photo du média affichée dans l'article (même image
+            # que sur la page) ; désactivable avec photos_medias: false dans reglages.yaml
+            c["image"] = c["illustration"]["image"]
         elif n < IMAGES_PARTAGE:
             image_article(c["titre"], c["rubrique"], "Rédaction" if c["type"] == "article" else "Synthèse",
                           OUT / "og" / f"{c['slug']}.png")
