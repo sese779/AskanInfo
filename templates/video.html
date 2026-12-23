@@ -3,7 +3,7 @@
 <article class="article">
   <p class="retour"><a href="{{ racine }}index.html">← Retour à l'accueil</a></p>
   <h1>Vidéo du jour</h1>
-  <p class="meta">Vidéos verticales prêtes pour TikTok, Instagram (Reels) et YouTube Shorts. Sur téléphone, « Partager » copie la légende et ouvre directement TikTok, Instagram ou WhatsApp : collez la légende au moment de publier. Sinon, téléchargez la vidéo puis copiez la légende. Sur Facebook : « Partager l'article » publie le lien avec la photo de l'article ; pour publier la vidéo elle-même avec cette photo en couverture, téléchargez la photo puis choisissez-la comme miniature personnalisée au moment de publier.</p>
+  <p class="meta">Vidéos verticales prêtes pour TikTok, Instagram (Reels) et YouTube Shorts. Sur téléphone, « Partager » copie la légende et ouvre directement TikTok, Instagram ou WhatsApp : collez la légende au moment de publier. Sinon, téléchargez la vidéo puis copiez la légende. Sur Facebook : « Partager l'article » publie le lien avec la photo de l'article.</p>
   {% for v in videos %}
   <section class="video-jour">
     <h2>{{ v.titre }}</h2>
@@ -15,7 +15,6 @@
     </p>
     <p class="boutons-partage">
       <a class="bouton-fb" href="https://www.facebook.com/sharer/sharer.php?u={{ v.lien|urlencode }}" target="_blank" rel="noopener">Partager l'article sur Facebook</a>
-      <a class="bouton-wa" href="{{ v.image }}" download>Télécharger la photo (miniature)</a>
     </p>
     <pre class="message" id="legende-{{ v.slug }}">{{ v.legende }}</pre>
     {% if v.sujets %}
@@ -33,7 +32,6 @@
         </p>
         <p class="boutons-partage">
           <a class="bouton-fb" href="https://www.facebook.com/sharer/sharer.php?u={{ s.lien|urlencode }}" target="_blank" rel="noopener">Partager l'article sur Facebook</a>
-          <a class="bouton-wa" href="{{ s.image }}" download>Télécharger la photo (miniature)</a>
         </p>
         <pre class="message" id="legende-{{ s.id }}">{{ s.legende }}</pre>
       </div>
