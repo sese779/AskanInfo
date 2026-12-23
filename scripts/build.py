@@ -492,6 +492,10 @@ def main():
         if c["photo"]:
             # aperçu de partage : la photo choisie pour l'article
             c["image"] = URL_SITE + (c["photo"].get("carte") or c["photo"]["image"])
+        elif (c.get("illustration") or {}).get("type") == "media" and lien_valide(c["illustration"].get("image")):
+            # pas de photo propre : la photo du média affichée dans l'article (même image
+            # que sur la page) ; désactivable avec photos_medias: false dans reglages.yaml
+            c["image"] = c["illustration"]["image"]
         elif n < IMAGES_PARTAGE:
             image_article(c["titre"], c["rubrique"], "Rédaction" if c["type"] == "article" else "Synthèse",
                           OUT / "og" / f"{c['slug']}.png")
