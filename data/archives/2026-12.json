@@ -1,5 +1,555 @@
 [
  {
+  "id": "0ceef327d53f",
+  "titre": "Rapatriement des Sénégalais en détresse : l’État assure que les opérations ont démarré",
+  "lien": "https://www.leral.net/Rapatriement-des-Senegalais-en-detresse-l-Etat-assure-que-les-operations-ont-demarre_a413582.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-17T20:06:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La question du rapatriement des Sénégalais en situation de détresse à l’étranger a occupé une place centrale dans les débats d...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "564a1268ab4d",
+  "titre": "60 000 emplois menacés dans l’aviculture : Sonko et Mabouba, où est passée la souveraineté alimentaire ? (Par Ousmane DIALLO)",
+  "lien": "https://kewoulo.info/60-000-emplois-menaces-dans-laviculture-sonko-et-mabouba-ou-est-passee-la-souverainete-alimentaire-par-ousmane-diallo/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-17T20:05:51+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "60 000 emplois menacés dans l’aviculture : Sonko et Mabouba, où est passée la souveraineté alimentaire ?",
+  "categories": [
+   "A LA UNE",
+   "Enquête",
+   "Faits divers & Insolites",
+   "Société",
+   "Aviculture"
+  ]
+ },
+ {
+  "id": "ad7edc90a35d",
+  "titre": "Déminage humanitaire en Casamance : les opérations officiellement lancées dans la commune de Djinaky",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/deminage-humanitaire-en-casamance-les-operations-officiellement-lancees-dans-la-commune-de-djinaky/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-17T20:04:45+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un nouvel espoir se dessine pour les populations de la commune de Djinaky, dans le département de Bignona, où les opérations de déminage ont officiellement démarré mercredi 16 décembre. Soutenu financièrement par l’Inde et le Programme des Nations unies pour le développement (Pnud), ce programme…",
+  "categories": [
+   "Société / Fait divers"
+  ]
+ },
+ {
+  "id": "e6bbe8e5f3b8",
+  "titre": "Alerte HSF…75 personnes périssent dans le naufrage d’un zodiac",
+  "lien": "https://www.xibaaru.sn/perissent-75-personnes-mortes-maroc/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-17T20:04:03+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Nouveau drame migratoire au large du Maroc : 75 personnes périssent dans le naufrage d’un zodiac…Mama Sougou de Kayar parmi les victimes Horizon Sans Frontières (HSF) informe l’opinion publique nationale et internationale d’un…",
+  "categories": [
+   "Société",
+   "sociale"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2021/01/boubacar-seye-hsf-horizon.jpg"
+ },
+ {
+  "id": "aa5f0d3ad55b",
+  "titre": "Cheikh Bara après sa libération, décret de Diomaye Faye, résolution de PASTEF : Le décryptage de Daouda Mine",
+  "lien": "https://www.seneweb.com/fr/news/Video/cheikh-bara-apres-sa-liberation-decret-de-diomaye-faye-resolution-de-pastef-le-decryptage-de-daouda-mine_n_999006752.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-17T20:03:31+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cheikh Bara après sa libération ,Décret de Diomaye ,Résolution de PASTEF : Décryptage de Daouda Mine",
+  "image": "https://image.seneweb.com/content/news/2026-51-17//thumb_1260x800_6b2440134018e_HvHszy8R6v.jpg"
+ },
+ {
+  "id": "b4a5fbead325",
+  "titre": "Kédougou : Deux sites d’orpaillage clandestins démantelés dans la forêt de Baytilaye",
+  "lien": "https://www.seneweb.com/fr/news/S%C3%A9curit%C3%A9/kedougou-deux-sites-dorpaillage-clandestins-demanteles-dans-la-foret-de-baytilaye_n_999006751.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-17T20:01:21+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La gendarmerie territoriale de Kédougou a, ce jeudi 17 décembre 2026, démantelé deux sites d’exploitation aurifère clandestins dans la forêt de Baytilaye.",
+  "image": "https://image.seneweb.com/content/news/2026-51-17//thumb_1260x800_6b243f90aa532_GAXAThtT2W.jpg"
+ },
+ {
+  "id": "c005de5c55d8",
+  "titre": "Le Sénégal prépare une centrale solaire de 150 MWc avec le programme « Sunu Jant »",
+  "lien": "https://www.seneplus.com/article/le-senegal-prepare-une-centrale-solaire-de-150-mwc-avec-le-programme-sunu-jant",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-17T19:57:38+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal prépare une centrale solaire de 150 MWc avec le programme « Sunu Jant » Alioune Diatta Thu, 12/17/2026 - 19:57"
+ },
+ {
+  "id": "e78da47e29ef",
+  "titre": "60 ans des manufactures sénégalaises des arts décoratifs de thiès : une exposition en hommage aux pionniers",
+  "lien": "https://lesoleil.sn/actualites/arts-et-culture/60-ans-des-manufactures-senegalaises-des-arts-decoratifs-de-thies-une-exposition-en-hommage-aux-pionniers/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-17T19:55:11+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En marge de la 16e édition de la Biennale de l’Art africain contemporain de Dakar, les Manufactures sénégalaises des arts décoratifs (Msad) de Thiès ont lancé, le 4 décembre, les festivités marquant leurs soixante ans d’existence. L’événement est accompagné d’une exposition inaugurale intitulée «…",
+  "categories": [
+   "Arts et culture",
+   "exposition",
+   "hommage aux pionniers",
+   "manufactures sénégalaises des arts décor"
+  ]
+ },
+ {
+  "id": "eb3452f68c87",
+  "titre": "Le parti, cette ombre portée du chef",
+  "lien": "https://www.seneplus.com/article/le-parti-cette-ombre-portee-du-chef",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-17T19:50:43+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le parti, cette ombre portée du chef Alioune Diatta Thu, 12/17/2026 - 19:50"
+ },
+ {
+  "id": "17001ec1e2fc",
+  "titre": "Le ministre de l’Intérieur salue Cheikh Ahmed Tidiane Diallo, soufi et sociologue",
+  "lien": "https://senego.com/le-ministre-de-linterieur-salue-cheikh-ahmed-tidiane-diallo-soufi-et-sociologue_2036048.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T19:47:10+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le ministre de l’Intérieur, Mouhamadou Makhtar Cissé, salue la mémoire de Cheikh Ahmed Tidiane Diallo, imam ratib de la grande mosquée de Saint-Louis.",
+  "categories": [
+   "Actualités",
+   "Religion",
+   "Sénégal",
+   "Cheikh Ahmed Tidiane Diallo",
+   "Imam Ratib"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpaxv1mgjr.avif?r=1"
+ },
+ {
+  "id": "eabbbd5b23c7",
+  "titre": "À Sacré-Cœur, Aïssatou Seydi et la famille Diop s’affrontent autour de la maison",
+  "lien": "https://senego.com/a-sacre-coeur-aissatou-seydi-et-la-famille-diop-saffrontent-autour-de-la-maison_2036046.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T19:47:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Sacré-Cœur, Aïssatou Seydi s’est rendue dans la maison au cœur du litige avec son ex-époux. Une altercation l’a opposée à des membres de la famille Diop.",
+  "categories": [
+   "Faits Divers",
+   "Justice",
+   "Sénégal",
+   "aissatou seydi",
+   "altercation"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "96786bbfdc46",
+  "titre": "FIDAK 2026, après l’incendie au pavillon Vert, des exposants désemparés face à leurs pertes",
+  "lien": "https://www.seneplus.com/article/fidak-2026-apres-lincendie-au-pavillon-vert-des-exposants-desempares-face-leurs-pertes",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-17T19:42:01+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "FIDAK 2026, après l’incendie au pavillon Vert, des exposants désemparés face à leurs pertes Alioune Diatta Thu, 12/17/2026 - 19:42"
+ },
+ {
+  "id": "303145eda35c",
+  "titre": "Kaffrine : vêtus de rouge, les agents de santé dénoncent une circulaire jugée « antidémocratique »",
+  "lien": "https://www.seneweb.com/fr/news/Sante/kaffrine-vetus-de-rouge-les-agents-de-sante-denoncent-une-circulaire-jugee-antidemocratique_n_999006748.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-17T19:41:28+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La colère ne retombe pas dans les rangs des agents de santé à Kaffrine. Vêtus de tee-shirts rouges et arborant des brassards de la même couleur, des travailleurs du secteur sanitaire sont montés au cr…",
+  "image": "https://image.seneweb.com/content/news/2026-51-17//thumb_1260x800_6b243ae7ee1dc_DyxyWm0cxE.jpg"
+ },
+ {
+  "id": "0e3088508339",
+  "titre": "Coopération décentralisée : Dalifort-Forail et la ville Centre Point (États-Unis) signent une convention de partenariat",
+  "lien": "https://lesoleil.sn/regions/initiatives-economiques-culturelles-sociales/cooperation-decentralisee-dalifort-forail-et-la-ville-centre-point-etats-unis-signent-une-convention-de-partenariat/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-17T19:41:13+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le cadre du renforcement de la coopération internationale entre collectivités territoriales, la commune de Dalifort-Forail a signé, dimanche 6 décembre, à Dakar, une convention avec la ville de Centre Point, située en Alabama (États-Unis). Cette coopération s’inscrit dans divers domaines,…",
+  "categories": [
+   "Initiatives économiques, culturelles et ",
+   "Régions",
+   "Coopération décentralisée",
+   "Dalifort-Forail",
+   "Etats-Unis"
+  ]
+ },
+ {
+  "id": "c4ec076b08c0",
+  "titre": "Royaume-Uni : le « plan à dix ans » d’Andy Burnham, entre choc constitutionnel et amélioration de la vie quotidienne",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/17/royaume-uni-le-plan-a-dix-ans-d-andy-burnham-entre-choc-constitutionnel-et-amelioration-de-la-vie-quotidienne_6822616_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-17T19:40:44+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le premier ministre britannique a présenté jeudi son programme décennal pour « redresser la Grande-Bretagne », qui passerait aussi bien par une suppression de la Chambre des lords que par des investissements publics massifs. Mais la faisabilité de son plan, dans un contexte économique dégradé, est…",
+  "image": "https://img.lemde.fr/2026/12/17/107/0/4388/2194/644/322/60/0/0c4907c_ftp-1-65hclbwh1vtp-afp-e2t39h3.jpg"
+ },
+ {
+  "id": "d5a46bdb5f14",
+  "titre": "Ligue 1 française : La DNCG sanctionne l’Olympique de Marseille",
+  "lien": "https://www.seneweb.com/fr/news/Sport/ligue-1-francaise-la-dncg-sanctionne-lolympique-de-marseille_n_999006747.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-17T19:34:35+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Coup dur pour l’Olympique de Marseille. Le club phocéen a été sanctionné d’un retrait d’un point au classement de la Ligue 1 par la Direction nationale du contrôle de gestion (DNCG).",
+  "image": "https://image.seneweb.com/content/news/2026-51-17//thumb_1260x800_6b24394b63bbe_C31Hx1Ht3p.jpg"
+ },
+ {
+  "id": "22650f25edf1",
+  "titre": "Situation politique, économique et sociale du pays : l’Apr réaffirme son soutien à Macky Sall et invite l’opposition à s’unir",
+  "lien": "https://actusen.sn/situation-politique-economique-et-sociale-du-pays-lapr-reaffirme-son-soutien-a-macky-sall-et-invite-lopposition-a-sunir/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-17T19:32:39+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Comité de Liaison et de Suivi (CLS) de l’Alliance Pour la République (APR), réuni ce jeudi 17 décembre 2026 sous la présidence de Maître Sidiki Kaba, a procédé à un examen approfondi de la situation politique, économique et sociale du pays, ainsi que la vie et le fonctionnement du Parti. À…",
+  "categories": [
+   "Actualité",
+   "News",
+   "Politique"
+  ]
+ },
+ {
+  "id": "82b6bc04ab5b",
+  "titre": "Transfert : Le Bayern Munich peut-il regretter le départ de Nicolas Jackson ?",
+  "lien": "https://www.seneweb.com/fr/news/Sport/transfert-le-bayern-munich-peut-il-regretter-le-depart-de-nicolas-jackson_n_999006746.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-17T19:32:34+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Bayern Munich traverse une période délicate, marquée par une série de contre-performances et de nombreuses absences dans son secteur offensif.",
+  "image": "https://image.seneweb.com/content/news/2026-51-17//thumb_1260x800_6b2438d273736_gRhqteA1Ow.jfif"
+ },
+ {
+  "id": "bcdac5208da7",
+  "titre": "Naufrage au large du Maroc : 75 migrants périssent, un Sénégalais de Kayar identifié parmi les victimes",
+  "lien": "https://senego.com/naufrage-au-large-du-maroc-75-migrants-perissent-un-senegalais-de-kayar-identifie-parmi-les-victimes_2036042.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T19:32:29+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un nouveau drame frappe les candidats à l’émigration vers l’Europe. Selon l’organisation Horizon Sans Frontières (HSF), 75 personnes ont péri dans le naufrage d’un zodiac parti d’Agadir, au Maroc, le 5 décembre dernier, à destination de l’Espagne. Parmi les victimes identifiées figure Mama Sougou…",
+  "categories": [
+   "Drame"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/images-8.jpg?r=1"
+ },
+ {
+  "id": "7c446d40ab96",
+  "titre": "Affaire Wari, la Cour suprême casse la condamnation de Kabirou Mbodje",
+  "lien": "https://www.seneplus.com/article/affaire-wari-la-cour-supreme-casse-la-condamnation-de-kabirou-mbodje",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-17T19:32:21+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Affaire Wari, la Cour suprême casse la condamnation de Kabirou Mbodje Alioune Diatta Thu, 12/17/2026 - 19:32"
+ },
+ {
+  "id": "48e12c555820",
+  "titre": "En partenariat avec l’Ums : la Der/Fj lance les premiers financements pour la réinsertion socio-économique des ex-détenus",
+  "lien": "https://actusen.sn/en-partenariat-avec-lums-la-der-fj-lance-les-premiers-financements-pour-la-reinsertion-socio-economique-des-ex-detenus/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-17T19:24:42+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Délégation générale à l’Entreprenariat Rapide des Femmes et des Jeunes (Der/Fj) a procédé, ce 17 décembre 2026, au lancement des financements destinés aux ex-détenus. C’est la première concrétisation de la convention de partenariat signée le 8 septembre 2026 avec l’Union des Magistrats…",
+  "categories": [
+   "News",
+   "UNE"
+  ]
+ },
+ {
+  "id": "4e3261bd75c4",
+  "titre": "Dak’Art 2026, Paco Design célèbre la résilience des femmes avec une œuvre monumentale",
+  "lien": "https://www.seneplus.com/article/dakart-2026-paco-design-celebre-la-resilience-des-femmes-avec-une-oeuvre-monumentale",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-17T19:22:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dak’Art 2026, Paco Design célèbre la résilience des femmes avec une œuvre monumentale Alioune Diatta Thu, 12/17/2026 - 19:22"
+ },
+ {
+  "id": "5b0d862546e6",
+  "titre": "Nigeria : le réseau électrique national s’effondre pour la deuxième fois en deux jours",
+  "lien": "https://www.dakaractu.com/Nigeria-le-reseau-electrique-national-s-effondre-pour-la-deuxieme-fois-en-deux-jours_a279341.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-17T19:19:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le réseau national nigérian a subi une nouvelle panne jeudi 17 décembre, un peu plus de 24 heures après une première défaillance. La puissance mesurée sur le réseau est tombée à zéro dans l’après-midi. D’après les données de l’opérateur indépendant du réseau nigérian (NISO), relayées par l’AFP, la…",
+  "categories": [
+   "International"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99089597-69339633.jpg?v=1797535323"
+ },
+ {
+  "id": "62b8bcc12ea5",
+  "titre": "Désengorgement des prisons et modernisation de la justice : deux camps pénaux et deux palais de justice annoncés à Mbour, Louga et Mbacké",
+  "lien": "https://actusen.sn/desengorgement-des-prisons-et-modernisation-de-la-justice-deux-camps-penaux-et-deux-palais-de-justice-annonces-a-mbour-louga-et-mbacke/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-17T19:18:49+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La modernisation de la justice passe aussi par des infrastructures adaptées et des conditions de détention respectueuses de la dignité humaine. C’est dans cette perspective que le ministère de la Justice engage un nouveau programme de construction d’infrastructures judiciaires et pénitentiaires. En…",
+  "categories": [
+   "A LA UNE",
+   "News",
+   "Société"
+  ]
+ },
+ {
+  "id": "85c3291f2c9e",
+  "titre": "Sénégal, la société civile réclame des comptes sur les milliards investis dans la gouvernance migratoire",
+  "lien": "https://www.seneplus.com/article/senegal-la-societe-civile-reclame-des-comptes-sur-les-milliards-investis-dans-la",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-17T19:17:59+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sénégal, la société civile réclame des comptes sur les milliards investis dans la gouvernance migratoire Alioune Diatta Thu, 12/17/2026 - 19:17"
+ },
+ {
+  "id": "8e0c42953c0d",
+  "titre": "Orpaillage illégal : la Côte d’Ivoire prépare l’expulsion de 1 468 ressortissants étrangers",
+  "lien": "https://www.dakaractu.com/Orpaillage-illegal-la-Cote-d-Ivoire-prepare-l-expulsion-de-1-468-ressortissants-etrangers_a279340.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-17T19:17:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Conseil national de sécurité ivoirien a annoncé jeudi que 1 468 ressortissants étrangers détenus dans le cadre de la lutte contre l’orpaillage illégal étaient visés par une mesure d’expulsion. Les autorités disent aussi avoir démantelé 891 sites recensés. La Côte d’Ivoire prépare le départ de 1…",
+  "categories": [
+   "International"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99089590-69339615.jpg?v=1797535633"
+ },
+ {
+  "id": "501fb7e71db5",
+  "titre": "Lutte contre l’orpaillage illégal à Saraya : 13 dragues détruites sur place",
+  "lien": "https://actusen.sn/lutte-contre-lorpaillage-illegal-a-saraya-13-dragues-detruites-sur-place/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-17T19:15:04+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le cadre de l’application du décret interdisant toute activité d’exploitation minière le long de la Falémé, le détachement du GARSI 2, basé à Moussala, a mené une opération de démantèlement le mercredi 16 décembre 2026 aux abords du village de Kolia, dans la commune de Bembou, département de…",
+  "categories": [
+   "A LA UNE",
+   "News",
+   "Société"
+  ]
+ },
+ {
+  "id": "919426f201c5",
+  "titre": "Une nouvelle édition critique pour relire Senghor",
+  "lien": "https://www.seneplus.com/article/une-nouvelle-edition-critique-pour-relire-senghor-sans-le-sacraliser",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-17T19:14:16+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une nouvelle édition critique pour relire Senghor Farid Akele Thu, 12/17/2026 - 19:14"
+ },
+ {
+  "id": "2059c71a33ed",
+  "titre": "Procès Bolloré : avis de tempête, et de retraite, pour le milliardaire de la Françafrique",
+  "lien": "https://www.jeuneafrique.com/1872345/politique/proces-bollore-avis-de-tempete-et-de-retraite-pour-le-milliardaire-de-la-francafrique/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-17T19:12:40+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Quatre ans de prison avec sursis, 375 000 euros d’amende et surtout cinq ans d’interdiction de gestion, avec exécution provisoire : les réquisitions du parquet national financier font peser une menace inédite sur Vincent Bolloré, celle d’une retraite forcée. Le verdict est attendu en 2027."
+ },
+ {
+  "id": "7b7bb8c938c8",
+  "titre": "« Je peux faire encore mieux » : Les confidences de Milayil Ngor Faye sur sa période compliquée",
+  "lien": "https://wiwsport.com/2026/12/17/je-peux-faire-encore-mieux-les-confidences-de-milayil-ngor-faye-sur-sa-periode-compliquee/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-17T19:12:29+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Face à Magdebourg la semaine dernière, Mikayil Ngor Faye a complété l’intégralité d’un match pour la première fois depuis quasiment 21 mois. Dans un entretien avec son club, le défenseur de Nuremberg s’est confié sur cette période compliquée et espère désormais pouvoir enchaîner. «…",
+  "categories": [
+   "Gaindés Football"
+  ]
+ },
+ {
+  "id": "e3c6ae2757a7",
+  "titre": "Mise en vigueur de la loi de finances 2027 par le chef de l’État : Ousmane Sonko et Cie engagent un autre bras de fer",
+  "lien": "https://actusen.sn/mise-en-vigueur-de-la-loi-de-finances-2027-par-le-chef-de-letat-ousmane-sonko-et-cie-engagent-un-autre-bras-de-fer/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-17T19:12:05+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Réuni ce mercredi sous la présidence d’Ousmane Sonko, le Bureau de l’Assemblée nationale a examiné plusieurs dossiers législatifs, dont huit projets de loi dont le Président de la République a demandé l’inscription prioritaire à l’ordre du jour. L’institution a déclaré recevable une proposition de…",
+  "categories": [
+   "Actualité",
+   "News",
+   "Politique"
+  ]
+ },
+ {
+  "id": "4dc84ed9155a",
+  "titre": "DNCG : l’OM juge la sanction « sévère » mais renonce à faire appel",
+  "lien": "https://www.pressafrik.com/DNCG-l-OM-juge-la-sanction-severe-mais-renonce-a-faire-appel_a316275.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-17T19:12:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Olympique de Marseille est fixé. Jeudi, la DNCG, le gendarme financier du football français,... www.pressafrik.com",
+  "categories": [
+   "Sport"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99089541-69339602.jpg?v=1797539578"
+ },
+ {
+  "id": "173019606866",
+  "titre": "Pirogue de Dionewar introuvable : Mady, ancien joueur de la Sonacos, à bord",
+  "lien": "https://senego.com/pirogue-de-dionewar-introuvable-mady-ancien-joueur-de-la-sonacos-a-bord_2036041.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T19:10:19+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Partie de Dionewar le 20 novembre, une pirogue n’a plus donné de nouvelles. Mady, ancien joueur de la Sonacos et de l’ASC Jaaji, figure parmi ses passagers.",
+  "categories": [
+   "Faits Divers",
+   "Sénégal",
+   "Société",
+   "ASC Jaaji",
+   "Dionewar"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpi_0bwuy1.jpg?r=1"
+ },
+ {
+  "id": "f667b9feefec",
+  "titre": "Migration clandestine : 75 morts au large du Maroc, HSF interpelle les autorités",
+  "lien": "https://www.pressafrik.com/Migration-clandestine-75-morts-au-large-du-Maroc-HSF-interpelle-les-autorites_a316274.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-17T19:08:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Soixante-quinze personnes ont péri en mer dans le naufrage d’une embarcation de type zodiac qu... www.pressafrik.com",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99089448-69339580.jpg?v=1797535461"
+ },
+ {
   "id": "29a8944a4fd1",
   "titre": "Pérou : au moins 13 morts dans un important glissement de terrain dans le centre-ouest du pays",
   "lien": "https://www.pressafrik.com/Perou-au-moins-13-morts-dans-un-important-glissement-de-terrain-dans-le-centre-ouest-du-pays_a316273.html",
