@@ -1,5 +1,483 @@
 [
  {
+  "id": "466f24fe7580",
+  "titre": "L’UE condamne TikTok à une amende record de 1,91 milliard d’euros",
+  "lien": "http://fr.africanews.com/2026/12/17/lue-condamne-tiktok-a-une-amende-record-de-191-milliard-deuros/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-17T21:03:52+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Commission européenne a infligé, jeudi 17 décembre, une sanction historique à la plateforme détenue par le groupe chinois ByteDance, accusée de ne pas protéger suffisamment ses utilisateurs, notamment les mineurs, des effets de son interface addictive."
+ },
+ {
+  "id": "c34ffd226939",
+  "titre": "Ce qu'il faut savoir sur la Chambre des Lords, que le Premier ministre britannique veut abolir",
+  "lien": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-17T21:03:43+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Premier ministre britannique Andy Burnham a annoncé jeudi vouloir remplacer la Chambre des lords, chambre haute du Royaume-Uni, par un Sénat élu. Le point d'orgue de plusieurs décennies de réformes. Cinq choses à savoir sur ce corps du Parlement britannique, institué en 1801 dans sa forme…",
+  "categories": [
+   "Europe"
+  ],
+  "image": "https://s.france24.com/media/display/9414c6ae-fa58-11f1-83a8-dda51d11c6f2/w:1024/p:16x9/AP24289479339834.jpg"
+ },
+ {
+  "id": "ed6182fcc1b0",
+  "titre": "Chine–dakar : sy cargo veut révolutionner le transport de colis avec le suivi en direct, la facturation et l’anticipation des paiements",
+  "lien": "https://www.leral.net/Chine-dakar-sy-cargo-veut-revolutionner-le-transport-de-colis-avec-le-suivi-en-direct-la-facturation-et-l-anticipation_a413598.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-17T20:59:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Où se trouve votre colis en Chine ? Dans quel conteneur voyage-t-il ? Quand arrivera-t-il à Dakar...",
+  "categories": [
+   "Actualités"
+  ],
+  "image": "https://www.leral.net/photo/art/default/99090822-69340126.jpg?v=1797541528"
+ },
+ {
+  "id": "2d60855ef108",
+  "titre": "Nommé Dg Sénégal Numérique SA, Ali Ka exprime toute sa gratitude au Chef de l’état et s’engage au service de l’intéret général",
+  "lien": "https://www.rewmi.com/nomme-dg-senegal-numerique-sa-ali-ka-exprime-toute-sa-gratitude-au-chef-de-letat-et-sengage-au-service-de-linteret-general/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-17T20:53:36+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le responsable politique et membre fondateur du parti présidentiel Ali Ka le natif de Thiel ( département de Linguère) a reçu tous les honneurs et les félicitations venant de ses camarades de parti d’ici et d’ailleurs, de sa famille bref de tout le Djoloff suite à sa nomination à l’issue du…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "708575f569c6",
+  "titre": "Éthiopie : 22 femmes enlevées par des hommes armés",
+  "lien": "http://fr.africanews.com/2026/12/17/ethiopie-22-femmes-enlevees-par-des-hommes-armes-reclamant-des-rancons/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-17T20:49:39+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Vingt-deux femmes ont été enlevées mardi dans la zone de Kore, dans le sud de l’Éthiopie, par des hommes armés réclamant des rançons, selon un responsable local ."
+ },
+ {
+  "id": "db6d142d4849",
+  "titre": "Présidentielle gambienne : Adama Barrow déclaré officiellement vainqueur avec 309 774 voix",
+  "lien": "https://lesoleil.sn/actualites/politique/diplomatie/presidentielle-gambienne-adama-barrow-declare-officiellement-vainqueur-avec-309-774-voix/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-17T20:47:31+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le rituel est presque immuable à Election House, le siège de l’Independent electoral commission, dans la commune de Kanifing. Son président, Joseph Colley, les traits tirés par la fatigue, accompagné de ses collaborateurs ainsi que des représentants des candidats, quitte à chaque fois son bureau du…",
+  "categories": [
+   "Diplomatie",
+   "309 774 voix",
+   "Adama Barrow",
+   "déclaré",
+   "officiellement"
+  ]
+ },
+ {
+  "id": "3f8cf78a12c7",
+  "titre": "SAR : Mamadou Abib Diop souligne le rôle de la diaspora dans l’expertise en raffinage",
+  "lien": "https://senego.com/sar-mamadou-abib-diop-souligne-le-role-de-la-diaspora-dans-lexpertise-en-raffinage_2036060.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T20:47:09+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le directeur général de la SAR revient sur la contribution attendue des ingénieurs, chercheurs et techniciens de la diaspora au raffinage au Sénégal.",
+  "categories": [
+   "Économie",
+   "Énergie",
+   "Sénégal",
+   "Diaspora",
+   "ingénieurs"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpdr151o1o.avif?r=1"
+ },
+ {
+  "id": "c88fc7a259e8",
+  "titre": "Baltasar Ebang Engonga, célèbre pour ses sextapes, libéré de prison en Guinée équatoriale",
+  "lien": "https://www.senenews.com/actualites/societe/devenu-celebre-apres-la-fuite-de-ses-sextapes-baltasar-ebang-engonga-est-desormais-libre_609873.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-17T20:47:01+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Baltasar Ebang Engonga, ancien haut fonctionnaire de Guinée équatoriale condamné pour corruption et détournement de fonds publics, connu pour des sextapes diffusées sur les réseaux sociaux, a été libéré de prison mardi, a indiqué son avocat à l'AFP mercredi. L'affaire des fuites de sextapes en…",
+  "categories": [
+   "Afrique - Actualité",
+   "Société",
+   "Baltasar",
+   "Baltasar Ebang Engonga"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/baltasar-ebang-engonga-1200x630.jpg"
+ },
+ {
+  "id": "994966d2ea29",
+  "titre": "Guinée équatoriale : Baltasar, au cœur du scandale des sextapes, libéré de prison",
+  "lien": "https://lesoleil.sn/international/guinee-equatoriale-baltasar-au-coeur-du-scandale-des-sextapes-libere-de-prison/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-17T20:45:16+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Baltasar Ebang Engonga, ancien directeur général de l’Agence nationale d’investigation financière (ANIF) de Guinée équatoriale, a recouvré la liberté mardi. Son avocat, Angel Mba, a confirmé sa sortie de la prison de Black Beach, à Malabo, à l’Agence France-Presse (AFP), sans toutefois apporter de…",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "6ec4a92e12a7",
+  "titre": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
+  "lien": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-17T20:41:06+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La justice ivoirienne a annulé jeudi l'élection du banquier international Tidjane Thiam à la tête du PDCI, le principal parti d'opposition en Côte d'Ivoire, et ordonné la désignation d'un chef par intérim. Un nouveau coup dur pour l'opposition, régulièrement visée par des procédures judiciaires.…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.france24.com/media/display/cf24f298-fa24-11f1-ba8e-93f4f5b28d02/w:1024/p:16x9/AFP-20250215-36XU7GX-v4-HighRes-IcoastPoliticsElection.jpg"
+ },
+ {
+  "id": "3f262702813d",
+  "titre": "Mercato : Sokhna Nogaye Pene Tall quitte l’AS Bambey pour le SL Benfica",
+  "lien": "https://wiwsport.com/2026/12/17/mercato-sokhna-nogaye-pene-tall-quitte-las-bambey-pour-le-sl-benfica/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-17T20:40:26+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Sokhna Nogaye Pene Tall s’est engagée, ce jeudi, avec le SL Benfica pour une durée de quatre ans. À 20 ans, l’internationale sénégalaise débarque de l’AS Bambey. Quelques semaines après Dienaba Sané en provenance des Aigles de la Médina, le SL Benfica s’offre une autre pépite du…",
+  "categories": [
+   "Foot Féminin",
+   "Gaindés Football",
+   "Mercato"
+  ]
+ },
+ {
+  "id": "f244f7050184",
+  "titre": "Prix Olusegun Obasanjo : le scientifique éthiopien Adissu Fekadu Andeta récompensé",
+  "lien": "https://lesoleil.sn/international/prix-olusegun-obasanjo-le-scientifique-ethiopien-adissu-fekadu-andeta-recompense/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-17T20:39:29+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Académie africaine des sciences (Aas) a honoré l’Éthiopien Dr Adissu Fekadu Andeta. Elle lui a décerné le Prix Olusegun Obasanjo pour la découverte scientifique et l’innovation technologique. Il a reçu sa distinction lors de la 16e Assemblée générale de l’institution à Dar Es Salam en Tanzanie.…",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "2f4b0d402d64",
+  "titre": "Lutte contre l’orpaillage clandestin : la gendarmerie frappe dans la forêt de Baytilaye",
+  "lien": "https://senego.com/lutte-contre-lorpaillage-clandestin-la-gendarmerie-frappe-dans-la-foret-de-baytilaye_2036052.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T20:38:57+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La gendarmerie territoriale de Kédougou a mené, ce jeudi 17 décembre 2026, une opération dans la forêt de Baytilaye, ayant permis le démantèlement de deux sites d’exploitation aurifère clandestins. Menée entre 10 h et 16 h, l’intervention a ciblé deux installations distinctes : un site de…",
+  "categories": [
+   "Faits Divers",
+   "gendarmerie",
+   "Orpaillage"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/6b243f2bb34d7_klemaj0tf5.jpeg?r=1"
+ },
+ {
+  "id": "5bcf2d5ba454",
+  "titre": "Marché central de Kaolack : les tabliers dénoncent les menaces d’un opérateur privé",
+  "lien": "https://senego.com/marche-central-de-kaolack-les-tabliers-denoncent-les-menaces-dun-operateur-prive_2036056.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T20:35:31+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une dizaine de marchands tabliers du marché central de Kaolack dénoncent des sommations de départ attribuées à un opérateur privé et sollicitent l’intervention du maire.",
+  "categories": [
+   "Commerce",
+   "Sénégal",
+   "Société",
+   "Commerçants",
+   "Déguerpissement"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp0lbnhpn4.jpg?r=1"
+ },
+ {
+  "id": "f217eac72795",
+  "titre": "Seedy sheriff ceesay, coordonnateur du national people party : « Ce nouveau mandat sera placé sous le signe du développement humain »",
+  "lien": "https://lesoleil.sn/actualites/politique/diplomatie/seedy-sheriff-ceesay-coordonnateur-du-national-people-party-ce-nouveau-mandat-sera-place-sous-le-signe-du-developpement-humain/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-17T20:33:43+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Mandataire du National People Party, le parti présidentiel, auprès de la Commission électorale indépendante, Seedy Sheriff Ceesay en est aussi le coordonnateur. Après la proclamation officielle des résultats, il a indiqué que le nouveau mandat du Président Adama Barrow sera orienté vers le social.…",
+  "categories": [
+   "Diplomatie",
+   "coordonnateur du national people party",
+   "développement humain »",
+   "nouveau mandat",
+   "Seedy sheriff ceesay"
+  ]
+ },
+ {
+  "id": "55ca8cda5340",
+  "titre": "ASECNA : trois grandes priorités déclinées à l’ouverture de la 158e session du Conseil d’administration à Dakar",
+  "lien": "https://www.pressafrik.com/ASECNA-trois-grandes-priorites-declinees-a-l-ouverture-de-la-158e-session-du-Conseil-d-administration-a-Dakar_a316277.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-17T20:33:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La 158e session du Conseil d’administration de l’Agence pour la sécurité de la navigation aérienn... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99090608-69339985.jpg?v=1797543320"
+ },
+ {
+  "id": "1ed8e5cb321c",
+  "titre": "Babacar Guèye Diop du Soleil lauréat de la Bourse d’investigation du CESTI",
+  "lien": "https://lesoleil.sn/medias/babacar-gueye-diop-du-soleil-laureat-de-la-bourse-dinvestigation-du-cesti/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-17T20:30:48+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le journaliste Babacar Guèye Diop, du quotidien national Le Soleil, a remporté la Bourse d’investigation du Centre d’études des sciences et techniques de l’information (CESTI), organisée en partenariat avec l’Ambassade de France au Sénégal. La cérémonie de remise de cette distinction s’est déroulée…",
+  "categories": [
+   "Médias"
+  ]
+ },
+ {
+  "id": "3e649ed691ea",
+  "titre": "Tentative d’acte contre nature : contacté sur TikTok, il lui tend un piège et le livre à la police",
+  "lien": "https://senego.com/tentative-dacte-contre-nature-contacte-sur-tiktok-il-lui-tend-un-piege-et-le-livre-a-la-police_2036051.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T20:29:03+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un jeune homme de 18 ans, identifié sous le nom de M. D. a été déféré au parquet lundi dernier pour harcèlement sexuel et tentative d’actes contre nature. Il a été interpellé par les policiers du commissariat de Biscuiterie-HLM à la suite d’un rendez-vous organisé à Ben Tally. Selon les faits…",
+  "categories": [
+   "Faits Divers"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/20261217-202842-53d5-92782790-64964792.jpg?r=1"
+ },
+ {
+  "id": "271d4293e3fa",
+  "titre": "Kaolack : des tabliers du marché central dénoncent des menaces de déguerpissement et défendent leur gagne-pain",
+  "lien": "https://www.rewmi.com/kaolack-des-tabliers-du-marche-central-denoncent-des-menaces-de-deguerpissement-et-defendent-leur-gagne-pain/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-17T20:29:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les marchands tabliers du marché central de Kaolack sont sortis de leur silence pour s’opposer à un projet de déguerpissement annoncé. ​Une dizaine d’entre eux se retrouvent dans une situation précaire, confrontés à des sommations de quitter un espace qu’ils occupent depuis des années avec…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "5fb1306588e8",
+  "titre": "Drame au large du Maroc : 75 personnes périssent dans un naufrage, un ressortissant de Kayar parmi les victimes",
+  "lien": "https://www.rewmi.com/drame-au-large-du-maroc-75-personnes-perissent-dans-un-naufrage-un-ressortissant-de-kayar-parmi-les-victimes/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-17T20:26:30+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un nouveau drame endeuille les candidats à l’émigration irrégulière. Selon Horizon sans frontières (HSF), 75 personnes ont péri dans le naufrage d’un zodiac qui avait quitté Agadir, au Maroc, le 5 décembre dernier, pour rejoindre l’Espagne. D’après les informations communiquées par l’ONG dirigée…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "2f1ebe84dc81",
+  "titre": "Ligue 1 : les sanctions du gendarme financier contre l'OM et l'OL sont tombées",
+  "lien": "https://www.france24.com/fr/sports/20261217-ligue-1-sanctions-gendarme-financier-dncg-contre-om-ol-sont-tomb%C3%A9es",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-17T20:25:26+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La DNCG, gendarme financier du football français, a statué sur le sort des deux Olympiques, tous les deux fortement endettés. Lyon écope d'un encadrement de sa masse salariale et d'une interdiction de recrutement. L'OM perd quant à lui un point ferme, mais sera autorisé à recruter lors du mercato…",
+  "categories": [
+   "Sports"
+  ],
+  "image": "https://s.france24.com/media/display/609b36aa-fa53-11f1-b22d-216aed18483f/w:1024/p:16x9/AFP-20261213-E2EH6T2-v1-HighRes-FblFraLigue1LyonMarseille.jpg"
+ },
+ {
+  "id": "aa7bfe27d893",
+  "titre": "Réinsertion par l’entrepreneuriat : La DER et la justice sénégalaise parient sur l’entreprise pour freiner la récidive",
+  "lien": "https://kewoulo.info/reinsertion-par-lentrepreneuriat-la-der-et-la-justice-senegalaise-parient-sur-lentreprise-pour-freiner-la-recidive/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-17T20:24:49+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Né d’une alliance entre l’Union des magistrats sénégalais (UMS) et la Délégation générale à l’entrepreneuriat rapide des femmes et des jeunes (DER/FJ), le projet Juste DER passe aux…",
+  "categories": [
+   "A LA UNE",
+   "Featured",
+   "Société"
+  ]
+ },
+ {
+  "id": "62c434dba3a8",
+  "titre": "Thiès : Le maire Babacar Diop annonce le retrait du lion au sommet du nouveau monument de la Place de France",
+  "lien": "https://kewoulo.info/thies-le-maire-babacar-diop-annonce-le-retrait-du-lion-au-sommet-du-nouveau-monument-de-la-place-de-france/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-17T20:16:05+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Thiès : Le maire Babacar Diop annonce le retrait du lion au sommet du nouveau monument de la Place de France",
+  "categories": [
+   "A LA UNE",
+   "Société",
+   "Babacar Diop",
+   "Place de France",
+   "Thiès"
+  ]
+ },
+ {
+  "id": "5d524c34e619",
+  "titre": "RSE portuaire : Le Port autonome de Dakar enclenche la transformation des nuisances en leviers de développement",
+  "lien": "https://www.dakaractu.com/RSE-portuaire-Le-Port-autonome-de-Dakar-enclenche-la-transformation-des-nuisances-en-leviers-de-developpement_a279343.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-17T20:12:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Port autonome de Dakar (PAD) veut faire de la responsabilité sociétale des entreprises (RSE) un levier de développement des territoires qui abritent ses infrastructures. Du 15 au 17 décembre 2026, sa Fondation a réuni les acteurs de l’écosystème portuaire et les autorités locales des Zones…",
+  "categories": [
+   "Télévision"
+  ]
+ },
+ {
+  "id": "e5bb07466983",
+  "titre": "À Djinaky, une mine neutralisée après trois jours de déminage dans quatre villages",
+  "lien": "https://senego.com/a-djinaky-une-mine-neutralisee-apres-trois-jours-de-deminage-dans-quatre-villages_2036050.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-17T20:11:33+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Djinaky, les opérations de déminage concernent Ebinako, Bélaye, Kateumteum et Mongone. Une mine a été neutralisée après trois jours d’intervention.",
+  "categories": [
+   "Bignona",
+   "Sénégal",
+   "Société",
+   "Casamance",
+   "déminage"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpa6myojgg.jpg?r=1"
+ },
+ {
+  "id": "cd85e6f4777e",
+  "titre": "Concorde Gaye, dit Samba Abidjan : le destin exceptionnel d’un fils de Kaédi qui a marqué la musique africaine (Par Douks La Panthère)",
+  "lien": "https://kewoulo.info/concorde-gaye-dit-samba-abidjan-le-destin-exceptionnel-dun-fils-de-kaedi-qui-a-marque-la-musique-africaine-par-douks-la-panthere/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-17T20:10:47+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Concorde Gaye, dit Samba Abidjan : le destin exceptionnel d’un fils de Kaédi qui a marqué la musique africaine (Par Douks La Panthère)",
+  "categories": [
+   "A LA UNE",
+   "Contribution",
+   "Société",
+   "Concorde Gaye",
+   "Douks La Panthère"
+  ]
+ },
+ {
+  "id": "909f19c8c9f3",
+  "titre": "Sécurité de proximité: 88 agents certifiés dans trois métiers",
+  "lien": "https://www.dakaractu.com/Securite-de-proximite-88-agents-certifies-dans-trois-metiers_a279342.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-17T20:10:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Agence d’assistance à la Sécurité de Proximité (ASP) a procédé, le mercredi 16 décembre 2026, à la remise d’attestations à 88 de ses agents formés aux métiers de la sécurité. La cérémonie, organisée avec les établissements de formation dans le cadre du programme « Un Asp, un métier », s’est tenue…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99090337-69339894.jpg?v=1797538311"
+ },
+ {
   "id": "0ceef327d53f",
   "titre": "Rapatriement des Sénégalais en détresse : l’État assure que les opérations ont démarré",
   "lien": "https://www.leral.net/Rapatriement-des-Senegalais-en-detresse-l-Etat-assure-que-les-operations-ont-demarre_a413582.html",
