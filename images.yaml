@@ -305,3 +305,11 @@ images:
     type: photo
     credit: "Illustration : AskanInfo"
     actif: true
+  - mots_cles:
+      - FMI
+      - Fonds monétaire international
+    image: /static/images/auto-2026-12-11-fmi-programme-senegal-conditions-budget-2027.jpg
+    type: photo
+    credit: "Photo : International Monetary Fund, Public domain, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg
+    actif: true
