@@ -14,6 +14,7 @@
   </div>{% endif %}
   <p class="meta">Par {{ c.auteur }} · {{ c.date_fr }}</p>
   <div class="corps">{{ c.html|safe }}</div>
+  {% if goatcounter %}<p class="jaime-zone"><button type="button" class="jaime" data-jaime="{{ c.slug }}" data-gc="{{ goatcounter }}" aria-pressed="false"><span class="coeur" aria-hidden="true">♡</span> <span class="jaime-texte">J'aime</span> <span class="jaime-nombre" hidden></span></button></p>{% endif %}
   {% set titre_partage = c.titre %}{% set url_partage = url_page %}{% include "_partage.html" %}
   {% set fermable = False %}{% include "_suivre.html" %}
   {% if c.sources %}

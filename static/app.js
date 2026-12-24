@@ -202,3 +202,39 @@ document.addEventListener("click", async (e) => {
     b.textContent = err && err.name === "NotAllowedError" ? "Toucher à nouveau pour partager" : "Partager";
   }
 });
+
+// Bouton « J'aime » des articles : un clic par appareil, compté comme un événement
+// GoatCounter (sans cookie). Le total s'affiche si le compteur public est activé.
+function nombreJaime(b, n) {
+  const zone = b.querySelector(".jaime-nombre");
+  if (!zone || !(n > 0)) return;
+  zone.textContent = "· " + n;
+  zone.hidden = false;
+}
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("[data-jaime]").forEach((b) => {
+    const cle = "askaninfo-jaime-" + b.dataset.jaime;
+    if (lire(cle)) {
+      b.setAttribute("aria-pressed", "true");
+      b.querySelector(".coeur").textContent = "♥";
+    }
+    const chemin = encodeURIComponent("jaime-" + b.dataset.jaime);
+    fetch("https://" + b.dataset.gc + ".goatcounter.com/counter/" + chemin + ".json")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        const n = d ? parseInt(String(d.count || "0").replace(/\D/g, ""), 10) : 0;
+        b.dataset.nombre = String(n);
+        nombreJaime(b, n);
+      })
+      .catch(() => {});
+  });
+});
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-jaime]");
+  if (!b || b.getAttribute("aria-pressed") === "true") return;
+  ecrire("askaninfo-jaime-" + b.dataset.jaime, "1");
+  b.setAttribute("aria-pressed", "true");
+  b.querySelector(".coeur").textContent = "♥";
+  nombreJaime(b, (parseInt(b.dataset.nombre || "0", 10) || 0) + 1);
+  evenement("jaime-" + b.dataset.jaime);
+});

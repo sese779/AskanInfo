@@ -123,3 +123,11 @@ main { padding: 24px 16px 48px; }
 .ecouter-titre { margin: 0 0 6px; font: 700 .9rem system-ui, sans-serif; }
 .ecouter audio { width: 100%; }
 .ecouter-note { margin: 4px 0 0; font: .75rem system-ui, sans-serif; color: var(--doux); }
+
+/* Bouton « J'aime » sous les articles (compté dans GoatCounter, sans cookie) */
+.jaime-zone { margin: 20px 0 0; }
+.jaime { display: inline-flex; align-items: center; gap: 6px; background: var(--carte); color: inherit; border: 1px solid var(--bord); border-radius: 999px; padding: 8px 16px; font: 700 1rem system-ui, sans-serif; cursor: pointer; }
+.jaime:hover { border-color: #e31b23; }
+.jaime .coeur { color: #e31b23; font-size: 1.2rem; line-height: 1; }
+.jaime[aria-pressed="true"] { background: #fdecec; border-color: #e31b23; color: #a3121a; cursor: default; }
+.jaime-nombre { font-weight: 400; opacity: .8; }
