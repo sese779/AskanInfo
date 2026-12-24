@@ -1,5 +1,26 @@
 [
  {
+  "id": "edc2e75a828d",
+  "titre": "Découvrez les Unes des journaux sénégalais du jeudi 24 décembre 2026",
+  "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-jeudi-24-decembre-2026_2038067.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-24T02:56:27+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un seul sujet écrase les Unes de ce jeudi, veille de Noël : l’OFNAC qui s’autosaisit après les révélations d’Ousmane Sonko sur une tentative de corruption de 200 millions FCFA par mois à la Primature. Tous les journaux sont sur l’affaire. En sport, Sadio Mané offre la Supercoupe d’Arabie Saoudite à…",
+  "categories": [
+   "Actualités",
+   "Revue de presse",
+   "Sénégal",
+   "jeudi 24 décembre 2026",
+   "revue de presse sénégalaise"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-24-at-02.32.04.jpeg?r=1"
+ },
+ {
   "id": "efac4f1152a6",
   "titre": "Creator Conférence 2026 : Plus de 150 créateurs de contenu réunis par MAGGI autour du thème « Du savoir-faire au faire savoir »",
   "lien": "https://www.dakaractu.com/Creator-Conference-2026-Plus-de-150-createurs-de-contenu-reunis-par-MAGGI-autour-du-theme-Du-savoir-faire-au-faire_a279617.html",
@@ -371,6 +392,23 @@
    "Afrique"
   ],
   "image": "https://s.rfi.fr/media/display/c3719fa6-dcf0-11f1-8f55-f71d22e7fea9/w:1024/p:16x9/kinshasa-1.png"
+ },
+ {
+  "id": "564cdb2a6c94",
+  "titre": "JOJ Dakar 2026 : les collaborateurs du COJOJ descendent dans la rue et réclament leurs arriérés de salaires",
+  "lien": "https://www.pressafrik.com/JOJ-Dakar-2026-les-collaborateurs-du-COJOJ-descendent-dans-la-rue-et-reclament-leurs-arrieres-de-salaires_a316608.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-23T23:47:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les collaborateurs du Comité d'organisation des Jeux olympiques de la jeunesse (COJOJ Dakar 2026... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99159079-69423805.jpg?v=1798079256"
  },
  {
   "id": "f22079142954",
@@ -77701,36 +77739,5 @@
    "Afrique"
   ],
   "image": "https://s.rfi.fr/media/display/05521274-e57b-11ec-808b-005056bfb2b6/w:1024/p:16x9/source-ga6dfb2f5e_1920.jpg"
- },
- {
-  "id": "c65ad40cd553",
-  "titre": "Le souvenir douloureux de la crise économique de 2001 hante l’Argentine de Javier Milei",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/17/le-souvenir-douloureux-de-la-crise-economique-de-2001-hante-l-argentine-de-javier-milei_6822424_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-17T02:30:03+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un quart de siècle après sa plus grave crise économique, le pays semble vivre une situation similaire, conséquence des politiques libérales mises en place par l’actuel président. Mais la perspective d’une insurrection paraît improbable.",
-  "image": "https://img.lemde.fr/2026/11/25/87/0/4963/2481/644/322/60/0/50fa3f8_ftp-1-qclq8tn0iuih-2026-11-25t013854z-620976318-rc2kuoa2hhj4-rtrmadp-3-argentina-economy.JPG"
- },
- {
-  "id": "a0c07bab7b7e",
-  "titre": "Nominations : Diomaye Faye fait revenir d’anciens responsables du régime de Macky Sall",
-  "lien": "https://www.pressafrik.com/Nominations-Diomaye-Faye-fait-revenir-d-anciens-responsables-du-regime-de-Macky-Sall_a316226.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-17T02:14:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président de la République, Bassirou Diomaye Faye, a procédé à la nomination de deux ancien... www.pressafrik.com",
-  "categories": [
-   "Politique"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99083940-69331709.jpg?v=1797474273"
  }
 ]
