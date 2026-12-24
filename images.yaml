@@ -305,6 +305,16 @@ images:
     type: photo
     credit: "Illustration : AskanInfo"
     actif: true
+  # Banque mondiale et BAD avant le FMI : leurs articles citent souvent le FMI ;
+  # illustration neutre en attendant une photo libre de leur siège
+  - mots_cles:
+      - Banque mondiale
+      - BAD
+      - Banque africaine de développement
+    image: /static/images/rubrique-economie.jpg
+    type: photo
+    credit: "Illustration : AskanInfo"
+    actif: true
   - mots_cles:
       - FMI
       - Fonds monétaire international
