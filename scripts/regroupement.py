@@ -128,6 +128,13 @@ def _phrase(texte):
     return re.sub(r"[^a-z0-9]+", " ", normaliser(str(texte))).strip()
 
 
+# mots trop courants pour choisir une photo seuls : ils figurent dans la plupart des titres
+TROP_LARGES = {"senegal", "senegalais", "senegalaise", "senegalaises", "dakar", "afrique",
+               "africain", "africaine", "etat", "gouvernement", "president", "presidente",
+               "ministre", "pays", "national", "nationale", "monde", "sport", "politique",
+               "economie", "societe", "culture", "actualite", "diaspora"}
+
+
 def lire_images(racine):
     """images.yaml -> liste de règles valides {mots, tous, secours, image, type, credit}.
     mots_cles : un seul suffit, cherché dans le titre ;
@@ -147,6 +154,11 @@ def lire_images(racine):
             v = [m for c in v for m in re.split(r"[,+;]", str(c))]
             listes.append([_phrase(c) for c in v if _phrase(c)])
         cles, tous = listes
+        larges = [c for c in cles if c in TROP_LARGES]
+        if larges:
+            # un mot comme « Sénégal » mettrait cette photo sur presque tous les articles
+            print(f"  ! images.yaml : mot-clé trop général ignoré ({', '.join(larges)}) pour {r.get('image')}")
+            cles = [c for c in cles if c not in TROP_LARGES]
         secours = str(r.get("secours_rubrique") or "").strip()
         img = illustration(racine, r.get("image"), r.get("credit"), r.get("type"))
         if not (img and (cles or tous or secours)):

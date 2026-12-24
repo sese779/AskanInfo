@@ -161,7 +161,7 @@ images:
     source: https://upload.wikimedia.org/wikipedia/commons/7/7a/Sadio_Mane_2023_Al_Nassr_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
     actif: true
   - mots_cles:
-      - "FSF, Sénégal "
+      - FSF
       - Fédération sénégalaise de football
     image: /static/images/IMG_5939.jpeg
     type: photo
@@ -304,4 +304,22 @@ images:
     image: /static/images/rubrique-actualite.jpg
     type: photo
     credit: "Illustration : AskanInfo"
+    actif: true
+  # Banque mondiale et BAD avant le FMI : leurs articles citent souvent le FMI ;
+  # illustration neutre en attendant une photo libre de leur siège
+  - mots_cles:
+      - Banque mondiale
+      - BAD
+      - Banque africaine de développement
+    image: /static/images/rubrique-economie.jpg
+    type: photo
+    credit: "Illustration : AskanInfo"
+    actif: true
+  - mots_cles:
+      - FMI
+      - Fonds monétaire international
+    image: /static/images/auto-2026-12-11-fmi-programme-senegal-conditions-budget-2027.jpg
+    type: photo
+    credit: "Photo : International Monetary Fund, Public domain, via Wikimedia Commons"
+    source: https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg
     actif: true
