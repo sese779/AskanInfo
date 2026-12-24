@@ -1,5 +1,18 @@
 [
  {
+  "id": "5eb21fc3a90a",
+  "titre": "Pétrole, Ebola, Trump : les compagnies aériennes africaines à l’épreuve des crises",
+  "lien": "https://www.jeuneafrique.com/1869354/economie-entreprises/petrole-ebola-trump-les-compagnies-aeriennes-africaines-a-lepreuve-des-crises/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-24T16:44:35+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En 2026, la situation géopolitique, l’épidémie d’Ebola et les restrictions migratoires ont contraint les transporteurs aériens à revoir leurs plans de vol. Analyse d’une redistribution des flux qui fragilise la rentabilité des compagnies."
+ },
+ {
   "id": "967f803af010",
   "titre": "Macron dit avoir demandé au président iranien de faire cesser les « actions hostiles » contre la France",
   "lien": "https://www.dakaractu.com/Macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-France_a279647.html",
@@ -1810,6 +1823,22 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Un accident impliquant un bus du BRT et un jeune conducteur de moto Liberty a provoqué de vives tensions au croisement 22 des Parcelles Assainies. Alors qu’il traversait l’allée réservée au BRT en empruntant le passage piéton, le motard a été heurté par le bus qui arrivait à son arrêt. Le…",
+  "categories": [
+   "Actu"
+  ]
+ },
+ {
+  "id": "2924c3dba8db",
+  "titre": "Parcelles Assainies : un accident entre le BRT et un motard dégénère, le bus dérape",
+  "lien": "https://www.dakaractu.com/Parcelles-Assainies-un-accident-entre-le-BRT-et-un-motard-degenere-le-bus-derape_a279637.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-24T13:16:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un accident impliquant un bus du BRT et un jeune conducteur d’une moto de marque Liberty s’est produit au croisement 22 des Parcelles Assainies. Alors qu’il traversait l’allée réservée au BRT en empruntant le passage piéton, le motocycliste a été heurté par le bus qui arrivait à son arrêt. Un…",
   "categories": [
    "Actu"
   ]
@@ -76884,42 +76913,5 @@
   "secondaire": false,
   "extrait": "Le président américain a refusé, mercredi soir, de promulguer une loi adoptée à la quasi-unanimité par le Congrès, qui visait à contraindre le ministère de la justice à divulguer davantage de documents.",
   "image": "https://img.lemde.fr/2026/12/16/266/0/3196/1598/644/322/60/0/1888c5a_ftp-1-tu1qkcmiar1y-4be7924507874d719997c3836f2902c5-0-ace3151212104a048950f5bcc854bcef.jpg"
- },
- {
-  "id": "e4b77c0a0764",
-  "titre": "Justice : deux camps pénaux et deux palais de justice annoncés à Mbour, Louga et Mbacké",
-  "lien": "https://www.dakaractu.com/Justice-deux-camps-penaux-et-deux-palais-de-justice-annonces-a-Mbour-Louga-et-Mbacke_a279332.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-17T15:46:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le ministère de la Justice annonce des cérémonies de pose de première pierre les 22 et 24 décembre 2026. Deux camps pénaux et deux palais de justice sont prévus dans trois villes. Le ministère de la Justice et celui des Infrastructures ont annoncé, jeudi 17 décembre, les cérémonies de pose de la…",
-  "categories": [
-   "Texto"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99088404-69338187.jpg?v=1797522853"
- },
- {
-  "id": "757bbba84e26",
-  "titre": "Incendie à la FIDAK 2026 : 41 stands partis en fumée, les exposants face à de grosses pertes (vidéo)",
-  "lien": "https://www.senenews.com/actualites/incendie-a-la-fidak-2026-41-stands-partis-en-fumee-les-exposants-face-a-de-grosses-pertes-video_609862.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-17T15:45:56+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un violent incendie s'est déclaré ce jeudi 17 décembre 2026, aux environs de 10 heures, au Pavillon Vert du Centre international du commerce extérieur du Sénégal (CICES), où se tient la 34ᵉ édition de la Foire internationale de Dakar (FIDAK). Le sinistre a causé d'importants dégâts matériels : 41…",
-  "categories": [
-   "Sénégal - Actualités",
-   "SeneNews TV",
-   "Société",
-   "FIDAK"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/99086756-69336156-1200x630.jpg"
  }
 ]
