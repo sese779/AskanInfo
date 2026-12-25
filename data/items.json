@@ -1,5 +1,419 @@
 [
  {
+  "id": "5ac0eb894eeb",
+  "titre": "Côte d’Ivoire : La réforme du Code électoral contestée par plusieurs partis de l’opposition",
+  "lien": "https://www.seneweb.com/fr/news/Afrique/cote-divoire-la-reforme-du-code-electoral-contestee-par-plusieurs-partis-de-lopposition_n_999007433.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-25T22:04:19+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le projet de réforme du Code électoral suscite des réactions au sein de l’opposition ivoirienne.",
+  "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2ee862df495_hgJV9Jqr2W.jpg"
+ },
+ {
+  "id": "d102fea75018",
+  "titre": "Mame Ndiaye Savon ou l'intelligence algorithmique d'une femme que l'école n'a pas formée",
+  "lien": "https://www.igfm.sn/mame-ndiaye-savon-ou-l-intelligence-algorithmique-d-une-femme-que-l-ecole-n-a-pas-formee",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-25T22:02:03+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "51bd22b93f8c",
+  "titre": "Nigeria : 19 morts dans une bousculade provoquée par des rumeurs de distribution gratuite de riz à Noël",
+  "lien": "https://www.pressafrik.com/Nigeria-19-morts-dans-une-bousculade-provoquee-par-des-rumeurs-de-distribution-gratuite-de-riz-a-Noel_a316690.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-25T22:01:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au moins 19 personnes ont été tuées et 12 autres blessées dans une bousculade survenue le jour d... www.pressafrik.com",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99171513-69434826.jpg?v=1798236237"
+ },
+ {
+  "id": "fcdd8bd5a81d",
+  "titre": "Escroquerie en ligne : une femme conduite au parquet, 11 victimes et plus de 6 millions",
+  "lien": "https://senego.com/escroquerie-en-ligne-une-femme-conduite-au-parquet-11-victimes-et-plus-de-6-millions_2038767.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T21:57:19+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La DSC a interpellé une femme soupçonnée d’escroquerie en ligne, après des plaintes liées à des ventes non livrées. Onze victimes évoquent un préjudice supérieur à 6 millions de F Cfa.",
+  "categories": [
+   "Faits Divers",
+   "Justice",
+   "Sénégal",
+   "Société",
+   "Cybercriminalité"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "e7af889f88eb",
+  "titre": "Pape Malick Ndour estime que l’accord avec le FMI ne garantit pas la relance",
+  "lien": "https://senego.com/pape-malick-ndour-estime-que-laccord-avec-le-fmi-ne-garantit-pas-la-relance_2038766.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T21:57:15+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après l’approbation du programme entre le Sénégal et le FMI, l’ancien ministre Pape Malick Ndour estime que la relance dépendra aussi de l’investissement public.",
+  "categories": [
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "Dette publique",
+   "FMI"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpkk8qhaxr.jpg?r=1"
+ },
+ {
+  "id": "60ce04eeddc3",
+  "titre": "Mbagnick Diop plaide pour un pacte national de relance en huit priorités",
+  "lien": "https://senego.com/mbagnick-diop-plaide-pour-un-pacte-national-de-relance-en-huit-priorites_2038764.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T21:57:07+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après une année difficile pour les entreprises, Mbagnick Diop propose un pacte en huit priorités, dont le financement des PME, le contenu local et l’emploi des jeunes.",
+  "categories": [
+   "Économie",
+   "Sénégal",
+   "emploi des jeunes",
+   "Mbagnick Diop",
+   "MEDS"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpwxpl6rd0.jpg?r=1"
+ },
+ {
+  "id": "fc9b100acd7b",
+  "titre": "ONU : la nouvelle responsable par intérim Catherine Pollard s’engage à exercer ses fonctions dans l’impartialité et l’intégrité",
+  "lien": "https://www.igfm.sn/onu-la-nouvelle-responsable-par-interim-catherine-pollard-s-engage-a-exercer-ses-fonctions-dans-l-impartialite-et-l-integrite",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-25T21:54:06+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "424fd79c652c",
+  "titre": "Ibrahima Dione : duel inattendu entre le Barça et un géant brésilien pour la pépite du Sénégal U17",
+  "lien": "https://www.afrik-foot.com/ibrahima-dione-duel-inattendu-entre-le-barca-et-un-geant-bresilien-pour-la-pepite-du-senegal-u17",
+  "source": "Afrik-Foot",
+  "site_source": "https://www.afrik-foot.com",
+  "date": "2026-12-25T21:53:34+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Révélation du dernier Mondial U17, Ibrahima Dione était déjà suivi de près par le FC Barcelone. Mais un prétendant inattendu aurait transmis une offre pour l’attaquant sénégalais. L’avenir d’Ibrahima Dione pourrait se jouer bien au-delà de l’Europe. Depuis le Mondial U17 au Qatar, les marques…",
+  "categories": [
+   "News",
+   "FC Barcelone",
+   "Sénégal"
+  ],
+  "image": "https://www.afrik-foot.com/thumbor/OEoLpRElJQdA7--oQvtNxifiJHM=/1200x800/smart/filters:format(webp)/https%3A%2F%2Fmedia.afrik-foot.com%2Fmain%2F2026%2F12%2Fibrahima-dione.jpg"
+ },
+ {
+  "id": "8e8e8b478cf7",
+  "titre": "Le FDR dénonce un « trophée » illusoire, s’inquiète de l’ajustement budgétaire et pose six exigences de transparence",
+  "lien": "https://www.igfm.sn/le-fdr-denonce-un-trophee-illusoire-s-inquiete-de-l-ajustement-budgetaire-et-pose-six-exigences-de-transparence",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-25T21:51:06+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "3422bf4e77e5",
+  "titre": "Relance économique : Le Meds plaide pour un pacte de confiance avec le secteur privé",
+  "lien": "https://www.rewmi.com/relance-economique-le-meds-plaide-pour-un-pacte-de-confiance-avec-le-secteur-prive/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-25T21:50:17+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après une année 2026 difficile, marquée par les tensions de trésorerie, les retards de paiement de l’État et les difficultés d’accès au financement, le président du Mouvement des entreprises du Sénégal (Meds), Mbagnick Diop, appelle à un changement de cap. Il préconise un pacte national entre…",
+  "categories": [
+   "Actualité",
+   "LI CI REWMI"
+  ]
+ },
+ {
+  "id": "5bee6ca61a30",
+  "titre": "ADABASS – ASKAN WI (Clip officiel)",
+  "lien": "https://senego.com/adabass-askan-wi-clip-officiel_2038756.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T21:46:01+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le chanteur sénégalais Adama Loucard, alias Adabass, lance sa carrière musicale avec « ASKAN WI ». Pour ce premier single, l’artiste mise sur un registre engagé afin d’interpeller l’opinion sur les préoccupations sociales et les défis auxquels le Sénégal fait face.",
+  "categories": [
+   "Actualités",
+   "People",
+   "Sénégal",
+   "Adabass",
+   "Askan Wi"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/adabass1-1.jpg?r=1"
+ },
+ {
+  "id": "b4c2e1856151",
+  "titre": "District sanitaire de Podor- Les deux premières césariennes réalisées avec succès au nouveau bloc opératoire",
+  "lien": "https://www.igfm.sn/district-sanitaire-de-podor-les-deux-premieres-cesariennes-realisees-avec-succes-au-nouveau-bloc-operatoire",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-25T21:44:08+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "1b3f5a20b37d",
+  "titre": "Contrebande de volaille : près de 350 cartons de cuisses de poulet saisis au large de Dakar",
+  "lien": "https://www.pressafrik.com/Contrebande-de-volaille-pres-de-350-cartons-de-cuisses-de-poulet-saisis-au-large-de-Dakar_a316689.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-25T21:44:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Marine nationale a intercepté, ce vendredi 25 décembre 2026, au large de Dakar, une pirogu... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99171430-69434753.jpg?v=1798235279"
+ },
+ {
+  "id": "489e145f0b21",
+  "titre": "À Taïba Niassène, Aliou Gory Diouf insiste sur le rôle des guides religieux",
+  "lien": "https://senego.com/a-taiba-niassene-aliou-gory-diouf-insiste-sur-le-role-des-guides-religieux_2038760.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T21:43:29+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au Gamou de Taïba Niassène, le ministre Aliou Gory Diouf a salué le rôle des autorités religieuses et cité l’initiative Tolou Baye comme levier de développement.",
+  "categories": [
+   "Environnement",
+   "Religion",
+   "Sénégal",
+   "Aliou Gory Diouf",
+   "Cheikh Mouhamadou Mahi Niass"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpp7u6lqdk.avif?r=1"
+ },
+ {
+  "id": "887cc1039699",
+  "titre": "Cheikh Oumar Sy sur l’affaire Ousmane Sonko : « Pourquoi nous avons saisi l’OFNAC »",
+  "lien": "https://www.senenews.com/actualites/cheikh-oumar-sy-sur-laffaire-ousmane-sonko-pourquoi-nous-avons-saisi-lofnac_610605.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-25T21:43:21+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cheikh Oumar Sy veut des réponses. Après la sortie d’Ousmane Sonko sur une présumée tentative de corruption portant sur 200 millions de francs CFA par mois, il a saisi, avec Théodore Chérif Monteil, l’Office national de lutte contre la fraude et la corruption (Ofnac), qui a finalement décidé de…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "CHEIKH OUMAR SY"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/80442412-58062099-1200x630.jpg"
+ },
+ {
+  "id": "94f3f2ba66c8",
+  "titre": "Baye Niass : 125 ans après sa naissance, l’étoile de la Fayda continue de briller dans le monde",
+  "lien": "https://senego.com/baye-niass-125-ans-apres-sa-naissance-letoile-de-la-fayda-continue-de-briller-dans-le-monde_2038754.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T21:31:21+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Ce vendredi 25 décembre, la communauté niassène et les fidèles musulmans convergent vers Taïba Niassène, dans la région de Kaolack, pour commémorer la naissance de Cheikh Al Islam El Hadj Ibrahima Niass, plus connu sous le nom de Baye Niass. Érudit, guide spirituel et figure majeure de la…",
+  "categories": [
+   "Actualités",
+   "Religion",
+   "Sénégal",
+   "Anniversaire",
+   "Baye Niasse"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2019/03/baye-niass.png?r=1"
+ },
+ {
+  "id": "aa037452c078",
+  "titre": "Escroquerie en ligne : une femme interpellée pour avoir soutiré plus de 6 millions de F Cfa à 11 victimes",
+  "lien": "https://actusen.sn/escroquerie-en-ligne-une-femme-interpellee-pour-avoir-soutire-plus-de-6-millions-de-f-cfa-a-11-victimes/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-25T21:23:51+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Division spéciale de lutte contre la cybercriminalité (DSC) a procédé, le 22 décembre 2026, à l’interpellation et à la conduite au parquet d’une personne soupçonnée d’escroquerie en ligne. Faisant suite à plusieurs plaintes déposées auprès de la DSC, indique la police, une enquête a été ouverte…",
+  "categories": [
+   "News",
+   "UNE"
+  ]
+ },
+ {
+  "id": "70e344adc281",
+  "titre": "Au large de Dakar : la Marine nationale intercepte une pirogue transportant près de 350 cartons de cuisses de poulet",
+  "lien": "https://www.dakaractu.com/Au-large-de-Dakar-la-Marine-nationale-intercepte-une-pirogue-transportant-pres-de-350-cartons-de-cuisses-de-poulet_a279683.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-25T21:22:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Marine nationale sénégalaise a annoncé l’interception, ce vendredi 25 décembre 2026, au large de Dakar, d’une pirogue chargée de près de 350 cartons de cuisses de poulet. L’opération s’inscrit dans le cadre de la lutte contre les trafics illicites, selon la Marine nationale. La cargaison saisie…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99171373-69434719.jpg?v=1798233820"
+ },
+ {
+  "id": "d45c1bcc4b55",
+  "titre": "Escroquerie en ligne : une suspecte déférée, 11 victimes et plus de 6 millions de FCFA de préjudice",
+  "lien": "https://www.dakaractu.com/Escroquerie-en-ligne-une-suspecte-deferee-11-victimes-et-plus-de-6-millions-de-FCFA-de-prejudice_a279682.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-25T21:18:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Division spéciale de lutte contre la cybercriminalité (DSC) a interpellé et conduit au parquet, le 22 décembre 2026, une femme soupçonnée d’escroquerie en ligne. Selon la Police nationale, onze victimes ont été identifiées, pour un préjudice estimé à plus de 6 millions de francs CFA. À la suite…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99171340-69434708.jpg?v=1798233572"
+ },
+ {
+  "id": "83af9c733496",
+  "titre": "Lutte contre les trafics illicites : la Marine nationale intercepte une pirogue transportant près de 350 cartons de cuisses de poulet",
+  "lien": "https://actusen.sn/lutte-contre-les-trafics-illicites-la-marine-nationale-intercepte-une-pirogue-transportant-pres-de-350-cartons-de-cuisses-de-poulet/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-25T21:12:17+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Marine nationale a intercepté, ce vendredi 25 décembre 2026, au large de Dakar, une pirogue transportant près de 350 cartons de cuisses de poulet. Selon la Marine national, la cargaison saisie a été remise aux services des Douanes. Actusen.sn L’article Lutte contre les trafics illicites : la…",
+  "categories": [
+   "A LA UNE",
+   "News",
+   "Société"
+  ]
+ },
+ {
+  "id": "6c0bb1fb5191",
+  "titre": "Escroquerie en ligne : plus de 6 millions de FCFA soutirés à 11 victimes",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/escroquerie-en-ligne-plus-de-6-millions-de-fcfa-soutires-a-11-victimes/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-25T21:10:22+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une personne soupçonnée d’avoir escroqué onze acheteurs à travers de fausses annonces de vente de bijoux en or et de meubles sur les réseaux sociaux a été déférée au parquet. Le préjudice financier est estimé à plus de 6 millions de FCFA, selon la Police nationale. La Division spéciale de lutte…",
+  "categories": [
+   "Société / Fait divers"
+  ]
+ },
+ {
+  "id": "7ac05af1e678",
+  "titre": "Direct Sorano : \"Gouddi Salatou Allah Naby\" - Hommage à Mohamed Abdallah Thiam \"Sopey Naby\" (PSL)",
+  "lien": "https://www.seneweb.com/fr/news/EN%20DIRECT/direct-sorano-gouddi-salatou-allah-naby-hommage-a-mohamed-abdallah-thiam-sopey-naby-psl_n_999007432.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-25T21:09:48+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Direct Sorano : \"Gouddi Salatou Allah Naby\" - Hommage à Mohamed Abdallah Thiam \"Sopey Naby\" (PSL)",
+  "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2edbefca153_pzYl8VqahL.jpg"
+ },
+ {
+  "id": "5cb6c6beab19",
+  "titre": "Mbayang Diop, Horizon Sans Frontières lance une mobilisation de 72 heures pour obtenir sa grâce",
+  "lien": "https://www.seneplus.com/article/mbayang-diop-horizon-sans-frontieres-lance-une-mobilisation-de-72-heures-pour-obtenir-sa",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-25T21:08:19+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Mbayang Diop, Horizon Sans Frontières lance une mobilisation de 72 heures pour obtenir sa grâce Alioune Diatta Fri, 12/25/2026 - 21:08"
+ },
+ {
+  "id": "058cc871c7a6",
+  "titre": "Marine, 350 cartons de cuisses de poulet saisis au large de Dakar",
+  "lien": "https://senego.com/marine-350-cartons-de-cuisses-de-poulet-saisis-au-large-de-dakar_2038746.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T21:08:03+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La Marine nationale a mis la main, ce vendredi 25 décembre 2026, sur une importante cargaison de cuisses de poulet transportée par pirogue au large de Dakar. Près de 350 cartons de cuisses de poulet : telle est la cargaison découverte à bord d’une pirogue interceptée ce vendredi par la Marine…",
+  "categories": [
+   "Actualités",
+   "Société",
+   "cartons de cuisses de poulet",
+   "Marine",
+   "saisis"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/marine.jpg?r=1"
+ },
+ {
   "id": "ee1f2c66804e",
   "titre": "Affaire des 200 millions de F Cfa : Ousmane Sonko livre son corrupteur présumé à l’Ofnac",
   "lien": "https://actusen.sn/affaire-des-200-millions-de-f-cfa-ousmane-sonko-livre-son-corrupteur-presume-a-lofnac/",
@@ -15,6 +429,22 @@
    "News",
    "Politique",
    "UNE"
+  ]
+ },
+ {
+  "id": "725c70c1bdcc",
+  "titre": "Centenaire du Dahiratoul Kiraam : La « hadara malikite » prépare la conférence nationale du 2 janvier 2027",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/religion/centenaire-du-dahiratoul-kiraam-la-hadara-malikite-prepare-la-conference-nationale-du-2-janvier-2027/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-25T21:03:47+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l’occasion d’un point de presse tenu ce mardi 22 décembre 2026 au Grand Théâtre national, le dahira « Muqtafina bi assaril Aba-i wal ajdad » a annoncé au public l’organisation, le 2 janvier 2027, de la Conférence nationale de la jeunesse tidiane. Inscrit dans le cadre de la célébration du…",
+  "categories": [
+   "Religion"
   ]
  },
  {
@@ -238,6 +668,19 @@
    "Amériques"
   ],
   "image": "https://s.france24.com/media/display/51330748-00a1-11f2-9c71-c96e65c7c051/w:1024/p:16x9/2026-12-23T203350Z-1691633367-RC2QDPA7TXFI-RTRMADP-3-PERU-WEATHER.jpg"
+ },
+ {
+  "id": "fc0e7cc1bd0b",
+  "titre": "Côte d'Ivoire : les activités du PDCI-RDA suspendues temporairement par la jutice",
+  "lien": "http://fr.africanews.com/2026/12/25/cote-divoire-les-activites-du-pdci-rda-suspendues-temporairement-par-la-jutice/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-25T20:30:32+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La décision est liée à la bataille pour la gestion du parti après l'annulation de l'élection de Tidjane Thiam à sa tête."
  },
  {
   "id": "d883227b0f05",
@@ -1825,6 +2268,23 @@
   "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2e9edb5cb3f_9eLyMg7Vs2.jpg"
  },
  {
+  "id": "16be845e04c6",
+  "titre": "Interdite au Pakistan, Al Jazeera dénonce \"une grave escalade\" contre la liberté de la presse",
+  "lien": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-25T16:49:50+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Pakistan a invalidé vendredi les licences permettant à Al Jazeera de travailler dans le pays, \"une grave escalade\" contre la liberté de la presse selon la chaîne qatarie.",
+  "categories": [
+   "Asie-Pacifique"
+  ],
+  "image": "https://s.france24.com/media/display/3317cda2-0083-11f2-adc9-dda51d11c6f2/w:1024/p:16x9/c3086afbae204604f84049874ef967b13629b7f6.jpg"
+ },
+ {
   "id": "c7bb10ea1312",
   "titre": "Cheikh Fatma Diop : « L’économie sénégalaise est malade », le diagnostic sans concession",
   "lien": "https://senego.com/cheikh-fatma-diop-leconomie-senegalaise-est-malade-le-diagnostic-sans-concession_2038667.html",
@@ -2438,20 +2898,6 @@
    "Ousmane Sonko"
   ],
   "image": "https://www.senenews.com/wp-content/uploads/2026/12/ousmane-sonko-2-1200x630.jpg"
- },
- {
-  "id": "eb9df27ed3f9",
-  "titre": "ONU : la nouvelle responsable par intérim Catherine Pollard s’engage à exercer ses fonctions dans l’impartialité et l’intégrité",
-  "lien": "https://www.seneweb.com/fr/news/International/onu-la-nouvelle-responsable-par-interim-catherine-pollard-sengage-a-exercer-ses-fonctions-dans-limpartialite-et-lintegrite_n_999007416.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-25T15:42:31+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Catherine Pollard, a réaffirmé son attachement aux principes et aux objectifs de la Charte de l’ONU",
-  "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2e8ee718a7c_kwUYn6bqqc.png"
  },
  {
   "id": "b5a789774184",
@@ -6435,23 +6881,6 @@
    "L'essentiel du jour"
   ],
   "image": "https://www.senenews.com/wp-content/uploads/2026/12/essentiel-og-2026-12-25-1200x630.jpg"
- },
- {
-  "id": "35cf44f1876e",
-  "titre": "Relance économique : Le Meds plaide pour un pacte de confiance avec le secteur privé",
-  "lien": "https://lesoleil.sn/actualites/relance-economique-le-meds-plaide-pour-un-pacte-de-confiance-avec-le-secteur-prive/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-25T08:04:57+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après une année 2026 difficile, marquée par les tensions de trésorerie, les retards de paiement de l’État et les difficultés d’accès au financement, le président du Mouvement des entreprises du Sénégal (Meds), Mbagnick Diop, appelle à un changement de cap. Il préconise un pacte national entre…",
-  "categories": [
-   "Actualités",
-   "Économie"
-  ]
  },
  {
   "id": "899b16ae7d5c",
@@ -71826,414 +72255,5 @@
    "Info ou intox"
   ],
   "image": "https://s.france24.com/media/display/fb456eae-fb2b-11f1-957e-216aed18483f/w:1024/p:16x9/Francais-2026-12-18T21-16-56-502Z.jpg"
- },
- {
-  "id": "1a86be7ada74",
-  "titre": "Eco de la CEDEAO en 2027 : Rêve panafricain ou réalité économique ?",
-  "lien": "https://senego.com/eco-de-la-cedeao-en-2027-reve-panafricain-ou-realite-economique_2036407.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-18T22:04:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "L’avenir de la monnaie unique ouest-africaine sera au centre des discussions à Dakar, ce samedi 19 décembre 2026. À travers son initiative « Samedi de l’Économie », le Front pour une Révolution Anti-impérialiste Populaire et Panafricaine (FRAPP), en partenariat avec ARCADE, le Third World Forum et…",
-  "categories": [
-   "Actualités",
-   "Économie",
-   "Sénégal",
-   "Eco",
-   "réalité"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/ndongo-samba-sylla-et-cie.jpg?r=1"
- },
- {
-  "id": "0bd4276a25da",
-  "titre": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance",
-  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-35-ans-prison-pour-meurtre-patron-assurance",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-18T22:03:33+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Aux États-Unis, Luigi Mangione a été condamné à plus de 35 ans de prison pour le meurtre de Brian Thompson, PDG d'UnitedHealthcare à New York en 2024.",
-  "categories": [
-   "Amériques"
-  ],
-  "image": "https://s.france24.com/media/display/dd7073ca-fb02-11f1-a61c-b345180e84f4/w:1024/p:16x9/AP26344559778486-1.jpg"
- },
- {
-  "id": "d49bc2b1eb4f",
-  "titre": "(Clip officiel)- Pama Dieng dévoile « Paré », une belle surprise pour les fêtes de fin d’année",
-  "lien": "https://senego.com/clip-officiel-pama-dieng-devoile-pare-une-belle-surprise-pour-les-fetes-de-fin-dannee_2036411.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-18T22:03:27+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Pama Dieng dévoile « Paré », un nouveau single pour accompagner les fêtes de fin d’annéeL’artiste chanteur sénégalais Pama Dieng signe son retour sur la scène musicale avec un nouveau single intitulé « Paré ». Une belle surprise musicale qui arrive à point nommé, en cette période de fin d’année.",
-  "categories": [
-   "Musique"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/img_7911.jpeg?r=1"
- },
- {
-  "id": "41f853a098b8",
-  "titre": "Sept fois à l’intérieur de la Kaaba ( Par Babacar DIAGNE)",
-  "lien": "https://www.igfm.sn/sept-fois-a-l-interieur-de-la-kaaba-par-babacar-diagne",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-12-18T22:00:24+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "42f5746e1eeb",
-  "titre": "La Ville de Dakar adopte un budget 2027 de plus de 88,7 milliards de francs CFA",
-  "lien": "https://www.pressafrik.com/La-Ville-de-Dakar-adopte-un-budget-2027-de-plus-de-887-milliards-de-francs-CFA_a316337.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-18T22:00:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Conseil municipal de la Ville de Dakar a adopté, le jeudi 17 décembre 2026, le budget d... www.pressafrik.com",
-  "categories": [
-   "Politique"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99098608-69349042.jpg?v=1797631331"
- },
- {
-  "id": "6643a7680c5f",
-  "titre": "Euro-2026 de handball : héroïques, les Françaises s'offrent la Norvège et une place en finale",
-  "lien": "https://www.france24.com/fr/sports/20261218-euro-2026-de-handball-h%C3%A9ro%C3%AFques-les-bleues-s-offrent-la-norv%C3%A8ge-et-une-place-en-finale",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-18T21:59:47+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'équipe de France de handball, menée par leur capitaine Grâce Zaadi, a décroché une place en finale, vendredi soir, au terme d'un match au coude-à-coude face à la Norvège. Elles affronteront l'Allemagne dimanche, six ans après leur dernière finale européenne.",
-  "categories": [
-   "Sports"
-  ],
-  "image": "https://s.france24.com/media/display/56c4f766-fb2e-11f1-9504-c96e65c7c051/w:1024/p:16x9/d3b9841222abeb4b9adfc71c572478882d43300d.jpg"
- },
- {
-  "id": "e198bd2cf765",
-  "titre": "Kiiraay Nioro : Une démission annoncée",
-  "lien": "https://www.rewmi.com/kiiraay-nioro-une-demission-annoncee/",
-  "source": "Rewmi",
-  "site_source": "https://www.rewmi.com",
-  "date": "2026-12-18T21:57:02+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Assane Diouf a annoncé sa démission du comité de pilotage provisoire du parti Kiiraay à Nioro du Rip, Il dénonce une « attitude de fermeture, d’inaccessibilité et de léthargie » de la part de certains responsables locaux depuis le lancement du parti. In extenso sa déclaration Militant de la…",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "fe7a7f6acb03",
-  "titre": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare à New York en 2024",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-18T21:55:28+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le jeune homme de 28 ans a été condamné, vendredi, par une cour fédérale de Manhattan pour la traque criminelle ayant conduit au meurtre, en 2024, du patron d’une entreprise d’assurance santé américaine, Brian Thompson.",
-  "image": "https://img.lemde.fr/2026/12/18/434/0/5201/2600/644/322/60/0/39af920_ftp-1-fresokthlwuf-afp-e2xt4we.jpg"
- },
- {
-  "id": "f5a830bb6fce",
-  "titre": "Jeux de dames – Saison 2 – Episode 44",
-  "lien": "https://senego.com/jeux-de-dames-saison-2-episode-44_2036408.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-18T21:50:35+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Jeux de dames – Saison 2 – Episode 44",
-  "categories": [
-   "Actualités"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2025/02/Jeux-de-Dames-Marianne-une-lyceenne-confrontee-au-mariage-impose_thumbnail.jpg?r=1"
- },
- {
-  "id": "b44a48e97035",
-  "titre": "Rétention des données sanitaires : le ministère de la Santé brandit le non-renouvellement des contrats et fixe l’échéance au 24 décembre",
-  "lien": "https://www.pressafrik.com/Retention-des-donnees-sanitaires-le-ministere-de-la-Sante-brandit-le-non-renouvellement-des-contrats-et-fixe-l-echeance_a316336.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-18T21:43:00+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le ministère de la Santé et de l’Hygiène publique a averti que le contrat de tout agent de sant... www.pressafrik.com",
-  "categories": [
-   "Politique"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99098559-69349005.jpg?v=1797630347"
- },
- {
-  "id": "61dbba6869e4",
-  "titre": "Programme du FMI : Le Sénégal obtient enfin le feu vert de ses créanciers officiels",
-  "lien": "https://www.senenews.com/actualites/economie/programme-du-fmi-le-senegal-obtient-enfin-le-feu-vert-de-ses-creanciers-officiels_609984.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-18T21:42:27+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Sénégal vient de franchir une étape décisive vers un nouveau programme de financement de 2,2 milliards de dollars avec le Fonds monétaire international (FMI). Les créanciers officiels du pays ont apporté les assurances de financement exigées par l'institution de Bretton Woods. Le programme reste…",
-  "categories": [
-   "Economie",
-   "A-La-Une",
-   "Sénégal - Actualités",
-   "fmi",
-   "Senegal"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/09/fmi-1200x630.jpg"
- },
- {
-  "id": "89800d6a2da2",
-  "titre": "FMI : les créanciers officiels du Sénégal apportent leurs assurances de financement",
-  "lien": "http://www.ndarinfo.com/FMI-les-creanciers-officiels-du-Senegal-apportent-leurs-assurances-de-financement_a47589.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-18T21:40:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les créanciers officiels du Sénégal ont apporté vendredi 18 décembre 2026 les assurances de financement exigées par le FMI, levan...",
-  "categories": [
-   "Actualité nationale"
-  ]
- },
- {
-  "id": "0b47cd88ac4b",
-  "titre": "Bass Thioung et Sidy Diop dévoilent le clip « Sama Yaye »",
-  "lien": "https://senego.com/bass-thioung-et-sidy-diop-devoilent-le-clip-sama-yaye_2036406.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-18T21:37:22+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Bass Thioung et Sidy Diop ont mis en ligne le clip « Sama Yaye ». Le morceau avait déjà été apprécié par des internautes sur les réseaux sociaux.",
-  "categories": [
-   "Culture",
-   "Divertissement",
-   "People",
-   "Bass Thioung",
-   "Musique sénégalaise"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmph9_1ubn2.jpg?r=1"
- },
- {
-  "id": "4bd3b4a4982f",
-  "titre": "Dakar : Mame Diarra Diop dédicace son ouvrage « Mali : Chroniques d’une journaliste citoyenne du Monde » au CESTI",
-  "lien": "https://www.pressafrik.com/Dakar-Mame-Diarra-Diop-dedicace-son-ouvrage-Mali-Chroniques-d-une-journaliste-citoyenne-du-Monde-au-CESTI_a316335.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-18T21:37:00+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La journaliste Mame Diarra Diop a présenté et dédicacé son livre intitulé « Mali : Chroniques d’un... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99098555-69348996.jpg?v=1797629976"
- },
- {
-  "id": "3b5f9e91de10",
-  "titre": "Tunisie : les Journées cinématographiques de Carthage fêtent leurs 60 ans",
-  "lien": "http://fr.africanews.com/2026/12/18/tunisie-les-journees-cinematographiques-de-carthage-fetent-leurs-60-ans/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-18T21:31:47+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ouverte le 12 décembre à Tunis, la 37ᵉ édition des Journées cinématographiques de Carthage (JCC) s’achève ce samedi 19 décembre. Cette 37ᵉ édition présente 57 films en compétition, dans cinq sélections."
- },
- {
-  "id": "8b5e2c5691c9",
-  "titre": "Bilan de l'année 2026 au Café des Sports",
-  "lien": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261218-bilan-de-l-ann%C3%A9e-2026-au-caf%C3%A9-des-sports",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-18T21:30:23+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'année 2026 touche à sa fin. C'est l'occasion pour le \"Café des Sports\" de revenir sur les grands moments qui ont marqué le monde du sport. Une année riche en émotions, en exploits et en rebondissements. Entre une finale de Coupe d'Afrique des nations (CAN) inoubliable, une Coupe du monde hors…",
-  "categories": [
-   "Café des sports"
-  ],
-  "image": "https://s.france24.com/media/display/1b1f561a-fb2a-11f1-b1d4-93f4f5b28d02/w:1024/p:16x9/capture-f87e89ae.jpg"
- },
- {
-  "id": "0c59fcc9a8c4",
-  "titre": "Non-lieu de Nabou et Cie : Le procureur Saliou Dicko interjette appel",
-  "lien": "https://www.seneweb.com/fr/news/Justice/non-lieu-de-nabou-et-cie-le-procureur-saliou-dicko-interjette-appel_n_999006839.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-18T21:26:50+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Nouveau rebondissement dans l’affaire du meurtre de danseur Aziz Dabala et de son poulain Boubacar Gano dit \"Wally\".",
-  "image": "https://image.seneweb.com/content/news/2026-51-18//thumb_1260x800_6b25a519ce2cb_24HBPb5709.jpeg"
- },
- {
-  "id": "1d88bf4e0755",
-  "titre": "Kaddu Lamb analyse le face-à-face entre Zarko et Bébé Diène",
-  "lien": "https://senego.com/kaddu-lamb-analyse-le-face-a-face-entre-zarko-et-bebe-diene_2036404.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-18T21:25:24+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "L’émission Kaddu Lamb revient sur le combat entre Zarko et Bébé Diène, prévu dimanche 20 décembre à l’Arène nationale, et propose une analyse de ce duel entre deux générations.",
-  "categories": [
-   "Lutte sénégalaise",
-   "Sénégal",
-   "Sports",
-   "Arène nationale",
-   "Bébé Diène"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
- },
- {
-  "id": "0791aa4ea707",
-  "titre": "Affaire Epstein : les victimes peuvent désormais poursuivre le ministère de la Justice",
-  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-18T21:23:30+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La loi sur la transparence adoptée jeudi par le Congrès américain permet aux victimes de Jeffrey Epstein de poursuivre le ministère de la Justice en cas d'entrave à la publication du dossier d'enquête. Deux plaintes ont d'ores et déjà été déposées vendredi contre le ministère et le ministre de la…",
-  "categories": [
-   "Amériques"
-  ],
-  "image": "https://s.france24.com/media/display/caf4bb38-faef-11f1-981f-93f4f5b28d02/w:1024/p:16x9/AFP-20261217-E2UQ7YU-v1-HighRes-776608724.jpg"
- },
- {
-  "id": "7fd308ec2cef",
-  "titre": "QUALITÉ DES SOINS : L’hôpital Principal de Dakar décroche une double certification internationale",
-  "lien": "https://www.seneweb.com/fr/news/Sante/qualite-des-soins-lhopital-principal-de-dakar-decroche-une-double-certification-internationale_n_999006838.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-18T21:22:38+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’hôpital Principal de Dakar franchit un nouveau cap dans sa démarche qualité. L’établissement vient d’obtenir la double certification internationale ISO 9001:2015 et ISO 7101:2023, une distinction qu…",
-  "image": "https://image.seneweb.com/content/news/2026-51-18//thumb_1260x800_6b25a41e1dd53_BWTgk8aNq9.jpeg"
- },
- {
-  "id": "d4874585739a",
-  "titre": "Programme FMI de 2,2 milliards de dollars : Les créanciers officiels du Sénégal apportent leurs assurances de financement (Bloomberg)",
-  "lien": "https://www.dakaractu.com/Programme-FMI-de-22-milliards-de-dollars-Les-creanciers-officiels-du-Senegal-apportent-leurs-assurances-de-financement_a279377.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-18T21:19:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Sénégal a obtenu des assurances de financement de ses créanciers officiels, une étape clé vers le déblocage d’un programme de 2,2 milliards de dollars avec le Fonds monétaire international (FMI), rapporte Bloomberg. À l’issue d’une réunion tenue le 3 décembre, le Comité des créanciers officiels…",
-  "categories": [
-   "Actu"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99098376-69348931.jpg?v=1797628818"
- },
- {
-  "id": "25d71501e855",
-  "titre": "Port de Dakar : une trentaine de projets pour convertir les nuisances portuaires en opportunités locales",
-  "lien": "https://www.leral.net/Port-de-Dakar-une-trentaine-de-projets-pour-convertir-les-nuisances-portuaires-en-opportunites-locales_a413696.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-18T21:16:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Du 15 au 17 décembre 2026, la Fondation du Port autonome de Dakar a réuni les collectivités territoriales et les acteur...",
-  "categories": [
-   "Actualités"
-  ]
- },
- {
-  "id": "5df659ee4845",
-  "titre": "Affaire Momo Lèvres Roses : un suspect interpellé à Kayar sur délégation judiciaire",
-  "lien": "https://senego.com/affaire-momo-levres-roses-un-suspect-interpelle-a-kayar-sur-delegation-judiciaire_2036403.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-18T21:13:38+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Un homme interpellé à Kayar dans le dossier Modou Ba Gawlo a été présenté au juge d’instruction. L’enquête concerne aussi le volet lié à Ndiaga Niang, dit « Momo Lèvres Roses ».",
-  "categories": [
-   "Faits Divers",
-   "Justice",
-   "Sénégal",
-   "Kayar",
-   "Keur Massar"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmp13pn3yhm.jpg?r=1"
- },
- {
-  "id": "a1e9196a146a",
-  "titre": "Emplois: Le maire de Mbour Cheikh Issa Sall ambitionne de former 2 500 jeunes",
-  "lien": "https://lesoleil.sn/actualites/emplois-le-maire-de-mbour-cheikh-issa-sall-ambitionne-de-former-2-500-jeunes/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-18T21:11:09+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le maire de Mbour, Cheikh Issa Sall, a procédé jeudi au lancement du programme « Tok Liguey Mbour », une initiative qui vise à former 2 500 jeunes dans dix différents métiers. À travers ce projet, la municipalité entend renforcer l’employabilité des jeunes, faciliter leur insertion professionnelle…",
-  "categories": [
-   "Actualités",
-   "Religion",
-   "Société"
-  ]
  }
 ]
