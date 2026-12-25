@@ -1,5 +1,126 @@
 [
  {
+  "id": "74ac934fe989",
+  "titre": "Louga : le camp pénal de Nguidilé mise sur le travail et la réinsertion des détenus",
+  "lien": "https://www.seneweb.com/fr/news/Societe/louga-le-camp-penal-de-nguidile-mise-sur-le-travail-et-la-reinsertion-des-detenus_n_999007378.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-25T01:01:38+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Ndiambour accueille un nouveau chantier dans le cadre du programme de modernisation des infrastructures judiciaires et pénitentiaires.",
+  "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2dc071b3c64_NAhKEMKSyk.jpeg"
+ },
+ {
+  "id": "994f3188f2f3",
+  "titre": "Boxe : Cédric Doumbé inflige à Jake Paul une défaite par KO",
+  "lien": "https://www.seneweb.com/fr/news/Sport/boxe-cedric-doumbe-inflige-a-jake-paul-une-defaite-par-ko_n_999007377.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-25T00:54:13+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Français Cédric Doumbé, spécialiste du MMA reconverti à la boxe pour l'occasion, a battu l'influenceur américain Jake Paul par KO à la 6e reprise d'un combat des lourds-légers sans enjeu, mais très…",
+  "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2dbeb4c7a26_Npj6UnFwJS.jpeg"
+ },
+ {
+  "id": "ab3a4f8ed3e0",
+  "titre": "Bénin: rachat de l'opérateur Celtiis, «une opération gagnant-gagnant» pour Maroc Telecom et l'État",
+  "lien": "https://www.rfi.fr/fr/afrique/20261225-b%C3%A9nin-rachat-de-l-op%C3%A9rateur-celtiis-une-op%C3%A9ration-gagnant-gagnant-pour-maroc-telecom-et-l-%C3%A9tat",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-25T00:35:06+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’acquisition de l’opérateur public béninois Celtiis par Moov Africa, filiale de Maroc Telecom, marque une nouvelle étape dans la consolidation du secteur des télécoms en Afrique. Pour l’État béninois, l’opération permet de valoriser les infrastructures publiques et de s’associer à un groupe…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/f717f274-fffa-11f1-8491-dda51d11c6f2/w:1024/p:16x9/AFP-20251022-ONLY-0356262-v1-HighRes-MoroccoCasablancaMarocTelecomStore.jpg"
+ },
+ {
+  "id": "98fb7ec118b8",
+  "titre": "Une grande Dame à la tête de l’ONU",
+  "lien": "https://www.seneplus.com/article/une-grande-dame-la-tete-de-lonu",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-25T00:34:37+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une grande Dame à la tête de l’ONU Farid Akele Fri, 12/25/2026 - 00:34"
+ },
+ {
+  "id": "227de854ee70",
+  "titre": "Mauritanie: le porte-parole du gouvernement dément l'existence de bases militaires étrangères dans le pays",
+  "lien": "https://www.rfi.fr/fr/afrique/20261225-mauritanie-le-porte-parole-du-gouvernement-d%C3%A9ment-l-existence-de-bases-militaires-%C3%A9trang%C3%A8res-dans-le-pays",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-25T00:20:23+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Mauritanie, le porte-parole du gouvernement, Mohamed Ould Babana, a démenti ce mercredi 23 décembre 2026 l'existence de toute base militaire étrangère sur le territoire. Une déclaration qui intervient après l'annonce par l'Union européenne, le 15 décembre, d'une initiative de sécurité et de…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/1b2438c8-2778-11f1-ad28-005056a90284/w:1024/p:16x9/MAURITANIE.jpg"
+ },
+ {
+  "id": "5f2a3f9eec5d",
+  "titre": "Sénégal: Ousmane Sonko réagit à l’ouverture de l'enquête anti-corruption à son encontre",
+  "lien": "https://www.rfi.fr/fr/afrique/20261225-s%C3%A9n%C3%A9gal-ousmane-sonko-r%C3%A9agit-%C3%A0-l-ouverture-de-l-enqu%C3%AAte-anti-corruption-%C3%A0-son-encontre",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-25T00:15:51+00:00",
+  "rubrique": "Politique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Sénégal, Ousmane Sonko dit avoir livré à l'Office national anticorruption le nom de celui qui lui aurait proposé de l'argent – qu'il aurait refusé – pour faire passer des lois quand il était Premier ministre. L'actuel président de l'Assemblée nationale affirme avoir écrit à l'Ofnac, qui venait…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/18db69a8-ad04-11f1-a4cf-005056a90284/w:1024/p:16x9/2026-09-08T134354Z-508552860-RC2XENAYJJNE-RTRMADP-3-SENEGAL-DEBT.jpg"
+ },
+ {
+  "id": "e62a9f30c0ce",
+  "titre": "Abass Ndao, Guy Marius Sagna interpelle le gouvernement sur la nomination du nouveau directeur",
+  "lien": "https://www.seneplus.com/article/abass-ndao-guy-marius-sagna-interpelle-le-gouvernement-sur-la-nomination-du-nouveau",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-25T00:13:44+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Abass Ndao, Guy Marius Sagna interpelle le gouvernement sur la nomination du nouveau directeur Alioune Diatta Fri, 12/25/2026 - 00:13"
+ },
+ {
+  "id": "850a0393ca59",
+  "titre": "Thiès – Inauguration du monument de la Téranga : « Nous avons le plus beau monument du Sénégal », affirme le maire Babacar Diop",
+  "lien": "https://www.dakaractu.com/Thies-Inauguration-du-monument-de-la-Teranga-Nous-avons-le-plus-beau-monument-du-Senegal--affirme-le-maire-Babacar-Diop_a279657.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-25T00:06:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le maire de la ville de Thiès, Dr Babacar Diop, a procédé, ce jeudi, à l’inauguration du jardin public réaménagé de la place de France, en présence du gouverneur de Thiès, Saer Ndao, du professeur Souleymane Bachir Diagne, entre autres invités de marque. Ce nouvel espace public accueille plusieurs…",
+  "categories": [
+   "Télévision"
+  ]
+ },
+ {
   "id": "2ae5b9cbe1a8",
   "titre": "Marché de l’UEMOA : Le Sénégal lève 44,043 milliards de FCFA",
   "lien": "https://www.dakaractu.com/Marche-de-l-UEMOA-Le-Senegal-leve-44043-milliards-de-FCFA_a279656.html",
@@ -148,6 +269,23 @@
   "extrait": "Le devoir de dénonciation ne souffre pas l’acharnement Alioune Diatta Thu, 12/24/2026 - 23:26"
  },
  {
+  "id": "7f0cf199c1e3",
+  "titre": "Afrique du Sud: la foudre tue six personnes pendant un match de football dans le nord du pays",
+  "lien": "https://www.rfi.fr/fr/afrique/20261224-afrique-du-sud-la-foudre-tue-six-personnes-pendant-un-match-de-football-dans-le-nord-du-pays",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-24T23:20:54+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "C’est un drame qui a choqué la communauté du village de Raphahlelo dans la province du Limpopo, à un peu plus de 400 km au nord-est de Johannesburg. Six personnes ont été tuées par la foudre mercredi 23 décembre 2026 lors d’un tournoi de football local. Selon des témoins, la météo a rapidement…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/cc5044c6-8c6e-11ea-8aec-005056a98db9/w:1024/p:16x9/0df8c4b25e966ea5d840a380b5c850fc24bb7bf2.jpg"
+ },
+ {
   "id": "a7e73e433cd9",
   "titre": "Ousmane Sonko adresse ses vœux de Noël à la communauté chrétienne",
   "lien": "https://senego.com/ousmane-sonko-adresse-ses-voeux-de-noel-a-la-communaute-chretienne_2038411.html",
@@ -218,6 +356,23 @@
   "extrait": "L’Assemblée nationale adopte deux lois sur la protection sociale et l’autonomisation des femmes Alioune Diatta Thu, 12/24/2026 - 23:05"
  },
  {
+  "id": "878a52248447",
+  "titre": "Afrique du sud: à la Mercy House, maison chrétienne de Johannesburg, les réfugiés fêtent Noël",
+  "lien": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261224-afrique-du-sud-%C3%A0-la-mercy-house-maison-chr%C3%A9tienne-de-johannesburg-les-r%C3%A9fugi%C3%A9s-f%C3%AAtent-no%C3%ABl",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-24T23:05:03+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En ce 25 décembre, on fête Noël aux quatres coins du monde. Et pour l’occasion, on prend la direction de Johannesburg, en Afrique du Sud, pour une célébration pas comme les autres à la Mercy House, une maison chrétienne qui accueille des réfugiés depuis plus de 20 ans. Sur place, ce 25 décembre,…",
+  "categories": [
+   "Reportage Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/6919ac84-ffc2-11f1-a444-216aed18483f/w:1024/p:16x9/9d6b0f50-1441-4e95-aa3c-785942b1c2e4.jpg"
+ },
+ {
   "id": "ceb20a62a9c2",
   "titre": "Abus sexuels sur deux sœurs de 4 et 8 ans à Guediawaye : les examens médicaux enfoncent leur voisin",
   "lien": "https://senego.com/abus-sexuels-sur-deux-soeurs-de-4-et-8-ans-a-guediawaye-les-examens-medicaux-enfoncent-leur-voisin_2038408.html",
@@ -250,6 +405,23 @@
    "Société"
   ],
   "image": "https://www.xibaaru.sn/wp-content/uploads/2024/05/mgr-andre-gueye.jpg"
+ },
+ {
+  "id": "a9990d214c84",
+  "titre": "Tunisie: des femmes diplômées en grève de la faim pour obtenir un emploi",
+  "lien": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261224-tunisie-des-femmes-dipl%C3%B4m%C3%A9es-en-gr%C3%A8ve-de-la-faim-pour-obtenir-un-emploi",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-24T23:00:41+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À El Hamma, dans le sud de la Tunisie, une soixantaine de femmes diplômées sont en grève de la faim depuis le début du mois. Elles réclament l'application d'une loi de 2025 sur le recrutement des chômeurs de longue durée. Alors que les femmes sont majoritaires à l'université, 33,2% des diplômées…",
+  "categories": [
+   "Afrique économie"
+  ],
+  "image": "https://s.rfi.fr/media/display/0877e34c-ffad-11f1-a1e3-b345180e84f4/w:1024/p:16x9/Afrique-eco-Tunisie-femmes-greve-de-la-faim.jpg"
  },
  {
   "id": "95e2c9f19290",
@@ -75494,80 +75666,5 @@
    "Artp"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/tmptick213l.jpg?r=1"
- },
- {
-  "id": "876a7d5f3161",
-  "titre": "À Ndayane, DP World annonce septembre 2028 après un dragage achevé 13 mois en avance",
-  "lien": "https://senego.com/a-ndayane-dp-world-annonce-septembre-2028-apres-un-dragage-acheve-13-mois-en-avance_2036104.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-18T01:02:26+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "DP World annonce une mise en service du terminal de Ndayane au plus tard en septembre 2028. Le dragage du chenal d’accès est achevé avec treize mois d’avance.",
-  "categories": [
-   "Commerce",
-   "Économie",
-   "Sénégal",
-   "dp world",
-   "dragage"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmppuz8urub.avif?r=1"
- },
- {
-  "id": "5c555aaacdd7",
-  "titre": "Festival Koom Koom : après les mots du slam, Ziguinchor s’embrase au rythme du Minayo",
-  "lien": "https://www.dakaractu.com/Festival-Koom-Koom-apres-les-mots-du-slam-Ziguinchor-s-embrase-au-rythme-du-Minayo_a279355.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-18T00:43:00+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À Ziguinchor, la 19e édition du Festival Koom Koom a prolongé sa soirée culturelle avec le Minayo, juste après le concours de slam des jeunes. Dans une ambiance festive, cette veillée traditionnelle au clair de lune a offert une autre scène d'expression aux richesses culturelles de la Casamance.…",
-  "categories": [
-   "People & Sports"
-  ]
- },
- {
-  "id": "03d2d3a349af",
-  "titre": "Grande Muraille verte : le Sénégal prend la présidence, l’Agence vise 20 milliards en 2029",
-  "lien": "https://senego.com/grande-muraille-verte-le-senegal-prend-la-presidence-lagence-vise-20-milliards-en-2029_2036102.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-18T00:22:40+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Sénégal succède au Mali à la présidence de l’APGMV. L’Agence vise 20 milliards de FCFA de ressources propres d’ici 2029 et prépare une étude dès 2027.",
-  "categories": [
-   "Afrique",
-   "Économie",
-   "Environnement",
-   "Sénégal",
-   "APGMV"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmpavxzq37g.jpg?r=1"
- },
- {
-  "id": "023e3219df44",
-  "titre": "Clôture du conseil des ministres de la Grande Muraille verte : Trois priorités pour passer des engagements aux résultats",
-  "lien": "https://www.dakaractu.com/Cloture-du-conseil-des-ministres-de-la-Grande-Muraille-verte-Trois-priorites-pour-passer-des-engagements-aux-resultats_a279354.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-18T00:09:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Passer des engagements aux résultats : tel est le mot d’ordre lancé par la présidente du Conseil des ministres de l’Agence panafricaine de la Grande Muraille verte (APGMV), Mariam Tangara Doumbouya, à la clôture des travaux de la session de Dakar. « L’heure est désormais à l’action, à la…",
-  "categories": [
-   "Texto"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99091622-69341296.jpg?v=1797552711"
  }
 ]
