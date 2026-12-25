@@ -1,5 +1,68 @@
 [
  {
+  "id": "c01aec985426",
+  "titre": "Côte d’Ivoire : Moumouni, l’un des frères d’Adama Bictogo, écroué à Abidjan",
+  "lien": "https://www.jeuneafrique.com/1872841/politique/cote-divoire-moumouni-lun-des-freres-dadama-bictogo-ecroue-a-abidjan/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-18T18:46:53+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le PDG de Lizetta Holding et frère de l’ancien président de l’Assemblée nationale a été incarcéré le 17 décembre. Son nom est cité dans une affaire d’orpaillage illégal. Voici les détails de l’affaire."
+ },
+ {
+  "id": "ba143b42208d",
+  "titre": "🚨PASTEF face aux questions qui fâchent : LFI, Diaspora, bilan de Yeumbeul Nord et prochaine locales!",
+  "lien": "https://www.pressafrik.com/🚨PASTEF-face-aux-questions-qui-fachent-LFI-Diaspora-bilan-de-Yeumbeul-Nord-et-prochaine-locales_a316326.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-18T18:46:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "8266f1b9556f",
+  "titre": "Tambacounda : 357 accidents et 206 véhicules en infraction lors des contrôles",
+  "lien": "https://senego.com/tambacounda-357-accidents-et-206-vehicules-en-infraction-lors-des-controles_2036376.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-18T18:45:58+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Tambacounda, Latyr Mané fait état de 357 accidents, 63 décès et 510 blessés au premier semestre 2026. Des contrôles menés avec la police et la gendarmerie ont aussi relevé des infractions.",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "accidents de la route",
+   "Contrôles routiers"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpgjlswe5l.jpg?r=1"
+ },
+ {
+  "id": "93f17a8e1e42",
+  "titre": "Interconnexion électrique, cinq pays préparent leur future dorsale de 330 kV",
+  "lien": "https://www.seneplus.com/article/interconnexion-electrique-cinq-pays-preparent-leur-future-dorsale-de-330-kv",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-18T18:45:07+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Interconnexion électrique, cinq pays préparent leur future dorsale de 330 kV Alioune Diatta Fri, 12/18/2026 - 18:45"
+ },
+ {
   "id": "60fe67463c6d",
   "titre": "Assemblée nationale : le projet de loi sur la base industrielle de défense rejeté en intercommission",
   "lien": "http://www.ndarinfo.com/Assemblee-nationale-le-projet-de-loi-sur-la-base-industrielle-de-defense-rejete-en-intercommission_a47588.html",
