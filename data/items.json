@@ -1,5 +1,488 @@
 [
  {
+  "id": "ee1f2c66804e",
+  "titre": "Affaire des 200 millions de F Cfa : Ousmane Sonko livre son corrupteur présumé à l’Ofnac",
+  "lien": "https://actusen.sn/affaire-des-200-millions-de-f-cfa-ousmane-sonko-livre-son-corrupteur-presume-a-lofnac/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-25T21:04:41+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après l’annonce de l’autosaisine de l’Office national de lutte contre la corruption (OFNAC), mercredi dernier, sur les faits évoqués par le président de l’Assemblée nationale concernant une offre d’argent de 200 millions de francs CFA qui lui aurait été faite lorsqu’il était Premier ministre,…",
+  "categories": [
+   "News",
+   "Politique",
+   "UNE"
+  ]
+ },
+ {
+  "id": "c369f4bf8227",
+  "titre": "F2S : échec à la Fonction publique, plan maintenu malgré l’absence du ministre de la Santé",
+  "lien": "https://senego.com/f2s-echec-a-la-fonction-publique-plan-maintenu-malgre-labsence-du-ministre-de-la-sante_2038750.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T21:03:25+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après une rencontre sans avancée significative au ministère de la Fonction publique, la F2S maintient ses mesures et dénonce des pressions sur des agents et leurs familles.",
+  "categories": [
+   "Santé",
+   "Sénégal",
+   "Société",
+   "f2s",
+   "Grève"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpp1p_w198.jpg?r=1"
+ },
+ {
+  "id": "43b1b0cb73e0",
+  "titre": "Sénégal : l’investissement public recule de 10,5 %, le BTP exposé à 236 milliards de moins en 2027",
+  "lien": "https://senego.com/senegal-linvestissement-public-recule-de-105-le-btp-expose-a-236-milliards-de-moins-en-2027_2038748.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T21:03:20+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’investissement public prévu au Sénégal doit baisser de 10,5 % en 2027, soit près de 236 milliards de FCFA en moins. Le BTP dépendant de la commande publique est concerné.",
+  "categories": [
+   "Économie",
+   "Sénégal",
+   "BTP",
+   "budget 2027",
+   "commande publique"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpr4a07_9o.jpg?r=1"
+ },
+ {
+  "id": "09ac0b550b22",
+  "titre": "Echec des négociations avec le gouvernement : la F2S maintient son plan d’action et met en garde le ministère de la Santé",
+  "lien": "https://actusen.sn/echec-des-negociations-avec-le-gouvernement-la-f2s-maintient-son-plan-daction-et-met-en-garde-le-ministere-de-la-sante/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-25T21:01:36+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "«La Fédération des syndicats de la santé (F2S) informe l’opinion nationale et internationale qu’à la suite de la rencontre convoquée par le ministère de la Fonction publique, dans le cadre de la reprise des discussions interrompues depuis plusieurs mois, nous avons le regret de constater qu’aucune…",
+  "categories": [
+   "Actualité",
+   "News"
+  ]
+ },
+ {
+  "id": "56000d23b4c7",
+  "titre": "BTP : le programme FMI prévoit une baisse de 10,5 % des investissements en 2027",
+  "lien": "https://www.senenews.com/actualites/economie/btp-le-chiffre-discret-du-programme-fmi-qui-menace-les-chantiers-au-senegal_610604.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-25T21:00:45+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le débat autour de l’accord avec le Fonds monétaire international se concentre sur la dette, les impôts et les prix de l’énergie. Un autre chiffre mérite l’attention des maçons, des ferrailleurs, des transporteurs et des entreprises de travaux. L’investissement public prévu baisse d’environ 10,5 %…",
+  "categories": [
+   "Economie",
+   "Sénégal - Actualités",
+   "Société",
+   "fmi"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/fmi-2-1200x630.jpg"
+ },
+ {
+  "id": "95faa286f2c5",
+  "titre": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
+  "lien": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-25T20:59:40+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les San Antonio Spurs ont remporté leur match contre les Knicks lors du célèbre Christmas Day de la NBA, vendredi. Malgré une belle égalisation des New-Yorkais à trois minutes de la fin, Victor Wembanyama a scellé l'écart. Il offre sa revanche à la franchise texane, six mois après sa défaite en…",
+  "categories": [
+   "Sports"
+  ],
+  "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg"
+ },
+ {
+  "id": "cd347da974a8",
+  "titre": "Noël à Kolda : l’abbé Bernard Demba Boiro appelle les fidèles à être des messagers de la paix",
+  "lien": "https://www.pressafrik.com/Noel-a-Kolda-l-abbe-Bernard-Demba-Boiro-appelle-les-fideles-a-etre-des-messagers-de-la-paix_a316688.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-25T20:52:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l’occasion de la célébration de la messe de Noël, ce vendredi 25 décembre, à la paroiss... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99171237-69434673.jpg?v=1798232132"
+ },
+ {
+  "id": "06c487539e8e",
+  "titre": "Cité SAED : l’ARCS dénonce une nouvelle invasion des eaux usées de l’UGB",
+  "lien": "https://senego.com/cite-saed-larcs-denonce-une-nouvelle-invasion-des-eaux-usees-de-lugb_2038745.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T20:45:34+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’ARCS dénonce un nouveau déversement des eaux usées de l’UGB à la Cité SAED. L’écoulement a cessé après l’alerte, mais l’eau stagne et les résidents réclament des mesures.",
+  "categories": [
+   "Éducation",
+   "Santé",
+   "Sénégal",
+   "Société",
+   "Adama Fily Bousso"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpnqeemge9.jpg?r=1"
+ },
+ {
+  "id": "a37bba08ff27",
+  "titre": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+  "lien": "https://www.dakaractu.com/RDC-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-Kinshasa_a279681.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-25T20:39:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Véhicules et maisons engloutis sous la boue, bâtiments effondrés : au moins 115 personnes sont mortes après les pluies diluviennes qui ont frappé Kinshasa, la capitale congolaise, à la veille de Noël. Kinshasa, capitale de la République démocratique du Congo (RDC) et mégapole d'environ 17 millions…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99171146-69434639.jpg?v=1798231031"
+ },
+ {
+  "id": "2e4ce2197171",
+  "titre": "Lettres de créances : Bassirou Diomaye Faye ouvre les portes du Palais à Israël",
+  "lien": "https://www.senenews.com/actualites/lettres-de-creances-bassirou-diomaye-faye-ouvre-les-portes-du-palais-a-israel_610602.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-25T20:35:46+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Israël a officiellement une nouvelle représentante à Dakar. Yulia Rachinsky-Spivakov a présenté ses lettres de créance au président Bassirou Diomaye Faye le jeudi 24 décembre 2026, au Palais de la République. L’ambassade d’Israël au Sénégal a salué « une nouvelle étape dans les relations entre…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Israël"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/hayulgrw0aasvjg-1200x630.jpg"
+ },
+ {
+  "id": "5d9b6ec6d38c",
+  "titre": "Bassirou Diomaye Faye adresse ses condoléances après le décès du khalife de Loboudou",
+  "lien": "https://senego.com/bassirou-diomaye-faye-adresse-ses-condoleances-apres-le-deces-du-khalife-de-loboudou_2038742.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T20:33:18+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président Bassirou Diomaye Faye a exprimé sa tristesse après le décès de Cheikh Alwaly Ndiaye, khalife général de Loboudou, et adressé ses condoléances à ses proches.",
+  "categories": [
+   "Communiqués",
+   "Religion",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "Cheikh Alwaly Ndiaye"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpxh2ag2te.jpg?r=1"
+ },
+ {
+  "id": "caf84df9ca16",
+  "titre": "EN DIRECT, guerre en Ukraine : A quelques heures de la fin de la trêve, l’Ukraine dénonce des attaques russes",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-a-quelques-heures-de-la-fin-de-la-treve-l-ukraine-denonce-des-attaques-russes_6823647_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-25T20:32:19+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les forces armées ukrainiennes ont dénoncé, dans leur bilan de la journée, des attaques des troupes russes malgré la trêve qui doit prendre fin ce vendredi soir.",
+  "image": "https://img.lemde.fr/2026/12/24/546/0/6071/3035/644/322/60/0/53d2ba2_ftp-1-swnj0boqbbwb-2026-12-24t104240z-762478782-rc2vdpaxviv1-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG"
+ },
+ {
+  "id": "7c76f37c711f",
+  "titre": "Au Pérou, le bilan de la coulée de boue s'alourdit et dépasse 70 morts",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-25T20:31:33+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au moins 73 personnes sont mortes dans la coulée de boue qui a touché lundi une localité située dans les Andes, au Pérou, ont rapporté les autorités. Les équipes de secours, dont l'armée, sont mobilisées pour retrouver les victimes, alors qu'une vingtaine de maisons et des véhicules ont été…",
+  "categories": [
+   "Amériques"
+  ],
+  "image": "https://s.france24.com/media/display/51330748-00a1-11f2-9c71-c96e65c7c051/w:1024/p:16x9/2026-12-23T203350Z-1691633367-RC2QDPA7TXFI-RTRMADP-3-PERU-WEATHER.jpg"
+ },
+ {
+  "id": "d883227b0f05",
+  "titre": "Renforcement de la filière bétail-viande : la Der/Fj mobilise 122 millions de F Cfa en faveur des chevillards de Thiès",
+  "lien": "https://actusen.sn/renforcement-de-la-filiere-betail-viande-la-der-fj-mobilise-122-millions-de-f-cfa-en-faveur-des-chevillards-de-thies/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-25T20:26:57+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le prolongement de la Journée nationale de l’élevage, célébrée le 19 décembre à Sédhiou, la Délégation générale à l’entrepreneuriat rapide des femmes et des jeunes (Der/Fj) a procédé à une cérémonie de remise de financements aux acteurs de la filière, à la Chambre de commerce, d’industrie et…",
+  "categories": [
+   "Actualité",
+   "News"
+  ]
+ },
+ {
+  "id": "302f6b7d01c7",
+  "titre": "Aminata Angélique Manga demande à Sonko des preuves sur l’offre présumée de 200 millions",
+  "lien": "https://senego.com/aminata-angelique-manga-demande-a-sonko-des-preuves-sur-loffre-presumee-de-200-millions_2038740.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T20:26:52+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Ziguinchor, Aminata Angélique Manga demande à Ousmane Sonko d’étayer ses déclarations sur une offre présumée de 200 millions de FCFA par mois.",
+  "categories": [
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "200 millions FCFA",
+   "Aminata Angélique Manga"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpy7swv8re.jpg?r=1"
+ },
+ {
+  "id": "bec71e8347e9",
+  "titre": "Madiambal Diagne : sa demande d’annulation du mandat d’arrêt jugée irrecevable",
+  "lien": "https://senego.com/madiambal-diagne-sa-demande-dannulation-du-mandat-darret-jugee-irrecevable_2038738.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T20:26:47+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La justice sénégalaise a déclaré irrecevable la demande de Madiambal Diagne visant à annuler son mandat d’arrêt. Ses avocats contestent aussi l’extradition en France.",
+  "categories": [
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "Cour Suprême",
+   "Extradition"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "d7b676a23ca5",
+  "titre": "De 12 à 82 ans : Jamm ci Xol Yi fait marcher Dakar et sa banlieue au rythme de la santé",
+  "lien": "https://senego.com/de-12-a-82-ans-jamm-ci-xol-yi-fait-marcher-dakar-et-sa-banlieue-au-rythme-de-la-sante_2038712.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T20:22:32+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La troisième édition des 20 kilomètres de Jamm ci Xol Yi a enregistré une forte mobilisation, avec plus de 500 participants. À l’arrivée de cette randonnée pédestre organisée dans la commune de Golf Sud, le vice-présidente du club Jamm ci Xol Yi, Mandiaye Ndiaye, qui a également présidé le comité…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "sport",
+   "Sports",
+   "20 km Jamm Ci Xol Yi"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/mandiaye-ndiaye1.jpg?r=1"
+ },
+ {
+  "id": "0ae7de048ca8",
+  "titre": "Tramadol à Kédougou : les saisies dépassent 42 700 comprimés, contre 11 400 en 2025",
+  "lien": "https://senego.com/tramadol-a-kedougou-les-saisies-depassent-42-700-comprimes-contre-11-400-en-2025_2038736.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T20:20:11+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "De janvier à novembre, la Brigade régionale des stupéfiants de Kédougou a saisi plus de 42 700 comprimés de tramadol, contre plus de 11 400 en 2025.",
+  "categories": [
+   "Faits Divers",
+   "Santé",
+   "Sénégal",
+   "Kédougou",
+   "Orpaillage"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpk05qb305.webp?r=1"
+ },
+ {
+  "id": "225709ca8148",
+  "titre": "Nord Foire et Avenue Cheikh Anta Diop : deux individus interpellés pour association de malfaiteurs, cambriolage et vol en réunion",
+  "lien": "https://actusen.sn/nord-foire-et-avenue-cheikh-anta-diop-deux-individus-interpelles-pour-association-de-malfaiteurs-cambriolage-et-vol-en-reunion/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-25T20:18:10+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le commissariat d’arrondissement de la Médina a procédé, le 22 décembre 2026, à l’interpellation de deux individus pour association de malfaiteurs, cambriolage et vol en réunion commis avec usage de moyen roulant et de fausses clés. Selon la police, faisant suite à une plainte déposée le 15…",
+  "categories": [
+   "A LA UNE",
+   "News",
+   "Société"
+  ]
+ },
+ {
+  "id": "3b7d3142a6c8",
+  "titre": "Noël, une facture salée pour le Sénégal et ses voisins",
+  "lien": "https://www.seneplus.com/article/noel-une-facture-salee-pour-le-senegal-et-ses-voisins",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-25T20:13:45+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Noël, une facture salée pour le Sénégal et ses voisins Farid Akele Fri, 12/25/2026 - 20:13"
+ },
+ {
+  "id": "51987da5ebe6",
+  "titre": "Dr Madior Ly voit une diversion de PASTEF dans les attaques contre Thierno Alassane Sall",
+  "lien": "https://senego.com/dr-madior-ly-voit-une-diversion-de-pastef-dans-les-attaques-contre-thierno-alassane-sall_2038734.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T20:12:52+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dans une contribution, le Dr Madior Ly estime que les attaques de PASTEF contre Thierno Alassane Sall détournent l’attention de l’enquête de l’OFNAC.",
+  "categories": [
+   "Contribution",
+   "Politique",
+   "Sénégal",
+   "Madior Ly",
+   "Ofnac"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp9l79nqn6.jpg?r=1"
+ },
+ {
+  "id": "8b39ac159018",
+  "titre": "Kédougou : plus de 42 700 comprimés de type tramadol saisis par la Brigade régionale des stupéfiants",
+  "lien": "https://actusen.sn/kedougou-plus-de-42-700-comprimes-de-type-tramadol-saisis-par-la-brigade-regionale-des-stupefiants/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-25T20:12:34+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Entre janvier et novembre, la Brigade régionale des stupéfiants de Kédougou a saisi plus de 42 700 comprimés de type tramadol sur les sites d’orpaillage et dans la capitale régionale 2026 contre plus de 11 400 comprimés en 2025, soit une hausse de plus de 30 000. Selon l’Agence de presse…",
+  "categories": [
+   "A LA UNE",
+   "News",
+   "Société"
+  ]
+ },
+ {
+  "id": "1affeadb01d7",
+  "titre": "Lutte contre les faux médicaments : six tonnes de produits illicites détruites par les autorités",
+  "lien": "https://actusen.sn/lutte-contre-les-faux-medicaments-six-tonnes-de-produits-illicites-detruites-par-les-autorites/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-25T20:09:27+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Six tonnes de faux médicaments, comprenant notamment des antidiabétiques, des antibiotiques, des antipaludiques et des produits anticancéreux ont été détruites par l’Agence sénégalaise de réglementation pharmaceutique (ARP). Selon un communiqué rendu public, cette opération, organisée en marge de…",
+  "categories": [
+   "A LA UNE",
+   "News",
+   "Société"
+  ]
+ },
+ {
+  "id": "b0f7a6cc2578",
+  "titre": "Noël: le curé Henry Mmaduabuchi appelle à la prière et au pardon",
+  "lien": "https://senego.com/noel-le-cure-henry-mmaduabuchi-appelle-a-la-priere-et-au-pardon_2038725.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T20:08:16+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Kédougou, le curé de la paroisse Saint-Joseph, le curé Henry Mmaduabuchi, a invité ce vendredi les fidèles à célébrer Noël dans la prière, le pardon et la simplicité. Dans son homélie prononcée à l’occasion de la solennité de Noël, le religieux de la Congrégation du Saint-Esprit (CSSp) a rappelé…",
+  "categories": [
+   "Actualités",
+   "Kedougou",
+   "message",
+   "Noël"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/capture-decran-2026-12-25-200003.png?r=1"
+ },
+ {
+  "id": "ae986961a72b",
+  "titre": "El Malick Ndiaye rend hommage au khalife de Louboudou après son décès",
+  "lien": "https://senego.com/el-malick-ndiaye-rend-hommage-au-khalife-de-louboudou-apres-son-deces_2038730.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-25T20:06:23+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’ancien président de l’Assemblée nationale El Malick Ndiaye rend hommage à Cheikh Alwaly Ndiaye, khalife de Louboudou, et adresse ses condoléances à ses proches.",
+  "categories": [
+   "Actualités",
+   "Religion",
+   "Sénégal",
+   "Cheikh Alwaly Ndiaye",
+   "el malick ndiaye"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmprvzbxb5z.jpg?r=1"
+ },
+ {
+  "id": "2197279d5dd3",
+  "titre": "Sonko, l’homme que l’ancien logiciel politique ne sait pas lire",
+  "lien": "https://www.seneplus.com/article/sonko-lhomme-que-lancien-logiciel-politique-ne-sait-pas-lire",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-25T20:02:35+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sonko, l’homme que l’ancien logiciel politique ne sait pas lire Farid Akele Fri, 12/25/2026 - 20:02"
+ },
+ {
   "id": "61a8197417e5",
   "titre": "Mercato : Moussa Niakhaté dans le viseur d’un club portugais",
   "lien": "https://www.seneweb.com/fr/news/Sport/mercato-moussa-niakhate-dans-le-viseur-dun-club-portugais_n_999007431.html",
@@ -12,6 +495,23 @@
   "secondaire": false,
   "extrait": "Le Sporting CP s’intéresserait de près à Moussa Niakhaté en vue du prochain mercato hivernal.",
   "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2ecbe120d73_ugkfgVglXC.jpg"
+ },
+ {
+  "id": "3a37a62b509f",
+  "titre": "Affaire des 200 millions FCFA : Aminata Angélique Manga réclame des preuves à Ousmane Sonko et exige une enquête",
+  "lien": "https://www.xibaaru.sn/affaire-des-200-millions-fcfa-aminata-angelique-manga-reclame-des-preuves-a-ousmane-sonko-et-exige-une-enquete/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-25T20:00:23+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’ancienne ministre Aminata Angélique Manga s’en est vivement prise à Ousmane Sonko au sujet de ses récentes déclarations sur une présumée tentative de corruption portant sur 200 millions de FCFA par mois.…",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2026/12/angelique-manga.jpg"
  },
  {
   "id": "81c10d2db99a",
@@ -115,6 +615,22 @@
    "Arène nationale"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/tmpla5kp3xh.webp?r=1"
+ },
+ {
+  "id": "717ab83366f6",
+  "titre": "Saint-Louis : la Cité SAED envahie par les eaux usées de l'UGB",
+  "lien": "http://www.ndarinfo.com/Saint-Louis-la-Cite-SAED-envahie-par-les-eaux-usees-de-l-UGB_a47671.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-25T19:38:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Depuis jeudi, les eaux usées débordées des fosses à ciel ouvert de l'Université Gaston Berger ont envahi l'entrée principale de l...",
+  "categories": [
+   "Actualité nationale"
+  ]
  },
  {
   "id": "7d7516426907",
@@ -689,6 +1205,23 @@
   "secondaire": false,
   "extrait": "Face à la situation judiciaire de la Sénégalaise Mbayang Diop, condamnée à mort pour meurtre en Arabie saoudite en avril 2017 et détenue depuis juin 2016, Horizon Sans Frontières (HSF) lance une...",
   "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2eb02d15380_vugzp0PzuA.jpg"
+ },
+ {
+  "id": "d5dbecd09d7d",
+  "titre": "Accord avec le FMI : le FDR dénonce les choix économiques du régime et réclame six mesures de transparence",
+  "lien": "https://www.xibaaru.sn/accord-avec-le-fmi-le-fdr-denonce-les-choix-economiques-du-regime-et-reclame-six-mesures-de-transparence/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-25T18:00:53+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’approbation d’un nouveau programme de financement du Sénégal par le Fonds monétaire international (FMI), d’un montant de près de 2 milliards de dollars sur 36 mois, ne convainc pas le Front pour…",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2026/03/FDR.jpg"
  },
  {
   "id": "1bd7c29fda6b",
@@ -2341,6 +2874,23 @@
   "secondaire": false,
   "extrait": "Priver un journaliste de l’exercice de son métier, c’est porter atteinte à la liberté d’informer et au droit du public à l’information.",
   "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2e851ca3324_tBlSNdsuih.png"
+ },
+ {
+  "id": "f1f107a99bc3",
+  "titre": "Affaire Sonko-OFNAC : le Dr Madior Ly accuse PASTEF de diversion et prend la défense de Thierno Alassane Sall",
+  "lien": "https://www.xibaaru.sn/affaire-sonko-ofnac-le-dr-madior-ly-accuse-pastef-de-diversion-et-prend-la-defense-de-thierno-alassane-sall/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-25T15:00:10+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La polémique autour de la déclaration d’Ousmane Sonko sur une présumée offre de 200 millions de FCFA et de l’autosaisine de l’Office national de lutte contre la fraude et la corruption (OFNAC)…",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2025/04/Screenshot_20250424-151228.jpg"
  },
  {
   "id": "de93e20a7d31",
@@ -5083,20 +5633,6 @@
    "Djifanghor"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/tmplx7guuyc.jpg?r=1"
- },
- {
-  "id": "4176a75a1b93",
-  "titre": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
-  "lien": "https://www.seneweb.com/fr/news/Afrique/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_n_999007390.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-25T09:31:31+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au moins 115 personnes sont mortes et 12 portées disparues après les pluies diluviennes qui ont frappé la capitale congolaise Kinshasa ces derniers jours...",
-  "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2e37f2e8999_FhtI5ss690.jpg"
  },
  {
   "id": "b8b88dbcdecb",
@@ -71699,426 +72235,5 @@
    "Religion",
    "Société"
   ]
- },
- {
-  "id": "7640c787daa8",
-  "titre": "🔴EN DIRECT - Zarko - Bébé Diène : « Kaddu Lamb » analyse le choc de ce dimanche",
-  "lien": "https://www.pressafrik.com/🔴EN-DIRECT-Zarko-Bebe-Diene-Kaddu-Lamb-analyse-le-choc-de-ce-dimanche_a316334.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-18T21:04:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’émission « Kaddu Lamb » de ce vendredi 18 décembre 2026 consacre un volet spécial au choc de c... www.pressafrik.com",
-  "categories": [
-   "Sport"
-  ]
- },
- {
-  "id": "550e7de449e3",
-  "titre": "Actes contre nature : Voici la dernière arrestation dans l’affaire « Momo Lèvres Roses »",
-  "lien": "https://www.senenews.com/actualites/actes-contre-nature-voici-la-derniere-arrestation-dans-laffaire-momo-levres-roses_609983.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-18T21:02:59+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Du nouveau dans l'affaire « Momo Lèvres Roses ». La brigade de recherches de Keur Massar a conduit, ce vendredi, un individu devant le juge d'instruction du premier cabinet du tribunal de Pikine-Guédiawaye. Il a été interpellé dans le cadre de la délégation judiciaire ordonnée dans le dossier Modou…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "Momo Lèvres Roses"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/momo-levres-roses-1200x630.jpg"
- },
- {
-  "id": "ec1c7a7e8343",
-  "titre": "Code de procédure pénale : Les députés examinent lundi un texte qui retouche la loi de 1965",
-  "lien": "https://www.dakaractu.com/Code-de-procedure-penale-Les-deputes-examinent-lundi-un-texte-qui-retouche-la-loi-de-1965_a279376.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-18T21:02:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les députés sont convoqués en séance plénière le lundi 21 décembre 2026, à 16 heures, pour examiner le projet de loi n°18/2026 modifiant la loi n°65-61 du 21 juillet 1965 portant Code de procédure pénale. L'ordre du jour de cette séance ne comporte qu'un seul point, inscrit au titre du ministère de…",
-  "categories": [
-   "Actu"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99098258-69348850.jpg?v=1797627773"
- },
- {
-  "id": "c3d3cdf7e294",
-  "titre": "Makhtar Diop annoncé sur le départ de la SFI en juin 2027",
-  "lien": "https://www.seneplus.com/article/makhtar-diop-annonce-sur-le-depart-de-la-sfi-en-juin-2027",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-18T20:54:02+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Makhtar Diop annoncé sur le départ de la SFI en juin 2027 Farid Akele Fri, 12/18/2026 - 20:54"
- },
- {
-  "id": "56856bcf2959",
-  "titre": "Washington place sur liste noire Megaspeed Indonésie, au cœur du scandale Nvidia",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/18/washington-place-sur-liste-noire-megaspeed-indonesie-au-c-ur-du-scandale-nvidia_6822893_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-18T20:46:05+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les Etats-Unis ont déjà placé il y a quelques semaines sur sa liste noire les filiales de Megaspeed à Singapour, en Malaisie et en Thaïlande.",
-  "image": "https://img.lemde.fr/2026/12/18/101/0/5367/2683/644/322/60/0/cf4b3ab_upload-1-uuvgptsmk3sz-afp-20261110-d6zd2ke-v2-highres-singaporeusnvidiaprobeespionage.jpg"
- },
- {
-  "id": "6ea7694667f5",
-  "titre": "Bassirou Diomaye Faye invite le privé à réfléchir aux leviers de l’intégration régionale",
-  "lien": "https://senego.com/bassirou-diomaye-faye-invite-le-prive-a-reflechir-aux-leviers-de-lintegration-regionale_2036401.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-18T20:44:01+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À l’ouverture des Assises de l’entreprise à Dakar, Bassirou Diomaye Faye a appelé le secteur privé à contribuer à l’intégration régionale et promis de porter ses propositions à la CEDEAO.",
-  "categories": [
-   "Afrique",
-   "Économie",
-   "Sénégal",
-   "Assises de l’Entreprise",
-   "Bassirou diomaye Faye"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmpljwdsick.jpg?r=1"
- },
- {
-  "id": "c290e98251dc",
-  "titre": "Commercialisation de l’arachide: 18.000 tonnes déjà collectées à l’échelle nationale",
-  "lien": "https://lesoleil.sn/actualites/commercialisation-de-larachide-18-000-tonnes-deja-collectees-a-lechelle-nationale/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-18T20:42:42+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le ministre du Commerce, Serigne Guèye Diop, s’est réjoui du rythme de la collecte, lors d’une visite, ce vendredi 18 décembre, à l’usine de la Sonacos de Lyndiane. Il a annoncé un dispositif de contrôle renforcé pour faire respecter le prix officiel de 305 F CFA le kilogramme. La campagne de…",
-  "categories": [
-   "Actualités",
-   "Économie"
-  ]
- },
- {
-  "id": "f75e0ffb167f",
-  "titre": "Bin-bin et nuisettes, le clip de Coumba Gawlo Seck qui a choqué",
-  "lien": "https://www.seneplus.com/article/bin-bin-et-nuisettes-le-clip-de-coumba-gawlo-seck-qui-choque",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-18T20:41:42+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Bin-bin et nuisettes, le clip de Coumba Gawlo Seck qui a choqué Farid Akele Fri, 12/18/2026 - 20:41"
- },
- {
-  "id": "fc99107d7a2d",
-  "titre": "Diomaye exige un calendrier de règlement de la dette intérieure",
-  "lien": "https://www.seneplus.com/article/diomaye-exige-un-calendrier-de-reglement-de-la-dette-interieure",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-18T20:38:44+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Diomaye exige un calendrier de règlement de la dette intérieure Farid Akele Fri, 12/18/2026 - 20:38"
- },
- {
-  "id": "f13873ce84f7",
-  "titre": "Meurtre d’Aziz Dabala : Après Nabou Léye, voici les autres personnes libérées",
-  "lien": "https://www.senenews.com/actualites/meurtre-daziz-dabala-apres-nabou-leye-voici-les-autres-personnes-liberees_609981.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-18T20:37:34+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Elle n'est pas la seule à sortir de ce dossier sans procès. Après la décision qui a profité à la danseuse Nabou Léye, trois autres inculpés dans l'affaire du double meurtre d'El Hadji Abdoul Aziz Ba, dit « Aziz Dabala », et de Boubacar Gano, dit « Waly », retrouvent eux aussi la liberté. Serigne…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "Aziz Dabala"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2024/08/azizdabala-1200x630.jpg"
- },
- {
-  "id": "8eeaee064544",
-  "titre": "Manifestation à Paris : le recours contre l'interdiction du parcours République-Nation rejeté",
-  "lien": "https://www.france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-18T20:32:07+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le recours des organisateurs contre l’interdiction du parcours République-Nation, prévu samedi 19 décembre dans le cadre de la mobilisation contre la vie chère a été rejeté. La préfecture a proposé un rassemblement statique au cours de Vincennes, une alternative vivement contestée par les Gilets…",
-  "categories": [
-   "France"
-  ],
-  "image": "https://s.france24.com/media/display/939a6d66-fb1e-11f1-a0c0-dda51d11c6f2/w:1024/p:16x9/AP26325572482749.jpg"
- },
- {
-  "id": "a61a2d8f3c85",
-  "titre": "L’Hôpital Principal de Dakar obtient une double certification ISO",
-  "lien": "https://www.dakaractu.com/L-Hopital-Principal-de-Dakar-obtient-une-double-certification-ISO_a279374.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-18T20:32:00+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’Hôpital Principal de Dakar a obtenu les certifications internationales ISO 9001:2015 et ISO 7101:2023, a annoncé la Direction de l’information et des relations publiques des armées (DIRPA) ce vendredi 18 décembre. Selon la DIRPA, l’établissement devient le premier hôpital public d’Afrique à…",
-  "categories": [
-   "Actu"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99098138-69348729.jpg?v=1797627091"
- },
- {
-  "id": "b908b73ce7b3",
-  "titre": "Ferraille : 13 ans de restrictions, un protocole inappliqué et un secteur à bout de souffle: les ferrailleurs sonnent l’alerte",
-  "lien": "https://www.dakaractu.com/Ferraille-13-ans-de-restrictions-un-protocole-inapplique-et-un-secteur-a-bout-de-souffle-les-ferrailleurs-sonnent-l_a279375.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-18T20:32:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les ferrailleurs du Sénégal ont dénoncé, lors d'un point de presse ce vendredi, un « esclavage économique » qu'ils imputent à treize ans de restrictions sur l'exportation de la ferraille et à la position dominante des industriels de la sidérurgie. Leur syndicat affirme que la collecte, qui existe…",
-  "categories": [
-   "Texto"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99098140-69348737.jpg?v=1797626008"
- },
- {
-  "id": "d592993e3ed9",
-  "titre": "Asecna : Une optimisation des ressources financières préconisée",
-  "lien": "https://lesoleil.sn/actualites/economie/asecna-une-optimisation-des-ressources-financieres-preconisee/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-18T20:30:06+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le 158e Conseil d’administration de l’Agence pour la Sécurité de la Navigation aérienne en Afrique et en Madagascar (Asecna), a débuté, hier, jeudi 17 décembre à Dakar. Lors de la cérémonie d’ouverture des travaux, les administrateurs ont posé des questions sur les enjeux stratégiques et les…",
-  "categories": [
-   "Économie"
-  ]
- },
- {
-  "id": "0096b5463979",
-  "titre": "Après 25 ans au sommet de la Banque mondiale, ce Sénégalais prend sa retraite",
-  "lien": "https://senego.com/apres-25-ans-au-sommet-de-la-banque-mondiale-ce-senegalais-prend-sa-retraite_2036395.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-18T20:25:34+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Makhtar Diop, directeur général de la Société financière internationale (SFI), s’apprête à tourner une page importante de sa carrière. Il prendra sa retraite à la fin du mois de juin, après plus de 25 années passées au sein du Groupe de la Banque mondiale, rapporte Reuters. Selon une note interne…",
-  "categories": [
-   "Actualités",
-   "Sénégal",
-   "Société",
-   "Vedette",
-   "Banque mondiale"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/makhtar-diop.jpg?r=1"
- },
- {
-  "id": "6daf05cba636",
-  "titre": "Coopération : vers un mémorandum d’entente entre le Sénégal et l’Arabie saoudite",
-  "lien": "https://www.pressafrik.com/Cooperation-vers-un-memorandum-d-entente-entre-le-Senegal-et-l-Arabie-saoudite_a316333.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-18T20:24:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le ministre de l’Intérieur et de la Sécurité publique, Mouhamadou Makhtar Cissé, a reçu e... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99098112-69348711.jpg?v=1797627360"
- },
- {
-  "id": "4f2e73c31dc5",
-  "titre": "Des centaines de personnes réunies pour les obsèques du cuisinier chinois tué dans le métro de New York",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/18/des-centaines-de-personnes-reunies-pour-les-obseques-du-cuisinier-chinois-tue-dans-le-metro-de-new-york_6822889_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-18T20:23:09+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le maire de New York, Zohran Mamdani, dont la réaction a été jugée tardive, s’est exprimé et a rendu hommage au cuisinier chinois.",
-  "image": "https://img.lemde.fr/2026/12/18/82/0/3148/1574/644/322/60/0/3406cbe_ftp-1-tt6jfxfcojuu-2309808014.jpg"
- },
- {
-  "id": "40f9c48595c4",
-  "titre": "🔴 Adoption définitive des textes budgétaires par l'Assemblée après le rejet des motions de censure",
-  "lien": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-18T20:22:56+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "af3742427260",
-  "titre": "Santé publique : l’Hôpital Principal de Dakar devient le premier hôpital public africain certifié ISO 7101:2023",
-  "lien": "https://www.pressafrik.com/Sante-publique-l-Hopital-Principal-de-Dakar-devient-le-premier-hopital-public-africain-certifie-ISO-7101-2023_a316332.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-18T20:22:00+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’Hôpital Principal de Dakar (HPD) a obtenu la double certification internationale ISO 9001:2015 e... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99098111-69348709.jpg?v=1797625486"
- },
- {
-  "id": "6c716286e91c",
-  "titre": "72 heures d’Al Amine : Tivaouane se souvient d’un médiateur hors pair",
-  "lien": "https://lesoleil.sn/actualites/72-heures-dal-amine-tivaouane-se-souvient-dun-mediateur-hors-pair/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-18T20:16:48+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’association Usraltul Amine a lancé ce vendredi 18 décembre les 72 heures consacrées à l’ancien porte-parole de la famille Sy, Serigne Abdou Aziz Sy Al Amine. La cérémonie officielle a été présidée par Serigne Cheikh Tidiane Sy Mansour Borom Daradji, représentant le khalife général des Tidianes,…",
-  "categories": [
-   "Actualités",
-   "Régions",
-   "Société"
-  ]
- },
- {
-  "id": "ba01c520deab",
-  "titre": "Fausse commerçante de friperie sur TikTok : une lycéenne escroque 30 victimes et empoche plus de 2,2 millions de F CFA",
-  "lien": "https://senego.com/fausse-commercante-de-friperie-sur-tiktok-une-lyceenne-escroque-30-victimes-et-empoche-plus-de-22-millions-de-f-cfa_2036394.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-18T20:16:25+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Se faisant passer pour une commerçante de friperie sur TikTok, une lycéenne de 18 ans aurait escroqué 30 personnes en leur vendant des balles à prix cassés, sans jamais livrer la marchandise. Arrêtée par la gendarmerie de Ndiassane, elle a reconnu les faits et mis en cause son petit ami. Elle a été…",
-  "categories": [
-   "Actualités",
-   "Société",
-   "commercante",
-   "friperie"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tiktok-vente.jpg?r=1"
- },
- {
-  "id": "b656a61b1861",
-  "titre": "Affaire des coups de feu à Touba : Khadim Bèye et Abdou Sylla libérés après leur face-à-face avec le procureur de Diourbel",
-  "lien": "https://www.pressafrik.com/Affaire-des-coups-de-feu-a-Touba-Khadim-Beye-et-Abdou-Sylla-liberes-apres-leur-face-a-face-avec-le-procureur-de-Diourbel_a316331.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-18T20:16:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Khadim Bèye et Abdou Sylla, tous deux membres du parti Kiiraay, ont été remis en liberté c... www.pressafrik.com",
-  "categories": [
-   "Politique"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99098103-69348690.jpg?v=1797625073"
- },
- {
-  "id": "018b28964ec1",
-  "titre": "« Back to You » de Starlet : Quand le R&B contemporain renoue avec la chaleur de la soul",
-  "lien": "https://www.senenews.com/actualites/multimedia/video/clip-video-video/back-to-you-de-starlet-quand-le-rb-contemporain-renoue-avec-la-chaleur-de-la-soul_609979.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-18T20:15:59+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Il y a des morceaux qui se contentent de séduire à la première écoute, et d'autres qui se révèlent par strates, au fil des passages. « Back to You », le nouveau single de la chanteuse américaine Starlet, appartient à la seconde catégorie. Produit et réalisé par l'artiste elle-même, ce titre R&B…",
-  "categories": [
-   "Clip Vidéo",
-   "International",
-   "People",
-   "Back to You",
-   "Starlet"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/gemini_generated_image_8a7be628347952aa-1200x630.jpg"
- },
- {
-  "id": "4401cc2d8245",
-  "titre": "Fidak 2026 : la Der/Fj sort le chéquier pour accompagner des jeunes et femmes porteurs de projets",
-  "lien": "https://actusen.sn/fidak-2026-la-der-fj-sort-le-chequier-pour-remettre-des-financements-destines-a-accompagner-des-porteurs-de-projets/",
-  "source": "Actusen",
-  "site_source": "https://actusen.sn",
-  "date": "2026-12-18T20:12:56+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À l’occasion de la FIDAK 2026, le Délégué général à l’Entrepreneuriat rapide des femmes et des jeunes (Der/Fj) Dr Abdoulaye Niane, a réaffirmé l’engagement de l’institution à faire de l’entrepreneuriat un véritable moteur de transformation économique et de création d’emplois pour les femmes et les…",
-  "categories": [
-   "Actualité",
-   "News"
-  ]
- },
- {
-  "id": "498077c4f86b",
-  "titre": "kaolack – migration et emploi des jeunes : le conseil départemental mise sur la formation et le financement",
-  "lien": "https://www.leral.net/kaolack-migration-et-emploi-des-jeunes-le-conseil-departemental-mise-sur-la-formation-et-le-financement_a413684.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-18T20:12:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "En accueillant la première édition du Forum international des territoires sur les migrations (FITEM)...",
-  "categories": [
-   "Actualités"
-  ],
-  "image": "https://www.leral.net/photo/art/default/99098077-69348666.jpg?v=1797624854"
  }
 ]
