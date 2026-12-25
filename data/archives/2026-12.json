@@ -1,5 +1,353 @@
 [
  {
+  "id": "60fe67463c6d",
+  "titre": "Assemblée nationale : le projet de loi sur la base industrielle de défense rejeté en intercommission",
+  "lien": "http://www.ndarinfo.com/Assemblee-nationale-le-projet-de-loi-sur-la-base-industrielle-de-defense-rejete-en-intercommission_a47588.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-18T18:40:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le projet de loi d'orientation sur la base industrielle et technologique de défense, porté par le ministère des Forces armées, aurai...",
+  "categories": [
+   "Actualité nationale"
+  ]
+ },
+ {
+  "id": "4bc705c43f55",
+  "titre": "[Vidéo] Biennale de Dakar 2026 : Aysatu Jóob, la stratège culturelle qui a tenu sa promesse",
+  "lien": "https://lesoleil.sn/actualites/arts-et-culture/121233/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-18T18:33:28+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En 2016, Aysatu Jóob accueille les visiteurs de la 12ᵉ Biennale de Dakar, comme médiatrice culturelle, dans les salles de l’Ancien Palais de justice. Elle a 25 ans et se promet de revenir un jour. Dix ans plus tard, elle est de retour, cette fois à la tête de la stratégie de communication de la […]",
+  "categories": [
+   "Arts et culture",
+   "Soleil TV",
+   "Aissatou Diop",
+   "Aysatou Joob",
+   "Biennale"
+  ]
+ },
+ {
+  "id": "a7997085a8d8",
+  "titre": "Reboisement au Sénégal : le METE mobilise 3,5 millions de dollars avec Sama Mbey pour restaurer les terres",
+  "lien": "https://www.leral.net/Reboisement-au-Senegal-le-METE-mobilise-35-millions-de-dollars-avec-Sama-Mbey-pour-restaurer-les-terres_a413682.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-18T18:32:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le ministère de l’Environnement et Sama Mbey ont conclu un partenariat de trois ans pour intensifier le reboisement, restaure...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "855712b65e29",
+  "titre": "Sédhiou : le chef du service de l'Elevage plaide pour un renforcement des moyens alloués au secteur",
+  "lien": "https://www.leral.net/Sedhiou-le-chef-du-service-de-l-Elevage-plaide-pour-un-renforcement-des-moyens-alloues-au-secteur_a413655.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-18T18:31:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le chef du service départemental de l'Elevage de Sédhiou, Tamsir Mamadou Dramé, a appelé à un meilleur accompagnement de...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "7e90884d22b0",
+  "titre": "Louga : Eramet Grande Côte investit plus de 500 millions de FCFA dans les filières locales",
+  "lien": "https://www.leral.net/Louga-Eramet-Grande-Cote-investit-plus-de-500-millions-de-FCFA-dans-les-filieres-locales_a413656.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-18T18:29:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La filiale sénégalaise du groupe minier français Eramet a annoncé, le 17 décembre à Louga, la mobilisation d'une envelopp...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "82be506f1414",
+  "titre": "Après l’incendie, le Cices distingue assurance de la FIDAK et protection des marchandises",
+  "lien": "https://senego.com/apres-lincendie-le-cices-distingue-assurance-de-la-fidak-et-protection-des-marchandises_2036373.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-18T18:28:02+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après l’incendie qui a détruit 41 stands, le Cices rappelle que chaque exposant doit protéger et assurer ses marchandises, indépendamment de la couverture de la FIDAK.",
+  "categories": [
+   "Commerce",
+   "Dakar",
+   "Économie",
+   "Sénégal",
+   "Assurance"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpsecpyeul.jpg?r=1"
+ },
+ {
+  "id": "ea386ddb82c4",
+  "titre": "Energie : le ministre El Hadj Abdourahmane Diouf salue la validation du socle de données du projet d’interconnexion 330 kV",
+  "lien": "https://www.pressafrik.com/Energie-le-ministre-El-Hadj-Abdourahmane-Diouf-salue-la-validation-du-socle-de-donnees-du-projet-d-interconnexion-330-kV_a316325.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-18T18:28:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministre de l’Énergie et du Pétrole, El Hadj Abdourahmane Diouf, a salué, ce vendredi 1... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99097330-69348328.jpg?v=1797619470"
+ },
+ {
+  "id": "b5bc1f8bc4eb",
+  "titre": "VIDEO New York : qui était Jacky Liang, le chef tué par trois adolescents dans le métro ?",
+  "lien": "https://www.lemonde.fr/international/video/2026/12/18/new-york-qui-etait-jacky-liang-le-chef-tue-par-trois-adolescents-dans-le-metro_6822879_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-18T18:26:57+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les obsèques du père de famille et cuisinier d’origine chinoise de 42 ans ont eu lieu le 18 décembre, à New York. Beaucoup réclament également une justice plus sévère pour les auteurs du drame, âgés de 12, 15, 17 ans au moment des faits.",
+  "image": "https://img.lemde.fr/2026/12/18/432/0/5188/2594/644/322/60/0/dda6e22_ftp-1-uzqv3jpjxx2o-2026-12-18t115624z-3858753-rc2bapab7bp0-rtrmadp-3-usa-crime-new-york.JPG"
+ },
+ {
+  "id": "3739a9795054",
+  "titre": "Assises de l'Entreprise 2026 : Diomaye Faye appelle le secteur privé à porter la transformation économique",
+  "lien": "https://www.leral.net/Assises-de-l-Entreprise-2026-Diomaye-Faye-appelle-le-secteur-prive-a-porter-la-transformation-economique_a413680.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-18T18:25:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République a présidé, ce vendredi 18 décembre 2026 à Dakar, la cérémonie d'ouverture des Assises d...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "002c1d3b7b61",
+  "titre": "Chagos : Maurice et Londres relancent les négociations sur la restitution",
+  "lien": "http://fr.africanews.com/2026/12/18/chagos-maurice-et-londres-relancent-les-negociations-sur-la-restitution/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-18T18:22:08+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le gouvernement mauricien a annoncé, vendredi 18 décembre, avoir trouvé un terrain d’entente avec Londres sur une « feuille de route crédible » en vue de la restitution de l’archipel des Chagos."
+ },
+ {
+  "id": "7c9e8495832b",
+  "titre": "Code de la publicité / agrément obligatoire, régulation du numérique et prison pour les infractions: Ce que prévoit la réforme",
+  "lien": "https://www.dakaractu.com/Code-de-la-publicite-agrement-obligatoire-regulation-du-numerique-et-prison-pour-les-infractions-Ce-que-prevoit-la_a279372.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-18T18:22:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le projet de loi n°22/2026 portant Code de la publicité, dont l'Assemblée nationale est saisie, entend remplacer la loi n°83-20 du 28 janvier 1983, jugée dépassée face à la transformation numérique du secteur. Présenté en vertu du décret n°2026-1196 du 19 juin 2026, il sera défendu devant les…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99097269-69348312.jpg?v=1797618228"
+ },
+ {
+  "id": "2bd74b8b6e61",
+  "titre": "Les aviculteurs de Thiès alertent sur les grandes unités et réclament une régulation",
+  "lien": "https://senego.com/les-aviculteurs-de-thies-alertent-sur-les-grandes-unites-et-reclament-une-regulation_2036371.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-18T18:21:22+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Réunis à Thiès le 18 décembre, des professionnels de l’aviculture ont dénoncé les coûts de production et la saturation du marché, et demandé des règles de concurrence.",
+  "categories": [
+   "Agriculture",
+   "Économie",
+   "Sénégal",
+   "Société",
+   "aviculture"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp1wp2tygj.jpg?r=1"
+ },
+ {
+  "id": "d5e248108ca7",
+  "titre": "Al Amine associait spiritualité, travail et autonomie financière, selon des témoignages",
+  "lien": "https://senego.com/al-amine-associait-spiritualite-travail-et-autonomie-financiere-selon-des-temoignages_2036369.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-18T18:21:18+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Tivaouane, des intervenants ont rappelé l’engagement social et économique de Serigne Abdoul Aziz Sy Al Amine, notamment son lien entre spiritualité, travail et autonomie financière.",
+  "categories": [
+   "Économie",
+   "Religion",
+   "Sénégal",
+   "Serigne Abdoul Aziz Sy Al Amine",
+   "SOCAS"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp4q23912u.avif?r=1"
+ },
+ {
+  "id": "ad8aa95171bb",
+  "titre": "Crise de la filière ferraille — Les ferrailleurs dénoncent la chute des prix et l'inapplication des protocoles d'accord",
+  "lien": "https://www.igfm.sn/crise-de-la-filiere-ferraille-les-ferrailleurs-denoncent-la-chute-des-prix-et-l-inapplication-des-protocoles-d-accord",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-18T18:20:17+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "7b2fa584a7ba",
+  "titre": "Sécurité à la Fidak : La Direction générale du Cices apporte des précisions",
+  "lien": "https://lesoleil.sn/actualites/economie/securite-a-la-fidak-la-direction-generale-du-cices-apporte-des-precisions/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-18T18:18:45+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le cadre du déroulement des activités de la Foire internationale de Dakar (FIDAK), chaque exposant est personnellement responsable de la protection de ses marchandises. C’est la précision faite le vendredi 18 décembre 2026, par la Direction générale du Centre international de commerce…",
+  "categories": [
+   "Économie",
+   "incendie à la foire"
+  ]
+ },
+ {
+  "id": "1ff1e3769c84",
+  "titre": "161,6 millions de dollars de pertes post-récolte au Sénégal et un appui technique de la FAO",
+  "lien": "https://senego.com/1616-millions-de-dollars-de-pertes-post-recolte-au-senegal-et-un-appui-technique-de-la-fao_2036367.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-18T18:14:12+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Les pertes post-récolte représentent plus de 97 milliards de FCFA par an au Sénégal. La FAO apporte un appui technique pour améliorer conservation et stockage.",
+  "categories": [
+   "Agriculture",
+   "Économie",
+   "Sénégal",
+   "Fao",
+   "Pertes post-récolte"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpj8mwqtlf.jpg?r=1"
+ },
+ {
+  "id": "6da52f2842f8",
+  "titre": "Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-18T18:08:15+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Conseil de sécurité de l'ONU a voté vendredi en faveur de l'adoption d'une résolution rédigée par la France concernant le retrait des forces de maintien de la paix de la Finul du Liban. Le mandat de ces Casques bleus postés dans le sud du pays, où Israël occupe une bande frontalière, devait…",
+  "categories": [
+   "Moyen-Orient"
+  ],
+  "image": "https://s.france24.com/media/display/d8b184d6-fb08-11f1-89ac-c96e65c7c051/w:1024/p:16x9/AP26328632031430.jpg"
+ },
+ {
+  "id": "b61ef8e27934",
+  "titre": "Sénégal : la FSF retombe dans ses travers, Vieira sans salaire depuis 4 mois ?",
+  "lien": "https://www.afrik-foot.com/senegal-la-fsf-retombe-dans-ses-travers-vieira-sans-salaire-depuis-4-mois",
+  "source": "Afrik-Foot",
+  "site_source": "https://www.afrik-foot.com",
+  "date": "2026-12-18T18:07:47+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sélectionneur du Sénégal depuis quatre mois, Patrick Vieira n’aurait pas encore perçu le moindre salaire. La Fédération sénégalaise de football (FSF) se dégage de toute responsabilité. C’est un schéma récurrent. Après ses prédécesseurs Aliou Cissé et Pape Thiaw, c’est le tour de Patrick Vieira…",
+  "categories": [
+   "News",
+   "Sénégal"
+  ],
+  "image": "https://www.afrik-foot.com/thumbor/bSfeI8YUphuKU0wDzK2HlRnt8eU=/1200x800/smart/filters:format(webp)/https%3A%2F%2Fmedia.afrik-foot.com%2Fmain%2F2026%2F10%2FPatrick-Vieira-Senegal.jpg"
+ },
+ {
+  "id": "4b63ef05b0e3",
+  "titre": "Prédiction, menaces et sacrifices : un faux voyant écroué après avoir arnaqué une adolescente de 14 ans",
+  "lien": "https://senego.com/prediction-menaces-et-sacrifices-un-faux-voyant-ecroue-apres-avoir-arnaque-une-adolescente-de-14-ans_2036360.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-18T18:06:52+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "S. Dia, poursuivi pour escroquerie et charlatanisme, a été placé sous mandat de dépôt après son déferrement au parquet de Pikine-Guédiawaye. Il est accusé d’avoir soutiré près de 500 000 FCFA à une adolescente de 14 ans, après lui avoir prédit qu’elle aurait un enfant avant son mariage. Selon les…",
+  "categories": [
+   "Actualités"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/charlatan-1.jpg?r=1"
+ },
+ {
+  "id": "edd5bc26be14",
+  "titre": "Dette publique : Mamoudou Ibra Kane sonne l’alarme, « Cette dette est étouffante »",
+  "lien": "https://senego.com/dette-publique-mamoudou-ibra-kane-sonne-lalarme-cette-dette-est-etouffante_2036359.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-18T18:06:39+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le leader du mouvement Demain C’est Maintenant, Mamoudou Ibra Kane, tire une nouvelle fois la sonnette d’alarme sur le poids de la dette publique sénégalaise. Dans une déclaration intitulée « Dette asphyxiante », il estime que l’endettement du pays exerce une pression sur presque tous les secteurs…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Sénégal",
+   "audit dette",
+   "Mamou Ibra Kane"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2023/07/mamou-ibra-kane-1024x578.png?r=1"
+ },
+ {
   "id": "1106241640ba",
   "titre": "Mamoudou Ibra Kane réclame un audit des échanges de rendement total",
   "lien": "https://senego.com/mamoudou-ibra-kane-reclame-un-audit-des-echanges-de-rendement-total_2036363.html",
