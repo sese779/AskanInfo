@@ -16,8 +16,8 @@ Deux sortes de vidéos : la vidéo complète (tous les sujets), et une courte vi
 sujet (15 à 25 secondes). Chacune s'ouvre sur l'accroche, affichée en grand et lue en
 premier : les deux premières secondes décident si l'on regarde la suite.
 
-Chaque sujet : la photo de la synthèse (champ photo, sinon image par mots-clés,
-sinon fond aux couleurs du site), sa rubrique, son titre, et un court texte lu par
+Chaque sujet : la même photo que sur le site (champ photo, sinon vignette d'un média
+cité, sinon image par mots-clés ou de la rubrique, sinon fond aux couleurs du site), sa rubrique, son titre, et un court texte lu par
 la voix de synthèse (Piper) et affiché en sous-titres.
 
 Usage :
@@ -42,7 +42,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from regroupement import illustration, image_pour, lire_images  # noqa: E402
+from regroupement import illustration, image_media, image_pour, lire_images  # noqa: E402
 
 L, H = 1080, 1920
 VERT, JAUNE, ROUGE, BLANC, NOIR = (0, 133, 63), (253, 239, 66), (227, 27, 35), (255, 255, 255), (12, 18, 14)
@@ -227,20 +227,65 @@ def voix(modele, texte, wav):
         return w.getnframes() / w.getframerate()
 
 
-def lire_synthese(slug, regles):
+def vignettes_medias():
+    """Lien d'article -> entrée du fil qui a une vignette (fil récent + archives), comme
+    scripts/build.py ; vide si photos_medias: false dans reglages.yaml."""
+    reglages = ROOT / "reglages.yaml"
+    if reglages.exists() and (yaml.safe_load(reglages.read_text(encoding="utf-8")) or {}).get("photos_medias") is False:
+        return {}
+    tous = []
+    for f in [ROOT / "data" / "items.json", *sorted((ROOT / "data" / "archives").glob("*.json"))]:
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+            tous += d if isinstance(d, list) else d.get("items", [])
+        except Exception:
+            pass
+    return {i["lien"]: i for i in tous if isinstance(i, dict) and i.get("image") and i.get("lien")}
+
+
+def telecharger_vignette(url, dossier):
+    """Télécharge la vignette d'un média ; None si impossible (le sujet garde alors
+    la photo par mots-clés ou celle de la rubrique)."""
+    import hashlib
+    import urllib.request
+    chemin = Path(dossier) / f"media-{hashlib.sha1(url.encode()).hexdigest()[:16]}.img"
+    if not chemin.exists():
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (AskanInfo video)"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                chemin.write_bytes(r.read(8_000_000))
+            Image.open(chemin).verify()
+        except Exception as e:
+            print(f"  ! vignette non téléchargée ({url}) : {e}")
+            chemin.unlink(missing_ok=True)
+            return None
+    return chemin
+
+
+def lire_synthese(slug, regles, par_lien=None, dossier=None):
     texte = (ROOT / "content" / "syntheses" / f"{slug}.md").read_text(encoding="utf-8")
     meta = yaml.safe_load(texte.split("---")[1]) or {}
+    chemin = credit = None
     img = None
     if meta.get("photo"):
         img = illustration(ROOT, meta.get("photo"), meta.get("credit_photo"))
-    # exactement la photo affichée sur le site : photo de l'article, sinon mots-clés,
-    # sinon photo de secours de la rubrique (même choix que scripts/build.py)
-    img = img or image_pour([meta["titre"]], regles, meta.get("rubrique", "Actualité"),
-                            [meta["titre"], meta.get("chapo", ""), texte.split("---", 2)[-1]])
-    chemin = credit = None
-    if img and img.get("type") != "logo":
-        from urllib.parse import unquote
-        chemin, credit = ROOT / unquote(img["image"]).lstrip("/"), img["credit"]
+    # exactement la photo affichée sur le site (même ordre que scripts/build.py) :
+    # photo de l'article, sinon vignette d'un média cité, sinon mots-clés,
+    # sinon photo de secours de la rubrique
+    if not img and par_lien and dossier:
+        sources = [par_lien[s["url"]] for s in meta.get("sources") or []
+                   if isinstance(s, dict) and s.get("url") in par_lien]
+        media = image_media(sources)
+        if media:
+            fichier = telecharger_vignette(media["image"], dossier)
+            if fichier:
+                chemin, credit = fichier, media["credit"]
+    if not chemin:
+        img = img or image_pour([meta["titre"]], regles, meta.get("rubrique", "Actualité"),
+                                [meta["titre"], meta.get("chapo", ""), texte.split("---", 2)[-1]])
+        if img and img.get("type") != "logo":
+            from urllib.parse import unquote
+            chemin, credit = ROOT / unquote(img["image"]).lstrip("/"), img["credit"]
     return {"titre": meta["titre"], "rubrique": meta.get("rubrique", "Actualité"),
             "image": chemin, "credit": credit}
 
@@ -272,6 +317,7 @@ def main(modele, entree, sortie, numero=None):
     brut = Path(entree).read_text(encoding="utf-8")
     spec = yaml.safe_load(brut.split("---")[1])
     regles = lire_images(ROOT)
+    par_lien = vignettes_medias()
     date_txt = spec.get("date_courte") or ""
     m = re.search(r"(\d{4})-(\d{2})-(\d{2})", Path(entree).stem)
     if not date_txt and m:
@@ -308,7 +354,7 @@ def main(modele, entree, sortie, numero=None):
                 plan(carte_titre(spec["titre"], "L'actualité du Sénégal en une minute"), d + PAUSE)
         # sujets
         for s in sujets:
-            sujet = lire_synthese(s["synthese"], regles)
+            sujet = lire_synthese(s["synthese"], regles, par_lien, tmp)
             # vidéo d'un sujet : elle s'ouvre sur son accroche, en grand sur la photo
             if numero is not None and s.get("accroche"):
                 d = dire(s["accroche"])
