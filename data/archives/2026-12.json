@@ -1,5 +1,451 @@
 [
  {
+  "id": "9eaed6243096",
+  "titre": "Côte d'Ivoire: à Daoukro, le PDCI-RDA fait bloc derrière Tidjane Thiam après l'annulation de son élection",
+  "lien": "https://www.rfi.fr/fr/afrique/20261219-c%C3%B4te-d-ivoire-%C3%A0-daoukro-le-pdci-rda-fait-bloc-derri%C3%A8re-tidjane-thiam-apr%C3%A8s-l-annulation-de-son-%C3%A9lection",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-19T21:03:41+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Deux jours après l'annulation par la justice de l'élection de Tidjane Thiam à la tête du PDCI-RDA, le parti a réuni samedi 19 décembre plusieurs centaines de militants à Daoukro. La direction a fait appel de la décision et refuse tout intérim. L'ancien patron du Crédit suisse, absent du pays depuis…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/848f222e-1a49-11f0-b9e3-005056bf30b7/w:1024/p:16x9/Tidjane-Thiam-Cote-Ivoire-PDCI.jpg"
+ },
+ {
+  "id": "4d94638a61b0",
+  "titre": "​Élevage : à Sédhiou, Bassirou Diomaye Faye mise sur les coopératives pour l’emploi",
+  "lien": "https://www.pressafrik.com/​Elevage-a-Sedhiou-Bassirou-Diomaye-Faye-mise-sur-les-cooperatives-pour-l-emploi_a316364.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de la République, Bassirou Diomaye Diakhar Faye, a présidé ce samedi 19 décembre 202... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99103989-69352666.jpg?v=1797714441"
+ },
+ {
+  "id": "2f884a326acd",
+  "titre": "Élevage : l'État annonce 5 milliards de francs CFA pour la stabulation en 2026",
+  "lien": "https://www.leral.net/Elevage-l-Etat-annonce-5-milliards-de-francs-CFA-pour-la-stabulation-en-2026_a413790.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l'occasion de la Journée nationale de l'élevage tenue à Sédhiou, le chef de l'État a présenté les grandes orientations de s...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "96a9839c4dac",
+  "titre": "Journée de l'élevage : le président Faye face aux doléances des éleveurs sur le foncier",
+  "lien": "https://www.leral.net/Journee-de-l-elevage-le-president-Faye-face-aux-doleances-des-eleveurs-sur-le-foncier_a413788.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La question du foncier s'est imposée comme la principale doléance des éleveurs lors de la Journée dédiée à leur secteur. L...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "62e711f4595d",
+  "titre": "Bassirou Diomaye Faye présente la Casamance comme un levier de relance économique",
+  "lien": "https://www.leral.net/Bassirou-Diomaye-Faye-presente-la-Casamance-comme-un-levier-de-relance-economique_a413791.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président Bassirou Diomaye Faye s'est exprimé samedi 19 décembre 2026 à Sédhiou sur le potentiel économique de la Casamance...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "06d66341820e",
+  "titre": "Tivaouane : une journée de consultations médicales gratuites profite à près de 500 habitants de Mbayène 3",
+  "lien": "https://www.leral.net/Tivaouane-une-journee-de-consultations-medicales-gratuites-profite-a-pres-de-500-habitants-de-Mbayene-3_a413795.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une journée de consultations médicales gratuites organisée à Mbayène 3, dans le district sanitaire de Tivaouane, a permis à prè...",
+  "categories": [
+   "Santé"
+  ]
+ },
+ {
+  "id": "8af8bbdba155",
+  "titre": "Journée nationale de l'Élevage à Sédhiou : Bassirou Diomaye Faye plaide pour les coopératives agricoles communautaires",
+  "lien": "https://www.leral.net/Journee-nationale-de-l-Elevage-a-Sedhiou-Bassirou-Diomaye-Faye-plaide-pour-les-cooperatives-agricoles-communautaires_a413799.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La ville de Sédhiou a accueilli ce samedi 19 décembre 2026 la 10e Journée nationale de l'Élevage, placée sous la présidence d...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "197682dfd826",
+  "titre": "Première édition de la Journée nationale « Tous au sport » pour prolonger l'héritage des JOJ Dakar 2026",
+  "lien": "https://www.leral.net/Premiere-edition-de-la-Journee-nationale-Tous-au-sport-pour-prolonger-l-heritage-des-JOJ-Dakar-2026_a413798.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Ce samedi 19 décembre, le Sénégal a célébré la première édition de la Journée nationale « Tous au sport ». L'initiative, porté...",
+  "categories": [
+   "Sport"
+  ]
+ },
+ {
+  "id": "727c618cfa95",
+  "titre": "Journée nationale de l'élevage : 3 milliards FCFA promis pour l'aliment de bétail",
+  "lien": "https://www.leral.net/Journee-nationale-de-l-elevage-3-milliards-FCFA-promis-pour-l-aliment-de-betail_a413794.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La 10ᵉ édition de la Journée nationale de l'élevage s'est tenue à Sédhiou. Le président de la République, Bassirou Diomaye Faye...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "b4afbb0c448d",
+  "titre": "Les Lionceaux et les champions de lutte célébrés à la première édition de «Tous au sport»",
+  "lien": "https://www.leral.net/Les-Lionceaux-et-les-champions-de-lutte-celebres-a-la-premiere-edition-de-Tous-au-sport_a413797.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La première édition de la Journée nationale «Tous au sport» s'est tenue samedi au Complexe Tour, à Dakar, avec comme principale...",
+  "categories": [
+   "Sport"
+  ]
+ },
+ {
+  "id": "d3b47f3910a4",
+  "titre": "Décentralisation : un responsable universitaire plaide pour des ressources humaines qualifiées dans les collectivités territoriales",
+  "lien": "https://www.leral.net/Decentralisation-un-responsable-universitaire-plaide-pour-des-ressources-humaines-qualifiees-dans-les-collectivites_a413796.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le directeur de l'Institut de gouvernance territoriale et de développement local (IGTDL) de l'Université Cheikh Anta Diop d...",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "dc937b423c32",
+  "titre": "Elevage : près de 800 000 ménages sénégalais concernés, selon Bassirou Diomaye Faye",
+  "lien": "https://www.leral.net/Elevage-pres-de-800-000-menages-senegalais-concernes-selon-Bassirou-Diomaye-Faye_a413793.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République, Bassirou Diomaye Faye, s'est exprimé samedi à Badiandiang, dans la commune de Diendé, sur l...",
+  "categories": [
+   "Economie"
+  ]
+ },
+ {
+  "id": "9d6ea5eb4964",
+  "titre": "Matam : un forum pour diagnostiquer les difficultés de l'école à Diandioly",
+  "lien": "https://www.leral.net/Matam-un-forum-pour-diagnostiquer-les-difficultes-de-l-ecole-a-Diandioly_a413789.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le village de Diandioly, situé dans la commune d'Ogo en région de Matam, a abrité samedi un forum destiné à faire le diagnosti...",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "c4acbf4df6a8",
+  "titre": "Journée nationale de l'élevage : Bassirou Diomaye Faye salue les efforts de modernisation du secteur",
+  "lien": "https://www.leral.net/Journee-nationale-de-l-elevage-Bassirou-Diomaye-Faye-salue-les-efforts-de-modernisation-du-secteur_a413792.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-19T21:00:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "A l'occasion de la 10e édition de la Journée nationale de l'élevage organisée à Sédhiou, le président de la République Bassiro...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
+  "id": "5a3c0a6ba8d4",
+  "titre": "LA GUINÉE CHANGE DE DIMENSION : LE PRÉSIDENT MAMADI DOUMBOUYA ET L'ÉMERGENCE D'UNE NOUVELLE DIPLOMATIE AFRICAINE",
+  "lien": "https://www.seneweb.com/fr/news/Diplomatie/la-guinee-change-de-dimension-le-president-mamadi-doumbouya-et-lemergence-dune-nouvelle-diplomatie-africaine_n_999006915.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-19T20:57:10+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Conakry a accueilli en trois jours les présidents togolais et béninois, confirmant la nouvelle diplomatie économique guinéenne autour du Programme Simandou 2040.",
+  "image": "https://image.seneweb.com/content/news/2026-51-19//thumb_1260x800_6b26efa6566e9_D7CTwLAX4J.jpg"
+ },
+ {
+  "id": "c15fed90fa22",
+  "titre": "Élections locales de 2027 : Abdou Sané alerte sur un risque de report et de réforme du mode de scrutin",
+  "lien": "https://kewoulo.info/elections-locales-de-2027-abdou-sane-alerte-sur-un-risque-de-report-et-de-reforme-du-mode-de-scrutin/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-19T20:55:47+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Élections locales de 2027 : Abdou Sané alerte sur un risque de report et de réforme du mode de scrutin",
+  "categories": [
+   "A LA UNE",
+   "Enquête",
+   "Featured",
+   "Société",
+   "Abdou Sané"
+  ]
+ },
+ {
+  "id": "46eee1d4507e",
+  "titre": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-19T20:53:22+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une semaine après l'arrivée de Gadi Eisenkot au pouvoir en Israël, rien n'a changé pour l'heure dans la bande de Gaza. Le frappes se poursuivent sur l'enclave, et la situation humanitaire est toujours extrême. Les trois quarts de la population vivent sous des tentes, dans le plus grand dénuement;…",
+  "categories": [
+   "Au cœur de l’info, l’invité"
+  ],
+  "image": "https://s.france24.com/media/display/0c3d639a-fb29-11f1-b8ba-b345180e84f4/w:1024/p:16x9/FR-20261218-191507-195647-CS.jpg"
+ },
+ {
+  "id": "009c6b72b2fb",
+  "titre": "Le montage vidéo automatique par IA laisse au monteur le récit et les droits",
+  "lien": "https://senego.com/le-montage-video-automatique-par-ia-laisse-au-monteur-le-recit-et-les-droits_2015650.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-19T20:52:21+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Couper les silences, caler des plans sur un rythme, ramener un live de plusieurs heures à un best-of de quelques minutes : des outils d’IA savent le faire. Restent ce qu’ils ne tranchent pas : le récit, la musique, les droits et la question de la déclaration sur YouTube. « Montage automatique »…",
+  "categories": [
+   "High Tech"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/10/montage-video-ia.jpg?r=1"
+ },
+ {
+  "id": "b33688830ae5",
+  "titre": "Transfert d’argent : Ce qui va changer pour les utilisateurs de Wave",
+  "lien": "https://www.senenews.com/actualites/transfert-dargent-ce-qui-va-changer-pour-les-utilisateurs-de-wave_610101.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-19T20:50:17+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Avec près de 10 millions d'utilisateurs au Sénégal, Wave place désormais la sécurité de ses services au même niveau que l'élargissement de sa clientèle. Pour les utilisateurs, cette orientation devrait se traduire par des changements concrets dans la manière de communiquer, de se protéger et de…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "wave"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/11/pingouin-mignon-sur-fond-bleu-1200x630.jpg"
+ },
+ {
+  "id": "d750b0a9ba40",
+  "titre": "Pêche artisanale : les acteurs réclament une concertation nationale urgente",
+  "lien": "https://senego.com/peche-artisanale-les-acteurs-reclament-une-concertation-nationale-urgente_2036696.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-19T20:47:32+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Dakar, les acteurs de la pêche artisanale appellent à une concertation nationale face à la raréfaction des ressources et aux difficultés d’accès aux zones de pêche.",
+  "categories": [
+   "Économie",
+   "Environnement",
+   "Sénégal",
+   "Abdoulaye Matar Diop",
+   "Dakar"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp0zp6u9vc.avif?r=1"
+ },
+ {
+  "id": "a0484075bb8e",
+  "titre": "Aïssatou Diop Fall félicite Coumba Gawlo pour avoir entendu son public",
+  "lien": "https://senego.com/aissatou-diop-fall-felicite-coumba-gawlo-pour-avoir-entendu-son-public_2036694.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-19T20:40:54+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Sur PublicSn TV, Aïssatou Diop Fall félicite Coumba Gawlo Seck d’avoir entendu les critiques et d’avoir revu son choix artistique, malgré ses réserves sur le clip.",
+  "categories": [
+   "Culture",
+   "People",
+   "Sénégal",
+   "Aïssatou Diop Fall",
+   "Clip"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpd2sg2w2c.jpg?r=1"
+ },
+ {
+  "id": "2dab590daa29",
+  "titre": "Poutine défend sa guerre au G20, hommage à Ginette Kolinka, premiers pas d'Eisenkot en Israël",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-19T20:40:37+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au sommaire de l'émissionio : Donald Trump offre une tribune à Vladimir Poutine au G20 tandis que Zelensky, qui n'était pas invité, rejoint les Européens à Bruxelles ; en France, le Rassemblement National s'invite de force à l'hommage rendu à Ginette Kolinka, malgré l'opposition de la famille de la…",
+  "categories": [
+   "Une semaine dans le monde"
+  ],
+  "image": "https://s.france24.com/media/display/47c1c7a8-fbec-11f1-9909-c96e65c7c051/w:1024/p:16x9/vignette-jpeg.jpg"
+ },
+ {
+  "id": "703ba890b419",
+  "titre": "Sédhiou : Diomaye Faye annonce une nouvelle étape pour le développement de l’élevage en 2027",
+  "lien": "https://senego.com/sedhiou-diomaye-faye-annonce-une-nouvelle-etape-pour-le-developpement-de-lelevage-en-2027_2036688.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-19T20:34:13+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République, Bassirou Diomaye Diakhar Faye, a présidé ce samedi à Sédhiou la 10ᵉ Journée nationale de l’Élevage. Cette célébration en Casamance s’inscrit, selon le texte présidentiel, dans une démarche de développement « qui se construit depuis les territoires et avec ceux qui…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Sénégal",
+   "Société",
+   "diomaye faye"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/935750994_1702803838172350_1237345561319369533_n-1.jpg?r=1"
+ },
+ {
+  "id": "ee252cdd9f2e",
+  "titre": "Ndiédieng – Journées de Développement Local: \" Les JDL ont vocation à devenir un cadre national annuel de concertation, de réflexion et de proposition sur la décentralisation et le développement territorial\"( Moussa Balla Fofana).",
+  "lien": "https://www.dakaractu.com/Ndiedieng-Journees-de-Developpement-Local-Les-JDL-ont-vocation-a-devenir-un-cadre-national-annuel-de-concertation-de_a279398.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-19T20:28:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministre de l’Urbanisme, des Collectivités territoriales et de l’Aménagement des territoires, Moussa Balla Fofana, a présidé, ce samedi, la cérémonie officielle d’ouverture de la troisième édition des Journées de Développement Local (JDL), prévues les 19 et 20 décembre dans la commune de…",
+  "categories": [
+   "Télévision"
+  ]
+ },
+ {
+  "id": "2728eb81c75f",
+  "titre": "Récurrence des drames au Sénégal : la fatalité indexée. (Par Abdou SANE)",
+  "lien": "https://kewoulo.info/recurrence-des-drames-au-senegal-la-fatalite-indexee-par-abdou-sane/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-19T20:24:13+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Récurrence des drames au Sénégal : la fatalité indexée. (Par Abdou SANE)",
+  "categories": [
+   "A LA UNE",
+   "Contribution",
+   "Société"
+  ]
+ },
+ {
+  "id": "39013ce70f77",
+  "titre": "Le commandant Souleymane Bangoura radié une deuxième fois des effectifs de l’armée",
+  "lien": "https://www.senenews.com/actualites/societe/le-commandant-souleymane-bangoura-radie-une-deuxieme-fois-des-effectifs-de-larmee_610100.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-19T20:10:53+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le commandant Souleymane Bangoura n'appartient plus aux Forces armées guinéennes. Un décret signé le mercredi 16 décembre 2026 par le président de la République, le général d'Armée Mamadi Doumbouya, prononce sa radiation des effectifs pour « faute lourde ». Cet officier supérieur servait au sein…",
+  "categories": [
+   "Afrique - Actualité",
+   "Société",
+   "Souleymane Bangoura"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2023/12/doumbouya_1696-1200x630.jpg"
+ },
+ {
   "id": "5ca910570a0c",
   "titre": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
   "lien": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
