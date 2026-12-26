@@ -1,5 +1,45 @@
 [
  {
+  "id": "9a00ee11f09b",
+  "titre": "Des bus de Dakar Dem Dikk prennent le relais vers Ziguinchor après l’annulation",
+  "lien": "https://senego.com/des-bus-de-dakar-dem-dikk-prennent-le-relais-vers-ziguinchor-apres-lannulation_2038873.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-26T08:55:07+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après l’annulation du voyage de l’Aline Sitoé Diatta, des bus de Dakar Dem Dikk ont pris en charge les passagers. Leurs bagages lourds sont restés au port.",
+  "categories": [
+   "Dakar",
+   "Dakar Dem Dikk",
+   "Sénégal",
+   "Société",
+   "Aline sitoe diatta"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpkfa4zmvj.jpg?r=1"
+ },
+ {
+  "id": "6cc4d6843d24",
+  "titre": "Pastef : La nouvelle nomination de Mame Diarra Fam fait polémique",
+  "lien": "https://www.senenews.com/actualites/pastef-la-nouvelle-nomination-de-mame-diarra-fam-fait-polemique_610632.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-26T08:55:06+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’arrivée de Mame Diarra Fam dans le dispositif de Pastef à Guinaw Rails Nord passe mal. La désignation de l’ancienne députée libérale comme deuxième coordonnatrice adjointe, à titre honorifique, provoque l’indignation de plusieurs militants et soulève une question sur la cohérence du parti. Un…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Mame Diarra Fam"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/mame-diarra-fam-ousmane-sonk-1200x630.jpg"
+ },
+ {
   "id": "092d99717270",
   "titre": "Nouveau Code des impôts : marchands ambulants, lutteurs, VTC, boutiquiers… l’État veut rafler 216,4 milliards FCFA",
   "lien": "https://senego.com/nouveau-code-des-impots-marchands-ambulants-lutteurs-vtc-boutiquiers-letat-veut-rafler-2164-milliards-fcfa_2038865.html",
@@ -38,6 +78,23 @@
    "Code général des impôts"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/brvmc0_9a60d8c4-3591-43b9-8437-80fb496520d9_x.jpg?r=1"
+ },
+ {
+  "id": "79e28eec3a3d",
+  "titre": "Des glissements de terrain causés par El Nino font 17 morts en Equateur",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261226-des-glissements-de-terrain-caus%C3%A9s-par-el-nino-font-17-morts-en-equateur",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-26T08:48:48+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au moins 17 personnes ont été tuées dans des glissements de terrain provoqués par de fortes pluies dans le nord de l'Équateur. Le pays est confronté à d'importantes inondations et subit de plein fouet les effets du phénomène El Niño, qui provoque des évènements climatiques extrêmes.",
+  "categories": [
+   "Amériques"
+  ],
+  "image": "https://s.france24.com/media/display/ac69f38a-0103-11f2-a0df-b345180e84f4/w:1024/p:16x9/AP26353014975031.jpg"
  },
  {
   "id": "e59f800bf286",
@@ -71907,24 +71964,5 @@
   "secondaire": false,
   "extrait": "Nabou Lèye se trouve actuellement à son domicile, selon son avocat, cité par L’Observateur.",
   "image": "https://image.seneweb.com/content/news/2026-51-19//thumb_1260x800_6b2647137baa7_rK23q28xsD.jpg"
- },
- {
-  "id": "74f7cd468361",
-  "titre": "Ndeye Khady Diop meurt dans les locaux du commissariat, elle était venue pour sa carte d’identité",
-  "lien": "https://www.senenews.com/actualites/ndeye-khady-diop-meurt-dans-les-locaux-du-commissariat-elle-etait-venue-pour-sa-carte-didentite_610019.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-19T08:56:36+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ndeye Khady Diop n'est jamais ressortie vivante du commissariat central de Louga. Cette dame de 42 ans s'y était rendue pour son enrôlement au bureau de la Carte nationale d'identité. Elle a succombé à un malaise survenu alors qu'elle attendait son tour dans la salle d'attente. Installée parmi les…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "ndeye khady diop"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/98037209-68255837-1200x630.jpg"
  }
 ]
