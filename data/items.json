@@ -1,5 +1,25 @@
 [
  {
+  "id": "894766a671af",
+  "titre": "Niakhène : un ouvrier maçon meurt après une chute",
+  "lien": "https://senego.com/niakhene-un-ouvrier-macon-meurt-apres-une-chute_2039020.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-26T18:04:49+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un ouvrier maçon de 44 ans, M. Diouf, a perdu la vie après une chute survenue dans la nuit du 21 au 22 décembre 2026 à Niakhène, dans le département de Tivaouane. La victime participait au hissage d’une case en zinc sur la terrasse d’une maison. Une réquisition a été adressée à un médecin afin […]",
+  "categories": [
+   "Actualités",
+   "Société",
+   "maçon",
+   "Niakhène"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2023/07/accident-macon-dalle.jpg?r=1"
+ },
+ {
   "id": "10db9058b58e",
   "titre": "« Télécommunications au Sénégal : le régulateur face au risque d’une concurrence asphyxiée », (Mamadou Absa Diop)",
   "lien": "https://senego.com/telecommunications-au-senegal-le-regulateur-face-au-risque-dune-concurrence-asphyxiee-mamadou-absa-diop_2039017.html",
@@ -19,6 +39,19 @@
    "Mamadou Absa Faye"
   ],
   "image": "https://senego.com/wp-content/uploads/2019/06/artp-siege.png?r=1"
+ },
+ {
+  "id": "282e5f45ce95",
+  "titre": "Liaison maritime Dakar-Ziguinchor, le COSAMA mobilisé après un incident technique",
+  "lien": "https://www.seneplus.com/article/liaison-maritime-dakar-ziguinchor-le-cosama-mobilise-apres-un-incident-technique",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-26T17:56:41+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Liaison maritime Dakar-Ziguinchor, le COSAMA mobilisé après un incident technique Alioune Diatta Sat, 12/26/2026 - 17:56"
  },
  {
   "id": "db477354d004",
@@ -70737,170 +70770,5 @@
    "Société"
   ],
   "image": "https://www.pressafrik.com/photo/art/default/99103144-69352267.jpg?v=1797710589"
- },
- {
-  "id": "0363928fa6b0",
-  "titre": "« Tous au sport » : une première journée nationale pour prolonger l’héritage des JOJ Dakar 2026",
-  "lien": "https://lesoleil.sn/actualites/sports/tous-au-sport-une-premiere-journee-nationale-pour-prolonger-lheritage-des-joj-dakar-2026/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-19T18:04:09+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La ministre de la Jeunesse et des Sports, Djirey Clothilde, a lancé ce samedi 19 décembre la première édition de la Journée nationale « Tous au sport ». Placée sous le thème « Préservons ensemble l’héritage des JOJ Dakar 2026 », elle vise à faire du sport un lieu de rassemblement, de cohésion et…",
-  "categories": [
-   "Sports",
-   "« Tous au sport »",
-   "JOJ Dakar 2026",
-   "journée nationale",
-   "l'héritage"
-  ]
- },
- {
-  "id": "02f988675033",
-  "titre": "Journée nationale de l’Élevage : Bassirou Diomaye Faye mise sur les coopératives pour transformer la filière",
-  "lien": "https://lesoleil.sn/societe/journee-nationale-de-lelevage-bassirou-diomaye-faye-mise-sur-les-cooperatives-pour-transformer-la-filiere/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-19T18:03:01+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Organisée dans un contexte où le secteur reste confronté à des contraintes structurelles, cette rencontre nationale entend ouvrir de nouvelles perspectives aux professionnels de l’élevage. Le président de la République a d’ailleurs placé les coopératives au cœur de sa vision du développement…",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://lesoleil.sn/wp-content/uploads/2026/12/Diomaye-foule-900x720.jpg"
- },
- {
-  "id": "815d57bc18da",
-  "titre": "Clôture du 12e colloque international sur le management territorialisé à l’UCAK",
-  "lien": "https://www.leral.net/Cloture-du-12e-colloque-international-sur-le-management-territorialise-a-l-UCAK_a413783.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-19T18:00:00+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "L’Université Catholique de l’Afrique de l’Ouest (UCAK) a abrité, le 19 décembre 2026, la clôture du 12e colloque internationa...",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "7547cf259210",
-  "titre": "Ziguinchor : une session de formation aux droits humains pour les gendarmes de la Légion sud",
-  "lien": "https://www.leral.net/Ziguinchor-une-session-de-formation-aux-droits-humains-pour-les-gendarmes-de-la-Legion-sud_a413780.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-19T18:00:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Les éléments de la Légion sud de la gendarmerie nationale, basée à Ziguinchor, ont pris part jeudi à une session de formatio...",
-  "categories": [
-   "Société"
-  ]
- },
- {
-  "id": "f2b484b08a52",
-  "titre": "Tous au sport : les Lionceaux et les champions de lutte en vedette à Dakar",
-  "lien": "https://www.leral.net/Tous-au-sport-les-Lionceaux-et-les-champions-de-lutte-en-vedette-a-Dakar_a413777.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-19T18:00:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Dakar a accueilli, samedi 19 décembre 2026, la première édition de la Journée nationale «Tous au sport». L'équipe nationale d...",
-  "categories": [
-   "Sport"
-  ]
- },
- {
-  "id": "50bdf71f0431",
-  "titre": "Sédhiou : les élus locaux réclament des investissements structurants pour l'élevage",
-  "lien": "https://www.leral.net/Sedhiou-les-elus-locaux-reclament-des-investissements-structurants-pour-l-elevage_a413784.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-19T18:00:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Réunis samedi 19 décembre 2026 à Sédhiou pour la 10e édition de la Journée nationale de l'élevage, les élus locaux ont plaid...",
-  "categories": [
-   "Economie"
-  ]
- },
- {
-  "id": "b972d3acf8da",
-  "titre": "L’ASER veut faire de l’électrification rurale un levier de développement économique des territoires",
-  "lien": "https://www.leral.net/L-ASER-veut-faire-de-l-electrification-rurale-un-levier-de-developpement-economique-des-territoires_a413778.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-19T18:00:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "L’Agence sénégalaise d’électrification rurale (ASER) entend aller au-delà du simple raccordement des foyers au résea...",
-  "categories": [
-   "Economie"
-  ]
- },
- {
-  "id": "558ce700a5d4",
-  "titre": "Bassirou Diomaye Faye plaide pour des coopératives au cœur de la transformation de l'élevage",
-  "lien": "https://www.leral.net/Bassirou-Diomaye-Faye-plaide-pour-des-cooperatives-au-coeur-de-la-transformation-de-l-elevage_a413779.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-19T18:00:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "En déplacement à Sédhiou samedi 19 décembre 2026, le président de la République Bassirou Diomaye Faye a insisté sur le rôl...",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "092a87c66f3a",
-  "titre": "Kaolack : des brigades de contrôle pour faire respecter le prix officiel de l’arachide",
-  "lien": "https://www.leral.net/Kaolack-des-brigades-de-controle-pour-faire-respecter-le-prix-officiel-de-l-arachide_a413781.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-19T18:00:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "En visite à Kaolack le vendredi 18 décembre 2026, le ministre de l’Industrie et du Commerce, Serigne Guèye Diop, a annoncé l...",
-  "categories": [
-   "Economie"
-  ]
- },
- {
-  "id": "8019d4914cfa",
-  "titre": "Kinésithérapie : les professionnels réclament un cadre réglementaire et un Ordre national",
-  "lien": "https://www.leral.net/Kinesitherapie-les-professionnels-reclament-un-cadre-reglementaire-et-un-Ordre-national_a413785.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-19T18:00:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Réuni à Mbour samedi 19 décembre 2026, le président de l'Association sénégalaise des kinésithérapeutes-rééducateurs (ASKIR)...",
-  "categories": [
-   "Santé"
-  ]
  }
 ]
