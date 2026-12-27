@@ -1,5 +1,44 @@
 [
  {
+  "id": "5ae43d2f457f",
+  "titre": "Thiès Ouest- Dr Amath Sène plaide pour une politique de proximité et l’engagement des intellectuels",
+  "lien": "https://www.igfm.sn/thies-ouest-dr-amath-sene-plaide-pour-une-politique-de-proximite-et-l-engagement-des-intellectuels",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-27T00:26:54+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "8daa59b32688",
+  "titre": "Premier League : Nicolas Jackson inscrit son 10e but en championnat",
+  "lien": "https://www.igfm.sn/premier-league-nicolas-jackson-inscrit-son-10e-but-en-championnat",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-27T00:17:09+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "24f81dfa331e",
+  "titre": "L'IPRES et la Caisse de Sécurité Sociale au cœur de la Foire internationale de Dakar",
+  "lien": "https://www.igfm.sn/l-ipres-et-la-caisse-de-securite-sociale-au-coeur-de-la-foire-internationale-de-dakar",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-27T00:09:32+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
   "id": "a12c8ef91853",
   "titre": "Annulation de la traversée Dakar–Ziguinchor- Le COSAMA fait le point sur la prise en charge des passagers",
   "lien": "https://www.igfm.sn/annulation-de-la-traversee-dakar-ziguinchor-le-cosama-fait-le-point-sur-la-prise-en-charge-des-passagers",
@@ -3429,20 +3468,6 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Après le décret budgétaire et l’accord du FMI, l’épreuve de l’exécution face au verrou parlementaire Farid Akele Sat, 12/26/2026 - 14:46"
- },
- {
-  "id": "f6bed139febb",
-  "titre": "Premier League : Nicolas Jackson inscrit son 10e but en championnat",
-  "lien": "https://www.seneweb.com/fr/news/Sport/premier-league-nicolas-jackson-inscrit-son-10e-but-en-championnat_n_999007478.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-26T14:46:19+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Nicolas Jackson affiche une excellente forme en Angleterre",
-  "image": "https://image.seneweb.com/content/news/2026-52-26//thumb_1260x800_6b2fd33ad63db_shNFyDAkAk.jpeg"
  },
  {
   "id": "d0492d293f3a",
@@ -70945,193 +70970,5 @@
   "categories": [
    "Actualités"
   ]
- },
- {
-  "id": "548b74783059",
-  "titre": "Bignona : huit cantines de téléphones ravagées par un incendie au nouveau marché",
-  "lien": "https://www.leral.net/Bignona-huit-cantines-de-telephones-ravagees-par-un-incendie-au-nouveau-marche_a413804.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-20T00:34:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Un violent feu a détruit huit cantines commerciales au nouveau marché de Bignona, près de la gare routière. Aucune victime n’es...",
-  "categories": [
-   "Fait divers"
-  ]
- },
- {
-  "id": "98369a4f1ef0",
-  "titre": "Marché financier : Le Sénégal lève 78,1 milliards de FCFA, les investisseurs locaux en force",
-  "lien": "https://www.igfm.sn/marche-financier-le-senegal-leve-78-1-milliards-de-fcfa-les-investisseurs-locaux-en-force",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-12-20T00:33:09+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "7902c8010898",
-  "titre": "Tel-Aviv : des heurts lors d’un rassemblement pro-Netanyahu font plus de 20 arrestations et 29 policiers blessés",
-  "lien": "https://www.leral.net/Tel-Aviv-des-heurts-lors-d-un-rassemblement-pro-Netanyahu-font-plus-de-20-arrestations-et-29-policiers-blesses_a413803.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-20T00:31:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Une manifestation de partisans de Benjamin Netanyahu contre le nouveau gouvernement israélien a dégénéré en violent...",
-  "categories": [
-   "International"
-  ]
- },
- {
-  "id": "90a98cabbea1",
-  "titre": "Financement de l’État : le Sénégal mobilise 78,1 milliards FCFA sur le marché régional",
-  "lien": "https://www.leral.net/Financement-de-l-Etat-le-Senegal-mobilise-781-milliards-FCFA-sur-le-marche-regional_a413802.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-20T00:29:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Lors d’une adjudication de titres publics organisée le 18 décembre, le Trésor sénégalais a mobilisé 78,1 milliards de FCFA...",
-  "categories": [
-   "Economie"
-  ]
- },
- {
-  "id": "6a03b7ff89b5",
-  "titre": "JDL à Ndiédieng : Moussa Balla Fofana annonce une cellule de suivi et vise l’ancrage institutionnel",
-  "lien": "https://www.igfm.sn/jdl-a-ndiedieng-moussa-balla-fofana-annonce-une-cellule-de-suivi-et-vise-l-ancrage-institutionnel",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-12-20T00:28:19+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "05e82d40305d",
-  "titre": "Génération Foot bat HLM et prend provisoirement la tête, AJEL domine la Linguère",
-  "lien": "https://senego.com/generation-foot-bat-hlm-et-prend-provisoirement-la-tete-ajel-domine-la-linguere_2036735.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T00:25:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Génération Foot enchaîne une quatrième victoire et prend provisoirement la tête de la Ligue 1. AJEL s’impose 3-1 face à la Linguère, qui concède un troisième revers de suite.",
-  "categories": [
-   "Football",
-   "Sénégal",
-   "Sports",
-   "AJEL de Rufisque",
-   "Génération Foot"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
- },
- {
-  "id": "1424567b2755",
-  "titre": "CESE et Fonds Casamance : Aminata Touré interpelle Sonko et défie les députés de Pastef",
-  "lien": "https://www.leral.net/CESE-et-Fonds-Casamance-Aminata-Toure-interpelle-Sonko-et-defie-les-deputes-de-Pastef_a413801.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-20T00:25:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Visée par un projet de commission d’enquête parlementaire sur la gestion du CESE, Aminata Touré affirme n’avoir rien à s...",
-  "categories": [
-   "Politique"
-  ]
- },
- {
-  "id": "47caf0388995",
-  "titre": "Football au Sénégal : les 5es journées de National 1 et 2, et la 2e féminine",
-  "lien": "https://senego.com/football-au-senegal-les-5es-journees-de-national-1-et-2-et-la-2e-feminine_2036734.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T00:24:52+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Les championnats sénégalais annoncent un week-end de football avec la 5e journée de National 1 et 2 et la 2e journée de Division 1 Féminine.",
-  "categories": [
-   "Football",
-   "Sénégal",
-   "Sports",
-   "Avenir Mbacké",
-   "Division 1 Féminine"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
- },
- {
-  "id": "1b6699b81081",
-  "titre": "À Diourbel, Aminata Touré accuse les députés de Sonko de priver l'armée de budget",
-  "lien": "https://www.seneplus.com/article/diourbel-aminata-toure-accuse-les-deputes-de-sonko-de-priver-larmee-de-budget",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-20T00:20:45+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À Diourbel, Aminata Touré accuse les députés de Sonko de priver l'armée de budget Farid Akele Sun, 12/20/2026 - 00:20"
- },
- {
-  "id": "55f192b4e755",
-  "titre": "Bilan du Pool judiciaire financier (2024-2026) — 100 milliards FCFA saisis, 1 391 arrestations",
-  "lien": "https://www.igfm.sn/bilan-du-pool-judiciaire-financier-2024-2026-100-milliards-fcfa-saisis-1-391-arrestations",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-12-20T00:19:02+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "1e494ac70c08",
-  "titre": "Ville de Rufisque — Faute de quorum, le vote du budget 2027 renvoyé par le maire Dr Oumar Cissé",
-  "lien": "https://www.igfm.sn/ville-de-rufisque-faute-de-quorum-le-vote-du-budget-2027-renvoye-par-le-maire-dr-oumar-cisse",
-  "source": "L'Observateur (iGFM)",
-  "site_source": "https://www.igfm.sn",
-  "date": "2026-12-20T00:12:56+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": ""
- },
- {
-  "id": "980821169ff9",
-  "titre": "Grand Prix E-jicom : Demba Amar Hane de West Africa Democracy Radio primé",
-  "lien": "https://www.dakaractu.com/Grand-Prix-E-jicom-Demba-Amar-Hane-de-West-Africa-Democracy-Radio-prime_a279402.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-20T00:10:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Grand Prix E-jicom de la 9e édition a été décerné à Demba Amar Hane, de West Africa Democracy Radio. Cette distinction, la plus haute du palmarès, récompense la meilleure production toutes catégories confondues. Le lauréat a reçu un chèque d'un million de francs CFA. Sa production, intitulée «…",
-  "categories": [
-   "Actu"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99104783-69353071.jpg?v=1797725448"
  }
 ]
