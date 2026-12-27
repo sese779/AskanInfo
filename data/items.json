@@ -14,6 +14,22 @@
   "image": "https://image.seneweb.com/content/news/2026-52-27//thumb_1260x800_6b3060be60294_15yW5YdPBI.png"
  },
  {
+  "id": "e2a3c6a707b0",
+  "titre": "Parcelles Assainies : Fifi Diakhaté réclame la majorité pour Diomaye et accuse Sonko",
+  "lien": "https://www.leral.net/Parcelles-Assainies-Fifi-Diakhate-reclame-la-majorite-pour-Diomaye-et-accuse-Sonko_a414183.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-27T00:33:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au meeting de Kiiraay-Les Patriotes républicains, Fatou Kiné Diakhaté, dite Fifi, a vivement critiqué Ousmane Sonko et dénonc...",
+  "categories": [
+   "Politique"
+  ]
+ },
+ {
   "id": "5ae43d2f457f",
   "titre": "Thiès Ouest- Dr Amath Sène plaide pour une politique de proximité et l’engagement des intellectuels",
   "lien": "https://www.igfm.sn/thies-ouest-dr-amath-sene-plaide-pour-une-politique-de-proximite-et-l-engagement-des-intellectuels",
@@ -70874,36 +70890,5 @@
    "Moyen-Orient"
   ],
   "image": "https://s.france24.com/media/display/b8ecd50c-fc1a-11f1-a7fe-dda51d11c6f2/w:1024/p:16x9/7cbd83888156f2ccf29aaf2d15ac534fcc36e487.jpg"
- },
- {
-  "id": "0124d0d94cec",
-  "titre": "Dans la Genève internationale",
-  "lien": "https://www.rfi.fr/fr/podcasts/si-loin-si-proche/20261220-dans-la-gen%C3%A8ve-internationale",
-  "source": "RFI Monde",
-  "site_source": "https://www.rfi.fr/fr/monde/",
-  "date": "2026-12-20T02:00:36+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En 2026, on célèbre 80 ans de présence onusienne à Genève dans son Palais des Nations, où vient d’ouvrir une nouvelle expérience immersive le « Portail des Nations ». L’occasion de partir à la découverte des différents sites de ce haut-lieu de la coopération multilatérale.",
-  "categories": [
-   "Si loin si proche"
-  ],
-  "image": "https://s.rfi.fr/media/display/678bf862-fa5a-11f1-9266-c96e65c7c051/w:1024/p:16x9/PHOTO-UNE-GENEVE-INTERNATIONALE.jpg"
- },
- {
-  "id": "d07833cefc36",
-  "titre": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-20T01:46:06+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Pour le deuxième samedi consécutif, des milliers de manifestants de droite et d’extrême droite ont contesté, à Tel-Aviv, la légitimité d’un exécutif soutenu par des députés arabes, lors d’un rassemblement qui a donné lieu à de violents heurts.",
-  "image": "https://img.lemde.fr/2026/12/20/699/0/8385/4192/644/322/60/0/1756e0c_ftp-1-7cwfutbdghue-a1408e16e9e14164816a0d37af166dc3-3-1fe19bae13db480b98c17ae6f139a91a.jpg"
  }
 ]
