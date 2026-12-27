@@ -1,5 +1,26 @@
 [
  {
+  "id": "f83aac0992c6",
+  "titre": "Yaoundé : au moins 21 morts dans une bousculade avant un concert de Tiakola",
+  "lien": "https://senego.com/yaounde-au-moins-21-morts-dans-une-bousculade-avant-un-concert-de-tiakola_2039235.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-27T17:03:46+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au moins 21 personnes sont mortes et 31 autres ont été blessées dans une bousculade survenue samedi soir à Yaoundé, avant un concert du rappeur français Tiakola, selon le bilan provisoire communiqué dimanche par les services du Premier ministre camerounais, Joseph Dion Ngute. Le drame, qui a…",
+  "categories": [
+   "Actualités",
+   "Buzz",
+   "People",
+   "21morts",
+   "Bousculade"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/bourkina.jpg?r=1"
+ },
+ {
   "id": "119a18d3c503",
   "titre": "Khouraïchi Thiam défie Abass Fall : « Ma vision ne s’arrête pas entre le café et le fondé… En compétition, s’il se met en face de moi je vais le battre... »",
   "lien": "https://www.dakaractu.com/Khouraichi-Thiam-defie-Abass-Fall-Ma-vision-ne-s-arrete-pas-entre-le-cafe-et-le-fonde-En-competition-s-il-se-met-en_a279728.html",
@@ -32,6 +53,20 @@
   ]
  },
  {
+  "id": "0ed1859020c4",
+  "titre": "En images. Au concert de Tiakola, au moins 21 personnes décèdent dans une bousculade",
+  "lien": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-au-concert-de-tiakola-au-moins-21-personnes-decedent-dans-une-bousculade_6825893_6717263.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-27T16:53:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au moins 21 personnes sont mortes et 31 autres, blessées dans un mouvement de foule samedi 26 décembre, à Yaoundé, avant le concert du rappeur français Tiakola.",
+  "image": "https://img.lemde.fr/2026/12/27/174/0/2084/1042/644/322/60/0/a1a0ef5_ftp-1-ebi81mj7ht4c-2026-12-27t130502z-1456651548-rc2cgpafaejg-rtrmadp-3-cameroon-crush.JPG"
+ },
+ {
   "id": "d1e356064771",
   "titre": "JOJ 2026 : Khouraïchi Thiam réclame à Abass Fall le bilan des 23 milliards de FCFA",
   "lien": "https://www.dakaractu.com/JOJ-2026-Khouraichi-Thiam-reclame-a-Abass-Fall-le-bilan-des-23-milliards-de-FCFA_a279726.html",
@@ -46,6 +81,27 @@
   "categories": [
    "Actu"
   ]
+ },
+ {
+  "id": "870ad66bfeaa",
+  "titre": "Sénégal-FMI : le rejet du Code général des impôts pourrait compliquer les discussions, selon le professeur Abou Kane",
+  "lien": "https://senego.com/senegal-fmi-le-rejet-du-code-general-des-impots-pourrait-compliquer-les-discussions-selon-le-professeur-abou-kane_2039232.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-27T16:49:17+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le rejet du Code général des impôts par l’Assemblée nationale pourrait peser sur les prochaines évaluations du programme conclu entre le Sénégal et le Fonds monétaire international (FMI). C’est l’avertissement lancé par le professeur Abou Kane, économiste et doyen de la Faculté des sciences…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Abou KANE",
+   "FMI",
+   "senegal"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/img_2666.jpeg?r=1"
  },
  {
   "id": "977e76f7db5c",
@@ -64,6 +120,25 @@
   ]
  },
  {
+  "id": "3f884e9e9e97",
+  "titre": "Coupe du Maire de basket-ball de Ziguinchor : le CEMT BC et le ZBC remportent la deuxième édition",
+  "lien": "https://emedia.sn/coupe-du-maire-de-basket-ball-de-ziguinchor-le-cemt-bc-et-le-zbc-remportent-la-deuxieme-edition/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-27T16:43:55+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La deuxième édition de la Coupe du Maire de basket-ball de Ziguinchor s’est achevée ce samedi 26 décembre 2026, au stadium Aline Sitoé Diatta, avec les victoires du CEMT BC chez les dames et du ZBC chez les hommes. À l’issue des finales, le CEMT BC s’est imposé face à l’ASUC sur le score de […]",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Maire de Ziguinchor"
+  ]
+ },
+ {
   "id": "9b1710733e5d",
   "titre": "Cameroun : le bilan de la bousculade avant le concert de Tiakola s’alourdit à 21 morts et 31 blessés",
   "lien": "https://www.dakaractu.com/Cameroun-le-bilan-de-la-bousculade-avant-le-concert-de-Tiakola-s-alourdit-a-21-morts-et-31-blesses_a279724.html",
@@ -79,6 +154,177 @@
    "Actu"
   ],
   "image": "https://www.dakaractu.com/photo/art/default/99182786-69443374.jpg?v=1798386090"
+ },
+ {
+  "id": "2405b688a755",
+  "titre": "Journées culturelles musulmanes de la Tidjaniya : Le discours mémorable d’El Hadji Mansour Mbaye",
+  "lien": "https://senego.com/journees-culturelles-musulmanes-de-la-tidjaniya-le-discours-memorable-del-hadji-mansour-mbaye_2039222.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-27T16:30:35+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l’occasion de la cérémonie officielle des Journées culturelles musulmanes de la Tidjaniya, El Hadji Mansour Mbaye a pris la parole pour adresser ses remerciements aux autorités présentes. Il a notamment salué le ministre de l’Intérieur et de la Sécurité publique, Mouhamadou Makhtar Cissé, pour…",
+  "categories": [
+   "Actualités",
+   "Religion",
+   "Société",
+   "El Hadji Mansour Mbaye",
+   "Journées culturelles musulmanes de la Ti"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/capture-decran-2026-12-27-162618.jpg?r=1"
+ },
+ {
+  "id": "78f315b2ff94",
+  "titre": "Cameroun : le bilan d'une bousculade avant un concert de Tiakola s'alourdit à 21 morts et 31 blessés",
+  "lien": "https://www.seneweb.com/fr/news/People/cameroun-le-bilan-dune-bousculade-avant-un-concert-de-tiakola-salourdit-a-21-morts-et-31-blesses_n_999007544.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-27T16:25:48+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le bilan de la bousculade survenue samedi soir à Yaoundé, la capitale camerounaise, avant un concert du rappeur français Tiakola s'est alourdi à 21 morts et 31 blessés, ont annoncé dimanche les servic…",
+  "image": "https://image.seneweb.com/content/news/2026-52-27//thumb_1260x800_6b313c5772cc5_DsjstEGZri.jpg"
+ },
+ {
+  "id": "bb47ab694c99",
+  "titre": "Serigne Ousmane Bèye met en garde contre les chocs internes et l'urgence d'une relance ciblée",
+  "lien": "https://www.seneplus.com/article/serigne-ousmane-beye-met-en-garde-contre-les-chocs-internes-et-lurgence-dune-relance-ciblee",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-27T16:17:22+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Serigne Ousmane Bèye met en garde contre les chocs internes et l'urgence d'une relance ciblée Alioune Diatta Sun, 12/27/2026 - 16:17"
+ },
+ {
+  "id": "4fca41e8dec1",
+  "titre": "\"Die Hard\" est-il un film de Noël ?",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-die-hard-film-de-no%C3%ABl-ou-pas-cin%C3%A9ma-bruce-willis-culture-prime",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-27T16:17:22+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "C'est un classique de la saison des fêtes, et pourtant, chaque année, le débat fait rage : \"Die Hard\" (\"Piège de cristal\") est-il un film de Noël ? Les arguments existent des deux côtés, et même Bruce Willis (John McClane) a son mot à dire.",
+  "image": "https://s.france24.com/media/display/05139116-f575-11f1-a6b1-f11af202405b/w:1024/p:16x9/Miniature-Die-Hard-Web.jpg"
+ },
+ {
+  "id": "13b75f4c041c",
+  "titre": "IPRES : Racine Sy revendique près de 60 % de hausse des pensions malgré le défi financier",
+  "lien": "https://senego.com/ipres-racine-sy-revendique-pres-de-60-de-hausse-des-pensions-malgre-le-defi-financier_2039221.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-27T16:17:19+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À la FIDAK, le PCA de l’IPRES, Mamadou Racine Sy, met en avant une hausse des pensions proche de 60 % et alerte sur le rapport entre cotisants et retraités.",
+  "categories": [
+   "Économie",
+   "Sénégal",
+   "Société",
+   "fidak",
+   "Ipres"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpwyok2wdj.jpg?r=1"
+ },
+ {
+  "id": "0fc2943eeb46",
+  "titre": "Téra-meeting d’Ousmane Sonko à Thiès, ce 2 janvier : Un flou total autour du site exact devant accueillir la marée humaine attendue",
+  "lien": "https://www.seneweb.com/fr/news/Politique/tera-meeting-dousmane-sonko-a-thies-ce-2-janvier-un-flou-total-autour-du-site-exact-devant-accueillir-la-maree-humaine-attendue_n_999007543.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-27T16:15:37+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Où se tiendra, à Thiès, le «Téra rassemblement patriotique» du leader de Pastef Les Patriotes, annoncé pour le samedi 2 janvier 2027 ?",
+  "image": "https://image.seneweb.com/content/news/2026-52-27//thumb_1260x800_6b313a0bcadb8_aLUau5DYm1.jpg"
+ },
+ {
+  "id": "3c3fbe90d6e6",
+  "titre": "En Serbie, faible participation à la présidentielle après les explosions",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-en-serbie-faible-participation-%C3%A0-la-pr%C3%A9sidentielle-apr%C3%A8s-les-explosions",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-27T16:14:53+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les Serbes élisent dimanche leur président, un premier test électoral pour la Liste étudiante, majoritaire au Parlement depuis novembre. Le scrutin mobilise peu sur fond d'interrogations concernant les explosions qui ont fait vingt morts le 12 décembre dans une usine d'armement.",
+  "image": "https://s.france24.com/media/display/46ffa86a-0210-11f2-a799-b345180e84f4/w:1024/p:16x9/capture-469a7717.jpg"
+ },
+ {
+  "id": "bee54966d7a0",
+  "titre": "Accord FMI, dette et relance, Souleymane Astou Diagne appelle à la cohérence économique",
+  "lien": "https://www.seneplus.com/article/accord-fmi-dette-et-relance-souleymane-astou-diagne-appelle-la-coherence-economique",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-27T16:08:19+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Accord FMI, dette et relance, Souleymane Astou Diagne appelle à la cohérence économique Alioune Diatta Sun, 12/27/2026 - 16:08"
+ },
+ {
+  "id": "7a0813a3bcc0",
+  "titre": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
+  "lien": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-27T16:07:59+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans l'est de la RDC, sept jeunes ont été interpellés à Beni après l'attaque, samedi 26 décembre, du centre hospitalier Sainte-Joséphine-Bakhita. Selon la police, du matériel a été détruit et un feu allumé à l'intérieur. Des manifestations avaient éclaté dans le quartier Butsili après la mort d'un…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/783e9bf4-d35b-11f1-96db-75c7729144f1/w:1024/p:16x9/AP26300598721908.jpg"
+ },
+ {
+  "id": "52486ca6ac22",
+  "titre": "Bande Annonce, Fassema – Saison 2 – Episode 31",
+  "lien": "https://senego.com/bande-annonce-fassema-saison-2-episode-31_2039218.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-27T16:07:11+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "FASSÉMA – Saison 2 – Episode 31: Bande Annonce",
+  "categories": [
+   "Actualités"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/10/fassema.jpg?r=1"
+ },
+ {
+  "id": "aa45deb96566",
+  "titre": "Cameroun : une bousculade meurtrière avant un concert de Tiakola à Yaoundé",
+  "lien": "http://fr.africanews.com/2026/12/27/cameroun-une-bousculade-meurtriere-avant-un-concert-de-tiakola-a-yaounde/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-27T16:04:21+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Plusieurs médias font état de 22 morts, mais le bilan officiel reste attendu."
  },
  {
   "id": "ffc858772d36",
@@ -174,6 +420,19 @@
   "extrait": "1. Affaire Mbacké Dia, l’Ordre des médecins apporte des précisions sur son statut Alioune Diatta Sun, 12/27/2026 - 15:51"
  },
  {
+  "id": "388e287de75d",
+  "titre": "Affaire Mbacké Dia, l’Ordre des médecins apporte des précisions sur son statut",
+  "lien": "https://www.seneplus.com/article/affaire-mbacke-dia-lordre-des-medecins-apporte-des-precisions-sur-son-statut",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-27T15:51:49+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Affaire Mbacké Dia, l’Ordre des médecins apporte des précisions sur son statut Alioune Diatta Sun, 12/27/2026 - 15:51"
+ },
+ {
   "id": "5b37711ee03d",
   "titre": "Goudomp : Décès accidentel Du Directeur De Saré Méta",
   "lien": "https://www.seneweb.com/fr/news/Necrologie/goudomp-deces-accidentel-du-directeur-de-sare-meta_n_999007540.html",
@@ -249,6 +508,23 @@
   "categories": [
    "Sports"
   ]
+ },
+ {
+  "id": "20309996724b",
+  "titre": "Goudomp : le directeur de l’école de Saré Méta mortellement fauché par un véhicule",
+  "lien": "https://www.pressafrik.com/Goudomp-le-directeur-de-l-ecole-de-Sare-Meta-mortellement-fauche-par-un-vehicule_a316758.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-27T15:39:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un drame de la route endeuille la communauté éducative de Saré Méta, dans le département d... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99182913-69443475.jpg?v=1798387945"
  },
  {
   "id": "7e8d01528564",
@@ -70000,559 +70276,5 @@
    "Politique"
   ],
   "image": "https://www.pressafrik.com/photo/art/default/99110058-69357647.jpg?v=1797786812"
- },
- {
-  "id": "a126f6d51e76",
-  "titre": "Gestion des terres au Sénégal : Ablaye Makhtar Diop dénonce « le laxisme et le laisser-aller »",
-  "lien": "https://www.pressafrik.com/Gestion-des-terres-au-Senegal-Ablaye-Makhtar-Diop-denonce-le-laxisme-et-le-laisser-aller_a316388.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-20T17:04:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’ancien ministre d’État et grand serigne de Dakar, Ablaye Makhtar Diop, a estimé que la créatio... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99110038-69357640.jpg?v=1797786474"
- },
- {
-  "id": "3704b0edec69",
-  "titre": "Arène nationale : Suivez en direct le combat entre Zarko et Bébé Diène",
-  "lien": "https://senego.com/arene-nationale-suivez-en-direct-le-combat-entre-zarko-et-bebe-diene_2036847.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T17:03:04+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après plusieurs reports, le combat entre Zarko et Bébé Diène se tient finalement ce dimanche 20 décembre 2026 à l’Arène nationale de Pikine. Les deux lutteurs vont croiser le fer dans un duel très attendu par les amateurs de lutte. Initialement programmé le 4 août 2024, ce combat, ficelé en février…",
-  "categories": [
-   "Actualités",
-   "Lutte sénégalaise",
-   "sport",
-   "Sports",
-   "Vedette"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmp5av21nz3.jpg?r=1"
- },
- {
-  "id": "22f91db65511",
-  "titre": "De l’ingénieur Macky Sall à la doctrine du Mackysme: L’Art d’édifier un Sénégal émergent",
-  "lien": "https://www.dakaractu.com/De-l-ingenieur-Macky-Sall-a-la-doctrine-du-Mackysme-L-Art-d-edifier-un-Senegal-emergent_a279416.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-20T17:03:00+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les nations jugent rarement leurs dirigeants à l'instant où ceux-ci agissent ; elles les jugent après, lorsque la passion du moment se substitue à la mesure de l'histoire. Le Sénégal traverse ce moment. L'œuvre du Président Macky Sall, qui a gouverné le pays de 2012 à 2024, se trouve aujourd'hui…",
-  "categories": [
-   "Contribution"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99110037-69357636.jpg?v=1797786289"
- },
- {
-  "id": "a802580f0de5",
-  "titre": "Aminata Touré juge «dangereuse» la démarche de certains députés de l’Assemblée nationale",
-  "lien": "https://lesoleil.sn/actualites/aminata-toure-juge-dangereuse-la-demarche-de-lassemblee-nationale/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-20T17:02:56+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Haut représentant du président de la République, Aminata Touré, a réagi sur les questions d’actualité relatives au fonctionnement de l’Assemblée nationale et à la gouvernance du Sénégal. Venue à Diourbel pour prendre part au meeting du ministre Moussa Bala Fofana, Aminata Touré a partagé sa…",
-  "categories": [
-   "Actualités",
-   "Politique"
-  ]
- },
- {
-  "id": "6281f8e61789",
-  "titre": "Bakel : L’effondrement du pont de Laly isole les habitants de leur principal axe de circulation",
-  "lien": "https://www.dakaractu.com/Bakel-L-effondrement-du-pont-de-Laly-isole-les-habitants-de-leur-principal-axe-de-circulation_a279415.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-20T17:02:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le pont de Laly, dans la région de Bakel, s’est effondré ce dimanche au passage d’un camion de ciment. L’ouvrage constituait le principal axe de circulation des habitants, qui se retrouvent désormais privés de cette voie d’accès. L’effondrement coupe ainsi la liaison empruntée au quotidien par les…",
-  "categories": [
-   "Actu"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99110014-69357626.jpg?v=1797786166"
- },
- {
-  "id": "3f8ac5e6f0e5",
-  "titre": "À Dakar, cinq pays adoptent un rapport pour étudier une ligne électrique de 1 600 km",
-  "lien": "https://senego.com/a-dakar-cinq-pays-adoptent-un-rapport-pour-etudier-une-ligne-electrique-de-1-600-km_2036855.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T17:01:30+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Sénégal et quatre pays voisins ont adopté à Dakar un rapport commun pour étudier une ligne électrique de 1 600 kilomètres, encore au stade des études.",
-  "categories": [
-   "Afrique",
-   "Énergie",
-   "Sénégal",
-   "Afrique de l'Ouest",
-   "Dakar"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmprtyo1_r0.jpg?r=1"
- },
- {
-  "id": "42bbfd05c36d",
-  "titre": "Base industrielle de défense : Babacar Ba dénonce l’abstention des députés de Pastef",
-  "lien": "https://www.xibaaru.sn/base-industrielle-de-defense-babacar-ba-denonce-labstention-des-deputes-de-pastef/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-12-20T17:00:48+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le responsable du Forum du justiciable, Babacar Ba, a exprimé sa préoccupation après l’abstention des députés de Pastef lors de l’examen du projet de loi relatif à la Base industrielle et technologique…",
-  "categories": [
-   "Politique"
-  ],
-  "image": "https://www.xibaaru.sn/wp-content/uploads/2026/11/888560090_39660197260291812_7400239321159849059_n.jpg"
- },
- {
-  "id": "db7b4a006a83",
-  "titre": "« Nelson Mandela apparaît, tenant la main de son épouse. Apothéose de sanglots » : le jour où Anne a pleuré de joie",
-  "lien": "https://www.lemonde.fr/intimites/article/2026/12/20/nelson-mandela-apparait-tenant-la-main-de-son-epouse-apotheose-de-sanglots-le-jour-ou-anne-a-pleure-de-joie_6823771_6190330.html",
-  "source": "Le Monde Afrique",
-  "site_source": "https://www.lemonde.fr/afrique/",
-  "date": "2026-12-20T17:00:07+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Anne Bobin, 57 ans, responsable marketing à Courbevoie (Hauts-de-Seine), revient sur le jour où le militant sud-africain contre l’apartheid a été libéré.",
-  "image": "https://img.lemde.fr/2026/12/16/653/0/2158/1079/644/322/60/0/0d65bd9_upload-1-gfattboenngj-pleurer-de-joie-intimites.jpg"
- },
- {
-  "id": "69786d195108",
-  "titre": "Cinquantenaire de Louga : Lô plaide pour une alliance des acteurs locaux",
-  "lien": "https://senego.com/cinquantenaire-de-louga-lo-plaide-pour-une-alliance-des-acteurs-locaux_2036851.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T16:49:41+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Lors du cinquantenaire de Louga, le Premier ministre a appelé les forces vives à unir leurs efforts et à définir ensemble les priorités de la région.",
-  "categories": [
-   "Économie",
-   "Politique",
-   "Sénégal",
-   "Ahmadou Alhaminou Mouhamed Lô",
-   "cinquantenaire"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmpkrutohqk.jpg?r=1"
- },
- {
-  "id": "854474e29104",
-  "titre": "Économie sociale et solidaire et Emploi : es trois engagements majeurs d’Alioune Dione pour 2027",
-  "lien": "https://www.pressafrik.com/Economie-sociale-et-solidaire-et-Emploi-es-trois-engagements-majeurs-d-Alioune-Dione-pour-2027_a316387.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-20T16:40:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’année 2026 dédiée à l’Économie sociale et solidaire (ESS) et à l’Emploi s’achève sur un bila... www.pressafrik.com",
-  "categories": [
-   "Politique"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99109880-69357582.jpg?v=1797784957"
- },
- {
-  "id": "dabdb0adab6d",
-  "titre": "D'où viennent les marchés de Noël ?",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-d-o%C3%B9-viennent-march%C3%A9s-de-no%C3%ABl-histoire-culture-prime",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-20T16:39:22+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Depuis près de 600 ans, tous les mois de décembre, les marchés de Noël envahissent les rues de nos villes européennes. Mais connaissez-vous l'origine de ces témoins de l'Histoire et de la fin d'année ?",
-  "image": "https://s.france24.com/media/display/e31dd8fc-f8a1-11f1-bb25-93f4f5b28d02/w:1024/p:16x9/Miniature-March%C3%A9s-Web.png"
- },
- {
-  "id": "ecf4c74aa8c3",
-  "titre": "Ses débuts dans l’entreprenariat, Showbiz, Remariage: Dabaye Barre sans filtre...",
-  "lien": "https://www.seneweb.com/fr/news/Video/ses-debuts-dans-lentreprenariat-showbiz-remariage-dabaye-barre-sans-filtre_n_999006962.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-20T16:36:47+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ses débuts dans l’entreprenariat, Showbiz, Remariage: Dabaye Barre sans filtre...",
-  "image": "https://image.seneweb.com/content/news/2026-51-20//thumb_1260x800_6b28041f6f9fe_pQ90k5wtDZ.jpg"
- },
- {
-  "id": "14820aae326f",
-  "titre": "Elimane Haby Kane alerte sur les fragilités de l’équilibre des pouvoirs",
-  "lien": "https://www.seneplus.com/article/elimane-haby-kane-alerte-sur-les-fragilites-de-lequilibre-des-pouvoirs",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-20T16:36:12+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Elimane Haby Kane alerte sur les fragilités de l’équilibre des pouvoirs Alioune Diatta Sun, 12/20/2026 - 16:36"
- },
- {
-  "id": "7a94e3ba5217",
-  "titre": "And Gueusseum annonce une grève de 72 heures",
-  "lien": "https://www.seneplus.com/article/and-gueusseum-annonce-une-greve-de-72-heures",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-20T16:35:56+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "And Gueusseum annonce une grève de 72 heures Alioune Diatta Sun, 12/20/2026 - 16:35"
- },
- {
-  "id": "4c54fcc86b92",
-  "titre": "RD Congo : près de 7 000 morts d’Ebola, le patron de l’OMS sur place",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-rd-congo-pr%C3%A8s-de-7-000-morts-d-ebola-le-patron-de-l-oms-sur-place",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-20T16:34:26+00:00",
-  "rubrique": "Afrique",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La République démocratique du Congo reste confrontée à une grave épidémie d’Ebola. En six mois, plus de 13 500 cas ont été recensés et près de 6 800 personnes sont mortes. Le directeur général de l’OMS s’est rendu dimanche dans l’est du pays, notamment dans une localité récemment touchée par une…",
-  "image": "https://s.france24.com/media/display/79dd9a7c-fc92-11f1-8a8a-c96e65c7c051/w:1024/p:16x9/FR-20261220-171052-171251-CS.jpg"
- },
- {
-  "id": "c6088d4ca5ca",
-  "titre": "Bakel : le pont de Laly s’affaisse après le passage d’un camion transportant du ciment",
-  "lien": "https://senego.com/bakel-le-pont-de-laly-saffaisse-apres-le-passage-dun-camion-transportant-du-ciment_2036841.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T16:31:51+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Les populations de Médina Foulbé, dans le département de Bakel, sont confrontées à de nouvelles difficultés de déplacement. Le pont de Laly s’est affaissé ce dimanche matin, à la suite du passage d’un camion transportant du ciment, entraînant une interruption de la circulation sur cet axe…",
-  "categories": [
-   "Actualités",
-   "Faits Divers",
-   "Bakel",
-   "camion",
-   "pont"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/img_2628.jpeg?r=1"
- },
- {
-  "id": "076aa381ebbc",
-  "titre": "Apres le 2 décembre et le décret sur le budget 2027, la stratégie du contournement face à l’urgence économique",
-  "lien": "https://www.seneplus.com/article/apres-le-2-decembre-et-le-decret-sur-le-budget-2027-la-strategie-du-contournement-face",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-20T16:31:49+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Apres le 2 décembre et le décret sur le budget 2027, la stratégie du contournement face à l’urgence économique Farid Akele Sun, 12/20/2026 - 16:31"
- },
- {
-  "id": "b8f0f8e779c4",
-  "titre": "Au Mali, une frappe de drone de l’armée fait au moins dix morts civils dans le Nord",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-mali-une-frappe-de-drone-de-l-arm%C3%A9e-fait-au-moins-dix-morts-civils-dans-le-nord",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-20T16:28:47+00:00",
-  "rubrique": "Afrique",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au moins dix civils, dont quatre enfants, ont été tués samedi dans le nord du Mali, près de la frontière mauritanienne, lors de frappes de drone attribuées à l’armée malienne. Le pays reste plongé depuis 2012 dans une profonde crise sécuritaire, marquée par les violences de groupes jihadistes, de…",
-  "image": "https://s.france24.com/media/display/a6544298-fc8f-11f1-9cd7-c96e65c7c051/w:1024/p:16x9/FR-20261220-170120-170429-CS.jpg"
- },
- {
-  "id": "7684a7b8696f",
-  "titre": "Mgr Martin Boucar Tine installé à Thiès, il alerte sur le chômage des jeunes",
-  "lien": "https://senego.com/mgr-martin-boucar-tine-installe-a-thies-il-alerte-sur-le-chomage-des-jeunes_2036840.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T16:26:22+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Officiellement installé à la cathédrale Sainte-Anne de Thiès, Mgr Martin Boucar Tine appelle les laïcs à prendre leur part face aux défis du diocèse.",
-  "categories": [
-   "Religion",
-   "Sénégal",
-   "Société",
-   "Dialogue interreligieux",
-   "église catholique"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmp0lh_u02g.avif?r=1"
- },
- {
-  "id": "c55fdb2da5d1",
-  "titre": "Babacar Ba préoccupé par l’attitude des députés de Pastef sur la défense",
-  "lien": "https://senego.com/babacar-ba-preoccupe-par-lattitude-des-deputes-de-pastef-sur-la-defense_2036838.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T16:26:13+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le président du Forum du justiciable critique l’attitude de la majorité parlementaire sur le projet de loi visant à développer une base industrielle de défense.",
-  "categories": [
-   "Assemblée nationale",
-   "Défense",
-   "Politique",
-   "Sénégal",
-   "babacar ba"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmpc66d0gu5.jpg?r=1"
- },
- {
-  "id": "823446d8b2e5",
-  "titre": "Elimane Haby Kane rappelle que la loi prime normalement sur le décret au Sénégal",
-  "lien": "https://senego.com/elimane-haby-kane-rappelle-que-la-loi-prime-normalement-sur-le-decret-au-senegal_2036836.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T16:26:07+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le président de LEGS Africa estime que la loi est normalement supérieure au décret et présente l’arbitrage judiciaire comme un recours face aux blocages institutionnels.",
-  "categories": [
-   "Assemblée nationale",
-   "Justice",
-   "Politique",
-   "Sénégal",
-   "Elimane Haby Kane"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmp7oofeqh_.jpg?r=1"
- },
- {
-  "id": "e76f2ed80279",
-  "titre": "En images : J. D. Vance, hué lors d’un discours, « comprend la frustration » des trumpistes",
-  "lien": "https://www.lemonde.fr/videos/video/2026/12/20/en-images-j-d-vance-hue-lors-d-un-discours-comprend-la-frustration-des-trumpistes_6823767_1669088.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-20T16:25:44+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le vice-président américain a été interrompu, samedi, lors d’un discours à Phoenix, dans l’Arizona.",
-  "image": "https://img.lemde.fr/2026/12/19/242/0/2908/1454/644/322/60/0/627dcb4_ftp-1-9mj8wgigross-2026-12-19t212030z-264621942-rc28bpaufcfh-rtrmadp-3-usa-turning-point.JPG"
- },
- {
-  "id": "39a45bed0f51",
-  "titre": "Roman africain et tradition de Mohamadou Kane ou l'analyse négro-africaine du récit littéraire",
-  "lien": "https://www.seneplus.com/article/roman-africain-et-tradition-de-mohamadou-kane-ou-lanalyse-negro-africaine-du-recit",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-20T16:23:26+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Roman africain et tradition de Mohamadou Kane ou l'analyse négro-africaine du récit littéraire Farid Akele Sun, 12/20/2026 - 16:23"
- },
- {
-  "id": "2615057c3714",
-  "titre": "PASTEF : le Groupe parlementaire annonce un point de presse ce dimanche",
-  "lien": "https://senego.com/pastef-le-groupe-parlementaire-annonce-un-point-de-presse-ce-dimanche_2036831.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T16:20:20+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Groupe parlementaire PASTEF-Les Patriotes tiendra un point de presse ce dimanche 20 décembre 2026 à partir de 18 heures. La rencontre se déroulera au siège du parti, situé sur la Voie de dégagement nord (VDN). L’annonce a été faite dans un communiqué du groupe parlementaire. Aucun autre détail…",
-  "categories": [
-   "Actualités",
-   "Politique",
-   "Sénégal",
-   "Société",
-   "Groupe parlementaire PASTEF-Les Patriote"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/10/deputes-pastef.jpg?r=1"
- },
- {
-  "id": "442d7f8819f3",
-  "titre": "Migration irrégulière : « Il faut que ces capitaines trouvent une activité rentable », selon Ablaye Makhtar Diop",
-  "lien": "https://www.pressafrik.com/Migration-irreguliere-Il-faut-que-ces-capitaines-trouvent-une-activite-rentable--selon-Ablaye-Makhtar-Diop_a316386.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-20T16:18:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’ancien ministre d’État et grand serigne de Dakar, Ablaye Makhtar Diop, a proposé de créer de... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99109695-69357546.jpg?v=1797786019"
- },
- {
-  "id": "694a5b9e0982",
-  "titre": "Tempête Diane en Espagne : un disparu au Pays basque et un blessé devant la Sagrada Familia, à Barcelone",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/20/tempete-diane-en-espagne-un-disparu-au-pays-basque-et-un-blesse-devant-la-sagrada-familia-a-barcelone_6823766_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-20T16:15:15+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le phénomène météorologique a provoqué, samedi, dans certaines régions du nord de l’Espagne, des vents de plus de 100 km/h et des vagues de plusieurs mètres.",
-  "image": "https://img.lemde.fr/2026/12/20/500/0/6000/3000/644/322/60/0/eea9c3f_ftp-1-o13avzizqt8m-afp-e33a8m7.jpg"
- },
- {
-  "id": "6f2313b4fd17",
-  "titre": "Émigration irrégulière: « il faut changer de fusil d’épaule », plaide l’USE face à la persistance des départs irréguliers",
-  "lien": "https://www.seneweb.com/fr/news/Immigration/emigration-irreguliere-il-faut-changer-de-fusil-depaule-plaide-luse-face-a-la-persistance-des-departs-irreguliers_n_999006961.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-20T16:14:04+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Face à la persistance des départs irréguliers et aux drames humains qu'ils provoquent, l'Union pour la Solidarité et l'Entraide (USE) appelle à revoir les politiques migratoires, jugées trop centrées sur la répression.",
-  "image": "https://image.seneweb.com/content/news/2026-51-20//thumb_1260x800_6b27fed8762a3_z62YKdGV4Q.jpg"
- },
- {
-  "id": "bc4a11775044",
-  "titre": "Toumaal Gor – Saison 1 – Episode 25",
-  "lien": "https://senego.com/toumaal-gor-saison-1-episode-25_2036829.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T16:12:58+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "TOUMAAL GOR – Saison 1 – EPISODE 25",
-  "categories": [
-   "Actualités"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/11/toumaal-gor-1.jpg?r=1"
- },
- {
-  "id": "ebedf1ae721e",
-  "titre": "Héritage de Senghor : les initiateurs du Manifeste Dundal PS invoquent le départ de 1980 pour prôner la relève",
-  "lien": "https://www.seneweb.com/fr/news/Politique/heritage-de-senghor-les-initiateurs-du-manifeste-dundal-ps-invoquent-le-depart-de-1980-pour-proner-la-releve_n_999006960.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-20T16:10:24+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À l’occasion du 25e anniversaire de la disparition du président Léopold Sédar Senghor, célébré ce dimanche 20 décembre 2026, les initiateurs du Manifeste Dundal PS ont rendu hommage au premier président de la République du Sénégal.",
-  "image": "https://image.seneweb.com/content/news/2026-51-20//thumb_1260x800_6b27fe23ae1b6_H0mPH6uGL7.jpg"
- },
- {
-  "id": "f29d8abc9a3b",
-  "titre": "Burundi : 10e édition du festival de la danse du tambour sacré",
-  "lien": "http://fr.africanews.com/2026/12/20/burundi-10e-edition-du-festival-de-la-danse-du-tambour-sacre/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-20T16:09:29+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Inscrit depuis 2014 au Patrimoine Immatériel de l’UNESCO, le tambour burundais est des instruments musicaux burundais datant de la période monarchique."
- },
- {
-  "id": "211832125333",
-  "titre": "Abdou Latif Coulibaly annonce son retrait politique, la succession s’ouvre à Sokone",
-  "lien": "https://senego.com/abdou-latif-coulibaly-annonce-son-retrait-politique-la-succession-souvre-a-sokone_2036827.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T16:07:37+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À la 5ᵉ édition du Forum communal de Sokone, Abdou Latif Coulibaly a annoncé son retrait de la vie politique et dit qu’il ne soutiendra aucune candidature aux prochaines locales.",
-  "categories": [
-   "Élections",
-   "Politique",
-   "Sénégal",
-   "Abdou Latif Coulibaly",
-   "Elections locales"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmp_3vz1wrv.jpg?r=1"
- },
- {
-  "id": "8cc0bffeb8a7",
-  "titre": "Rennes écrase Sablé 0-6 : Boulaye Dia et Issa Soumaré buteurs en Coupe de France",
-  "lien": "https://senego.com/rennes-ecrase-sable-0-6-boulaye-dia-et-issa-soumare-buteurs-en-coupe-de-france_2036825.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T16:07:28+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Rennes a dominé Sablé 6-0 en 32es de finale de la Coupe de France. Boulaye Dia a marqué à la 32e minute et Issa Soumaré a inscrit le dernier but rennais.",
-  "categories": [
-   "Football",
-   "Sports",
-   "boulaye dia",
-   "Coupe de France",
-   "Issa Soumaré"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmphh24sah5.webp?r=1"
- },
- {
-  "id": "745dd0d877dd",
-  "titre": "Crise Exécutif-Parlement : « la loi est supérieure, normalement, au décret », Elimane Haby Kane",
-  "lien": "https://www.pressafrik.com/Crise-Executif-Parlement-la-loi-est-superieure-normalement-au-decret--Elimane-Haby-Kane_a316385.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-20T16:07:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Elimane Haby Kane tire la sonnette d’alarme face au bras de fer entre l’Exécutif et le Parlement a... www.pressafrik.com",
-  "categories": [
-   "Politique"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99109615-69357510.jpg?v=1797783477"
  }
 ]
