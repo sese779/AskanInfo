@@ -1,5 +1,129 @@
 [
  {
+  "id": "9a68dd81390c",
+  "titre": "En Turquie, à Izmir, le combat des familles d’ouvriers tués dans l’explosion de l’usine Habas",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/27/en-turquie-a-izmir-le-combat-des-familles-d-ouvriers-tues-dans-l-explosion-de-l-usine-habas_6825883_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-27T14:02:34+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dix-neuf personnes sont mortes et une dizaine ont été blessées dans l’explosion d’une aciérie de la zone industrielle d’Aliaga, au nord d’Izmir, le 9 novembre. Les familles dénoncent un « massacre » causé par les négligences de la direction de l’entreprise.",
+  "image": "https://img.lemde.fr/2026/12/21/625/0/5000/2500/644/322/60/0/0867749_upload-1-toxogzislwl9-dscf3145-copy.jpg"
+ },
+ {
+  "id": "6a33279279de",
+  "titre": "Kébémer : Une collision frontale entre deux véhicules particuliers fait plusieurs blessés",
+  "lien": "https://www.seneweb.com/fr/news/Societe/kebemer-une-collision-frontale-entre-deux-vehicules-particuliers-fait-plusieurs-blesses_n_999007532.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-27T14:00:55+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ce dimanche 27 décembre 2026, aux alentours de 11 h, un accident particulièrement violent a eu lieu sur l'axe Palméo - Ndande, dans le département de Kébémer.",
+  "image": "https://image.seneweb.com/content/news/2026-52-27//thumb_1260x800_6b311a350a067_cPO3TWU7ZC.jpg"
+ },
+ {
+  "id": "67f7cc6b9819",
+  "titre": "Affaire Dr Mbacké Dia : La mise au point de l’Ordre des médecins du Sénégal",
+  "lien": "https://www.xibaaru.sn/affaire-dr-mbacke-dia-la-mise-au-point-de-lordre-des-medecins-du-senegal/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-27T14:00:53+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’Ordre national des médecins du Sénégal est sorti de son silence après les informations relayées dans la presse au sujet du Dr Mbacké Dia. Dans un communiqué publié le 27 décembre 2026,…",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2026/12/1798378738050.jpg"
+ },
+ {
+  "id": "f41c99d46e39",
+  "titre": "Urgent - Le célèbre chroniqueur Badara Gadiaga s'est \"pendu",
+  "lien": "https://www.igfm.sn/urgent-le-celebre-chroniqueur-badara-gadiaga-s-est-pendu",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-27T13:59:51+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "9cac98ad0e91",
+  "titre": "Affaire Dr Mbacké Dia : La mise au point de Seneweb sur son arrestation",
+  "lien": "https://www.seneweb.com/fr/news/Justice/affaire-dr-mbacke-dia-la-mise-au-point-de-seneweb-sur-son-arrestation_n_999007531.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-27T13:59:38+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Seneweb a pris connaissance du communiqué de l’Ordre national des médecins du Sénégal, publié sur notre site.",
+  "image": "https://image.seneweb.com/content/news/2026-52-27//thumb_1260x800_6b3119d0e9ac0_YDgNxUeYG2.jpg"
+ },
+ {
+  "id": "c17329fdd94b",
+  "titre": "Sénégal : La Corée du Sud investit plus de 9 milliards dans un centre de transformation par l'IA",
+  "lien": "https://www.igfm.sn/senegal-la-coree-du-sud-investit-plus-de-9-milliards-dans-un-centre-de-transformation-par-l-ia",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-27T13:54:48+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "ef372c5a9447",
+  "titre": "Sierra Leone : Le vice-président Mohamed Juldeh Jalloh attendu à Dakar",
+  "lien": "https://lesoleil.sn/actualites/sierra-leone-le-vice-president-mohamed-juldeh-jalloh-attendu-a-dakar/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-27T13:54:22+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal et la Sierra Leone entendent accélérer leur coopération dans les secteurs des mines et de l’énergie. Dans cette perspective, le vice-président sierra-léonais, Dr Mohamed Juldeh Jalloh, est attendu à Dakar du 28 au 30 décembre 2026 pour une visite officielle. L’annonce a été faite par la…",
+  "categories": [
+   "Actualités",
+   "Diplomatie",
+   "Infos Afrique"
+  ]
+ },
+ {
+  "id": "99e1f64f1c41",
+  "titre": "Siteu promet un combat qui marquerait la lutte sénégalaise avant le gala",
+  "lien": "https://senego.com/siteu-promet-un-combat-qui-marquerait-la-lutte-senegalaise-avant-le-gala_2039198.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-27T13:48:28+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Avant le gala du 27 décembre, Siteu dit avoir travaillé dur et promet un combat historique contre Sa Thiès, attendu le 3 janvier à l’Arène nationale.",
+  "categories": [
+   "Lutte sénégalaise",
+   "Sénégal",
+   "Sports",
+   "Arène nationale",
+   "Baye Ndiaye"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmplv1558ms.webp?r=1"
+ },
+ {
   "id": "482d5dd9d1c3",
   "titre": "Carnet rose : Boury Fall et Badara Gadiaga se disent « oui »",
   "lien": "https://www.dakaractu.com/Carnet-rose-Boury-Fall-et-Badara-Gadiaga-se-disent-oui_a279718.html",
@@ -15,6 +139,286 @@
    "People & Sports"
   ],
   "image": "https://www.dakaractu.com/photo/art/default/99181275-69441880.jpg?v=1798375648"
+ },
+ {
+  "id": "2abfff28a6ea",
+  "titre": "Une étude révèle l'existence d'un groupe anonyme qui enseigne à des personnes comment créer des nus de vraies femmes par une IA",
+  "lien": "https://www.bbc.com/afrique/articles/cqm2j7kyl0lko?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-27T13:46:12+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une étude de l'Université de Floride révèle qu'un petit groupe d'« éducateurs » sur les plateformes en ligne est responsable de manière disproportionnée de la formation d'autres personnes à la création d'images truquées de personnes nues, générées par intelligence artificielle et sans leur…",
+  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d734/live/cbfb7f60-e9b7-11f1-99a1-253766e7ad8b.png"
+ },
+ {
+  "id": "5ad099eaa2fd",
+  "titre": "Ziarra 2026 de Diogane-Entre ferveur spirituelle et appel pressant contre l’émigration irrégulière",
+  "lien": "https://www.igfm.sn/ziarra-2026-de-diogane-entre-ferveur-spirituelle-et-appel-pressant-contre-l-emigration-irreguliere",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-27T13:42:10+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "7fa768428f17",
+  "titre": "Siteu : « Le 3 Janvier, je vais livrer un combat qui restera dans les annales de l’histoire de la lutte sénégalaise »",
+  "lien": "https://wiwsport.com/2026/12/27/siteu-le-3-janvier-je-vais-livrer-un-combat-qui-restera-dans-les-annales-de-lhistoire-de-la-lutte-senegalaise/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-27T13:42:05+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - À une semaine du combat royal entre Sa Thiès (école de lutte Balla Gaye) et Siteu (écurie Lansar), le Tarkinda a promis de livrer un combat historique face au Roi des Arènes qui l’avait battu il y a dix ans. Ce dimanche 27 décembre sera la dernière occasion où Sa Thiès et Siteu se…",
+  "categories": [
+   "Lamb"
+  ]
+ },
+ {
+  "id": "b4a939b4405e",
+  "titre": "46 ème édition rencontre annuelle daray koki 27 décembre 2026",
+  "lien": "https://www.seneweb.com/fr/news/EN%20DIRECT/46-eme-edition-rencontre-annuelle-daray-koki-27-decembre-2026_n_999007530.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-27T13:40:42+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "46 ème édition rencontre annuelle daray koki 27 décembre 2026",
+  "image": "https://image.seneweb.com/content/news/2026-52-27//thumb_1260x800_6b31155a71ef9_2amtBSnCR0.jpg"
+ },
+ {
+  "id": "6bedd22a6b46",
+  "titre": "Accord avec le FMI : Un nouveau souffle pour l’économie sénégalaise le BTP et l’emploi des jeunes",
+  "lien": "https://lesoleil.sn/actualites/accord-avec-le-fmi-un-nouveau-souffle-pour-leconomie-senegalaise-le-btp-et-lemploi-des-jeunes/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-27T13:39:33+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’accord conclu avec le Fonds monétaire international (FMI), annoncé le 21 décembre, ouvre de nouvelles perspectives pour l’économie sénégalaise. Dans un contexte économique marqué par les difficultés de trésorerie des entreprises, le ralentissement de certains secteurs d’activité et les tensions…",
+  "categories": [
+   "Actualités",
+   "Économie",
+   "Opinions"
+  ]
+ },
+ {
+  "id": "745da3b1473a",
+  "titre": "Koki : Le Premier ministre réitère le soutien du gouvernement aux initiatives des « Daaras »",
+  "lien": "https://lesoleil.sn/actualites/koki-le-premier-ministre-reitere-le-soutien-du-gouvernement-aux-initiatives-des-daaras/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-27T13:32:12+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Premier ministre, Ahmadou Alhaminou Mouhamed Lô a effectué, samedi 26 décembre 2026, une visite à Koki, dans la région de Louga, en prélude aux Journées de solidarité prévues ce dimanche 27 décembre. Dans un communiqué le Bureau d’information et de communication du gouvernement (BIC-Gouv)…",
+  "categories": [
+   "Actualités",
+   "Éducation"
+  ]
+ },
+ {
+  "id": "dfcbd3092410",
+  "titre": "Journée d'excellence de Nioro du Rip - L'invite du ministre Aliou Gori Diouf aux élèves",
+  "lien": "https://www.igfm.sn/journee-d-excellence-de-nioro-du-rip-l-invite-du-ministre-aliou-gori-diouf-aux-eleves",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-27T13:27:15+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "8e9091d27da2",
+  "titre": "Présidentielles en Serbie : \"une nouvelle étape de la transition démocratique\"",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-une-nouvelle-%C3%A9tape-de-la-transition-d%C3%A9mocratique",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-27T13:24:58+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ana Otašević, journaliste et réalisatrice de documentaires, est notre invitée.",
+  "image": "https://s.france24.com/media/display/04b8825a-01f8-11f2-80aa-216aed18483f/w:1024/p:16x9/FR-20261227-130102-131256-CS.jpg"
+ },
+ {
+  "id": "119d249fda62",
+  "titre": "Grand Magal de Touba à l’UNESCO : Turaas accompagne le processus",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/religion/grand-magal-de-touba-a-lunesco-turaas-accompagne-le-processus/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-27T13:22:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Porté par l’État du Sénégal, le dossier de candidature du Grand Magal de Touba à l’inscription sur la Liste représentative du patrimoine culturel immatériel de l’humanité de l’UNESCO a été officiellement déposé. Pour accompagner ce processus, la plateforme de recherche et de préservation de…",
+  "categories": [
+   "Religion"
+  ]
+ },
+ {
+  "id": "b2ec5ac8a0f4",
+  "titre": "Affaire Dr Mbacké Dia-L’Ordre des médecins précise qu’il est inscrit au tableau",
+  "lien": "https://www.igfm.sn/affaire-dr-mbacke-dia-l-ordre-des-medecins-precise-qu-il-est-inscrit-au-tableau",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-27T13:21:50+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "4f8a9b2b2a5d",
+  "titre": "​Affaire Dr Mbacké Dia : l’Ordre des médecins confirme son inscription et précise n’avoir reçu aucune réquisition",
+  "lien": "https://www.pressafrik.com/​Affaire-Dr-Mbacke-Dia-l-Ordre-des-medecins-confirme-son-inscription-et-precise-n-avoir-recu-aucune-requisition_a316756.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-27T13:18:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans un communiqué publié ce dimanche 27 décembre 2026, l’Ordre national des médecins du Sénéga... www.pressafrik.com",
+  "categories": [
+   "Actu en filet"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99181629-69442016.jpg?v=1798377939"
+ },
+ {
+  "id": "948cb8693d31",
+  "titre": "Kaolack : douze cas de tuberculose et d’hépatite B enregistrés à Mboss",
+  "lien": "https://lesoleil.sn/actualites/sante/kaolack-douze-cas-de-tuberculose-et-dhepatite-b-enregistres-a-mboss/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-27T13:16:39+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cinq cas de tuberculose et sept d’hépatite B ont été détectés lors d’une journée médicale organisée samedi dernier par le poste de santé de Mboss, dans le département de Guinguinéo. Plus de 200 personnes ont bénéficié de consultations et de dépistages gratuits. Le poste de santé de Mboss a…",
+  "categories": [
+   "Santé"
+  ]
+ },
+ {
+  "id": "6dc4ec852361",
+  "titre": "Khouraïchi Thiam : KIIRAAY en progression fulgurante, ambitions pour la mairie de Dakar",
+  "lien": "https://senego.com/khouraichi-thiam-kiiraay-en-progression-fulgurante-ambitions-pour-la-mairie-de-dakar_2039193.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-27T13:13:08+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’administrateur général du FAISE revient sur les moyens et le recouvrement du Fonds, évoque la progression de KIIRAAY et expose ses ambitions pour la mairie de Dakar.",
+  "categories": [
+   "Administration",
+   "Dakar",
+   "Économie",
+   "Politique",
+   "Faise"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "b07f373ae6f1",
+  "titre": "​Kolda : Le budget 2027 de la commune arrêté à 2,1 milliards FCFA, avec 58 % consacrés à l’investissement",
+  "lien": "https://www.pressafrik.com/​Kolda-Le-budget-2027-de-la-commune-arrete-a-21-milliards-FCFA-avec-58-consacres-a-l-investissement_a316755.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-27T13:10:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le conseil municipal de Kolda a approuvé à l’unanimité , ce samedi 26 décembre, le budget de l... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99181560-69441988.jpg?v=1798377104"
+ },
+ {
+  "id": "d4c8e45bce68",
+  "titre": "​Grande Nuit de la littérature : Boubacar Boris Diop honoré, le Cénacle élargit ses ambitions",
+  "lien": "https://www.pressafrik.com/​Grande-Nuit-de-la-litterature-Boubacar-Boris-Diop-honore-le-Cenacle-elargit-ses-ambitions_a316753.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-27T13:08:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La cinquième édition de la « Grande Nuit de la littérature sénégalaise » s’est tenue hier samed... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99181552-69441976.jpg?v=1798377025"
+ },
+ {
+  "id": "9188524e721c",
+  "titre": "Entretien / Khouraïchi Thiam à fond dans ses ambitions municipales : « Je connais Dakar mieux que quiconque… »",
+  "lien": "https://www.dakaractu.com/Entretien-Khouraichi-Thiam-a-fond-dans-ses-ambitions-municipales-Je-connais-Dakar-mieux-que-quiconque_a279721.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-27T13:07:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Entre réformes, financement, recouvrement, mais aussi avenir politique, Khouraïchi Thiam fait le point. En effet, dans cet entretien accordé à Dakaractu, l’administrateur général du Fonds d’appui à l’investissement des Sénégalais de l’extérieur (FAISE), Khouraïchi Thiam, aborde en profondeur la…",
+  "categories": [
+   "Actu"
+  ]
+ },
+ {
+  "id": "2baf710ebb46",
+  "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce les « attaques cyniques » et « massives » de la Russie cette semaine",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-les-attaques-cyniques-et-massives-de-la-russie-cette-semaine_6825724_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-27T13:05:32+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au cours des dernières vingt-quatre heures, quatre personnes ont été tuées dans différentes attaques aériennes russes sur l’oblast de Kharkiv, selon le gouverneur militaire régional, et une attaque russe à Krementchouk a fait un mort et 11 blessés.",
+  "image": "https://img.lemde.fr/2026/12/26/736/0/4418/2209/644/322/60/0/8ae857a_ftp-1-xhs0ls1ursvs-2026-12-26t092111z-1330373642-rc2kfpazbxrb-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
+ },
+ {
+  "id": "e0ae5b414a3b",
+  "titre": "EN IMAGES - Israël élimine un chef militaire du Hezbollah et bombarde l’est du Liban ; Gadi Eisenkot salue « la neutralisation de menaces immédiates »",
+  "lien": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-israel-elimine-un-chef-militaire-du-hezbollah-et-bombarde-l-est-du-liban-gadi-eisenkot-salue-la-neutralisation-de-menaces-immediates_6825881_6717263.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-27T13:05:16+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le premier ministre israélien a félicité l’armée pour la mort du chef militaire du Hezbollah, Bilal Abou Issa, dans un bombardement israélien au sud de Beyrouth, le samedi 26 décembre.",
+  "image": "https://img.lemde.fr/2026/12/27/60/0/1920/960/644/322/60/0/23ffb0a_upload-1-e87zypzl46jv-cap-liban.jpg"
  },
  {
   "id": "11d8efd319a5",
@@ -48,27 +452,6 @@
   "image": "https://img.lemde.fr/2026/12/21/0/0/7467/3733/644/322/60/0/f8f92ae_upload-1-e3i9ftxt20u0-2026-03-31t054122z-1666109634-rc2hfkai4qa7-rtrmadp-3-koreanair-management.JPG"
  },
  {
-  "id": "94b1120aa46c",
-  "titre": "Affaire Dr Mbacké Dia : la mise au point de l’Ordre des Médecins du Sénégal",
-  "lien": "https://senego.com/affaire-dr-mbacke-dia-la-mise-au-point-de-lordre-des-medecins-du-senegal_2039187.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-27T12:50:37+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "​COMMUNIQUÉ​A la suite des informations relayées dans la presse concernant le Dr Mbacké DIA, l’Ordre National des Médecins du Sénégal tient à apporter les précisions suivantes : ​Dr Mbacké DIA est bien titulaire d’un Doctorat d’Etat en Médecine et régulièrement inscrit au tableau de l’Ordre sous le…",
-  "categories": [
-   "Actualités",
-   "Justice",
-   "Santé",
-   "Dr Mbacké Dia",
-   "l’Ordre des Médecins"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/img_2660.jpeg?r=1"
- },
- {
   "id": "3adaf432ae0b",
   "titre": "Affaire Dr Mbacké Dia : L’Ordre des médecins confirme qu’il est docteur en médecine et inscrit au tableau",
   "lien": "https://www.dakaractu.com/Affaire-Dr-Mbacke-Dia-L-Ordre-des-medecins-confirme-qu-il-est-docteur-en-medecine-et-inscrit-au-tableau_a279720.html",
@@ -98,6 +481,19 @@
   "secondaire": false,
   "extrait": "Le nouveau directeur général de l’hôpital Abass Ndao, le docteur Mbacké Dia, est placé en garde à vue depuis la nuit de jeudi dernier dans les locaux de la Brigade de recherches (BR) de Faidherbe, rel…",
   "image": "https://image.seneweb.com/content/news/2026-52-27//thumb_1260x800_6b31085904648_5CdzA8YYJa.JPG"
+ },
+ {
+  "id": "33cb7610f9f4",
+  "titre": "RDC : à Goma, un repas de Noël pour les oubliés de la guerre",
+  "lien": "http://fr.africanews.com/2026/12/27/rdc-a-goma-un-repas-de-noel-pour-les-oublies-de-la-guerre/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-27T12:29:57+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l'initiative de l'évêque du diocèse, un repas a été offert aux enfants de la rue"
  },
  {
   "id": "61eaf42f0671",
@@ -364,6 +760,23 @@
   ]
  },
  {
+  "id": "261d2bc2b4ae",
+  "titre": "Marché des titres publics de l'UMOA : plus de 2 331 milliards de FCFA mobilisés au troisième trimestre 2026",
+  "lien": "https://www.pressafrik.com/Marche-des-titres-publics-de-l-UMOA-plus-de-2-331-milliards-de-FCFA-mobilises-au-troisieme-trimestre-2026_a316752.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-27T12:00:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les « Statistiques du marché de... www.pressafrik.com",
+  "categories": [
+   "Economie"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99180888-69441581.jpg?v=1798373389"
+ },
+ {
   "id": "e5bb0b836b7a",
   "titre": "Politique : Ousmane Noël Dieng alerte Diomaye sur la faiblesse de Kiiraay à Kaolack et appelle à une ouverture politique à Rahma, Bitèye et Mariama Sarr",
   "lien": "https://www.dakaractu.com/Politique-Ousmane-Noel-Dieng-alerte-Diomaye-sur-la-faiblesse-de-Kiiraay-a-Kaolack-et-appelle-a-une-ouverture-politique-a_a279716.html",
@@ -445,6 +858,23 @@
   "secondaire": false,
   "extrait": "Les développements de l’actualité au Sénégal, ne laissent pas de marbre Nathalie Yamb.",
   "image": "https://image.seneweb.com/content/news/2026-52-27//thumb_1260x800_6b30fce009d91_fRl55TuT4M.jpg"
+ },
+ {
+  "id": "fa2693237e23",
+  "titre": "Sheikh Hasina, ex-Première ministre du Bangladesh, menacée d'arrestation à son retour",
+  "lien": "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-27T11:53:53+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'ex-Première ministre bangladaise en fuite, Sheikh Hasina, sera immédiatement arrêtée si elle rentre au pays, a déclaré dimanche le procureur général du Bangladesh. Elle vit depuis deux ans en exil en Inde, condamnée à mort par contumace pour crimes contre l'humanité.",
+  "categories": [
+   "Asie-Pacifique"
+  ],
+  "image": "https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg"
  },
  {
   "id": "cb153355c8a1",
@@ -2534,6 +2964,23 @@
   "secondaire": false,
   "extrait": "Au moins neuf personnes sont mortes dans une bousculade samedi soir à Yaoundé alors que des spectateurs, pour la plupart très jeunes, tentaient d'accéder à un concert du rappeur français Tiakola, selo…",
   "image": "https://image.seneweb.com/content/news/2026-52-27//thumb_1260x800_6b3082b3ccf79_lfFj1wxNoh.jpeg"
+ },
+ {
+  "id": "093aaa3082f8",
+  "titre": "Cameroun: de nombreux morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
+  "lien": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-27T03:08:03+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Cameroun, le concert du rappeur français Tiakola organisé samedi 26 décembre à Yaoundé a pris une tournure tragique. Une bousculade au stade militaire a fait au moins 20 morts et plusieurs blessés, selon une source du ministère de la Défense. Aucun bilan officiel n'a pour l'heure été communiqué.",
+  "categories": [
+   "Musique"
+  ],
+  "image": "https://s.rfi.fr/media/display/0662c7de-019c-11f2-9a6c-c96e65c7c051/w:1024/p:16x9/AFP-20261227-E3FJ7GT-v1-MidRes-CameroonMusicDisaster.jpg"
  },
  {
   "id": "16a5fe272306",
@@ -70024,319 +70471,5 @@
    "Société"
   ],
   "image": "https://www.pressafrik.com/photo/art/default/99108537-69356305.jpg?v=1797776208"
- },
- {
-  "id": "b79bcd684b8a",
-  "titre": "Orpaillage clandestin à Hermakho : la gendarmerie interpelle quatre individus et saisit un important lot de matériel",
-  "lien": "https://www.pressafrik.com/Orpaillage-clandestin-a-Hermakho-la-gendarmerie-interpelle-quatre-individus-et-saisit-un-important-lot-de-materiel_a316380.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-20T14:06:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dans le cadre de la lutte contr... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99108455-69356277.jpg?v=1797775877"
- },
- {
-  "id": "1623e52e9cbf",
-  "titre": "Gambie : Un célèbre animateur condamné à la peine de mort par pendaison",
-  "lien": "https://www.xibaaru.sn/gambie-un-celebre-animateur-condamne-a-la-peine-de-mort-par-pendaison/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-12-20T14:00:03+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La Haute Cour de Gambie a condamné, vendredi, l’animateur Omar Frazer, alias DJ Frazzer, à la peine capitale par pendaison. Reconnu coupable du meurtre de Kebba Ndoye, le jeune homme a été…",
-  "categories": [
-   "People"
-  ],
-  "image": "https://www.xibaaru.sn/wp-content/uploads/2020/12/pendaison.jpg"
- },
- {
-  "id": "a8a3e9d9cbdb",
-  "titre": "Kenya : face à William Ruto, Rigathi Gachagua fait monter les enchères",
-  "lien": "https://www.jeuneafrique.com/1871891/politique/kenya-face-a-william-ruto-rigathi-gachagua-fait-monter-les-encheres/",
-  "source": "Jeune Afrique",
-  "site_source": "https://www.jeuneafrique.com",
-  "date": "2026-12-20T14:00:00+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Entre espoir d’inverser sa destitution et émergence de nouvelles figures, Rigathi Gachagua retarde la désignation du candidat de l’opposition. L’ancien vice-président entend garder la main en vue de la présidentielle de 2027."
- },
- {
-  "id": "e854f51a345f",
-  "titre": "Arabie saoudite : attaque houthie sur un site gazier à Jeddah",
-  "lien": "https://www.seneweb.com/fr/news/International/arabie-saoudite-attaque-houthie-sur-un-site-gazier-a-jeddah_n_999006951.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-20T13:58:21+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La coalition dirigée par l'Arabie saoudite qui combat les Houthis au Yémen a annoncé dimanche que ces combattants pro-iraniens avaient frappé un site gazier à Jeddah, sur la mer Rouge, les Houthis fai…",
-  "image": "https://image.seneweb.com/content/news/2026-51-20//thumb_1260x800_6b27df7875b32_CgHXR5D25h.jpg"
- },
- {
-  "id": "1840421f4fd0",
-  "titre": "Lutte : Balla Gaye 2 exclut la retraite et ouvre la porte à un combat contre...",
-  "lien": "https://www.seneweb.com/fr/news/Sport/lutte-balla-gaye-2-exclut-la-retraite-et-ouvre-la-porte-a-un-combat-contre_n_999006950.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-20T13:55:37+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après avoir concédé sa huitième défaite en carrière, Balla Gaye 2 n’entend pas mettre un terme à son parcours dans l’arène.",
-  "image": "https://image.seneweb.com/content/news/2026-51-20//thumb_1260x800_6b27deaca131f_Hr1cpadMUK.jpg"
- },
- {
-  "id": "ae50b5b89092",
-  "titre": "Pêche artisanale : sous l'égide du Grand Serigne de Dakar, les acteurs exigent l’adhésion à la FiTI et un audit de la flotte",
-  "lien": "https://www.pressafrik.com/Peche-artisanale-sous-l-egide-du-Grand-Serigne-de-Dakar-les-acteurs-exigent-l-adhesion-a-la-FiTI-et-un-audit-de-la_a316379.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-20T13:55:00+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À l’issue d’une deuxième rencontre de concertation initiée par l... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99108153-69356036.jpg?v=1797775374"
- },
- {
-  "id": "eda51e009d7c",
-  "titre": "Zarco en pleine préparation mystique, ses supporters rassurés par sa détermination",
-  "lien": "https://senego.com/zarco-en-pleine-preparation-mystique-ses-supporters-rassures-par-sa-determination_2036805.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T13:54:46+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À quelques heures de son combat contre Bébé Diène, Zarco apparaît en pleine préparation mystique. Les images suscitent des réactions et rassurent ses supporters.",
-  "categories": [
-   "Lutte sénégalaise",
-   "Sénégal",
-   "Bébé Diène",
-   "Grand-Yoff Mbollo",
-   "lutte sénégalaise"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmp61p00sc9.jpg?r=1"
- },
- {
-  "id": "74d37c3bb2fb",
-  "titre": "Guédiawaye : Un livreur de 19 ans arrêté pour attouchements sexuels sur deux fillettes de 4 et 8 ans",
-  "lien": "https://www.seneweb.com/fr/news/Faits-Divers/guediawaye-un-livreur-de-19-ans-arrete-pour-attouchements-sexuels-sur-deux-fillettes-de-4-et-8-ans_n_999006949.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-20T13:53:42+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Une plainte déposée à la sûreté urbaine du commissariat central a conduit à l'interpellation du mis en cause, qui nie les faits.",
-  "image": "https://image.seneweb.com/content/news/2026-51-20//thumb_1260x800_6b27dde63591c_MYMKjQqclV.jpg"
- },
- {
-  "id": "a254fe4fe791",
-  "titre": "Kenya : le premier marché de Noël de Nairobi fait recette",
-  "lien": "http://fr.africanews.com/2026/12/20/kenya-le-premier-marche-de-noel-de-nairobi-fait-recette/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-20T13:46:27+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "J’ai senti qu’il fallait créer un espace, un lieu spécialement conçu où les gens peuvent prendre des photos, passer du temps."
- },
- {
-  "id": "bf10ee9cab12",
-  "titre": "Lutte : Après sa défaite contre Ada Fass Balla Gaye 2 et se dit prêt à affronter Diop 2",
-  "lien": "https://senego.com/lutte-apres-sa-defaite-contre-ada-fass-balla-gaye-2-et-se-dit-pret-a-affronter-diop-2_2036801.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T13:46:02+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Balla Gaye 2 n’envisage pas de mettre un terme à sa carrière dans l’immédiat. Malgré une période difficile marquée par trois défaites face à de jeunes lutteurs, l’ancien Roi des Arènes entend retrouver le chemin de la victoire avant de raccrocher son nguimb. Dans un entretien avec Pa Assane, le…",
-  "categories": [
-   "Actualités",
-   "Lutte sénégalaise",
-   "Sénégal",
-   "Sports",
-   "Balla Gaye"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/img_2626.jpg?r=1"
- },
- {
-  "id": "9eb29b2893f2",
-  "titre": "Secteur de la santé : And Gueusseum décrète une grève de 72 heures et déclare le Dr Ibrahima Sy « persona non grata »",
-  "lien": "https://www.pressafrik.com/Secteur-de-la-sante-And-Gueusseum-decrete-une-greve-de-72-heures-et-declare-le-Dr-Ibrahima-Sy-persona-non-grata_a316378.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-20T13:40:00+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99107808-69355178.jpg?v=1797774382"
- },
- {
-  "id": "75fa9934115f",
-  "titre": "Journée mondiale de l’élevage à Sédhiou : Les éleveurs interpellent les autorités sur les difficultés du secteur",
-  "lien": "https://www.seneweb.com/fr/news/Elevage/journee-mondiale-de-lelevage-a-sedhiou-les-eleveurs-interpellent-les-autorites-sur-les-difficultes-du-secteur_n_999006948.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-20T13:39:48+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À l’occasion de la célébration de la Journée mondiale de l’élevage à Sédhiou, les acteurs du secteur ont mis en lumière les nombreuses difficultés qui freinent le développement de leurs activités.",
-  "image": "https://image.seneweb.com/content/news/2026-51-20//thumb_1260x800_6b27daa3cbdac_S4EvzoTgnz.jpg"
- },
- {
-  "id": "6c1035cf1f3b",
-  "titre": "Emploi des jeunes : Babacar Mbaye Mangara dénonce « l'économie du débrouillardisme »",
-  "lien": "https://www.seneweb.com/fr/news/Economie/emploi-des-jeunes-babacar-mbaye-mangara-denonce-leconomie-du-debrouillardisme_n_999006947.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-20T13:31:55+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Invité du Jury du dimanche (JDD) du 20 décembre 2026, l'entrepreneur sénégalais établi à Monaco, Babacar Mbaye Mangara, a livré un diagnostic sans complaisance sur l'environnement économique du Sénégal.",
-  "image": "https://image.seneweb.com/content/news/2026-51-20//thumb_1260x800_6b27d8d273018_bXuaAyFevQ.png"
- },
- {
-  "id": "e24404c4898e",
-  "titre": "​Secteur informel : Babacar Mbaye Mangara réclame une réforme du système entrepreneurial",
-  "lien": "https://www.pressafrik.com/​Secteur-informel-Babacar-Mbaye-Mangara-reclame-une-reforme-du-systeme-entrepreneurial_a316377.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-20T13:31:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’entrepreneur sénégalais établi en France, Babacar Mbaye Mangara, a appelé à une réforme d... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99107700-69354978.jpg?v=1797773730"
- },
- {
-  "id": "1a7f87289ec7",
-  "titre": "🔴 France : Laurent Nuñez confirme qu’un projet d’attentat visant des personnalités politiques et des médias a été déjoué",
-  "lien": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-20T13:30:09+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "",
-  "image": "https://s.france24.com/media/display/6f001240-fa28-11f1-8a59-b345180e84f4/w:1024/p:16x9/AP26299434949587.jpg"
- },
- {
-  "id": "c95218e4cb65",
-  "titre": "VDMG 2026 : au-delà des trophées, un rendez-vous pour penser l’avenir de l’industrie musicale africaine",
-  "lien": "https://www.seneweb.com/fr/news/Culture/vdmg-2026-au-dela-des-trophees-un-rendez-vous-pour-penser-lavenir-de-lindustrie-musicale-africaine_n_999006946.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-20T13:21:13+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les Victoires de la musique guinéenne (VDMG) ont franchi une nouvelle étape avec leur huitième édition.",
-  "image": "https://image.seneweb.com/content/news/2026-51-20//thumb_1260x800_6b27d6493e2b7_XAeWidapw0.jpg"
- },
- {
-  "id": "44513395eaaa",
-  "titre": "Dette du Sénégal : les créanciers publics appellent les prêteurs privés à négocier",
-  "lien": "https://senego.com/dette-du-senegal-les-creanciers-publics-appellent-les-preteurs-prives-a-negocier_2036799.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-20T13:20:21+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le comité des créanciers publics du Sénégal appelle les prêteurs privés et les autres États créanciers à négocier, sans fixer les conditions de restructuration.",
-  "categories": [
-   "Économie",
-   "Finance",
-   "Sénégal",
-   "Créanciers publics",
-   "Dette du Sénégal"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmpgiknco2z.webp?r=1"
- },
- {
-  "id": "b634843989f8",
-  "titre": "Aux États-Unis, J.D. Vance chahuté par de jeunes conservateurs à l’approche de 2028",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-aux-%C3%A9tats-unis-j-d-vance-chahut%C3%A9-par-de-jeunes-conservateurs-%C3%A0-l-approche-de-2028",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-20T13:18:59+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Attendu en terrain favorable au congrès de Turning Point USA, en Arizona, J.D. Vance a été hué et interpellé par une partie du public, notamment sur la guerre en Iran. À moins de deux ans de l’élection présidentielle de 2028, cet épisode souligne les tensions qui traversent la droite américaine et…",
-  "image": "https://s.france24.com/media/display/aca210fc-fc77-11f1-9d89-216aed18483f/w:1024/p:16x9/FR-20261220-133929-134111-CS.jpg"
- },
- {
-  "id": "4a9843c1e6a0",
-  "titre": "À Kramatorsk, la guerre vide la ville mais les habitants tiennent bon",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-kramatorsk-la-guerre-vide-la-ville-mais-les-habitants-tiennent-bon",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-20T13:17:35+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dans le Donbass, Kramatorsk reste sous contrôle ukrainien mais subit de plein fouet les offensives russes. La ville, qui comptait environ 150 000 habitants avant la guerre, n’en abrite plus qu’environ 13 000. Sans électricité ni eau dans certains quartiers et sous la menace constante des frappes et…",
-  "image": "https://s.france24.com/media/display/caa017bc-fc76-11f1-bc92-dda51d11c6f2/w:1024/p:16x9/FR-20261220-131147-131348-CS.jpg"
- },
- {
-  "id": "41912fcbe379",
-  "titre": "Comment les amis imaginaires peuvent stimuler notre esprit",
-  "lien": "https://www.bbc.com/afrique/articles/c5lyee49memno?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Afrique",
-  "site_source": "https://www.bbc.com/afrique",
-  "date": "2026-12-20T13:14:22+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Quelle que soit la forme qu'elles prennent, les amitiés fictives peuvent apporter des bienfaits qui durent jusqu'à l'âge adulte et nous aider à maîtriser des situations délicates de la vie réelle.",
-  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4a7a/live/9ec374f0-d91b-11f1-93e1-3b657b665bcf.jpg"
  }
 ]
