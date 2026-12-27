@@ -15,7 +15,7 @@ sources:
     url: https://www.senenews.com/actualites/economie/telecommunications/penalite-de-37-milliards-lartp-tape-dans-les-poches-de-la-sonatel_610691.html
 ---
 
-Vingt-quatre gigaoctets pour 3 000 francs CFA : la promotion d'Orange coûte cher à Sonatel. Le régulateur, l'ARTP (Autorité de régulation des télécommunications et des postes), lui a imposé une pénalité de 3,7 milliards de FCFA, rapportent Seneweb et Senenews.
+Vingt-quatre gigaoctets pour 3 000 francs CFA : la promotion d'Orange coûte cher à Sonatel. L'ARTP, l'autorité qui régule les télécommunications et les postes, lui a infligé 3,7 milliards de FCFA de pénalité, rapportent Seneweb et Senenews.
 
 PressAfrik donne un chiffre un peu plus élevé, 3,77 milliards de FCFA. Le site précise que la décision a été prise par le Collège de l'ARTP.
 
