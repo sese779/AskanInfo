@@ -1,5 +1,18 @@
 [
  {
+  "id": "78d74177e167",
+  "titre": "Ebola en RDC : comment Kinshasa tente d’éviter la contagion",
+  "lien": "https://www.jeuneafrique.com/1872991/economie-entreprises/ebola-en-rdc-comment-kinshasa-tente-deviter-la-contagion/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-28T19:00:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sept mois après avoir été déclarée en Ituri, l’épidémie d’Ebola menace de se propager à Kinshasa, mégalopole de 17 millions d’habitants, où le dispositif de surveillance s’est renforcé. Reportage dans une capitale sur le qui-vive."
+ },
+ {
   "id": "57d262d0bd7a",
   "titre": "Entre Mahamat Idriss Déby Itno et Abdourahamane Tiani, la délicate médiation d’Abdelmadjid Tebboune",
   "lien": "https://www.jeuneafrique.com/1874205/politique/entre-mahamat-idriss-deby-itno-et-abdourahamane-tiani-la-delicate-mediation-dabdelmadjid-tebboune/",
@@ -11,6 +24,19 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Attaqué le 24 décembre par Boko Haram, le Tchad accuse à nouveau le Niger d’offrir un refuge aux groupes armés. L’initiative diplomatique engagée à Alger aura fort à faire pour enrayer les tensions entre les deux voisins."
+ },
+ {
+  "id": "2bafeac5be44",
+  "titre": "BRM, l’Assemblée nationale rejette le projet de cession des parts de l’État",
+  "lien": "https://www.seneplus.com/article/brm-lassemblee-nationale-rejette-le-projet-de-cession-des-parts-de-letat",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-28T17:59:58+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "BRM, l’Assemblée nationale rejette le projet de cession des parts de l’État Alioune Diatta Mon, 12/28/2026 - 17:59"
  },
  {
   "id": "a1dbe4230405",
@@ -71689,22 +71715,5 @@
    "cinema",
    "Dakar"
   ]
- },
- {
-  "id": "1097290eae29",
-  "titre": "Sénégal - FMI: La Chine, la France et 18 autres créanciers appellent à une « approbation rapide »",
-  "lien": "https://www.dakaractu.com/Senegal-FMI-La-Chine-la-France-et-18-autres-creanciers-appellent-a-une-approbation-rapide_a279463.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-21T18:04:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Comité des créanciers publics bilatéraux du Sénégal a appelé, vendredi 18 décembre 2026, le Conseil d’administration du Fonds monétaire international (FMI) à approuver rapidement le programme négocié avec Dakar. Publiée par le Club de Paris, sa déclaration apporte au pays un appui attendu avant…",
-  "categories": [
-   "Actu"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99119953-69369442.jpg?v=1797876317"
  }
 ]
