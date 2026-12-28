@@ -1,5 +1,232 @@
 [
  {
+  "id": "3937c683d7ba",
+  "titre": "En Haïti, deux ex-présidents et la veuve de Jovenel Moïse écartés de la course présidentielle",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-haiti-candidats-michel-matelly-jocelerme-privert-martine-moise-ecartes-course-presidentielle",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-28T01:00:34+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le conseil électoral provisoire d'Haïti a validé dimanche 19 des 31 candidatures à la présidentielle de juillet 2027. Parmi les candidatures rejetées, celles des ex-présidents Michel Martelly et Jocelerme Privert ainsi que celle de Martine Moïse, veuve de l'ex-président assassiné Jovenel Moïse,…",
+  "categories": [
+   "Amériques"
+  ],
+  "image": "https://s.france24.com/media/display/54c70666-0259-11f2-84dd-b345180e84f4/w:1024/p:16x9/AP26296748175681.jpg"
+ },
+ {
+  "id": "5d4535f89629",
+  "titre": "Ligue 1 : le Stade de Mbour se sépare de son entraîneur Ansou Diadhiou.",
+  "lien": "https://www.seneweb.com/fr/news/Sport/ligue-1-le-stade-de-mbour-se-separe-de-son-entraineur-ansou-diadhiou_n_999007569.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-28T00:53:42+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Stade de Mbour a décidé de tourner la page avec son encadrement technique. Dans un communiqué officiel, le club mbourois a annoncé la fin de sa collaboration, d’un commun accord, avec son entraîneu…",
+  "image": "https://image.seneweb.com/content/news/2026-53-28//thumb_1260x800_6b31b31618da4_IJ2XhQ1ZOg.jpeg"
+ },
+ {
+  "id": "9f08876b806a",
+  "titre": "Me Habib Vitin se démarque de Kiiraay et interpelle Ousmane Sonko sur ses promesses",
+  "lien": "https://senego.com/me-habib-vitin-se-demarque-de-kiiraay-et-interpelle-ousmane-sonko-sur-ses-promesses_2039361.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-28T00:51:14+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Invité de Thiesinfo TV, Me Habib Vitin affirme ne pas appartenir à Kiiraay et demande ce qu’Ousmane Sonko dira aux jeunes de Thiès sur ses promesses.",
+  "categories": [
+   "Politique",
+   "Sénégal",
+   "Habib Vitin",
+   "Kiiraay",
+   "Ousmane Sonko"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpis21b4oe.jpg?r=1"
+ },
+ {
+  "id": "45aafe4b763c",
+  "titre": "À Thiès, Habib Vitin critique le « maquillage urbain » au détriment des quartiers",
+  "lien": "https://senego.com/a-thies-habib-vitin-critique-le-maquillage-urbain-au-detriment-des-quartiers_2039359.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-28T00:51:10+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Me Habib Vitin reproche à Babacar Diop de privilégier l’embellissement du centre de Thiès, alors que les habitants devraient pouvoir se détendre dans leur quartier.",
+  "categories": [
+   "Politique",
+   "Sénégal",
+   "Société",
+   "Babacar Diop",
+   "Cadre de vie"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "304e68ae4ddc",
+  "titre": "Rebeuss : un gérant de dépôt retrouvé mort dans un appartement, l'autopsie écarte toute violence",
+  "lien": "https://www.seneweb.com/fr/news/Faits-Divers/rebeuss-un-gerant-de-depot-retrouve-mort-dans-un-appartement-lautopsie-ecarte-toute-violence_n_999007568.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-28T00:49:24+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "K. Issaili, 52 ans, a été découvert sans vie dans les toilettes d'un appartement de l'immeuble Ndindy, près de l'échangeur Malick Sy.",
+  "image": "https://image.seneweb.com/content/news/2026-53-28//thumb_1260x800_6b31b2143819e_zmtVzqEFvh.jpeg"
+ },
+ {
+  "id": "0c0fd2488fd7",
+  "titre": "Drame à Lansar : un jeune homme de 28 ans retrouvé mort dans sa chambre",
+  "lien": "https://www.seneweb.com/fr/news/Faits-Divers/drame-a-lansar-un-jeune-homme-de-28-ans-retrouve-mort-dans-sa-chambre_n_999007567.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-28T00:45:18+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le corps de B. Diagne a été découvert en état de putréfaction avancée, ce samedi 26 décembre 2026, à Diamaguène.",
+  "image": "https://image.seneweb.com/content/news/2026-53-28//thumb_1260x800_6b31b11eaf3c4_hMXmKbwSZU.jpeg"
+ },
+ {
+  "id": "1093be21fbd5",
+  "titre": "Touba : il tente d’enlever deux fillettes avant d’être rattrapé après une course-poursuite",
+  "lien": "https://www.seneweb.com/fr/news/Faits-Divers/touba-il-tente-denlever-deux-fillettes-avant-detre-rattrape-apres-une-course-poursuite_n_999007566.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-28T00:37:55+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le pire a été évité au quartier Dianatou, à Touba. Soupçonné d'avoir tenté d'enlever deux fillettes de 4 et 8 ans, S.",
+  "image": "https://image.seneweb.com/content/news/2026-53-28//thumb_1260x800_6b31af6373829_vSsbZ8yOq5.jpeg"
+ },
+ {
+  "id": "4444635863ba",
+  "titre": "Drame à Touba : un enfant de 5 ans meurt après des soins à domicile, une présumée infirmière arrêtée",
+  "lien": "https://www.seneweb.com/fr/news/Faits-Divers/drame-a-touba-un-enfant-de-5-ans-meurt-apres-des-soins-a-domicile-une-presumee-infirmiere-arretee_n_999007565.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-28T00:24:15+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le petit C. Souaré est décédé après avoir reçu des soins au domicile d'une femme présentée comme une fausse infirmière.",
+  "image": "https://image.seneweb.com/content/news/2026-53-28//thumb_1260x800_6b31ac2ec7918_44s52SOMfS.png"
+ },
+ {
+  "id": "f3bcec5d1ca0",
+  "titre": "Alain Diouf : la vision Sénégal 2050 reste la même, sa mise en œuvre change",
+  "lien": "https://senego.com/alain-diouf-la-vision-senegal-2050-reste-la-meme-sa-mise-en-oeuvre-change_2039358.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-28T00:22:38+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Alain Diouf affirme que les fondements de Sénégal 2050 restent inchangés, mais présente une nouvelle méthode de mise en œuvre, avec des chantiers annoncés dès 2027.",
+  "categories": [
+   "Agriculture",
+   "Économie",
+   "Énergie",
+   "Sénégal",
+   "AgriConnect"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp0nvj91ws.jpg?r=1"
+ },
+ {
+  "id": "3d2681ec4cbd",
+  "titre": "Vingtième anniversaire d’Oumar Lamine Badji : ses proches réclament la réouverture judiciaire",
+  "lien": "https://senego.com/vingtieme-anniversaire-doumar-lamine-badji-ses-proches-reclament-la-reouverture-judiciaire_2039356.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-28T00:16:07+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l’approche des vingt ans de l’assassinat d’Oumar Lamine Badji, sa famille réclame la réouverture du dossier et interpelle les autorités judiciaires sur des condamnés par contumace.",
+  "categories": [
+   "Bignona",
+   "Justice",
+   "Sénégal",
+   "Oumar Lamine Badji",
+   "Seydou Badji"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmplc16473m.jpg?r=1"
+ },
+ {
+  "id": "0c55cc00c570",
+  "titre": "Jackson, Dieng et Sylla marquent pour leurs clubs avant la trêve hivernale",
+  "lien": "https://senego.com/jackson-dieng-et-sylla-marquent-pour-leurs-clubs-avant-la-treve-hivernale_2039354.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-28T00:16:03+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Nicolas Jackson, Ibrahima Dieng et Massiré Sylla ont marqué avec leurs clubs en Angleterre, au Maroc et en Belgique, alors que plusieurs championnats font une pause.",
+  "categories": [
+   "Football",
+   "Sports",
+   "Botola Pro",
+   "Ibrahima Dieng",
+   "Massiré Sylla"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "96d9f1cc853d",
+  "titre": "Me Habib Vitin vise les cinq scrutins locaux à Thiès, sans avoir conclu d’accord d’alliance",
+  "lien": "https://senego.com/me-habib-vitin-vise-les-cinq-scrutins-locaux-a-thies-sans-avoir-conclu-daccord-dalliance_2039353.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-28T00:15:58+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Me Habib Vitin annonce des candidats de Thiès D’abord dans les trois communes, à la Ville et au conseil départemental. Le mouvement reste ouvert aux alliances.",
+  "categories": [
+   "Éducation",
+   "Élections",
+   "Politique",
+   "Sénégal",
+   "éducation"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpcnkdctpv.jpg?r=1"
+ },
+ {
+  "id": "d5726396fc36",
+  "titre": "Diamaguène : un élève de terminale meurt après une chute du quatrième étage",
+  "lien": "https://www.seneweb.com/fr/news/Faits-Divers/diamaguene-un-eleve-de-terminale-meurt-apres-une-chute-du-quatrieme-etage_n_999007564.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-28T00:06:10+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une enquête a été ouverte à la suite du décès d'I. Diop, 22 ans, survenu ce samedi 26 décembre 2026.",
+  "image": "https://image.seneweb.com/content/news/2026-53-28//thumb_1260x800_6b31a7f243a12_eFL6XbCAee.jpeg"
+ },
+ {
   "id": "18a48999dab4",
   "titre": "Guinée : Paulo Duarte démissionne de son poste d’entraîneur !",
   "lien": "https://www.seneweb.com/fr/news/Sport/guinee-paulo-duarte-demissionne-de-son-poste-dentraineur_n_999007563.html",
@@ -70771,89 +70998,5 @@
    "Texto"
   ],
   "image": "https://www.dakaractu.com/photo/art/default/99112413-69358875.jpg?v=1797816642"
- },
- {
-  "id": "224187c99e09",
-  "titre": "Appel des Layènes : Sonatel renforce son dispositif d’accompagnement pour la 147e édition",
-  "lien": "https://www.dakaractu.com/Appel-des-Layenes-Sonatel-renforce-son-dispositif-d-accompagnement-pour-la-147e-edition_a279425.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-21T01:05:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À l’approche de la 147e édition de l’Appel de Seydina Limamou Lahi (PSL), le Groupe Sonatel a effectué une visite de courtoisie auprès de la communauté layène. Conduite par son Directeur général, Monsieur Brelotte Ba, la délégation, composée de directeurs et de chefs de service, a entamé sa tournée…",
-  "categories": [
-   "Actu"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99112295-69358814.jpg?v=1797815185"
- },
- {
-  "id": "605d1b3de397",
-  "titre": "Pastef met en garde le FMI et le pouvoir",
-  "lien": "https://www.seneplus.com/article/pastef-met-en-garde-le-fmi-et-le-pouvoir",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-21T00:40:34+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Pastef met en garde le FMI et le pouvoir Farid Akele Mon, 12/21/2026 - 00:40"
- },
- {
-  "id": "2d8eb7481aa5",
-  "titre": "Effondrement du pont de Laly : le nouveau pont ouvert progressivement à la circulation",
-  "lien": "https://www.pressafrik.com/Effondrement-du-pont-de-Laly-le-nouveau-pont-ouvert-progressivement-a-la-circulation_a316407.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-21T00:33:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après l'effondrement du pont de Laly, dans le département de Bakel, à Tambacounda, survenu dans l... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99112179-69358794.jpg?v=1797813300"
- },
- {
-  "id": "f003884308af",
-  "titre": "L’emploi des jeunes au Sénégal : anatomie d’un chiffre politique, réalité d’une crise structurelle ( Par Dr. Seydina Oumar Seye.)",
-  "lien": "https://kewoulo.info/lemploi-des-jeunes-au-senegal-anatomie-dun-chiffre-politique-realite-dune-crise-structurelle-par-dr-seydina-oumar-seye/",
-  "source": "Kewoulo",
-  "site_source": "https://www.kewoulo.info",
-  "date": "2026-12-21T00:12:13+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "L’emploi des jeunes au Sénégal : anatomie d’un chiffre politique, réalité d’une crise structurelle ( Par Dr. Seydina Oumar Seye.)",
-  "categories": [
-   "A LA UNE",
-   "Contribution",
-   "Enquête",
-   "Faits divers & Insolites",
-   "Société"
-  ]
- },
- {
-  "id": "6c99e0593bbd",
-  "titre": "Les concerts, une économie ivoirienne qui se porte bien pendant les fêtes",
-  "lien": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261221-les-concerts-une-%C3%A9conomie-ivoirienne-qui-se-porte-bien-pendant-les-f%C3%AAtes",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-21T00:06:34+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En Côte d’Ivoire, les concerts se multiplient en cette fin d’année 2026 à Abidjan, la capitale économique. Himra, Les Patrons, Fally Ipupa ou encore Tiakola, des artistes ivoiriens aux grandes stars internationales, les affiches promettent de grands moments de musique. Mais derrière les projecteurs…",
-  "categories": [
-   "Afrique économie"
-  ],
-  "image": "https://s.rfi.fr/media/display/8c272848-fcaa-11f1-9ac0-c96e65c7c051/w:1024/p:16x9/AFP-20190408-1FG9RM-v4-HighRes-IcoastMusicFoundation.jpg"
  }
 ]
