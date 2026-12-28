@@ -1,5 +1,563 @@
 [
  {
+  "id": "a3d000b54d75",
+  "titre": "Mali : 22 associations et ONG locales interdites par les autorités",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-21T17:50:24+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "🇲🇱 Au Mali, 22 associations, la plupart critiques du pouvoir, perdent leur autorisation d’exercer. Les autorités militaires invoquent des infractions à la réglementation. Après les partis politiques et plusieurs médias, la société civile est à son tour visée.",
+  "image": "https://s.france24.com/media/display/4db7c594-fd5f-11f1-bccc-b345180e84f4/w:1024/p:16x9/Couv-MALI-2.jpg"
+ },
+ {
+  "id": "703374251285",
+  "titre": "Soudan : l’effondrement d’une mine d'or tue 35 personnes et fait neuf blessés",
+  "lien": "https://www.pressafrik.com/Soudan-l-effondrement-d-une-mine-d-or-tue-35-personnes-et-fait-neuf-blesses_a316455.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T17:50:00+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au moins 35 mineurs ont été tués et neuf autres blessés dans l’effondrement d’une mine dans l’Éta... www.pressafrik.com",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99119879-69369351.jpg?v=1797879031"
+ },
+ {
+  "id": "042c61bd63bd",
+  "titre": "Fiscalité et valeur ajoutée : la pression fiscale reste stable à 20,4 %, les industries payent 43,9 % des impôts",
+  "lien": "https://www.pressafrik.com/Fiscalite-et-valeur-ajoutee-la-pression-fiscale-reste-stable-a-204--les-industries-payent-439-des-impots_a316456.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T17:48:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En 2025, 44,4 % de la richesse des entreprises formelles sénégalaises est allée aux dividendes et... www.pressafrik.com",
+  "categories": [
+   "Economie"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99119886-69369373.jpg?v=1797875707"
+ },
+ {
+  "id": "6af193e0071e",
+  "titre": "Projet d'attentat : le ministre de l'intérieur Nuñez accusé par LFI de \"minimiser\" les menaces",
+  "lien": "https://www.france24.com/fr/france/20261221-projet-d-attentat-le-ministre-de-l-int%C3%A9rieur-nu%C3%B1ez-accus%C3%A9-par-lfi-de-minimiser-les-menaces",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-21T17:47:50+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La France insoumise a déploré lundi ne pas avoir été prévenue d'un projet d'attentat contre son siège et accusé le ministre de l'Intérieur Laurent Nuñez de \"minimiser\" les menaces qui la concernent, et ont aussi visé des personnalités du RN.",
+  "categories": [
+   "France"
+  ],
+  "image": "https://s.france24.com/media/display/35dec12c-fd3a-11f1-8aa8-b345180e84f4/w:1024/p:16x9/bb977dc38b1a381be06332b3dda71577164d0f56.jpg"
+ },
+ {
+  "id": "f479544741e2",
+  "titre": "Bâtiments et travaux publics : la valeur ajoutée recule de 8,4 % en 2025 selon l’ANSD",
+  "lien": "https://www.pressafrik.com/Batiments-et-travaux-publics-la-valeur-ajoutee-recule-de-84-en-2025-selon-l-ANSD_a316454.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T17:47:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le secteur des bâtiments et travaux publics (BTP) s’est inscrit à contre-courant de la dynamiqu... www.pressafrik.com",
+  "categories": [
+   "Economie"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99119875-69369338.jpg?v=1797875311"
+ },
+ {
+  "id": "e7f53c64a127",
+  "titre": "Liban : Emmanuel Macron va fêter Noël avec des soldats de la Finul",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-liban-emmanuel-macron-va-f%C3%AAter-no%C3%ABl-avec-des-soldats-de-la-finul",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-21T17:46:45+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour la dernière fois de son mandat, Emmanuel Macron s'est rendu auprès des Casques bleus français déployés au Liban pour célébrer les fêtes de fin d'année.",
+  "image": "https://s.france24.com/media/display/50d9f614-fd66-11f1-8836-dda51d11c6f2/w:1024/p:16x9/Macron-Liban.jpg"
+ },
+ {
+  "id": "80418eb8acdf",
+  "titre": "[ Contribution] Budget 2027 : le choix de la responsabilité ( Djiby SY)",
+  "lien": "https://www.dakaractu.com/Contribution-Budget-2027-le-choix-de-la-responsabilite-Djiby-SY_a279461.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-21T17:46:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Par le décret du 14 décembre, le chef de l’État a mis fin à une incertitude que le Sénégal n’avait pas les moyens de prolonger. Loin d’un expédient, cette décision prolonge une démarche cohérente : dire la vérité sur les comptes publics, assainir, protéger, honorer la parole du pays. Elle appelle…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99119884-69369370.jpg?v=1797875520"
+ },
+ {
+  "id": "5d188da6533f",
+  "titre": "Ibrahima Dione « Vampire » à Al Sadd pour 1,8 milliard FCFA ? L’ASC HLM apporte un démenti formel",
+  "lien": "https://senego.com/ibrahima-dione-vampire-a-al-sadd-pour-18-milliard-fcfa-lasc-hlm-apporte-un-dementi-formel_2037187.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T17:45:15+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le dossier Ibrahima Dione, surnommé « Vampire », connaît un nouveau rebondissement. Alors que des informations faisaient état d’un transfert imminent de l’attaquant sénégalais U17 vers Al Sadd, au Qatar, pour un montant estimé à 3 millions de dollars (environ 1,8 milliard de FCFA), la direction de…",
+  "categories": [
+   "Football",
+   "sport"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/ibrahima-dione-1140x620-1.jpg?r=1"
+ },
+ {
+  "id": "174a4b1ecf49",
+  "titre": "Arabie saoudite : une Nigériane et un Tchadien arrêtés avec 14 kg de cocaïne",
+  "lien": "https://www.seneweb.com/fr/news/International/arabie-saoudite-une-nigeriane-et-un-tchadien-arretes-avec-14-kg-de-cocaine_n_999007067.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T17:43:40+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les services antidrogue saoudiens ont interpellé deux ressortissants étrangers dans le gouvernorat de Bahra, en plein cœur de la région de La Mecque.",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b29654b5bf31_n1qHyVGPHU.jpeg"
+ },
+ {
+  "id": "18e8aa36fdc2",
+  "titre": "Dette des entreprises : 13 430,1 milliards FCFA d’endettement mais une solvabilité jugée insuffisante",
+  "lien": "https://www.pressafrik.com/Dette-des-entreprises-13-4301-milliards-FCFA-d-endettement-mais-une-solvabilite-jugee-insuffisante_a316453.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T17:41:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’endettement financier des entreprises formelles au Sénégal s’est établi à 13 430,1 milliards FCF... www.pressafrik.com",
+  "categories": [
+   "Economie"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99119868-69369325.jpg?v=1797875013"
+ },
+ {
+  "id": "7830f4cdd5f8",
+  "titre": "Prison à vie pour un Britannique ayant drogué, violé et livré sa femme à des inconnus",
+  "lien": "https://www.seneweb.com/fr/news/International/prison-a-vie-pour-un-britannique-ayant-drogue-viole-et-livre-sa-femme-a-des-inconnus_n_999007066.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T17:39:33+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Il a drogué et violé sa femme pendant des années et l'a livrée à des inconnus recrutés en ligne : le Britannique Philip Young a été...",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b296454aefa4_TLu2KvoKVo.jpg"
+ },
+ {
+  "id": "a1bcd1c8d28b",
+  "titre": "Soudan : les cantines solidaires au bord de la fermeture",
+  "lien": "http://fr.africanews.com/2026/12/21/soudan-les-cantines-solidaires-au-bord-de-la-fermeture/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-21T17:38:17+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À Khartoum, la flambée des prix alimentaires et le manque de financements menacent les cuisines communautaires. Pour des milliers de familles fragilisées par la guerre, ces structures représentent parfois le dernier recours pour se nourrir."
+ },
+ {
+  "id": "c206ff99eac7",
+  "titre": "Lauréat du Diaspora d’Or Media - Presse: Quelle belle nouvelle qui vient couronner le parcours de notre cher Gorgui !",
+  "lien": "https://www.dakaractu.com/Laureat-du-Diaspora-d-Or-Media-Presse-Quelle-belle-nouvelle-qui-vient-couronner-le-parcours-de-notre-cher-Gorgui-_a279460.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-21T17:37:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Depuis le Soudan meurtri, c’est avec une immense joie et une réelle fierté que j’apprends cette distinction amplement méritée. Au-delà du talent du journaliste, je voudrais saluer les qualités humaines de l’homme, sa générosité, son engagement panafricain et sa fidélité aux valeurs qui nous sont…",
+  "categories": [
+   "People & Sports"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99119791-69369300.jpg?v=1797874721"
+ },
+ {
+  "id": "15513be585ec",
+  "titre": "Podor : recherché depuis septembre, un présumé voleur de bétail tombe avec une arme artisanale",
+  "lien": "https://senego.com/podor-recherche-depuis-septembre-un-presume-voleur-de-betail-tombe-avec-une-arme-artisanale_2037185.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T17:33:09+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La brigade de gendarmerie de Podor a mis la main sur un individu recherché depuis septembre dernier. Identifié sous les initiales A. K. Bâ, il a été interpellé au croisement de Boubè, en possession d’une arme à feu de fabrication artisanale. Le mis en cause est poursuivi pour des faits présumés de…",
+  "categories": [
+   "Actualités",
+   "Société",
+   "Arrestation",
+   "Podor",
+   "voleur betail"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/07/arrestation-arrestation.jpg?r=1"
+ },
+ {
+  "id": "0f3b4fb0b483",
+  "titre": "Relax Time : Polémique autour de Kiiray, retour de Pastef et débats sur Cheikh Bara !",
+  "lien": "https://www.seneweb.com/fr/news/EN%20DIRECT/relax-time-polemique-autour-de-kiiray-retour-de-pastef-et-debats-sur-cheikh-bara_n_999007065.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T17:30:27+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Relax Time : Polémique autour de Kiiray, retour de Pastef et débats sur Cheikh Bara !",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b2962334feac_DOM0f1nmDG.jpg"
+ },
+ {
+  "id": "6273164aa154",
+  "titre": "Réforme du PJF : le seuil de compétence financière pourrait être ramené de 500 à 250 millions FCFA",
+  "lien": "https://www.pressafrik.com/Reforme-du-PJF-le-seuil-de-competence-financiere-pourrait-etre-ramene-de-500-a-250-millions-FCFA_a316452.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T17:30:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Gouvernement veut renforcer l’efficacité du Pool judiciaire financier (PJF) en réduisant so... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99119709-69369200.jpg?v=1797874937"
+ },
+ {
+  "id": "9e92454b349e",
+  "titre": "Top 10 des personnes les plus riches du monde en 2026, selon Bloomberg",
+  "lien": "https://www.bbc.com/afrique/articles/c84ggew0v0nno?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-21T17:29:40+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les plus grandes fortunes mondiales reposent sur des secteurs économiques très différents comme la technologie, le commerce électronique, l'intelligence artificielle, la grande distribution, etc. Voici le top 10 des personnes les plus riches du monde, selon Bloomberg.",
+  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/63c3/live/e4c2dea0-fd60-11f1-857b-116d6e26972c.jpg"
+ },
+ {
+  "id": "b98ca58d332c",
+  "titre": "Icône de la pop égyptienne, «El-King» Mohamed Mounir est mort à l'âge de 72 ans",
+  "lien": "https://www.rfi.fr/fr/musique/20261221-ic%C3%B4ne-de-la-pop-%C3%A9gyptienne-el-king-mohamed-mounir-est-mort-%C3%A0-l-%C3%A2ge-de-72-ans",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-21T17:29:27+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Icône engagée de la pop égyptienne, Mohamed Mounir est mort ce lundi 21 décembre 2026, à l'âge de 72 ans. Il laisse derrière lui un très riche héritage, bien au-delà de l'Égypte. Sa musique avait notamment trouvé écho au Moyen-Orient et dans toute l'Afrique du Nord.",
+  "categories": [
+   "Musique"
+  ],
+  "image": "https://s.rfi.fr/media/display/e9dade64-fd61-11f1-b6be-93f4f5b28d02/w:1024/p:16x9/AP26355518901893.jpg"
+ },
+ {
+  "id": "34f22daa3dbe",
+  "titre": "Cyberattaques : la BCE recommande de garder une réserve d'argent liquide en cas de perturbations",
+  "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261221-cyberattaques-bce-recommande-garder-r%C3%A9serve-argent-liquide-en-cas-perturbations",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-21T17:29:04+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un responsable de la Banque centrale européenne (BCE) a recommandé lundi aux consommateurs de l'Union de garder un peu d'argent liquide chez eux face à l'explosion des cyberattaques, qui pourraient donner lieu à des perturbations dans les prochains mois.",
+  "categories": [
+   "Éco/Tech"
+  ],
+  "image": "https://s.france24.com/media/display/ae76a140-fd62-11f1-b8c9-dda51d11c6f2/w:1024/p:16x9/AP26355330539208.jpg"
+ },
+ {
+  "id": "4b46c0d6b881",
+  "titre": "Chine : l'avant-première de \"Dune 3\" annulée après une polémique sur le dalaï-lama",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-chine-l-avant-premi%C3%A8re-de-dune-3-annul%C3%A9e-apr%C3%A8s-une-pol%C3%A9mique-sur-le-dala%C3%AF-lama",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-21T17:28:10+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les annulations de diffusion de Dune 3 s'enchaînent en Chine. En cause : la créatrice de costumes a affirmé s'être inspirée \"d'un modèle porté par le dalaï-lama\" pour la robe de Timothée Chalamet.",
+  "image": "https://s.france24.com/media/display/a7673986-fd63-11f1-845b-b345180e84f4/w:1024/p:16x9/Dune-film.jpg"
+ },
+ {
+  "id": "b27ddfc0d9db",
+  "titre": "Modou Lô, ému à la levée du corps de son tambour-major",
+  "lien": "https://senego.com/modou-lo-emu-a-la-levee-du-corps-de-son-tambour-major_2037184.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T17:26:38+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À la levée du corps de son tambour-major de Rock Énergie, Modou Lô était présent et visiblement éprouvé par la disparition de celui qui l’accompagnait.",
+  "categories": [
+   "Lutte sénégalaise",
+   "People",
+   "Sénégal",
+   "lutte sénégalaise",
+   "Modou Lo"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpb_2xst72.jpg?r=1"
+ },
+ {
+  "id": "5d0088662f42",
+  "titre": "Khalife général des Khadr : alerte sur les îles du Saloum et appel aux emplois locaux",
+  "lien": "https://senego.com/khalife-general-des-khadr-alerte-sur-les-iles-du-saloum-et-appel-aux-emplois-locaux_2037182.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T17:26:30+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Diofior, le khalife général des Khadr alerte sur le départ des jeunes des îles du Saloum et demande à l’État de renforcer l’emploi et la transformation locale.",
+  "categories": [
+   "Fatick",
+   "Religion",
+   "Sénégal",
+   "Société",
+   "Cheikhna Cheikh Sidyl Kheïr Aïdara"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpqn88_f3f.jpg?r=1"
+ },
+ {
+  "id": "806beedc1d7e",
+  "titre": "Gabon : Pierre Duro, le « Monsieur Dette » des Bongo et d’Oligui Nguema, est décédé",
+  "lien": "https://www.jeuneafrique.com/1872835/politique/gabon-pierre-duro-le-monsieur-dette-des-bongo-et-doligui-nguema-est-decede/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-21T17:25:34+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pierre Duro, patron de la task force sur la dette au Gabon, est mort le 17 décembre à Libreville. Depuis cinq décennies, cet ingénieur pilotait les audits les plus sensibles du pouvoir."
+ },
+ {
+  "id": "ebf780008392",
+  "titre": "Trafic de drogue à Petit Mbao : deux individus déférés au parquet après la saisie de 8 kg de chanvre indien",
+  "lien": "https://www.pressafrik.com/Trafic-de-drogue-a-Petit-Mbao-deux-individus-deferes-au-parquet-apres-la-saisie-de-8-kg-de-chanvre-indien_a316451.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T17:24:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Deux individus soupçonnés de trafic de drogue ont été déférés devant le parquet par le Commissaria... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99119656-69369166.jpg?v=1797874012"
+ },
+ {
+  "id": "74be355abcb2",
+  "titre": "Lancement d’une Plateforme frauduleuse d’investissement : PETROSEN dément et saisit la justice",
+  "lien": "https://www.seneweb.com/fr/news/Energie/lancement-dune-plateforme-frauduleuse-dinvestissement-petrosen-dement-et-saisit-la-justice_n_999007064.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T17:23:08+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "PETROSEN holding dément fermement le lancement d’une quelconque plateforme d’investissement dénommée « PETROSEN AI pour tous les citoyens ».",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b29607c3cd74_YqYolI1lcu.jpg"
+ },
+ {
+  "id": "14cefded0a68",
+  "titre": "FMI : « bouffée d’oxygène » ou « tutelle déguisée » ? Le dilemme de la dette",
+  "lien": "https://www.seneweb.com/fr/news/Economie/fmi-bouffee-doxygene-ou-tutelle-deguisee-le-dilemme-de-la-dette_n_999007063.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T17:19:04+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À la veille de l’examen, par le Conseil d’administration du Fonds monétaire international (FMI), du programme de financement de 1 243 milliards de FCFA attendu le...",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b295f88767f3_G6I08LDJQf.jpg"
+ },
+ {
+  "id": "30368168c5ec",
+  "titre": "‎Migration irrégulière : Le Khalife général des Khadr tire sur la sonnette d’alarme",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/migration-irreguliere-le-khalife-general-des-khadr-tire-sur-la-sonnette-dalarme/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-21T17:16:02+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "De passage à Diofior (Fatick) dans le cadre de sa tournée nationale annuelle, le khalife général des Khadr a tenu à conscientiser, hier, les jeunes et les parents face au phénomène migratoire. Pour Cheikhna Cheikh Sidyl Kheir Aïdara, ce déplacement massif de jeunes vers l’Europe à bord de pirogues…",
+  "categories": [
+   "Société / Fait divers"
+  ]
+ },
+ {
+  "id": "b23bb0f563f7",
+  "titre": "« Couche avec moi ou je publie tes vidéos » : Le chantage sexuel qui choque Yeumbeul",
+  "lien": "https://www.senenews.com/actualites/couche-avec-moi-ou-je-publie-tes-videos-le-chantage-sexuel-qui-choque-yeumbeul-2_610214.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-21T17:13:25+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Elle n'a pas cédé aux menaces, malgré les vidéos intimes que les maîtres chanteurs utilisaient comme moyen de pression et les faveurs sexuelles qu'ils exigeaient comme prix du silence. À Yeumbeul, une jeune femme de 24 ans a porté plainte après avoir été menacée de voir ses images privées diffusées…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "yeumbeul"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2019/12/sextape-1200x630.jpg"
+ },
+ {
+  "id": "59a8dfa6e992",
+  "titre": "Trafic de migrants : un ancien émigré et un chauffeur de « clando » déférés devant le Pôle judiciaire financier",
+  "lien": "https://www.pressafrik.com/Trafic-de-migrants-un-ancien-emigre-et-un-chauffeur-de-clando-deferes-devant-le-Pole-judiciaire-financier_a316450.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-21T17:12:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Brigade de recherches (BR) de Dakar/Faidherbe a déféré ce lundi devant le Pôle judiciair... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99119582-69368989.jpg?v=1797873459"
+ },
+ {
+  "id": "d05e4c83adcf",
+  "titre": "Lamb – Combat Royal : « Yaldaw, Yal Bolt », « Sanocchio, Buuru Frigo bi » quand la bataille entre Siteu et Sa Thiès fait rage sur les réseaux sociaux !",
+  "lien": "https://wiwsport.com/2026/12/21/lamb-combat-royal-yaldaw-yal-bolt-sanocchio-buuru-frigo-bi-quand-la-bataille-entre-siteu-et-sa-thies-fait-rage-sur-les-reseaux-sociaux/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-21T17:09:46+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - À désormais moins de quinze jours du combat Royal tant attendu, Siteu et Sa Thiès se livrent une guerre sans merci sur les réseaux sociaux. Les deux lutteurs se trollent sans cesse depuis leur Face à Face qui a dégénéré en bagarre le 6 décembre dernier. Loin des caméras, le Choc…",
+  "categories": [
+   "Lamb"
+  ]
+ },
+ {
+  "id": "bf7e736198af",
+  "titre": "Ziguinchor : après 11 ans d’attente, l’État livre 1 000 lits aux étudiants de l’Université Assane Seck",
+  "lien": "https://emedia.sn/ziguinchor-apres-11-ans-dattente-letat-livre-1-000-lits-aux-etudiants-de-luniversite-assane-seck/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-21T17:09:44+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Onze années d’attente viennent de prendre fin pour les étudiants de l’Université Assane Seck de Ziguinchor (UASZ). Le ministre des Infrastructures, Déthié Fall, a procédé à la remise des clés du pavillon de 1 000 lits et du complexe médico-social à son collègue de l’Enseignement supérieur, Boubacar…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Boubacar Kamara",
+   "Déthié Fall"
+  ]
+ },
+ {
+  "id": "ff00e9276a16",
+  "titre": "Îles du Saloum : Séni Diène (DG ONAS) annonce 1,5 milliard de FCFA pour l’eau potable et appelle à soutenir Bassirou Diomaye Faye",
+  "lien": "https://www.seneweb.com/fr/news/Environnement/iles-du-saloum-seni-diene-dg-onas-annonce-15-milliard-de-fcfa-pour-leau-potable-et-appelle-a-soutenir-bassirou-diomaye-faye_n_999007062.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-21T17:09:26+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les rideaux sont tombés tard dans la nuit du dimanche sur la 2 édition de lutte de Ndangane Sambou, le dimanche 20 décembre.",
+  "image": "https://image.seneweb.com/content/news/2026-52-21//thumb_1260x800_6b295e4265e3b_F6agm1T0pe.jpg"
+ },
+ {
+  "id": "5904dbad9803",
+  "titre": "Diomaye Faye à Conakry pour un sommet sur les enjeux du fleuve Sénégal",
+  "lien": "https://senego.com/diomaye-faye-a-conakry-pour-un-sommet-sur-les-enjeux-du-fleuve-senegal_2037178.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-21T17:09:22+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de la République, Bassirou Diomaye Diakhar Faye, a quitté Dakar ce lundi 21 décembre 2026 à destination de Conakry, en Guinée, pour prendre part à la 20e Conférence des chefs d’État de l’Organisation pour la mise en valeur du fleuve Sénégal (OMVS). Le chef de l’État retrouve ses…",
+  "categories": [
+   "Diplomatie",
+   "diomaye faye",
+   "Sommet"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/20261221-170825-7f46-capture.gif?r=1"
+ },
+ {
+  "id": "1ea925cfe4bc",
+  "titre": "Armes du Hezbollah au Liban : \"Seules les autorités légitimes doivent pouvoir les utiliser\"",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261221-armes-hezbollah-liban-seules-autorites-legitimes-doivent-pouvoir-utiliser-manifestations-beyrouth",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-21T17:07:47+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dimanche, 200 000 Libanais se sont rassemblés à Beyrouth pour dénoncer le processus de désarmement du Hezbollah défendu par l'État. Le général à la retraite Naji Malaeb analyse ses blocages, la solidité de l’alliance du Hezbollah avec le mouvement Amal, parti chiite dirigé par le président du…",
+  "categories": [
+   "Moyen-Orient"
+  ],
+  "image": "https://s.france24.com/media/display/7b43b50e-fd5a-11f1-8c1f-216aed18483f/w:1024/p:16x9/1500x500-1.jfif"
+ },
+ {
   "id": "a799913ada89",
   "titre": "Nouveau parti politique : le Dr Malick Diop annonce la légalisation de l’ARES",
   "lien": "https://www.seneweb.com/fr/news/Politique/nouveau-parti-politique-le-dr-malick-diop-annonce-la-legalisation-de-lares_n_999007061.html",
