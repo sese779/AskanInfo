@@ -1,5 +1,661 @@
 [
  {
+  "id": "186cb3c6f93f",
+  "titre": "Suivez Le Point De Presse De Ousmane Sonko...",
+  "lien": "https://www.seneweb.com/fr/news/EN%20DIRECT/suivez-le-point-de-presse-de-ousmane-sonko_n_999007153.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-22T17:05:28+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Suivez Le Point De Presse De Ousmane Sonko...",
+  "image": "https://image.seneweb.com/content/news/2026-52-22//thumb_1260x800_6b2aadd851224_u12OHHOH3V.jpg"
+ },
+ {
+  "id": "cb13f864fa7d",
+  "titre": "Ligue Pro Sénégal : trois matchs de suspension pour deux joueurs d’AJEL et de la Linguère",
+  "lien": "https://www.seneweb.com/fr/news/Sport/ligue-pro-senegal-trois-matchs-de-suspension-pour-deux-joueurs-dajel-et-de-la-linguere_n_999007152.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-22T17:03:49+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Commission de discipline de la Ligue de football professionnel sénégalais a frappé fort après les incidents de la 9e journée de Ligue 1.",
+  "image": "https://image.seneweb.com/content/news/2026-52-22//thumb_1260x800_6b2aad7561809_tHy91sgtoS.jpeg"
+ },
+ {
+  "id": "65e1ae92cf6b",
+  "titre": "Nigeria : la création de polices régionales pour mieux combattre l’insécurité",
+  "lien": "http://fr.africanews.com/2026/12/22/nigeria-la-creation-de-polices-regionales-pour-mieux-combattre-linsecurite/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-22T17:02:29+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Nigeria engage une réforme majeure de ses forces de sécurité. Le président Bola Tinubu a promulgué la loi autorisant les gouvernements régionaux à créer leurs propres services de police. Une mesure destinée à renforcer la lutte contre les violences qui frappent le pays."
+ },
+ {
+  "id": "961b0114f331",
+  "titre": "Départ de Cheikh Oumar Anne : la Nouvelle Responsabilité resserre les rangs derrière Amadou Ba",
+  "lien": "https://www.xibaaru.sn/depart-de-cheikh-oumar-anne-la-nouvelle-responsabilite-resserre-les-rangs-derriere-amadou-ba/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-22T17:00:52+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La Nouvelle Responsabilité – Jamm Ji (NRJ) a réagi à la démission de Cheikh Oumar Anne de son poste de coordonnateur général et à sa décision de suspendre ses activités politiques au…",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2026/12/Amadou-ba-cheikh-oumar-anne-1200x675.jpg"
+ },
+ {
+  "id": "6fbddf4d40e5",
+  "titre": "Sénégalais de Suisse : Les confréries religieuses, cordon ombilical du vivre-ensemble et du lien avec le Sénégal éternel",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/senegalais-de-suisse-les-confreries-religieuses-cordon-ombilical-du-vivre-ensemble-et-du-lien-avec-le-senegal-eternel/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-22T17:00:32+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "2 024 Sénégalais vivaient en Suisse en mars 2026, contre 554 Suisses au Sénégal. Ils sont le plus souvent étudiants, diplômés, fonctionnaires internationaux et/ou leurs parents. Les Sénégalais se sentent, en général, bien en Suisse, même s’ils ressentent, comme la majorité de la diaspora, la…",
+  "categories": [
+   "Société / Fait divers"
+  ]
+ },
+ {
+  "id": "3ba56e5cad5b",
+  "titre": "L’Australie, cible d’une vague de cyberattaques d’une ampleur inédite",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/22/l-australie-cible-d-une-vague-de-cyberattaques-d-une-ampleur-inedite_6824543_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-22T17:00:01+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Depuis début décembre, plus de 90 cyberincidents, dont les auteurs seraient liés au crime organisé, ont touché entreprises et administrations publiques. Parmi elles, des géants de la grande distribution, des banques, le ministère de l’intérieur et la police de Nouvelle-Galles du Sud.",
+  "image": "https://img.lemde.fr/2026/12/16/272/0/6000/3000/644/322/60/0/5f2517e_ftp-1-772nuqw2izqs-afp-e2ng437.jpg"
+ },
+ {
+  "id": "66e01aab2d13",
+  "titre": "Le FMI valide un prêt de 2 milliards de dollars pour le Sénégal",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-fm-valide-un-pr%C3%AAt-de-2-milliards-de-dollars-pour-le-s%C3%A9n%C3%A9gal",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-22T16:59:47+00:00",
+  "rubrique": "Économie",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "🇸🇳 Le FMI valide un aide de 2 milliards de dollars pour le Sénégal. Le prêt sera versé en plusieurs tranches. Un premier versement d’environ 366 millions de dollars est promis \"immédiatement\".",
+  "image": "https://s.france24.com/media/display/04516fb6-fe1f-11f1-ba90-b345180e84f4/w:1024/p:16x9/Couv-SENEGAL-FMI-Validation.jpg"
+ },
+ {
+  "id": "43c86ccb861b",
+  "titre": "Justice à Mbour : l'État lance les travaux du nouveau palais pour désengorger les tribunaux",
+  "lien": "https://www.pressafrik.com/Justice-a-Mbour-l-Etat-lance-les-travaux-du-nouveau-palais-pour-desengorger-les-tribunaux_a316516.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-22T16:58:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les travaux du nouveau Palais de Justice de Mbour ont été lancés par le ministre de la Justice, M... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99128960-69377607.jpg?v=1797958821"
+ },
+ {
+  "id": "d66d4975869c",
+  "titre": "Malicounda : Moussa Sarr et Déthié Fall lancent les travaux du camp pénal de Mbour d’une capacité de 2300 places",
+  "lien": "https://www.pressafrik.com/Malicounda-Moussa-Sarr-et-Dethie-Fall-lancent-les-travaux-du-camp-penal-de-Mbour-d-une-capacite-de-2300-places_a316515.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-22T16:57:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministre de la Justice, Garde des Sceaux, Me Moussa Sarr, accompagné de son collègue de... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99128939-69377597.jpg?v=1797958827"
+ },
+ {
+  "id": "88a5dec0b48d",
+  "titre": "CONFÉRENCE DE PRESSE MINISTRE CHEIKH DIBA - MARDI 22 DÉCEMBRE 2026",
+  "lien": "https://www.seneweb.com/fr/news/Actualites/conference-de-presse-ministre-cheikh-diba-mardi-22-decembre-2026_n_999007151.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-22T16:55:57+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "CONFÉRENCE DE PRESSE MINISTRE CHEIKH DIBA - MARDI 22 DÉCEMBRE 2026",
+  "image": "https://image.seneweb.com/content/news/2026-52-22//thumb_1260x800_6b2aab9d61057_4RYU7GgnWy.jpg"
+ },
+ {
+  "id": "e79c7aac75c4",
+  "titre": "Accord Avec Le FMI: Le Ministre De L'Économie Et Des Finances, Cheikh Diba, Se Prononce...",
+  "lien": "https://www.seneweb.com/fr/news/Actualites/accord-avec-le-fmi-le-ministre-de-leconomie-et-des-finances-cheikh-diba-se-prononce_n_999007151.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-22T16:55:57+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "CONFÉRENCE DE PRESSE MINISTRE CHEIKH DIBA - MARDI 22 DÉCEMBRE 2026",
+  "image": "https://image.seneweb.com/content/news/2026-52-22//thumb_1260x800_6b2aaef261c3e_XEnSGOHDEt.jpg"
+ },
+ {
+  "id": "f60d9001d260",
+  "titre": "Pose de la première pierre du camp pénal de Mbour : Moussa Sarr prône un désengorgement des prisons",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/justice-societe-fait-divers/pose-de-la-premiere-pierre-du-camp-penal-de-mbour-moussa-sarr-prone-un-desengorgement-des-prisons-du-milieu-carceral/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-22T16:52:35+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministre de la Justice, Me Moussa Sarr, a procédé ce mardi 22 décembre à la pose de la première pierre du camp pénal de Mbour, aux côtés de Déthié Fall, ministre des Infrastructures. D’une capacité de 2 300 places, cette infrastructure comprendra des bâtiments distincts pour les hommes, les…",
+  "categories": [
+   "Justice"
+  ]
+ },
+ {
+  "id": "c1078c51e44f",
+  "titre": "Non, Israël ne s'apprête pas à interdire le christianisme",
+  "lien": "https://www.france24.com/fr/moyen-orient/20261222-non-isra%C3%ABl-ne-s-appr%C3%AAte-pas-%C3%A0-interdire-le-christianisme",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-22T16:50:46+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Début décembre 2026, des publications, vues plus d'un million de fois sur X et Facebook, affirmaient qu'Israël s'apprêtait à punir de prison la promotion du christianisme. Elles s'appuyait sur un reportage de la chaîne américaine Newsmax. Ces affirmations manquent de contexte.",
+  "categories": [
+   "Moyen-Orient"
+  ],
+  "image": "https://s.france24.com/media/display/2f05272e-fe20-11f1-9e12-c96e65c7c051/w:1024/p:16x9/photo-de-Matthew-Metro-sur-son-profil-Facebook-28.png"
+ },
+ {
+  "id": "e1195160a670",
+  "titre": "Un homme de 103 ans que l'on prend souvent pour un enfant de trois ans",
+  "lien": "https://www.bbc.com/afrique/articles/cwvg2gk131k1o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-22T16:50:14+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un homme de 103 ans au Royaume-Uni a été identifié comme un enfant de trois ans à cause d'un bug internet.",
+  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa62/live/5eacf080-f9cd-11f1-83aa-1be806eb3ef7.jpg"
+ },
+ {
+  "id": "3f1ed9e63b1b",
+  "titre": "Programme avec le FMI / Cheikh Diba réfute tout abandon de souveraineté : « Le FMI ne gouverne pas le Sénégal »",
+  "lien": "https://www.dakaractu.com/Programme-avec-le-FMI-Cheikh-Diba-refute-tout-abandon-de-souverainete-Le-FMI-ne-gouverne-pas-le-Senegal_a279516.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-22T16:50:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal n’a pas abdiqué sa souveraineté au profit du Fonds monétaire international (FMI). C’est la réponse du ministre de l’Économie, des Finances et du Plan, Cheikh Diba, à ceux qui estiment que l’institution dicterait désormais la politique économique du pays. Selon lui, le programme approuvé…",
+  "categories": [
+   "Télévision"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99128862-69377452.jpg?v=1797958426"
+ },
+ {
+  "id": "6a31651d7544",
+  "titre": "Restrictions sur l'exportation des puces américaines : Pékin menace de prendre des \"contre-mesures\"",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-restrictions-sur-l-exportation-des-puces-am%C3%A9ricaines-p%C3%A9kin-menace-de-prendre-des-contre-mesures",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-22T16:44:30+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Chine a accusé mardi les États-Unis de porter atteinte aux règles internationales et a menacé de prendre des \"contre-mesures\" après l'adoption par le Congrès américain d'une loi visant à renforcer les contrôles à l'exportation des puces électroniques essentielles à l'intelligence artificielle…",
+  "image": "https://s.france24.com/media/display/d1d19efc-fe24-11f1-a7ce-b345180e84f4/w:1024/p:16x9/FR-20261222-170417-170630-CS.jpg"
+ },
+ {
+  "id": "8ef4682e782b",
+  "titre": "Liban : Emmanuel Macron s'adresse aux soldats de la Finul et aux Libanais",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-adresse-aux-soldats-de-la-finul-et-aux-libanais",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-22T16:43:45+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après un déplacement hautement symbolique auprès des Casques bleus français dans le sud du Liban, Emmanuel Macron s'est adressé aux soldats français et aux Libanais depuis le tarmac de l'aéroport de Beyrouth.",
+  "image": "https://s.france24.com/media/display/a46dcfc4-fe26-11f1-a0b9-b345180e84f4/w:1024/p:16x9/Liban-macron.jpg"
+ },
+ {
+  "id": "4f014f717dfb",
+  "titre": "Cheikh Diba : « Je dis bien ! Ces 1 223 milliards de francs CFA sont obtenus à des conditions particulièrement concessionnelles »",
+  "lien": "https://www.dakaractu.com/Cheikh-Diba-Je-dis-bien--Ces-1-223-milliards-de-francs-CFA-sont-obtenus-a-des-conditions-particulierement_a279515.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-22T16:43:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal dispose désormais d’un nouveau programme avec le Fonds monétaire international (FMI). Approuvé le 21 décembre 2026 pour une durée de 36 mois, il représente, selon le ministre de l’Économie, des Finances et du Plan, Cheikh Diba, qui faisait face à la presse ce mardi, un financement de 2,1…",
+  "categories": [
+   "Actu"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99128783-69377386.jpg?v=1797958356"
+ },
+ {
+  "id": "0c723dd49cc0",
+  "titre": "Accord avec le FMI : Cheikh Diba défend le caractère souverain du plan de traitement de la dette du Sénégal",
+  "lien": "https://www.pressafrik.com/Accord-avec-le-FMI-Cheikh-Diba-defend-le-caractere-souverain-du-plan-de-traitement-de-la-dette-du-Senegal_a316514.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-22T16:42:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministre de l’Économie, des Finances et du Plan, Cheikh Diba, a défendu, ce mardi 22 décembr... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99128780-69377378.jpg?v=1797960828"
+ },
+ {
+  "id": "7531c30eb958",
+  "titre": "États-Unis : Le Congrès adopte des restrictions à l'exportation de puces",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-%C3%A9tats-unis-le-congr%C3%A8s-adopte-des-restrictions-%C3%A0-l-exportation-de-puces",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-22T16:41:07+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Congrès américain a adopté un projet de loi phare pour restreindre les exportations de puces informatiques, un texte critiqué par des alliés européens et surtout par Pékin, accentuant le risque de reprise du conflit commercial entre les deux puissances. De son côté, l'Union européenne a dit…",
+  "image": "https://s.france24.com/media/display/2cda180c-fe24-11f1-bdc4-dda51d11c6f2/w:1024/p:16x9/FR-20261222-170235-170415-CS.jpg"
+ },
+ {
+  "id": "d82c9077c475",
+  "titre": "FONGIP : après son licenciement, Mamadou Ndiaye convoqué à la DSC sur plainte de Ndeye Fatou Mbodji",
+  "lien": "https://senego.com/fongip-apres-son-licenciement-mamadou-ndiaye-convoque-a-la-dsc-sur-plainte-de-ndeye-fatou-mbodji_2037525.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T16:39:07+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le différend entre Ndeye Fatou Mbodji et son ancien chauffeur, Mamadou Ndiaye, prend une nouvelle tournure. Après la rupture du contrat de travail de ce dernier, la responsable du FONGIP a porté plainte contre lui auprès de la Division spéciale de cybersécurité (DSC), à la suite d’une récente…",
+  "categories": [
+   "Justice"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/20261222-163814-25ee-capture.gif?r=1"
+ },
+ {
+  "id": "a1d1b56d3e3f",
+  "titre": "Kiné Ndiaye Rose partage ses premières images après son accouchement",
+  "lien": "https://senego.com/kine-ndiaye-rose-partage-ses-premieres-images-apres-son-accouchement_2037535.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T16:36:03+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après son accouchement, Kiné Ndiaye Rose a partagé des images sur les réseaux sociaux. Elle y apparaît souriante et visiblement heureuse.",
+  "categories": [
+   "Buzz",
+   "People",
+   "Sénégal",
+   "Kiné Ndiaye Rose",
+   "Maternité"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpi54ku3_j.jpg?r=1"
+ },
+ {
+  "id": "6cf825d1b514",
+  "titre": "Accord avec le FMI : Cheikh Diba défend la souveraineté du Sénégal et mise sur la transparence",
+  "lien": "https://senego.com/accord-avec-le-fmi-cheikh-diba-defend-la-souverainete-du-senegal-et-mise-sur-la-transparence_2037523.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T16:34:17+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Face à la presse ce mardi 22 décembre 2026, le ministre de l’Économie, des Finances et du Plan, Cheikh Diba, est revenu sur l’approbation par le Conseil d’administration du Fonds monétaire international (FMI) du nouveau programme économique et financier du Sénégal. D’une durée de 36 mois, cet…",
+  "categories": [
+   "Actualités",
+   "Économie",
+   "Finance",
+   "Politique",
+   "Sénégal"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/cheikh-diba1.jpg?r=1"
+ },
+ {
+  "id": "cb66510bccaf",
+  "titre": "Éducation nationale : les dates des vacances scolaires du premier trimestre 2026-2027 fixées",
+  "lien": "https://senego.com/education-nationale-les-dates-des-vacances-scolaires-du-premier-trimestre-2026-2027-fixees_2037527.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T16:31:57+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le ministère de l’Éducation nationale a communiqué les dates des vacances scolaires du premier trimestre de l’année scolaire 2026-2027. Selon un communiqué rendu public ce mardi 22 décembre, la période de repos est prévue du mercredi 23 décembre 2026 à 12 heures au lundi 4 janvier 2027 à 8 heures,…",
+  "categories": [
+   "Actualités",
+   "Éducation",
+   "Sénégal",
+   "Société",
+   "Date"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2020/12/ecole-primaire-sacoura-badiane-6.jpg?r=1"
+ },
+ {
+  "id": "4ce3b4ceb902",
+  "titre": "L’histoire émouvante de Fat-Laye, femme Tiak-Tiak",
+  "lien": "https://www.senenews.com/actualites/lhistoire-emouvante-de-fat-laye-femme-tiak-tiak_610324.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-22T16:31:55+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'histoire émouvante de Fat-Laye, femme livreur communément appelée « thiak-thiak », un métier qu'on est habitué à voir exercer par des hommes. Interrogée au micro de Senegal7, elle raconte comment elle est devenue conductrice de moto-taxi et comment elle fait face aux préjugés. « On me traite de…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Fat-Laye"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/dqd-1200x630.jpg"
+ },
+ {
+  "id": "6e6d9c127c25",
+  "titre": "Handicap et leadership politique local au Sénégal : Les personnes handicapées veulent accéder aux postes de décision",
+  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/handicap-et-leadership-politique-local-au-senegal-les-personnes-handicapees-veulent-acceder-aux-postes-de-decision/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-22T16:30:35+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dakar abrite hier mardi un atelier de plaidoyer et de restitution de l’étude sur « handicap et leadership politique local ». Cette étude menée en avril 2025 auprès de 26 élus locaux dont 19 handicapés a produit des résultats qui ont mis en lumière les obstacles persistants, en particulier,…",
+  "categories": [
+   "Société / Fait divers"
+  ]
+ },
+ {
+  "id": "18e43883b549",
+  "titre": "Argentine : trois professionnels de santé condamnés pour la mort de Maradona",
+  "lien": "https://www.pressafrik.com/Argentine-trois-professionnels-de-sante-condamnes-pour-la-mort-de-Maradona_a316513.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-22T16:30:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Trois professionnels de santé ont été condamnés mardi à des peines allant de huit à dix ans d... www.pressafrik.com",
+  "categories": [
+   "Sport"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99128769-69377340.jpg?v=1797957542"
+ },
+ {
+  "id": "a2ec20bf7630",
+  "titre": "Égypte : une découverte archéologique \"exceptionnelle\" liée à la famille de Ramsès II",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-%C3%A9gypte-une-d%C3%A9couverte-arch%C3%A9ologique-exceptionnelle-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-22T16:28:52+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le gouvernement égyptien a annoncé lundi la découverte, au sud du Caire, d'une tombe liée à la famille royale de Ramsès II, l'un des pharaons les plus illustres de l'Égypte antique. Elle inclurait les sarcophages de son fils, le prince héritier Khâemouaset, et de sa deuxième épouse.",
+  "image": "https://s.france24.com/media/display/242053a6-fe1b-11f1-8b79-216aed18483f/w:1024/p:16x9/vignette-FR-1.png"
+ },
+ {
+  "id": "b7daa65bbe8b",
+  "titre": "Fassema – Saison 2 – Episode 29",
+  "lien": "https://senego.com/fassema-saison-2-episode-29-2_2037524.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T16:27:35+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "FASSÉMA – Saison 2 – Episode 29",
+  "categories": [
+   "Actualités"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/09/fassema.jpg?r=1"
+ },
+ {
+  "id": "70087297dfd8",
+  "titre": "La popularité de Sonko à l'épreuve de sa guerre contre Diomaye",
+  "lien": "https://www.seneplus.com/article/la-popularite-de-sonko-lepreuve-de-sa-guerre-contre-diomaye",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-22T16:25:59+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La popularité de Sonko à l'épreuve de sa guerre contre Diomaye Farid Akele Tue, 12/22/2026 - 16:25"
+ },
+ {
+  "id": "49eac425fc35",
+  "titre": "Nouveau programme du FMI : Cheikh Diba dévoile les mesures de transparence du gouvernement",
+  "lien": "https://www.leral.net/Nouveau-programme-du-FMI-Cheikh-Diba-devoile-les-mesures-de-transparence-du-gouvernement_a414041.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-22T16:19:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le ministre de l’Économie, des Finances et du Plan, Cheikh Diba, a placé la transparence au cœur de l...",
+  "categories": [
+   "Actualités"
+  ],
+  "image": "https://www.leral.net/photo/art/default/99128791-69377409.jpg?v=1797959761"
+ },
+ {
+  "id": "c5915ac3355c",
+  "titre": "Moussa Sarr pose la première pierre du Palais de Justice de Mbour",
+  "lien": "https://senego.com/moussa-sarr-pose-la-premiere-pierre-du-palais-de-justice-de-mbour_2037521.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T16:17:39+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le ministre de la Justice Moussa Sarr a posé la première pierre du futur palais de Mbour. Le projet prévoit des salles d’audience et des équipements numériques.",
+  "categories": [
+   "Administration",
+   "Justice",
+   "Sénégal",
+   "Déthié Fall",
+   "malicounda"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmptyb21w0k.jpg?r=1"
+ },
+ {
+  "id": "24bcceda79dd",
+  "titre": "Amsatou Sèye, ancienne journaliste de la RTS, est décédée",
+  "lien": "https://senego.com/amsatou-seye-ancienne-journaliste-de-la-rts-est-decedee_2037519.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T16:17:34+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Amsatou Sèye, ancienne journaliste de la RTS et diplômée du CESTI, est décédée après avoir longtemps lutté contre la maladie. La levée du corps était annoncée ce mardi à Fenêtre Mermoz.",
+  "categories": [
+   "Éducation",
+   "Sénégal",
+   "Société",
+   "Amsatou Sèye",
+   "Apix"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpqxq1n94k.jpg?r=1"
+ },
+ {
+  "id": "8e225c32df2f",
+  "titre": "Gadi Eisenkot aux États-Unis pour rencontrer Donald Trump",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-gadi-eisenkot-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-22T16:17:29+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le nouveau Premier ministre israélien Gadi Eisenkot, en poste depuis le 10 décembre, a atterri mardi 22 décembre en Floride, où il va rencontrer pour la première fois le président américain Donald Trump à Mar-a-Lago, avec l'Iran en tête de l'ordre du jour. Le décryptage de Bruno Daroux.",
+  "image": "https://s.france24.com/media/display/ae15f204-fe21-11f1-829c-dda51d11c6f2/w:1024/p:16x9/FR-20261222-160552-161306-CS-01.jpg"
+ },
+ {
+  "id": "42ac9eb07a7d",
+  "titre": "\"La France soutient la reconstruction\" du Liban assure Macron en quittant Beyrouth",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-france-soutient-la-reconstruction-du-liban-assure-macron-en-quittant-beyrouth",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-22T16:12:51+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après un déplacement hautement symbolique auprès des Casques bleus français au Liban, Emmanuel Macron s'est entretenu avec le président Joseph Aoun, mis sous pression par le Hezbollah qui refuse de se laisser désarmer. Il s'est exprimé à Beyrouth devant plusieurs journalistes. Notre correspondant…",
+  "image": "https://s.france24.com/media/display/2354b97a-fe21-11f1-8f62-93f4f5b28d02/w:1024/p:16x9/FR-20261222-154146-155229-CS-01.jpg"
+ },
+ {
+  "id": "6913ef11f567",
+  "titre": "Rectorat de l’UGB : les candidats ont jusqu’au 20 janvier 2027 pour postuler",
+  "lien": "https://www.pressafrik.com/Rectorat-de-l-UGB-les-candidats-ont-jusqu-au-20-janvier-2027-pour-postuler_a316512.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-22T16:12:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Conseil d’administration de l’Université Gaston Berger (UGB) de Saint-Louis recherche l... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99128763-69377308.jpg?v=1797963486"
+ },
+ {
+  "id": "18a58dec4b10",
+  "titre": "«Saddam Haftar aspire à devenir l'homme fort de toute la Libye», selon le chercheur Hasni Abidi",
+  "lien": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261222-saddam-haftar-aspire-%C3%A0-devenir-l-homme-fort-de-toute-la-libye-selon-le-chercheur-hasni-abidi",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-22T16:09:48+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Libye, le maréchal Haftar prépare sa succession. À 83 ans, celui qui règne sur l'Est-libyen depuis plus d'une décennie va passer les rênes de l'armée à son fils. Lundi 21 décembre, le Parlement de Benghazi a approuvé la nomination de Saddam Haftar au poste de commandant en chef de l'Armée…",
+  "categories": [
+   "Invité Afrique Midi"
+  ],
+  "image": "https://s.rfi.fr/media/display/0c00b8fe-9cd4-11f1-aea9-005056a90284/w:1024/p:16x9/AP26166348007107.jpg"
+ },
+ {
+  "id": "86dda12ca4a6",
+  "titre": "Moustapha Cissé Lo : « C’est le gouvernement qui doit mettre en place des politiques qui peuvent retenir nos jeunes au Sénégal »",
+  "lien": "https://lesoleil.sn/actualites/economie/moustapha-cisse-lo-cest-le-gouvernement-qui-doit-mettre-en-place-des-politiques-qui-peuvent-retenir-nos-jeunes-au-senegal/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-22T16:09:06+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour lutter efficacement contre la migration irrégulière, le gouvernement doit mettre en œuvre des dispositions pour mieux mettre en place des politiques qui peuvent retenir nos jeunes, nos enfants au Sénégal. C’est ce qu’a indiqué le président de la Chambre de commerce de Diourbel, Moustapha Cissé…",
+  "categories": [
+   "Économie",
+   "Société",
+   "34ᵉ édition FIDAK",
+   "Lutte contre la migration irrégulière",
+   "Moustapha Cissé Lo"
+  ]
+ },
+ {
+  "id": "2d4ceead9105",
+  "titre": "Ouest Foire : la gendarmerie démantèle un trafic illicite de substances chimiques",
+  "lien": "https://www.pressafrik.com/Ouest-Foire-la-gendarmerie-demantele-un-trafic-illicite-de-substances-chimiques_a316511.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-22T16:07:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La brigade territoriale de Foire a mis fin, le samedi 19 décembre 2026, à une exploitation illicit... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99128452-69377022.jpg?v=1797956580"
+ },
+ {
+  "id": "2b1220b0c51b",
+  "titre": "Élevé au grade d’officier de l’Ordre national du Lion : Mamina Kamara, la consécration d’un parcours au service de la Nation et de la Casamance",
+  "lien": "https://emedia.sn/eleve-au-grade-dofficier-de-lordre-national-du-lion-mamina-kamara-la-consecration-dun-parcours-au-service-de-la-nation-et-de-la-casamance/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-22T16:06:56+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ingénieur-météorologue, défenseur de l’environnement, homme politique et ancien président du Conseil départemental de Bignona, Mamina Kamara voit son parcours couronné par une nouvelle distinction nationale. L’actuel secrétaire général de l’Agence nationale de l’aviation civile et de la…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "Mamina Kamara"
+  ]
+ },
+ {
   "id": "d6141de60147",
   "titre": "PREMIER CONGRÈS NATIONAL DE KIIRAAY EN JANVIER 2027 : Le grand test",
   "lien": "https://www.enqueteplus.com/content/premier-congr%C3%A8s-national-de-kiiraay-en-janvier-2027-le-grand-test",
