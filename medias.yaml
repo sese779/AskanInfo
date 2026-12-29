@@ -218,10 +218,45 @@ sources:
     zone: Afrique
     actif: false   # accès refusé (403) : à réactiver seulement avec leur accord
 
+  - nom: Le Point Afrique
+    site: https://www.lepoint.fr/afrique/
+    flux: https://www.lepoint.fr/afrique/rss.xml
+    filtre: false
+    actif: false  # flux refusé (403)
+    zone: Afrique
+
+  - nom: Anadolu Afrique
+    site: https://www.aa.com.tr/fr/afrique
+    flux: https://www.aa.com.tr/fr/rss/default?cat=afrique
+    filtre: false
+    actif: true
+    zone: Afrique
+
+  - nom: TV5Monde Afrique
+    site: https://information.tv5monde.com/afrique
+    flux: https://information.tv5monde.com/afrique/rss.xml
+    filtre: false
+    actif: false  # flux refusé (403)
+    zone: Afrique
+
   # --- Monde (articles hors Sénégal → onglet Monde) ---
   - nom: Le Monde International
     site: https://www.lemonde.fr/international/
     flux: https://www.lemonde.fr/international/rss_full.xml
+    filtre: false
+    actif: true
+    zone: Monde
+
+  - nom: DW (français)
+    site: https://www.dw.com/fr/
+    flux: https://rss.dw.com/xml/rss-fr-all
+    filtre: false
+    actif: false  # flux illisible
+    zone: Monde
+
+  - nom: Euronews
+    site: https://fr.euronews.com
+    flux: https://fr.euronews.com/rss
     filtre: false
     actif: true
     zone: Monde
