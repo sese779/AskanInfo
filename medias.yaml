@@ -222,7 +222,7 @@ sources:
     site: https://www.lepoint.fr/afrique/
     flux: https://www.lepoint.fr/afrique/rss.xml
     filtre: false
-    actif: true
+    actif: false  # flux refusé (403)
     zone: Afrique
 
   - nom: Anadolu Afrique
@@ -236,7 +236,7 @@ sources:
     site: https://information.tv5monde.com/afrique
     flux: https://information.tv5monde.com/afrique/rss.xml
     filtre: false
-    actif: true
+    actif: false  # flux refusé (403)
     zone: Afrique
 
   # --- Monde (articles hors Sénégal → onglet Monde) ---
@@ -251,7 +251,7 @@ sources:
     site: https://www.dw.com/fr/
     flux: https://rss.dw.com/xml/rss-fr-all
     filtre: false
-    actif: true
+    actif: false  # flux illisible
     zone: Monde
 
   - nom: Euronews
