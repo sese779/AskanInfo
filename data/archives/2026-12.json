@@ -1,5 +1,643 @@
 [
  {
+  "id": "ed729aafada3",
+  "titre": "Après le FMI, la Banque mondiale accorde un appui budgétaire de 400 millions de dollars au Sénégal",
+  "lien": "https://www.igfm.sn/apres-le-fmi-la-banque-mondiale-accorde-un-appui-budgetaire-de-400-millions-de-dollars-au-senegal",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-22T23:03:30+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "6a21623d6bcd",
+  "titre": "Algérie: Kamel Chikhi, dit «le Boucher», condamné à la perpétuité pour trafic de cocaïne",
+  "lien": "https://www.rfi.fr/fr/afrique/20261222-alg%C3%A9rie-kamel-chikhi-dit-le-boucher-condamn%C3%A9-%C3%A0-la-perp%C3%A9tuit%C3%A9-pour-trafic-de-coca%C3%AFne",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-22T23:03:03+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Algérie, l'homme d'affaires Kamel Chikhi, surnommé « El Bouchi » (« le Boucher »), a été condamné lundi 21 décembre à la prison à perpétuité par le tribunal criminel d'Alger, selon des médias locaux. L'affaire avait provoqué un véritable scandale national en 2018, éclaboussant de hauts…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/3bbf0438-6b9e-11ef-a6aa-005056a97e36/w:1024/p:16x9/000_36FL8E4.jpg"
+ },
+ {
+  "id": "d84765c0f228",
+  "titre": "Accord avec le FMI : Kiiraay Canada salue une « victoire financière » et attend des retombées concrètes pour les Sénégalais",
+  "lien": "https://www.dakaractu.com/Accord-avec-le-FMI-Kiiraay-Canada-salue-une-victoire-financiere-et-attend-des-retombees-concretes-pour-les-Senegalais_a279545.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-22T23:03:00+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Kiiraay Canada a adressé ses félicitations au président Bassirou Diomaye Faye et à son gouvernement après l’approbation, par le Fonds monétaire international (FMI), d’un programme de financement de 2 milliards de dollars en faveur du Sénégal. La structure y voit une avancée majeure et une étape…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99133479-69382633.jpg?v=1797980642"
+ },
+ {
+  "id": "3ea0c6f9b22c",
+  "titre": "Méthane : le Sénégal vers une alliance de l’action climatique et de la modernisation industrielle",
+  "lien": "https://www.dakaractu.com/Methane-le-Senegal-vers-une-alliance-de-l-action-climatique-et-de-la-modernisation-industrielle_a279544.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-22T23:01:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Réduire les émissions de méthane et en tirer de la valeur : tel est l’enjeu de la session de formation sur la méthanisation tenue ce mardi matin, en présence d’entreprises industrielles et d’acteurs de la valorisation des déchets organiques. La rencontre s’inscrit dans les activités liées au projet…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99133459-69382610.jpg?v=1797980534"
+ },
+ {
+  "id": "ebbbaa1174dc",
+  "titre": "Lamine Camara : Liverpool a pris contact, Monaco viserait près de 70 millions d’euros",
+  "lien": "https://senego.com/lamine-camara-liverpool-a-pris-contact-monaco-viserait-pres-de-70-millions-deuros_2037680.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T23:00:59+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Liverpool a pris contact avec l’entourage de Lamine Camara. Monaco pourrait réclamer près de 70 millions d’euros pour le milieu sénégalais, sous contrat jusqu’en 2029.",
+  "categories": [
+   "Football",
+   "Sports",
+   "As Monaco",
+   "football sénégalais",
+   "Lamine Camara"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp946pta7z.webp?r=1"
+ },
+ {
+  "id": "760543ec0d90",
+  "titre": "Mary Teuw Niane reproche à Sonko de fragiliser l’espoir économique du Sénégal",
+  "lien": "https://senego.com/mary-teuw-niane-reproche-a-sonko-de-fragiliser-lespoir-economique-du-senegal_2037678.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T23:00:53+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dans sa tribune, Mary Teuw Niane reproche à Ousmane Sonko de critiquer les perspectives économiques du Sénégal, malgré les avancées annoncées avec ses partenaires financiers.",
+  "categories": [
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "Banque mondiale",
+   "économie Sénégalaise"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpfx4gwsi3.jpg?r=1"
+ },
+ {
+  "id": "c07ae4b39c15",
+  "titre": "Amadou Ba commente l'accord de 2 milliards de dollars avec le FMI",
+  "lien": "https://www.pressafrik.com/Amadou-Ba-commente-l-accord-de-2-milliards-de-dollars-avec-le-FMI_a316542.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-22T23:00:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'ancien Premier ministre Amadou Ba a réagi au nouveau programme économique et financie... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99133457-69382577.jpg?v=1797980803"
+ },
+ {
+  "id": "f1e775363743",
+  "titre": "Accord avec le FMI : l’ANCP appelle à transformer les financements en progrès économique et social",
+  "lien": "https://www.seneweb.com/fr/news/Politique/accord-avec-le-fmi-lancp-appelle-a-transformer-les-financements-en-progres-economique-et-social_n_999007191.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-22T22:54:21+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Alliance nationale des cadres pour le progrès (ANCP) salue l’approbation, par le Conseil d’administration du FMI, du nouveau programme économique et financier conclu avec le Sénégal.",
+  "image": "https://image.seneweb.com/content/news/2026-52-22//thumb_1260x800_6b2aff9d30b95_P9TMSNmk8r.jpeg"
+ },
+ {
+  "id": "7f275112a5fa",
+  "titre": "À Touba, un groupement arachidier réclame un financement avant chaque campagne",
+  "lien": "https://senego.com/a-touba-un-groupement-arachidier-reclame-un-financement-avant-chaque-campagne_2037675.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T22:47:23+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Touba, le groupement And Taxawu Touba Gare Bou ndaw demande un financement adapté au calendrier saisonnier de ses activités et des procédures accélérées.",
+  "categories": [
+   "Agriculture",
+   "Économie",
+   "Finance",
+   "Sénégal",
+   "And Taxawu Touba Gare Bou ndaw"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpxx4xn1ps.avif?r=1"
+ },
+ {
+  "id": "98b3738a151c",
+  "titre": "Journée de la Diaspora à New York : les Sénégalais célèbrent leurs talents et leur contribution",
+  "lien": "https://www.senenews.com/actualites/journee-de-la-diaspora-a-new-york-les-senegalais-des-etats-unis-celebrent-leurs-talents_610344.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-22T22:47:02+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La communauté sénégalaise des États-Unis s’est retrouvée à New York pour la deuxième édition de la Journée de la Diaspora 2026. Unité, partage et reconnaissance ont rythmé ce rendez-vous consacré aux Sénégalais établis à l’étranger, avec l’ambition de les placer au cœur du rayonnement international…",
+  "categories": [
+   "International",
+   "Sénégal - Actualités",
+   "Société",
+   "new york"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/maxresdefault-4-1200x630.jpg"
+ },
+ {
+  "id": "10c6fcff36de",
+  "titre": "QUAND LA COMPASSION SE HEURTE AUX DÉCISIONS ADMINISTRATIVES",
+  "lien": "https://emedia.sn/quand-la-compassion-se-heurte-aux-decisions-administratives/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-22T22:46:27+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après 42 années de mariage avec une citoyenne américaine, de nombreux séjours aux États-Unis, des formations dans les écoles militaires américaines et plusieurs décennies d’amitié et de coopération avec le peuple américain, je me retrouve aujourd’hui dans une situation que j’ai beaucoup de peine à…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Colonel Antoine Wardini"
+  ]
+ },
+ {
+  "id": "783a7fa09767",
+  "titre": "« 100 fois meilleur » : quand Sonko donne l’avantage à Macky Sall face à Diomaye Faye",
+  "lien": "https://www.seneweb.com/fr/news/Politique/100-fois-meilleur-quand-sonko-donne-lavantage-a-macky-sall-face-a-diomaye-faye_n_999007190.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-22T22:46:02+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "C’est une déclaration qui ne manquera pas de faire réagir. En revenant sur l’accord conclu entre le Sénégal et le Fonds monétaire international (FMI), Ousmane Sonko a dressé une comparaison inattendue…",
+  "image": "https://image.seneweb.com/content/news/2026-52-22//thumb_1260x800_6b2afdaa52ddf_t6vDN2unej.jpeg"
+ },
+ {
+  "id": "a98a5de4b144",
+  "titre": "Daara de Koki : les anciens pensionnaires sollicitent le soutien de l’État",
+  "lien": "https://lesoleil.sn/actualites/education/daara-de-koki-les-anciens-pensionnaires-sollicitent-le-soutien-de-letat/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-22T22:40:54+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Premier ministre, Ahmadou Alhaminou Mouhamed Lô, a reçu, ce mardi 22 décembre 2026, une délégation de l’association des anciens pensionnaires du Daara de Koki. Au menu des échanges : la préparation de la traditionnelle journée de solidarité de l’Institut islamique, prévue le 27 décembre…",
+  "categories": [
+   "Éducation"
+  ],
+  "image": "https://lesoleil.sn/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-17.51.58-900x600.jpeg"
+ },
+ {
+  "id": "44da00ef7b0e",
+  "titre": "Natt Bi – Saison 1 – Episode 9",
+  "lien": "https://senego.com/natt-bi-saison-1-episode-9_2037669.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T22:40:11+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "NATT BI – Saison 1 – Episode 9",
+  "categories": [
+   "Actualités"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/nate-bi.jpg?r=1"
+ },
+ {
+  "id": "ea326c553d64",
+  "titre": "Lancement officiel des activités du 147e anniversaire de l’Appel de Seydina Limamou Lahi ce samedi à Yoff Layène",
+  "lien": "https://www.pressafrik.com/Lancement-officiel-des-activites-du-147e-anniversaire-de-l-Appel-de-Seydina-Limamou-Lahi-ce-samedi-a-Yoff-Layene_a316541.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-22T22:39:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sous l’égide de Seydina Mouhamadou Lamine Lahi, Khalif général des layènes, la communauté layène v... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99133141-69382122.jpg?v=1797979259"
+ },
+ {
+  "id": "90505c2e2394",
+  "titre": "«On m’a proposé 200 millions par mois pour laisser passer une loi » : Sonko fait une révélation troublante",
+  "lien": "https://senego.com/on-ma-propose-200-millions-par-mois-pour-laisser-passer-une-loi-sonko-fait-une-revelation-troublante_2037665.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T22:38:35+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Ousmane Sonko affirme avoir été approché par un individu qui lui aurait proposé 200 millions de FCFA par mois pour accepter de laisser passer une loi. L’ex-premier ministre a fait cette révélation ce mardi, lors de sa conférence de presse à l’Assemblée nationale consacrée au programme conclu entre…",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/20261222-204255-7569-capture.gif?r=1"
+ },
+ {
+  "id": "9086c7ae2cef",
+  "titre": "Bassirou Sarr : le Sénégal garde la main sur ses choix économiques avec le FMI",
+  "lien": "https://senego.com/bassirou-sarr-le-senegal-garde-la-main-sur-ses-choix-economiques-avec-le-fmi_2037662.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T22:34:15+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le ministre chargé du Budget affirme que le programme négocié avec le FMI ne prive pas le Sénégal de ses choix économiques et détaille les étapes de l’accord.",
+  "categories": [
+   "Économie",
+   "Finance",
+   "Sénégal",
+   "bassirou sarr",
+   "Dette publique"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp85a8j8vm.jpg?r=1"
+ },
+ {
+  "id": "4a5b03034224",
+  "titre": "Assemblée nationale : les députés convoqués en séance plénière ce mercredi 23 décembre 2026",
+  "lien": "https://www.pressafrik.com/Assemblee-nationale-les-deputes-convoques-en-seance-pleniere-ce-mercredi-23-decembre-2026_a316540.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-22T22:31:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les députés sont convoqués en séance plénière ce mercredi 23 décembre 2026 à l’Assemblée nationale... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99133090-69382053.jpg?v=1797978778"
+ },
+ {
+  "id": "bba0fc2f285e",
+  "titre": "Accord avec le FMI : les six grands axes du programme détaillés par Cheikh Diba",
+  "lien": "https://www.xibaaru.sn/accord-avec-le-fmi-les-six-grands-axes-du-programme-detailles-par-cheikh-diba/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-22T22:30:35+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après plus de deux années de suspension du programme avec le Fonds monétaire international (FMI), le Sénégal retrouve un cadre de coopération financière avec l’institution de Bretton Woods. À la suite de…",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2026/09/Cheikh-Diba.jpg"
+ },
+ {
+  "id": "5eb65497c2f9",
+  "titre": "Explosion en Serbie : le bilan passe à 20 morts, la Russie dément toute implication",
+  "lien": "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-22T22:27:51+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La déflagration survenue le 12 décembre dans une usine d'explosifs de Baric, en Serbie, a fait 20 morts et environ 1 800 blessés, selon un nouveau bilan du ministère de l'Intérieur mardi. Alors que selon le New York Times, des drones lancés sur ordre du renseignement militaire russe auraient…",
+  "categories": [
+   "Europe"
+  ],
+  "image": "https://s.france24.com/media/display/beed0ef4-fd41-11f1-9e32-dda51d11c6f2/w:1024/p:16x9/7f2031deb0b525f6cd182bf27efdbd7299e2dad1.jpg"
+ },
+ {
+  "id": "fa1b02ed6d85",
+  "titre": "Bassirou Sarr, ministre chargé du Budget : «Le FMI ne nous prive pas de nos choix économiques»",
+  "lien": "https://lesoleil.sn/actualites/economie/bassirou-sarr-ministre-charge-du-budget-le-fmi-ne-nous-prive-pas-de-nos-choix-economiques/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-22T22:27:27+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après de longs mois d’échanges, le Sénégal vient de conclure un accord avec le Fonds monétaire international (Fmi). Dans cet entretien, Bassirou Sarr ministre chargé du Budget revient sur les péripéties, les défis et urgences. Entre réduction du déficit budgétaire, apurement de la dette intérieure,…",
+  "categories": [
+   "Économie"
+  ]
+ },
+ {
+  "id": "e99ee1c0126c",
+  "titre": "Ousmane Sonko dénonce les baisses annoncées : jeux de hasard de 20 % à 5 %, tabac de 100 % à 40 %",
+  "lien": "https://senego.com/ousmane-sonko-denonce-les-baisses-annoncees-jeux-de-hasard-de-20-a-5-tabac-de-100-a-40_2037660.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T22:27:23+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Ousmane Sonko critique des baisses de taxation prévues pour les jeux de hasard et le tabac. Il met en cause l’influence de groupes de pression auprès des décideurs.",
+  "categories": [
+   "Assemblée nationale",
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "Code général des impôts"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpx7bl3qcf.jpg?r=1"
+ },
+ {
+  "id": "ac56957eec12",
+  "titre": "Ngaye Mékhé, les artisans réclament une régulation des importations de chaussures",
+  "lien": "https://www.seneplus.com/article/ngaye-mekhe-les-artisans-reclament-une-regulation-des-importations-de-chaussures",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-22T22:24:46+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ngaye Mékhé, les artisans réclament une régulation des importations de chaussures Alioune Diatta Tue, 12/22/2026 - 22:24"
+ },
+ {
+  "id": "be19db344a13",
+  "titre": "Casamance : Mgr Jean-Baptiste Valter Manga chez les Khalifes jumeaux d’Aïnou Salam pour renforcer le dialogue interreligieux",
+  "lien": "https://emedia.sn/casamance-mgr-jean-baptiste-valter-manga-chez-les-khalifes-jumeaux-dainou-salam-pour-renforcer-le-dialogue-interreligieux/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-22T22:23:23+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’évêque du diocèse de Ziguinchor, Mgr Jean-Baptiste Valter Manga, a effectué, ce mardi 22 décembre 2026, une visite à Aïnou Salam, dans la commune de Sindian, département de Bignona. Le prélat catholique s’est entretenu avec les Khalifes jumeaux, Sheikh Abdou Hassan et Sheikh Abdou Hussein, autour…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Ainou Salam",
+   "khalife jumeaux"
+  ]
+ },
+ {
+  "id": "8e5c1957b45a",
+  "titre": "FSF : 1,5 milliard FCFA annoncés pour soutenir les clubs et le football sénégalais",
+  "lien": "https://wiwsport.com/2026/12/22/fsf-15-milliard-fcfa-annonces-pour-soutenir-les-clubs-et-le-football-senegalais/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-22T22:21:26+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Réuni ce mardi 22 décembre 2026, le Comité exécutif de la FSF a annoncé une enveloppe globale de 1,5 milliard de FCFA destinée à accompagner le développement du football sénégalais, dans le cadre de sa politique de redistribution des ressources. Dans le détail, les clubs de Ligue 1…",
+  "categories": [
+   "Equipe nationale Football",
+   "Football"
+  ]
+ },
+ {
+  "id": "3b849537ce15",
+  "titre": "Sénégal : l’ajustement structurel par décret (Par Félix Atchadé)",
+  "lien": "https://www.seneweb.com/fr/news/Economie/senegal-lajustement-structurel-par-decret-par-felix-atchade_n_999007189.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-22T22:20:42+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 21 décembre 2026, le Fonds monétaire international a approuvé un programme detrois ans assortis d’un financement de deux milliards de dollars en faveur duSénégal.",
+  "image": "https://image.seneweb.com/content/news/2026-52-22//thumb_1260x800_6b2af9a902678_wDFiIkmRGb.jpg"
+ },
+ {
+  "id": "d74004930d7a",
+  "titre": "Santé et climat : le Sénégal valide son Plan national d’adaptation au changement climatique",
+  "lien": "https://www.pressafrik.com/Sante-et-climat-le-Senegal-valide-son-Plan-national-d-adaptation-au-changement-climatique_a316539.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-22T22:20:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal a procédé ce mardi 22 décembre 2026 à la validation de son Plan national d’adaptation d... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99132916-69381736.jpg?v=1797978129"
+ },
+ {
+  "id": "c2992f69d44b",
+  "titre": "Réhabilitation des sites miniers : le gouvernement et la CDC renforcent la sécurisation des garanties financières",
+  "lien": "https://lesoleil.sn/actualites/economie/rehabilitation-des-sites-miniers-letat-et-la-cdc-renforcent-la-securisation-des-garanties-financieres/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-22T22:18:50+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministère des Mines et de la Géologie et la Caisse des dépôts et consignations (CDC) ont signé, ce mardi 22 décembre 2026, un protocole d’accord sur la gestion et la répartition des intérêts générés par les garanties financières déposées dans le cadre du Fonds de réhabilitation des sites miniers…",
+  "categories": [
+   "Économie"
+  ],
+  "image": "https://lesoleil.sn/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-22.01.32-1-900x457.jpeg"
+ },
+ {
+  "id": "91a688dd098a",
+  "titre": "Dakar, capitale culturelle ouest-africaine : les raisons d’un essor durable",
+  "lien": "https://www.senenews.com/art-de-vivre/dakar-capitale-culturelle-ouest-africaine-les-raisons-dun-essor-durable_610340.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-22T22:15:31+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 19 novembre 2026, l’Ancien Palais de justice de Dakar accueille l’exposition internationale de la 16e Biennale de l’art africain contemporain. Jusqu’au 19 décembre, les visiteurs y découvrent des œuvres réunies autour du thème « (Anti)fragilité ». Depuis l’indépendance du Sénégal, la capitale…",
+  "categories": [
+   "Arts de Vivre",
+   "Actualité en continu",
+   "dakar"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/capture-decran-2026-12-22-a-22.14.29-1200x630.jpg"
+ },
+ {
+  "id": "612b70185800",
+  "titre": "Cheikh Oumar Anne démissionne et suspend ses activités, la NRJ appelle à l’unité autour d’Amadou Ba",
+  "lien": "https://senego.com/cheikh-oumar-anne-demissionne-et-suspend-ses-activites-la-nrj-appelle-a-lunite-autour-damadou-ba_2037658.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T22:15:22+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après la démission de Cheikh Oumar Anne et la suspension de ses activités politiques, la NRJ exprime ses regrets et appelle ses membres à se mobiliser autour d’Amadou Ba.",
+  "categories": [
+   "Communiqués",
+   "Politique",
+   "Sénégal",
+   "amadou Ba",
+   "cheikh oumar anne"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp2_39r0uq.jpg?r=1"
+ },
+ {
+  "id": "322c7fd8bb62",
+  "titre": "Ousmane Sonko alerte sur un risque de hausse du carburant et de l’électricité",
+  "lien": "https://senego.com/ousmane-sonko-alerte-sur-un-risque-de-hausse-du-carburant-et-de-lelectricite_2037656.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T22:15:16+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Ousmane Sonko met en garde contre un risque de hausse du carburant et de l’électricité lié à la réduction des subventions, sans annoncer de nouveaux tarifs.",
+  "categories": [
+   "Économie",
+   "Énergie",
+   "Politique",
+   "Sénégal",
+   "Carburant"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/20261222-193323-cda4-capture.gif?r=1"
+ },
+ {
+  "id": "e14be59c92a3",
+  "titre": "Les Lions de Vieira déjà qualifiés pour la CAN 2027",
+  "lien": "https://www.senenews.com/art-de-vivre/les-lions-de-vieira-deja-qualifies-pour-la-can-2027_610341.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-22T22:14:17+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’équipe du Sénégal est la première à se qualifier pour la Coupe d’Afrique des Nations 2027. La confirmation officielle est tombée un jour où les Lions ne jouaient pas, grâce à la victoire du Mozambique en Éthiopie (0-1). Avec 10 points en 4 matchs, ils ne peuvent plus terminer plus bas que la…",
+  "categories": [
+   "Arts de Vivre",
+   "Actualité en continu",
+   "vieira"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/capture-decran-2026-12-22-a-22.12.46-1200x630.jpg"
+ },
+ {
+  "id": "5ec037f37633",
+  "titre": "Bilan 2026 de la FSF : 7,57 milliards de FCFA d’excédent, quatre titres africains et 1,5 milliard pour les clubs",
+  "lien": "https://www.pressafrik.com/Bilan-2026-de-la-FSF-757-milliards-de-FCFA-d-excedent-quatre-titres-africains-et-15-milliard-pour-les-clubs_a316538.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-22T22:13:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Comité exécutif de la Fédération sénégalaise de football (FSF) s’est réuni ce mardi 22 décembr... www.pressafrik.com",
+  "categories": [
+   "Sport"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99132866-69381683.jpg?v=1797977783"
+ },
+ {
+  "id": "90ee455aa953",
+  "titre": "Parcelles-Assainies : Un enfant de 8 ans provoque un incendie dans son domicile familial avec son pétard",
+  "lien": "https://www.seneweb.com/fr/news/Actualites/parcelles-assainies-un-enfant-de-8-ans-provoque-un-incendie-dans-son-domicile-familial-avec-son-petard_n_999007188.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-22T22:11:48+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le 21 décembre 2026, à 14 h 38, le commissariat d'arrondissement de Golf-Sud est avisé par les sapeurs-pompiers d'un incendie dans une maison à l'Unité 4 des Parcelles-Assainies.",
+  "image": "https://image.seneweb.com/content/news/2026-52-22//thumb_1260x800_6b2af5a42c7ae_t4rDKkRcjl.jpeg"
+ },
+ {
+  "id": "bf020097f50b",
+  "titre": "Affaire des 200 millions : Ousmane Sonko laisse filer un corrupteur !",
+  "lien": "https://www.senenews.com/actualites/affaire-des-200-millions-ousmane-sonko-laisse-filer-un-corrupteur_610336.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-22T22:10:48+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "C’est une phrase qui risque de le poursuivre. « Quelqu’un est venu me voir et m’a dit que je percevrais 200 millions de FCFA par mois, je le jure devant Dieu, pour faire passer une loi. Il m’a dit : comme tu es un politicien, je peux te donner 200 millions par mois », a affirmé Ousmane Sonko. Le…",
+  "categories": [
+   "A-La-Une",
+   "Politique",
+   "Sénégal - Actualités",
+   "Ousmane Sonko"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/ousmane-sonko-e1797977437340-1200x630.jpg"
+ },
+ {
+  "id": "a99ac42ceeda",
+  "titre": "Accord avec le FMI : dette, salaires, aides sociales, prix des denrées… Cheikh Diba apporte des assurances aux Sénégalais",
+  "lien": "https://senego.com/accord-avec-le-fmi-dette-salaires-aides-sociales-prix-des-denrees-cheikh-diba-apporte-des-assurances-aux-senegalais_2037655.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-22T22:08:19+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Cheikh Diba assure que les salaires des fonctionnaires ne baisseront pas. Le ministre annonce aussi le maintien de l’investissement public à environ 7,5 % du PIB.",
+  "categories": [
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "Vedette",
+   "Cheikh Diba"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/20261222-170552-8404-image.jpg?r=1"
+ },
+ {
   "id": "e441e8b2097f",
   "titre": "FSF : Plus de 7,5 milliards de FCFA d’excédent après la CAN et le Mondial 2026",
   "lien": "https://www.seneplus.com/article/fsf-plus-de-75-milliards-de-fcfa-dexcedent-apres-la-can-et-le-mondial-2026",
