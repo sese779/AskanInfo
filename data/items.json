@@ -1,5 +1,101 @@
 [
  {
+  "id": "6e3779cd303d",
+  "titre": "Les guerres du Golfe : comment Mohammed ben Salmane veut rattraper le retard saoudien en Afrique",
+  "lien": "https://www.jeuneafrique.com/1857493/politique/les-guerres-du-golfe-comment-mohammed-ben-salmane-veut-rattraper-le-retard-saoudien-en-afrique/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-29T07:01:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ports, terres agricoles, mines, football : l’Arabie saoudite multiplie les offensives pour contrer son voisin émirati sur le continent. Une rivalité qui se joue autant dans les affaires que sur le terrain des alliances diplomatiques et sécuritaires."
+ },
+ {
+  "id": "dfb8aa92f7e9",
+  "titre": "La Matinale Senego : Ousseynou Ly quitte Pastef, Pape Djibril Fall critique Sonko",
+  "lien": "https://senego.com/la-matinale-senego-ousseynou-ly-quitte-pastef-pape-djibril-fall-critique-sonko_2039889.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-29T06:03:32+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Bonjour et bienvenue dans la matinale de Senego du mardi 29 décembre 2026. Au menu de la nuit : la démission d’Ousseynou Ly de PASTEF-Les Patriotes, les reproches de Pape Djibril Fall à Ousmane Sonko et les dernières informations sur l’enquête de l’OFNAC concernant les 200 millions de FCFA.…",
+  "categories": [
+   "Actualités",
+   "La Matinale",
+   "Photos",
+   "Sénégal",
+   "Vedette"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/la-matinale-senego-ousseynou-ly-quitte-pastef-pape-djibril-fall-critique-sonko_thumbnail.jpg?r=1"
+ },
+ {
+  "id": "cb2f3be98f50",
+  "titre": "« Même en prison, nous avions plus de droits qu’ici… » : comment la Russie a envoyé des détenues au front",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/29/meme-en-prison-nous-avions-plus-de-droits-qu-ici-comment-la-russie-a-envoye-des-detenues-au-front_6826220_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-29T06:00:09+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le média russe indépendant « Viorstka » révèle que, dès 2024, l’armée russe a expérimenté un programme de recrutement de femmes dans les colonies pénitentiaires. Envoyées près de la première ligne de combat, ces ex-prisonnières sont confrontées aux violences sexuelles, aux menaces de mort et à…",
+  "image": "https://img.lemde.fr/2026/12/23/99/0/1772/886/644/322/60/0/8b6c790_upload-1-tbsiqmmg9fql-detenues-russes.jpg"
+ },
+ {
+  "id": "03729e14370a",
+  "titre": "Cyber arnaque, quand les faux gains cachent de vrais pièges",
+  "lien": "https://www.seneplus.com/article/cyber-arnaque-quand-les-faux-gains-cachent-de-vrais-pieges",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-29T05:52:07+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cyber arnaque, quand les faux gains cachent de vrais pièges Daouda Toumbou Tue, 12/29/2026 - 05:52"
+ },
+ {
+  "id": "c5c7e1c7f86d",
+  "titre": "Ousmane Sonko : Bocoum et Yoro Dia contestent sa posture au perchoir",
+  "lien": "https://senego.com/ousmane-sonko-bocoum-et-yoro-dia-contestent-sa-posture-au-perchoir_2039887.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-29T05:42:23+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après la séance parlementaire du 28 décembre, Thierno Bocoum et Yoro Dia critiquent la posture d’Ousmane Sonko à la tête de l’Assemblée nationale, chacun sur un aspect différent.",
+  "categories": [
+   "Assemblée nationale",
+   "Politique",
+   "Sénégal",
+   "Ousmane Sonko",
+   "Règlement intérieur"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp_iy4czvq.jpg?r=1"
+ },
+ {
+  "id": "45927b58c2a8",
+  "titre": "EN DIRECT, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+  "lien": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-29T05:20:37+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sur sa chaîne Telegram, Volodymyr Zelensky a déclaré lundi soir que la Russie préparait une offensive de grande ampleur, à la veille d’une deuxième trêve.",
+  "image": "https://img.lemde.fr/2026/12/28/109/0/3227/1613/644/322/60/0/85c718c_ftp-1-23dinm9mdx5t-2026-12-28t090043z-396608043-rc2vgpa4c68u-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
+ },
+ {
   "id": "a76fa65ca59f",
   "titre": "A La Havane, les Cubains partagés entre crainte d’une escalade et espoir de changement",
   "lien": "https://www.lemonde.fr/international/article/2026/12/29/a-la-havane-les-cubains-partages-entre-crainte-d-une-escalade-et-espoir-de-changement_6826201_3210.html",
@@ -72064,147 +72160,5 @@
   "secondaire": false,
   "extrait": "Selon Les Échos, le 28 novembre, la Cour d’appel de Bordeaux a prolongé de 30 jours la rétention administrative de M.",
   "image": "https://image.seneweb.com/content/news/2026-52-22//thumb_1260x800_6b2a14f175166_eL1Qd762mZ.jpg"
- },
- {
-  "id": "ef79341d2463",
-  "titre": "Le Sénégal achève le rapatriement de ses ressortissants depuis le Maroc",
-  "lien": "https://senego.com/le-senegal-acheve-le-rapatriement-de-ses-ressortissants-depuis-le-maroc_2037331.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-22T06:04:46+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le gouvernement sénégalais a achevé le rapatriement de ses ressortissants hébergés dans le sud du Maroc. Les personnes rentrées bénéficient d’un accueil et d’un suivi à leur arrivée.",
-  "categories": [
-   "Afrique",
-   "Diaspora",
-   "Sénégal",
-   "Dakhla",
-   "Maroc"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmpiiw9yhvi.jpg?r=1"
- },
- {
-  "id": "f10578ab0b63",
-  "titre": "CAN 2025 : un documentaire montre les réactions des supporters après le verdict du TAS",
-  "lien": "https://senego.com/can-2025-un-documentaire-montre-les-reactions-des-supporters-apres-le-verdict-du-tas_2037329.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-22T06:04:41+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Un documentaire diffusé le 17 décembre rapproche le soulagement de supporters sénégalais et l’envie de ressortir le trophée après la décision du TAS.",
-  "categories": [
-   "Football",
-   "Sénégal",
-   "Sports",
-   "can 2025",
-   "Dakar"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
- },
- {
-  "id": "7dc590d7c9b0",
-  "titre": "La Matinale Senego : le FMI débloque des fonds, Me Moussa Sarr répond",
-  "lien": "https://senego.com/la-matinale-senego-le-fmi-debloque-des-fonds-me-moussa-sarr-repond_2037327.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-22T06:03:22+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Bonjour et bienvenue dans la matinale de Senego du mardi 22 décembre 2026. Le FMI a approuvé un nouveau programme de financement pour le Sénégal, tandis que Me Moussa Sarr s’est exprimé sur un audio viral et sur l’affaire Cheikh Bara Ndiaye. Dans cette édition également : un décès à Wakhinane…",
-  "categories": [
-   "Actualités",
-   "La Matinale",
-   "Sénégal",
-   "Vedette",
-   "Vidéos"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/la-matinale-senego-le-fmi-debloque-des-fonds-me-moussa-sarr-repond_thumbnail.jpg?r=1"
- },
- {
-  "id": "380efb356e9f",
-  "titre": "FMI : le Sénégal obtient 2,1 milliards de dollars, un premier versement attendu d'ici fin décembre",
-  "lien": "http://www.ndarinfo.com/FMI-le-Senegal-obtient-21-milliards-de-dollars-un-premier-versement-attendu-d-ici-fin-decembre_a47618.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-22T06:01:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Conseil d'administration du FMI a approuvé lundi 21 décembre 2026 un programme de 36 mois de 1 537,1 millions de DTS, soit enviro...",
-  "categories": [
-   "Actualité nationale"
-  ]
- },
- {
-  "id": "25044c1ad266",
-  "titre": "Revue de presse du 22 décembre 2026 : FMI, Code de procédure pénale et Kiiraay à la une",
-  "lien": "http://www.ndarinfo.com/Revue-de-presse-du-22-decembre-2026-FMI-Code-de-procedure-penale-et-Kiiraay-a-la-une_a47617.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-22T05:54:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'approbation par le conseil d'administration du FMI du nouveau programme du Sénégal, avec un premier décaissement d'environ 36...",
-  "categories": [
-   "Revue de presse"
-  ]
- },
- {
-  "id": "0214e4df83fa",
-  "titre": "Tribunal de Commerce Hors Classe de Dakar – Audience de répartition : Societe Sonatel SA parmi les 50 dossiers",
-  "lien": "https://www.leral.net/Tribunal-de-Commerce-Hors-Classe-de-Dakar-Audience-de-repartition-Societe-Sonatel-SA-parmi-les-50-dossiers_a414011.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-22T05:31:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "50 affaires ont été appelées de l'audience (audience de répartition) du lundi 21 décembre 2026 devant le Tribunal de Commerc...",
-  "categories": [
-   "Au Tribunal ..."
-  ]
- },
- {
-  "id": "94fdccde9060",
-  "titre": "Le futur musée Trump en passe d’acquérir le siège de la Croix-Rouge, selon le « Washington Post »",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/22/le-futur-musee-trump-en-passe-d-acquerir-le-siege-de-la-croix-rouge-selon-le-washington-post_6824437_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-22T05:27:42+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Si elle était confirmée, cette vente, qualifiée d’illégale par l’organisation humanitaire et des parlementaires, donnerait au républicain une implantation durable au cœur de la capitale américaine.",
-  "image": "https://img.lemde.fr/2026/12/21/0/0/8122/4061/644/322/60/0/9e5a33d_ftp-1-rsa7jxif6yfy-afp-e36z4au.jpg"
- },
- {
-  "id": "563980c31241",
-  "titre": "Procès Maradona : la justice rend son verdict sur les responsabilités dans la mort du \"Pibe de oro\"",
-  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261222-proc%C3%A8s-maradona-la-justice-rend-son-verdict-sur-les-responsabilit%C3%A9s-dans-la-mort-du-pibe-de-oro",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-22T05:13:48+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La justice argentine doit trancher mardi sur les circonstances de la mort de Diego Maradona, légende du football mondial, au terme de six ans d'enquête, d'un premier procès annulé et de six mois d'audiences tendues. Le parquet a requis des peines de quatre à 12 ans de prison, estimant que les six…",
-  "categories": [
-   "Amériques"
-  ],
-  "image": "https://s.france24.com/media/display/8a22c622-fb8a-11f1-821d-b345180e84f4/w:1024/p:16x9/d63df747397ee3e435d11a0a8e1db407c7ea50e3.jpg"
  }
 ]
