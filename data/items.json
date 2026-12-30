@@ -1,5 +1,91 @@
 [
  {
+  "id": "13982f91c5aa",
+  "titre": "Les guerres du Golfe : en Afrique, le Qatar des Al Thani joue sa propre partition face à Riyad et à Abou Dhabi",
+  "lien": "https://www.jeuneafrique.com/1857495/politique/les-guerres-du-golfe-en-afrique-le-qatar-des-al-thani-joue-sa-propre-partition-face-a-riyad-et-a-abou-dhabi/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-30T07:00:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que les Émirats arabes unis et l’Arabie saoudite rivalisent d’investissements et d’alliances sur le continent, Doha cherche aussi à conserver et à étendre son influence. Réseaux politiques, diplomatie sportive et médiations : une stratégie patiemment construite."
+ },
+ {
+  "id": "a7eeac0d4b61",
+  "titre": "La Matinale Senego : Idrissa Seck veut unir Macky Sall et Amadou Ba",
+  "lien": "https://senego.com/la-matinale-senego-idrissa-seck-veut-unir-macky-sall-et-amadou-ba_2040377.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-30T06:03:23+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Bonjour et bienvenue dans la matinale de Senego du mercredi 30 décembre 2026. Au menu : Idrissa Seck prépare un regroupement de l’opposition et interpelle Ousmane Sonko sur une offre présumée de 200 millions, tandis que le styliste Bamba Design est placé sous mandat de dépôt. D’autres dossiers…",
+  "categories": [
+   "Actualités",
+   "La Matinale",
+   "Sénégal",
+   "Vedette",
+   "Vidéos"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/la-matinale-senego-idrissa-seck-veut-unir-macky-sall-et-amadou-ba_thumbnail.jpg?r=1"
+ },
+ {
+  "id": "b3c6c74f0890",
+  "titre": "Euronews Travel : les 10 articles les plus lus de 2026, de l'astrotourisme aux trajets en train",
+  "lien": "https://fr.euronews.com/2026/12/30/euronews-travel-les-10-articles-les-plus-lus-de-2026-de-lastrotourisme-aux-trajets-en-trai",
+  "source": "Euronews",
+  "site_source": "https://fr.euronews.com",
+  "date": "2026-12-30T06:00:57+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Quelles histoires ont captivé les lecteurs en 2026 ? Euronews Travel revient sur une année où l’astro-tourisme, les perturbations aériennes et les classements de passeports ont dominé les gros titres."
+ },
+ {
+  "id": "5fd3bc93a442",
+  "titre": "40 ans après sa création, Clinique Suma-Assistance, un privé au chevet du public",
+  "lien": "https://www.seneplus.com/article/40-ans-apres-sa-creation-clinique-suma-assistance-un-prive-au-chevet-du-public",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-30T06:00:08+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "40 ans après sa création, Clinique Suma-Assistance, un privé au chevet du public Daouda Toumbou Wed, 12/30/2026 - 06:00"
+ },
+ {
+  "id": "a6b0d6a07c16",
+  "titre": "Revue de la presse SenePlus du mercredi 30 décembre 2026",
+  "lien": "https://www.seneplus.com/article/revue-de-la-presse-seneplus-du-mercredi-30-decembre-2026",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-30T05:48:22+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Revue de la presse SenePlus du mercredi 30 décembre 2026 Daouda Toumbou Wed, 12/30/2026 - 05:48"
+ },
+ {
+  "id": "06826a69bdb1",
+  "titre": "Trafic de pièces d’identité, quand le business illicite s’effondre",
+  "lien": "https://www.seneplus.com/article/trafic-de-pieces-didentite-quand-le-business-illicite-seffondre",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-30T05:26:49+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Trafic de pièces d’identité, quand le business illicite s’effondre Daouda Toumbou Wed, 12/30/2026 - 05:26"
+ },
+ {
   "id": "c1dcfd4283e3",
   "titre": "Sanction contre la Sonatel : ce décret accordant au DG de l’ARTP une prime de 50 millions sur les amendes qui interroge",
   "lien": "https://www.dakaractu.com/Sanction-contre-la-Sonatel-ce-decret-accordant-au-DG-de-l-ARTP-une-prime-de-50-millions-sur-les-amendes-qui-interroge_a279863.html",
@@ -17,6 +103,19 @@
   "image": "https://www.dakaractu.com/photo/art/default/99207617-69467434.jpg?v=1798597087"
  },
  {
+  "id": "e8da10aa2871",
+  "titre": "En 2027, la Pologne et la Roumanie auront l'inflation la plus forte de l'UE",
+  "lien": "https://fr.euronews.com/2026/12/30/en-2027-la-pologne-et-la-roumanie-auront-linflation-la-plus-forte-de-lue",
+  "source": "Euronews",
+  "site_source": "https://fr.euronews.com",
+  "date": "2026-12-30T05:15:51+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les prix à la consommation devraient augmenter de 2,3 % à 4,4 % dans l'ensemble de l'UE en 2027. Les dernières prévisions de la Commission européenne indiquent où les ménages risquent de subir les plus fortes hausses."
+ },
+ {
   "id": "69ccf9d568ff",
   "titre": "Réunion d'urgence au Conseil de sécurité de l'ONU sur Cuba",
   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
@@ -29,6 +128,20 @@
   "secondaire": false,
   "extrait": "Au lendemain des frappes américaines sur Cuba, le Conseil de sécurité de l'ONU s'est réuni en urgence à New York. À la tribune, le représentant américain Mike Waltz a affirmé que les frappes avaient pour objectif de \"protéger le territoire américain face à une menace militaire offensive…",
   "image": "https://s.france24.com/media/display/8afeac18-03ce-11f2-9648-dda51d11c6f2/w:1024/p:16x9/2026-12-29T173152Z-1856304771-RC2THPAWOTYZ-RTRMADP-3-CUBA-CRISIS-USA-UN.jpg"
+ },
+ {
+  "id": "00544bca1f73",
+  "titre": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+  "lien": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-30T05:04:35+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Outre le piratage spectaculaire de Binance, le FBI accuse Pyongyang d’avoir « agressivement ciblé des personnes travaillant dans les secteurs des cryptomonnaies et du Web3, en recourant à des techniques trompeuses d’ingénierie sociale ».",
+  "image": "https://img.lemde.fr/2026/12/30/0/0/7977/3988/644/322/60/0/d8e3b13_upload-1-9oey2resln9i-2026-11-04t034248z-137470403-rc2qgoa5hrpg-rtrmadp-3-finance-crypto-binance-northkorea.JPG"
  },
  {
   "id": "2d3edf88daec",
@@ -71773,185 +71886,5 @@
   "categories": [
    "Arts et culture"
   ]
- },
- {
-  "id": "22f838bfe200",
-  "titre": "Mbour : 91 kg de chanvre indien saisis sur une pirogue entre Mbodiène et Pointe-Sarène",
-  "lien": "http://www.ndarinfo.com/Mbour-91-kg-de-chanvre-indien-saisis-sur-une-pirogue-entre-Mbodiene-et-Pointe-Sarene_a47638.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-23T06:06:00+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La compagnie de gendarmerie de Mbour a saisi 91 kilogrammes de chanvre indien dans la nuit du 20 au 21 décembre 2026, après avoi...",
-  "categories": [
-   "Faits divers"
-  ]
- },
- {
-  "id": "2febd7da197e",
-  "titre": "La Matinale Senego : Sonko accuse, défie Diomaye et réagit à l’accord du FMI",
-  "lien": "https://senego.com/la-matinale-senego-sonko-accuse-defie-diomaye-et-reagit-a-laccord-du-fmi_2037763.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-23T06:03:26+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Bonjour et bienvenue dans la matinale de Senego du mercredi 23 décembre 2026. Au menu de la nuit : Ousmane Sonko affirme qu’on lui a proposé 200 millions de FCFA par mois, conteste la méthode de l’accord avec le FMI et expose ses désaccords avec l’exécutif. Plusieurs réactions politiques et…",
-  "categories": [
-   "Actualités",
-   "La Matinale",
-   "Photos",
-   "Sénégal",
-   "Vedette"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/la-matinale-senego-sonko-accuse-defie-diomaye-et-reagit-a-laccord-du-fmi_thumbnail.jpg?r=1"
- },
- {
-  "id": "9854d5dbeb48",
-  "titre": "Argent, le véritable amour !",
-  "lien": "https://www.seneplus.com/article/argent-le-veritable-amour",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-23T06:02:39+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Argent, le véritable amour ! Daouda Toumbou Wed, 12/23/2026 - 06:02"
- },
- {
-  "id": "3bf8d29241ff",
-  "titre": "Revue de presse du 23 décembre 2026 : Diomaye Faye, Sonko et l'accord avec le FMI à la une",
-  "lien": "http://www.ndarinfo.com/Revue-de-presse-du-23-decembre-2026-Diomaye-Faye-Sonko-et-l-accord-avec-le-FMI-a-la-une_a47637.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-23T06:02:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les réactions au programme approuvé par le FMI, suivi d'un appui de 400 millions de dollars de la Banque mondiale, dominent les une...",
-  "categories": [
-   "Revue de presse"
-  ]
- },
- {
-  "id": "010dd10ea5a2",
-  "titre": "EN DIRECT, guerre en Ukraine : un mort à Kiev dans une attaque de missiles ; plus de 800 drones ukrainiens abattus par la Russie avant la trêve de Noël",
-  "lien": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-un-mort-a-kiev-dans-une-attaque-de-missiles-plus-de-800-drones-ukrainiens-abattus-par-la-russie-avant-la-treve-de-noel_6823647_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-23T05:45:03+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Quatorze personnes ont aussi été blessées dans la capitale ukrainienne, a rapporté en soirée le maire, Vitali Klitschko. Zaporijia a également subi des frappes russes pendant « près de trois heures », un peu plus tôt, mardi, selon le service d’Etat pour les situations d’urgence ukrainien.",
-  "image": "https://img.lemde.fr/2026/12/23/1281/0/7824/3912/644/322/60/0/2ec6a70_ftp-1-jx5usrittin7-0db154dd7c7244d893cb04e63f56d6d4-0-b1defdeb99874765b4b3b6436f185c73.jpg"
- },
- {
-  "id": "92f095d0f625",
-  "titre": "Clint Eastwood : l'homme sans nom devenu un géant du cinéma américain",
-  "lien": "https://www.bbc.com/afrique/articles/cqx22k115k35o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Afrique",
-  "site_source": "https://www.bbc.com/afrique",
-  "date": "2026-12-23T05:43:12+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Clint Eastwood, réalisateur et acteur oscarisé, s'est éteint à l'âge de 96 ans à son domicile en Californie",
-  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da9d/live/1fc74ca0-fe80-11f1-83aa-1be806eb3ef7.jpg"
- },
- {
-  "id": "18b4016556b1",
-  "titre": "Tribunal de Commerce Hors Classe de Dakar – audience : Bank Of Africa SENEGAL parmi les 10 dossiers",
-  "lien": "https://www.leral.net/Tribunal-de-Commerce-Hors-Classe-de-Dakar-audience-Bank-Of-Africa-SENEGAL-parmi-les-10-dossiers_a414052.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-23T05:43:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "10 affaires sont inscrites au rôle de l'audience (audience) du jeudi 24 décembre 2026 devant le Tribunal de Commerce Hors Class...",
-  "categories": [
-   "Au Tribunal ..."
-  ]
- },
- {
-  "id": "765063e326c8",
-  "titre": "Tribunal de Commerce Hors Classe de Dakar – Contentieux des sociétés : Société ECOBANK Sénégal parmi les 351 dossiers",
-  "lien": "https://www.leral.net/Tribunal-de-Commerce-Hors-Classe-de-Dakar-Contentieux-des-societes-Societe-ECOBANK-Senegal-parmi-les-351-dossiers_a414049.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-23T05:42:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "351 affaires sont inscrites au rôle de l'audience (contentieux des sociétés) du jeudi 24 décembre 2026 devant le Tribunal d...",
-  "categories": [
-   "Au Tribunal ..."
-  ]
- },
- {
-  "id": "ca539e9f7f71",
-  "titre": "Clint Eastwood, un conservateur qui a fini par prendre ses distances avec Donald Trump",
-  "lien": "https://www.france24.com/fr/culture/20261223-clint-eastwood-un-conservateur-qui-a-fini-par-prendre-ses-distances-avec-donald-trump",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-23T05:37:48+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Star emblématique d'Hollywood, Clint Eastwood avait également affiché des convictions politiques singulières. De son discours à la convention républicaine de 2012 à son soutien à Donald Trump en 2016, retour sur les engagements politiques d'une figure du cinéma américain qui se définissait à la fin…",
-  "categories": [
-   "Culture"
-  ],
-  "image": "https://s.france24.com/media/display/5d46c782-fe75-11f1-a86b-93f4f5b28d02/w:1024/p:16x9/Part-GTY-167673471-1-1-1.jpg"
- },
- {
-  "id": "fbfa2d29a230",
-  "titre": "Nigeria: la justice écarte le parti d'opposition NDC de la course au gouvernorat de l'État de Kano",
-  "lien": "https://www.rfi.fr/fr/afrique/20261223-nigeria-la-justice-%C3%A9carte-le-parti-d-opposition-ndc-de-la-course-au-gouvernorat-de-l-%C3%A9tat-de-kano",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-23T05:36:32+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au Nigeria, c'est un nouveau revers judiciaire pour l'opposition à la veille de l'élection des gouverneurs, qui aura lieu le 6 février, trois semaines après les élections générales du 16 janvier. Dans un jugement rendu mardi 22 décembre, la Haute Cour fédérale de Kano a interdit au parti…",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "88facb678c3b",
-  "titre": "Découvrez les Unes des journaux sénégalais du mercredi 23 décembre 2026",
-  "lien": "https://senego.com/decouvrez-les-unes-des-journaux-senegalais-du-mercredi-23-decembre-2026_2037713.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-23T05:16:02+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "L’accord avec le FMI écrase tout, Sonko passe à l’offensive Un seul sujet domine les Unes de ce mardi : l’approbation par le FMI du nouveau programme économique et financier de 2,1 milliards de dollars pour le Sénégal. Soulagement pour le pouvoir, bataille des chiffres pour l’opposition, et Ousmane…",
-  "categories": [
-   "Actualités",
-   "Revue de presse",
-   "Sénégal",
-   "mercredi 23 décembre 2026",
-   "revue de presse sénégalaise"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-23-at-04.05.29-1.jpeg?r=1"
  }
 ]
