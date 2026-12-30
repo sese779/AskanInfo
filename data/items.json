@@ -1,5 +1,53 @@
 [
  {
+  "id": "f3584a6a0f0c",
+  "titre": "Diourbel accueille la 9e édition du Gingembre littéraire de 2027 en hommage à Cheikh Ahmadou Bamba Mbacké",
+  "lien": "https://www.dakaractu.com/Diourbel-accueille-la-9e-edition-du-Gingembre-litteraire-de-2027-en-hommage-a-Cheikh-Ahmadou-Bamba-Mbacke_a279861.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-30T04:24:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Vivre ensemble : la philosophie mouride dans la construction de la paix ». Tel est l’intitulé de la prochaine édition du Gingembre littéraire, selon El Hadji Gorgui Wade Ndoye, journaliste et initiateur de ce rendez-vous devenu incontournable au Sénégal, en Suisse et ailleurs ! Le Gingembre…",
+  "categories": [
+   "Télévision"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99207238-69466923.jpg?v=1798592526"
+ },
+ {
+  "id": "f4b0731cb7fe",
+  "titre": "En direct : les États-Unis en pourparlers avec Cuba après les frappes, affirme Donald Trump",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-30T02:52:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l'occasion d'un dîner en Floride avec des dirigeants alliés d'Amérique latine, Donald Trump a assuré que le chef de la diplomatie américaine Marco Rubio menait des \"discussions extrêmement bonnes\" avec Cuba. Il a expliqué que le secrétaire d'État avait exposé aux autorités cubaines les…",
+  "categories": [
+   "Amériques"
+  ],
+  "image": "https://s.france24.com/media/display/deb1e082-03fb-11f2-b5eb-dda51d11c6f2/w:1024/p:16x9/2026-12-30T023044Z-551372140-RC21IPAUXTZT-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg"
+ },
+ {
+  "id": "b26c86d3e599",
+  "titre": "Niveau de la dette, tensions Diomaye-Sonko : Thierno Alassane Sall tire la sonnette d’alarme",
+  "lien": "https://www.seneweb.com/fr/news/Politique/niveau-de-la-dette-tensions-diomaye-sonko-thierno-alassane-sall-tire-la-sonnette-dalarme_n_999007774.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-30T02:30:04+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le leader de la République des Valeurs, Thierno Alassane Sall, a vivement critiqué la gestion économique du pays par les dirigeants actuels.",
+  "image": "https://image.seneweb.com/content/news/2026-53-30//thumb_1260x800_6b346d3930bc7_7zDna8K6DS.jpg"
+ },
+ {
   "id": "f6d8083490a1",
   "titre": "Discours musclée, échanges houleux avec Cheikh Diba...: Un expert parlementaire rappelle les règles du perchoir à Sonko",
   "lien": "https://www.seneweb.com/fr/news/Politique/discours-musclee-echanges-houleux-avec-cheikh-diba-un-expert-parlementaire-rappelle-les-regles-du-perchoir-a-sonko_n_999007773.html",
@@ -56,6 +104,23 @@
   "secondaire": false,
   "extrait": "Suite aux dernières frappes américaines contre des installations militaires à Cuba le 28 décembre 2026, l’administration du président Donald Trump a maintenant ordonné des frappes militaires dans neuf…",
   "image": "https://image.seneweb.com/content/news/2026-53-30//thumb_1260x800_6b345eed8f5e5_YCtFdkZGoR.jpg"
+ },
+ {
+  "id": "5fa62bb40aff",
+  "titre": "Polémique sur un branchement d’eau présumé : Le propriétaire des lieux met le Dr Malick Diop hors de cause",
+  "lien": "https://www.dakaractu.com/Polemique-sur-un-branchement-d-eau-presume-Le-proprietaire-des-lieux-met-le-Dr-Malick-Diop-hors-de-cause_a279862.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-30T01:31:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Khaly Abdoulaye Sy prend la défense du Dr Malick Diop dans l’affaire de branchement d’eau présumé relayée dans la presse ce lundi. Dans une déclaration rendue publique, ce propriétaire d’un bâtiment attenant à la Pharmacie de la Renaissance qualifie de fausses les allégations portées par un certain…",
+  "categories": [
+   "Actu"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99207409-69467191.jpg?v=1798594304"
  },
  {
   "id": "e5a14a95e804",
@@ -71720,91 +71785,5 @@
   "categories": [
    "Télévision"
   ]
- },
- {
-  "id": "0c3dee526df3",
-  "titre": "Sonatel ouvre la 7e édition de sa foire des Handipreneurs : une trentaine d’exposants à l’œuvre",
-  "lien": "https://www.dakaractu.com/Sonatel-ouvre-la-7e-edition-de-sa-foire-des-Handipreneurs-une-trentaine-d-exposants-a-l-oeuvre_a279546.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T03:06:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le groupe Sonatel a ouvert la septième édition de sa foire des Handipreneurs, organisée cette année au sein d’un village solidaire. Une trentaine d’exposants, accompagnés de leurs équipes, soit une centaine de personnes, y sont accueillis pendant une dizaine de jours. Selon Awa Niang, directrice de…",
-  "categories": [
-   "Télévision"
-  ]
- },
- {
-  "id": "5fbe68a8ac63",
-  "titre": "Affaire des 200 millions FCFA : Ce que le ministre-conseiller Aldiouma Sow demande à Sonko",
-  "lien": "https://www.seneweb.com/fr/news/Politique/affaire-des-200-millions-fcfa-ce-que-le-ministre-conseiller-aldiouma-sow-demande-a-sonko_n_999007198.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-23T02:52:58+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les déclarations d’Ousmane Sonko sur une présumée tentative de corruption font actuellement réagir dans la classe politique.",
-  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2b37897f39d_cwUmcTAEj2.png"
- },
- {
-  "id": "929dd693b6c9",
-  "titre": "Décaissement de 400 millions de dollars approuvé pour le Sénégal : La Banque mondiale donne les détails",
-  "lien": "https://www.seneweb.com/fr/news/Economie/decaissement-de-400-millions-de-dollars-approuve-pour-le-senegal-la-banque-mondiale-donne-les-details_n_999007197.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-23T02:50:37+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après le Fonds monétaire international (FMI), la Banque mondiale annonce à son tour un important appui financier au Sénégal.",
-  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2b36fcd6cb7_MLunv3P25o.jpeg"
- },
- {
-  "id": "637a28fd3f5b",
-  "titre": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-23T02:15:16+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Tokyo a remanié, vendredi, sa stratégie de sécurité nationale, augmentant notamment fortement son budget de défense, dans un contexte de tensions croissantes avec d’autres Etats de la région.",
-  "image": "https://img.lemde.fr/2026/12/18/637/0/7646/3823/644/322/60/0/0afede3_ftp-1-tzsvesish593-2026-12-18t105935z-1663129520-rc2aapazc01u-rtrmadp-3-japan-defence.JPG"
- },
- {
-  "id": "7c5018717ff5",
-  "titre": "Clint Eastwood, l’anti-politiquement correct qui aimait brouiller les pistes",
-  "lien": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-l-anti-politiquement-correct_6824736_3382.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-23T02:13:28+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Engagé sans qu’on sache toujours de quel côté, rétif à toute récupération, le réalisateur, mort mardi 22 décembre à l’âge de 96 ans, a toujours été un inclassable en politique.",
-  "image": "https://img.lemde.fr/2021/04/16/337/0/3500/1750/644/322/60/0/ad0f4d5_711382450-2012-08-31t120000z-2108087419-tb3e88v06iym8-rtrmadp-3-usa-campaign.JPG"
- },
- {
-  "id": "fc5f2199a186",
-  "titre": "Clint Eastwood, acteur et réalisateur à la carrière hors norme, est mort",
-  "lien": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-23T02:08:32+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le géant du septième art, mort mardi 22 décembre, à l’âge de 96 ans, laisse l’une des œuvres les plus marquantes de l’histoire du cinéma américain. Il fut notamment récompensé pour « Impitoyable » et « Million Dollar Baby », pour lesquels il reçut les Oscars du meilleur réalisateur et du meilleur…",
-  "image": "https://img.lemde.fr/2026/01/12/911/0/2836/1418/644/322/60/0/76c7726_upload-1-zy6dwhopyeb4-clint-eastwood-043.jpg"
  }
 ]
