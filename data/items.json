@@ -1,5 +1,74 @@
 [
  {
+  "id": "ecaecfb9cb1b",
+  "titre": "La Côte d’Ivoire mise sur la référence thaïlandaise pour atteindre l’autosuffisance en riz",
+  "lien": "https://www.jeuneafrique.com/1861497/economie-entreprises/la-cote-divoire-mise-sur-la-reference-thailandaise-pour-atteindre-lautosuffisance-en-riz/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-30T08:30:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Couvrant à peine la moitié de ses besoins en riz, la Côte d’Ivoire veut moderniser sa filière en s’appuyant sur le savoir-faire de la Thaïlande. Si la stratégie est éprouvée, elle doit faire face à la concurrence des importations."
+ },
+ {
+  "id": "b905b2394ccf",
+  "titre": "Actualité du Sénégal : l’essentiel de ce mercredi 30 décembre 2026",
+  "lien": "https://www.senenews.com/essentiel-du-jour/actualite-senegal-30-decembre-2026_610939.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T08:06:21.599089+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Adji Sarr exfiltrée vers Nouakchott en neuf heures Adji Sarr a été exfiltrée de Dakar à Nouakchott en mars 2024, un trajet réalisé en neuf heures dans un contexte politique délicat pour Ousmane Sonko, contre qui elle maintient ses accusations. Actuellement, elle réclame la réouverture de son…",
+  "categories": [
+   "L'essentiel du jour"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/essentiel-og-2026-12-30-1200x630.jpg"
+ },
+ {
+  "id": "178a7c0f0ffe",
+  "titre": "Le doyen de la FMPO affirme n’avoir remis aucune attestation de radiologie à Mbacké Dia",
+  "lien": "https://senego.com/le-doyen-de-la-fmpo-affirme-navoir-remis-aucune-attestation-de-radiologie-a-mbacke-dia_2040389.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-30T08:03:44+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le doyen de la FMPO aurait déclaré n’avoir délivré aucune attestation de fin de spécialisation en radiologie à Mbacké Dia, qui reconnaît ne pas détenir le DES.",
+  "categories": [
+   "Justice",
+   "Santé",
+   "Sénégal",
+   "FMPO",
+   "Hopital Abass Ndao"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpbpzmpjkh.jpg?r=1"
+ },
+ {
+  "id": "ef987c823628",
+  "titre": "Comment Diallo a piraté le WhatsApp de sa voisine, inventé sa maladie et escroqué ses proches",
+  "lien": "https://www.senenews.com/actualites/comment-diallo-a-pirate-le-whatsapp-de-sa-voisine-invente-sa-maladie-et-escroque-ses-proches_610938.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T08:01:54+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "O. Diallo, un vendeur de puces de 34 ans, est accusé d’avoir pris le contrôle du compte WhatsApp de sa voisine, Nd. Cissé, pour annoncer à ses contacts qu’elle était gravement malade. Une supercherie qui lui aurait permis de soutirer 113 000 FCFA à une amie de la victime. L’affaire mêle piratage…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Diallo"
+  ]
+ },
+ {
   "id": "6425b9befd59",
   "titre": "Niger : qui sont les Mahamid, ces Arabes déclarés persona non grata par Tiani ?",
   "lien": "https://www.jeuneafrique.com/1874380/societe/niger-qui-sont-les-mahamid-ces-arabes-declares-persona-non-grata-par-tiani/",
@@ -11,6 +80,297 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Accusés par la junte de collusion avec les groupes armés, les membres de cette communauté installée depuis plusieurs décennies au Niger ont jusqu’au 31 décembre pour quitter le pays. Entre peur, incompréhension et colère, la communauté cherche à comprendre les raisons de cette sanction collective."
+ },
+ {
+  "id": "4dad7054e89d",
+  "titre": "Russie : des dizaines de millions d'euros d'illuminations pour faire oublier la guerre",
+  "lien": "https://fr.euronews.com/2026/12/30/russie-des-dizaines-de-millions-deuros-dilluminations-pour-faire-oublier-la-guerre",
+  "source": "Euronews",
+  "site_source": "https://fr.euronews.com",
+  "date": "2026-12-30T08:00:35+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l'approche du Nouvel An, les autorités russes veulent créer l'illusion d'une vie paisible. La cinquième année de la guerre contre l'Ukraine, elles ont consacré plus de 3 milliards de roubles, soit 34 millions d'euros, aux décorations festives des villes."
+ },
+ {
+  "id": "6f16e6b24dcc",
+  "titre": "Affaire des 200 millions : Ousmane Sonko attendu au Département d’Investigation",
+  "lien": "https://www.senenews.com/actualites/affaire-des-200-millions-ousmane-sonko-attendu-au-departement-dinvestigation_610936.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T08:00:30+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Près d'une semaine après sa lettre à l'Office national de lutte contre la corruption, Ousmane Sonko pourrait être entendu par ses enquêteurs. Selon L'Observateur qui cite des sources auprès de l'institution, le président de l'Assemblée nationale serait attendu au Département d'investigation pour…",
+  "categories": [
+   "A-La-Une",
+   "Politique",
+   "Sénégal - Actualités",
+   "Ousmane Sonko"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/06/field_media_image-3017924-58cc95855434e583efe8067f069a69c707b2c059-1200x630.jpg"
+ },
+ {
+  "id": "3c852b93fc49",
+  "titre": "Sonko et Pastef attaquent…les DG de Diomaye aux abonnés absents",
+  "lien": "https://www.xibaaru.sn/sonko-et-pastef-attaquent-les-dg-de-diomaye-aux-abonnes-absents/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-30T08:00:05+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Bassirou Diomaye Faye peut-il compter sur ses propres hommes pour défendre son leadership face aux offensives de Pastef et d’Ousmane Sonko ? La question mérite d’être posée au regard de la discrétion…",
+  "categories": [
+   "Exclusivités"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2026/12/Gemini_Generated_Image-1-1200x675.jpeg"
+ },
+ {
+  "id": "598527d1a406",
+  "titre": "Marie Khone Faye s’explique : « Pourquoi nous débourserons 425 millions de FCFA pour Ndiaganiao »",
+  "lien": "https://www.senenews.com/actualites/marie-khone-faye-sexplique-pourquoi-nous-debourserons-425-millions-de-fcfa-pour-ndiaganiao_610937.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T07:58:41+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Première dame, Marie Khone Faye, a expliqué les raisons qui l’ont poussée à doter Ndiaganiao d’une Maison de la femme d’un coût de 425 millions de FCFA. À travers cette infrastructure, portée par sa fondation « Sénégal solidaire », elle entend offrir aux femmes de la localité les moyens de…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Marie Khone Faye"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/02/marie-khone-faye-1200x630.jpg"
+ },
+ {
+  "id": "4c43d4f8c862",
+  "titre": "Café, soja, cacao... l'UE durcit les règles contre les produits issus de terres déboisées",
+  "lien": "https://www.france24.com/fr/europe/20261230-caf%C3%A9-soja-cacao-l-ue-durcit-les-r%C3%A8gles-contre-les-produits-issus-de-terres-d%C3%A9bois%C3%A9es",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-30T07:52:30+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le règlement européen contre la déforestation doit entrer partiellement en vigueur mercredi. Salué comme une avancée majeure par les défenseurs de l'environnement, ce texte interdit la commercialisation de produits comme le cacao, le café, le soja ou l'huile de palme issus de terres déboisées. Il…",
+  "categories": [
+   "Europe"
+  ],
+  "image": "https://s.france24.com/media/display/c9bc647e-0421-11f2-a882-dda51d11c6f2/w:1024/p:16x9/AP26224710252412.jpg"
+ },
+ {
+  "id": "5f61685a209b",
+  "titre": "OFNAC : Les zones d’ombre de la convocation annoncée de Ousmane Sonko",
+  "lien": "https://www.senenews.com/actualites/ofnac-les-zones-dombre-de-la-convocation-annoncee-de-ousmane-sonko_610933.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T07:51:21+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après avoir transmis à l’Ofnac les détails des présumées tentatives de corruption dont il affirme avoir été victime, le président de l’Assemblée nationale serait attendu devant les enquêteurs le 31 décembre. Une audition annoncée dont les modalités restent entourées de zones d’ombre, sur fond de…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Ofnac"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/ofnac-ousmane-sonko-1200x630.jpg"
+ },
+ {
+  "id": "8201fa333c42",
+  "titre": "Les sites de l’Assemblée nationale et des élections législatives piratés",
+  "lien": "https://fr.euronews.com/2026/12/30/les-sites-de-lassemblee-nationale-et-des-elections-legislatives-pirates",
+  "source": "Euronews",
+  "site_source": "https://fr.euronews.com",
+  "date": "2026-12-30T07:44:37+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les deux sites officiels ont fait l’objet d’une cyberattaque dans la nuit de mardi à mercredi. Un message du pirate informatique s’affiche en lieu et place des pages d’accueil."
+ },
+ {
+  "id": "113e4b6c8695",
+  "titre": "OFNAC : Ce qui bloque vraiment la convocation de Ousmane Sonko",
+  "lien": "https://www.senenews.com/actualites/ofnac-ce-qui-bloque-vraiment-la-convocation-de-ousmane-sonko_610932.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T07:44:31+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans une tribune publiée sur ses réseaux sociaux, Alioune Ndao, député de Pastef et ancien procureur spécial près la Cour de répression de l’enrichissement illicite (Crei), revient largement sur l’affaire Sonko-Ofnac. « Depuis quand la non-dénonciation d’un délit est-elle considérée comme une…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Ousmane Sonko"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/ousmane-sonko-2-1200x630.jpg"
+ },
+ {
+  "id": "e077847a3814",
+  "titre": "Google affirme qu'un hacker non identifié a volé le code de deux modèles d'IA Gemini 4",
+  "lien": "https://fr.euronews.com/2026/12/30/google-affirme-quun-hacker-non-identifie-a-vole-le-code-de-deux-modeles-dia-gemini-4",
+  "source": "Euronews",
+  "site_source": "https://fr.euronews.com",
+  "date": "2026-12-30T07:39:48+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Google a déclaré mardi qu'un pirate avait volé du code de deux de ses modèles d'IA, une première pour un grand développeur qui reconnaît le vol de son code propriétaire par un tiers."
+ },
+ {
+  "id": "d9994149a9b9",
+  "titre": "Sonko à l’Ofnac : le grand mystère",
+  "lien": "https://www.seneweb.com/fr/news/Justice/sonko-a-lofnac-le-grand-mystere_n_999007779.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-30T07:34:15+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Selon L’Observateur, l’éventuelle audition d’Ousmane Sonko par l’Ofnac, annoncée pour le 31 décembre, reste entourée de nombreuses zones d’ombre.",
+  "image": "https://image.seneweb.com/content/news/2026-53-30//thumb_1260x800_6b34b3f6baa74_97qCzQvDqz.jpg"
+ },
+ {
+  "id": "b2acce7936d5",
+  "titre": "Imodsen : Venue pour un scanner, elle meurt à l’accueil, le film du drame",
+  "lien": "https://www.senenews.com/actualites/imodsen-venue-pour-un-scanner-elle-meurt-a-laccueil-le-film-du-drame_610928.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T07:29:56+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ce 29 décembre, vers 12 heures, le commissariat du Point-E a été informé par appel téléphonique du décès d’un patient venu à la clinique Imodsen. Le transport effectué sur les lieux a permis de constater qu’il s’agit d’un individu de sexe féminin, identifié comme étant la ressortissante gambienne…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Imodsen"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/imodsen_cover-scaled-1200x630.jpg"
+ },
+ {
+  "id": "fc701254d68f",
+  "titre": "Des pirates informatiques frappent les sites de l'Assemblée nationale et des législatives",
+  "lien": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-30T07:28:39+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les sites internet de l'Assemblée nationale et des élections législatives en France ont été visés par une cyberattaque dans la nuit de mardi à mercredi, selon l'Agence Radio France, et étaient toujours inaccessibles dans la matinée. C'est le site spécialisé dans les fuites de données FrenchBreaches…",
+  "categories": [
+   "France"
+  ],
+  "image": "https://s.france24.com/media/display/b0886086-041f-11f2-837f-59ec80bf33d0/w:1024/p:16x9/AFP-20250221-pinto-aweeklys250219-npPbe-v1-HighRes-QuestionsToTheFrenchGovernme.jpg"
+ },
+ {
+  "id": "c33264335399",
+  "titre": "Le PSG prêt à passer à l’action pour recruter le Turc Kenan Yildiz",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261230-le-psg-pr%C3%AAt-%C3%A0-passer-%C3%A0-l-action-pour-recruter-le-turc-kenan-yildiz",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-30T07:23:55+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz. L’ailier de la…",
+  "categories": [
+   "Sports"
+  ],
+  "image": "https://s.france24.com/media/display/f836d17e-03ed-11f2-acb6-c96e65c7c051/w:1024/p:16x9/AFP-20251129-86KM8GL-v1-MidRes-FblItaSerieAJuventusCagliari.jpg"
+ },
+ {
+  "id": "a0dac51df42b",
+  "titre": "Awa Bâ tuée puis brûlée : Pierre Dione retrouve le sourire après des années de calvaire",
+  "lien": "https://www.senenews.com/actualites/awa-ba-tuee-puis-brulee-pierre-dione-retrouve-le-sourire-apres-des-annees-de-calvaire_610930.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T07:23:12+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La chambre criminelle du tribunal de grande instance de Thiès a acquitté Pierre Dione ce mardi 29 décembre 2026 dans l'affaire du meurtre d'Awa Bâ, une vendeuse de poisson de 30 ans tuée puis brûlée dans la brousse de Tivaouane en mars 2023. Ce maçon de 44 ans, domicilié à Térokh, dans la commune…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Pierre Dione"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/thumb_1260x800_6b341e109565e_m1g60zrfb3-1200x630.jpg"
+ },
+ {
+  "id": "59ca6f8b6993",
+  "titre": "Acte contre nature : Le vieux Mamadou Sall va regretter à jamais son piège sur un ado de 16 ans",
+  "lien": "https://www.senenews.com/actualites/acte-contre-nature-le-vieux-mamadou-sall-va-regretter-a-jamais-son-piege-sur-un-ado-de-16-ans_610926.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T07:11:19+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Mamadou Sall, âgé de 52 ans et se présentant comme réparateur de vélos, domicilié à Bango, a été arrêté par le commissariat de Saint-Louis pour pédophilie et tentative d’actes contre nature sur C. T. N., âgé de 16 ans. Les faits présumés se sont déroulés dans la soirée du 26 décembre, au quartier…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "mamadou sall"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/gemini_generated_image_25ce6751c4cebbb5-e1798614907320-1200x630.jpg"
+ },
+ {
+  "id": "964d6ec0d9f3",
+  "titre": "« C’est un cancer, il doit être en taule » : Idrissa Seck sort l’artillerie lourde et règle ses comptes avec Sonko",
+  "lien": "https://www.rewmi.com/cest-un-cancer-il-doit-etre-en-taule-idrissa-seck-sort-lartillerie-lourde-et-regle-ses-comptes-avec-sonko/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-30T07:08:37+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Interpellé sur les révélations d’Ousmane Sonko évoquant une proposition de corruption de 200 millions de FCFA par mois, Idrissa Seck a dénoncé l’absence de saisine immédiate de la justice et durci le ton face au leader de Pastef. ​Les révélations d’Ousmane Sonko sur une tentative présumée de…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "09aebdb89a7f",
+  "titre": "Verdict : Le juge a pris sa décision pour les 11 homosexuels de Ziguinchor",
+  "lien": "https://www.senenews.com/actualites/verdict-le-juge-a-pris-sa-decision-pour-les-11-homosexuels-de-ziguinchor_610925.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T07:07:18+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sur les 11 personnes interpellées par la gendarmerie dans cette affaire et placées sous mandat de dépôt depuis le 21 août, neuf ont été relaxées. Deux ont écopé de cinq ans de prison ferme. Il s’agit d’Ibrahima Souané et de Mamadou Ndoye. Ils ont été déclarés coupables d’actes contre nature. Le…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Ziguinchor"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/tribunal-1200x630.jpg"
  },
  {
   "id": "d6829b5fee4e",
@@ -30,6 +390,19 @@
   ]
  },
  {
+  "id": "b5268b25bad8",
+  "titre": "Les articulations et les mains des robots humanoïdes sont une chance pour l'Allemagne",
+  "lien": "https://fr.euronews.com/2026/12/30/les-articulations-et-les-mains-des-robots-humanoides-sont-une-chance-pour-lallemagne",
+  "source": "Euronews",
+  "site_source": "https://fr.euronews.com",
+  "date": "2026-12-30T07:05:40+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Europe construit jusqu'à présent peu de robots humanoïdes, mais pourrait néanmoins gagner de l'argent avec chacun. Les équipementiers automobiles allemands, en particulier, pourraient jouer un rôle clé pour les articulations, selon une analyse de l'institut Fraunhofer."
+ },
+ {
   "id": "0f69f3153f29",
   "titre": "Touba : interpellé pour une vérification d’identité, l’éleveur G. Ba trahi par du chanvre indien",
   "lien": "https://www.rewmi.com/touba-interpelle-pour-une-verification-didentite-leleveur-g-ba-trahi-par-du-chanvre-indien/",
@@ -45,6 +418,25 @@
    "Faits divers",
    "GRANDE UNE"
   ]
+ },
+ {
+  "id": "910da7a20646",
+  "titre": "L’histoire jamais racontée de Fatou Fall, l’accusatrice polémique au sommet de l’État",
+  "lien": "https://www.senenews.com/actualites/lhistoire-jamais-racontee-de-fatou-fall-laccusatrice-polemique-au-sommet-de-letat_610924.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T07:02:08+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Inconnue d'une grande partie du public il y a encore quelques jours, Fatou Fall est désormais au centre d'une affaire explosive. Dans un témoignage publié sur Facebook dans la nuit du 28 au 29 décembre, elle met directement en cause des autorités du pays. Ses accusations, à ce stade non établies,…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "fatou fall"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/fatou-fall-1200x630.jpg"
  },
  {
   "id": "1d96edfe90a4",
@@ -149,6 +541,42 @@
   "image": "https://www.senenews.com/wp-content/uploads/2026/12/unes-journaux-senegal-2026-12-30-1200x630.jpg"
  },
  {
+  "id": "e83cb7555328",
+  "titre": "Arrêté par la sécurité du COUD : Un étudiant-woubi au coeur d’un sextape homosexuel",
+  "lien": "https://www.senenews.com/actualites/arrete-par-la-securite-du-coud-un-etudiant-woubi-au-coeur-dun-sextape-homosexuel_610921.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T06:59:04+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Selon Libération, l'étudiant à l’Université Cheikh Anta Diop (Ucad) de Dakar, Ibrahima Lountang Baldé, âgé de 24 ans, a été déféré hier au parquet par le commissariat du Point-E pour attentat à la pudeur, acte impudique et outrage public à la pudeur. Selon le journal, il ressort de l’enquête que le…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "homosexuel"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/11/portrait-studio-minimaliste-de-dos-1200x630.jpg"
+ },
+ {
+  "id": "29eeeb985f22",
+  "titre": "Madagascar: 13 personnes accusées de tentative de meurtre contre le président toujours en attente d’un procès",
+  "lien": "https://www.rfi.fr/fr/afrique/20261230-madagascar-14-personnes-accus%C3%A9es-de-tentative-de-meurtre-contre-le-pr%C3%A9sident-toujours-en-attente-d-un-proc%C3%A8s",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-30T06:57:25+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À Madagascar, 13 personnes, soupçonnées d'avoir voulu assassiner le président de transition, le colonel Michaël Randrianirina, ont été inculpées fin mars. La plupart sont en détention préventive depuis neuf mois, et aucun procès n'est annoncé jusqu'ici, poussant les familles à parler de détentions…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/38eeb012-041e-11f2-a43b-59ec80bf33d0/w:1024/p:16x9/AFP-20260925-C9EB4UQ-v2-HighRes-MadagascarPoliticsAnniversary.jpg"
+ },
+ {
   "id": "77ed310fe0ae",
   "titre": "Malicounda : un rendez-vous à 5 000 FCFA qui vire au piège",
   "lien": "https://www.rewmi.com/malicounda-un-rendez-vous-a-5-000-fcfa-qui-vire-au-piege/",
@@ -164,6 +592,62 @@
    "Faits divers",
    "GRANDE UNE"
   ]
+ },
+ {
+  "id": "e7ae2db88e4c",
+  "titre": "Classement The Guardian : Le nouvel exploit de l’attaquant sénégalais, Sadio Mané",
+  "lien": "https://www.senenews.com/actualites/classement-the-guardian-le-nouvel-exploit-de-lattaquant-senegalais-sadio-mane_610920.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T06:52:37+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sadio Mané est l'unique Sénégalais du classement 2026 des 100 meilleurs footballeurs du monde établi par le quotidien britannique The Guardian. Il occupe la 77e place d'un palmarès dominé par Harry Kane, devant Lamine Yamal et Kylian Mbappé. À 34 ans, l'ancien attaquant de Liverpool retrouve ce…",
+  "categories": [
+   "Football",
+   "Sénégal - Actualités",
+   "SeneNews Sport",
+   "sadio mané"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/sadio-mane-1200x630.jpg"
+ },
+ {
+  "id": "6aa4e25647ea",
+  "titre": "Ndiaganiao : Ce sera 425 millions de FCFA pour la Première dame, Marie Khone Faye",
+  "lien": "https://www.senenews.com/actualites/ndiaganiao-ce-sera-425-millions-de-fcfa-pour-la-premiere-dame-marie-khone-faye_610919.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T06:52:20+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La fondation de la Première dame, « Sénégal solidaire », va doter la commune de Ndiaganiao d’une Maison de la femme d’un coût de 425 millions de FCFA. Lors de la cérémonie de pose de la première pierre, organisée ce mardi au chef-lieu de la commune, Marie Khone Faye a exhorté les femmes à prendre…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Marie Khone Faye"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/09/bassirou-diomaye-faye-marie-khone-faye-e1788769189487-1200x630.jpg"
+ },
+ {
+  "id": "0dab3aa5d4fa",
+  "titre": "Attaques jihadistes au lac Tchad: «Nous sommes quasiment seuls dans cette lutte», selon Ndjamena",
+  "lien": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261230-attaques-jihadistes-au-lac-tchad-nous-sommes-quasiment-seuls-dans-cette-lutte-selon-ndjamena",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-30T06:50:13+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le gouvernement tchadien exprime son soutien au Cameroun voisin endeuillé par une attaque samedi de l’État islamique en Afrique de l'Ouest, l’une des factions héritières de Boko Haram qui a coûté la vie à 12 de ses soldats. Le Tchad, lui-même frappé deux jours plus tôt par une autre faction de la…",
+  "categories": [
+   "Le grand invité Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/95de5d84-4891-11f1-9f79-005056a97e36/w:1024/p:16x9/000-86P84R7-1.jpg"
  },
  {
   "id": "409ad624b198",
@@ -199,6 +683,64 @@
   "secondaire": false,
   "extrait": "« Nous ne voulons pas de mainmise. Nous ne voulons pas de domination », a déclaré le chef de la diplomatie américaine au cours du dîner, mardi soir, dans la résidence de Mar-a-Lago de Donald Trump, à Palm Beach (Floride), rassemblant des dirigeants latino-américains alliés.",
   "image": "https://img.lemde.fr/2026/12/30/190/0/3566/1783/644/322/60/0/553671e_ftp-1-k7m50in0ejps-2312189566.jpg"
+ },
+ {
+  "id": "b0d657381542",
+  "titre": "« Il doit se taire » : Ousmane Sonko subit une attaque frontale à cause du FMI",
+  "lien": "https://www.senenews.com/actualites/il-doit-se-taire-ousmane-sonko-subit-une-attaque-frontale-a-cause-du-fmi_610917.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T06:46:26+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le leader du parti Rewmi, Idrissa Seck, s’est attaqué avec véhémence au président de l’Assemblée nationale, Ousmane Sonko, sur son attitude face au nouveau programme entre le Sénégal et le FMI. « Il doit se taire. » C’est l’analyse qu’Idrissa Seck fait de la sortie du président de l’Assemblée…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "fmi",
+   "Ousmane Sonko"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/06/ousmane-sonko-e1781597649174-1200x630.jpg"
+ },
+ {
+  "id": "3fadc751fa40",
+  "titre": "« Mais tu dois aller en taule » : L’affaire Ousmane Sonko fait sortir Idrissa Seck de ses gonds",
+  "lien": "https://www.senenews.com/actualites/mais-tu-dois-aller-en-taule-laffaire-ousmane-sonko-fait-sortir-idrissa-seck-de-ses-gonds_610916.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T06:44:04+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Idrissa Seck s’est attaqué avec véhémence au président de l’Assemblée nationale, Ousmane Sonko, sur l’affaire des 200 millions. Se définissant comme un partisan de la bonne gouvernance, Idrissa Seck appelle à lutter contre la corruption. « La corruption est une catastrophe. Dans le système pénal,…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Idrissa Seck"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/idrissa-seck-ousmane-sonko-1200x630.jpg"
+ },
+ {
+  "id": "6572e3cc2b30",
+  "titre": "Idrissa Seck dit tout : « Ce que j’ai fait pour Macky Sall et Amadou Ba »",
+  "lien": "https://www.senenews.com/actualites/idrissa-seck-dit-tout-ce-que-jai-fait-pour-macky-sall-et-amadou-ba_610914.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T06:35:14+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président du parti Rewmi, Idrissa Seck, a révélé avoir entrepris une démarche personnelle pour réconcilier l'ancien chef de l'État Macky Sall et son ancien Premier ministre Amadou Ba. Il en a fait la confidence. Les relations entre Macky Sall et Amadou Ba semblent s'être détériorées au lendemain…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "Idrissa Seck"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/amadou-ba-idrissa-seck-macky-sall-1200x630.jpg"
  },
  {
   "id": "19837431346f",
@@ -2497,20 +3039,6 @@
    "POLITIQUE",
    "Société"
   ]
- },
- {
-  "id": "e439ffb192bb",
-  "titre": "« C’est un cancer, il doit être en taule » : Idrissa Seck sort l’artillerie lourde et règle ses comptes avec Sonko",
-  "lien": "https://www.seneweb.com/fr/news/Politique/cest-un-cancer-il-doit-etre-en-taule-idrissa-seck-sort-lartillerie-lourde-et-regle-ses-comptes-avec-sonko_n_999007761.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-29T20:58:46+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Interpellé sur les révélations d’Ousmane Sonko évoquant une proposition de corruption de 200 millions de FCFA par mois, Idrissa Seck a dénoncé l’absence de saisine immédiate de la justice et durci le…",
-  "image": "https://image.seneweb.com/content/news/2026-53-29//thumb_1260x800_6b341f0dd56d1_qU0y8Vwk7W.jpg"
  },
  {
   "id": "9e299f825dab",
@@ -71217,728 +71745,5 @@
    "Vidéos"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/07/revue-de-presse-mantoulaye-thioub-ndoye.png?r=1"
- },
- {
-  "id": "c537bf8e8469",
-  "titre": "Actualité du Sénégal : l’essentiel de ce mercredi 23 décembre 2026",
-  "lien": "https://www.senenews.com/essentiel-du-jour/actualite-senegal-23-decembre-2026_610359.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-23T08:06:13.789418+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Ousmane Sonko craint une hausse des prix du carburant et de l’électricité L'ancien Premier ministre Ousmane Sonko a exprimé des inquiétudes concernant une augmentation des prix du carburant et de l'électricité l'année prochaine. Selon lui, le FMI préconise de réduire les subventions à l'énergie à 1…",
-  "categories": [
-   "L'essentiel du jour"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/essentiel-og-2026-12-23-1200x630.jpg"
- },
- {
-  "id": "d1d7f225b75c",
-  "titre": "Espagne : La filière de Malaga tombe à Mbour, ce que les enquêteurs d’Interpol ont découvert",
-  "lien": "https://www.senenews.com/actualites/espagne-la-filiere-de-malaga-tombe-a-mbour-ce-que-les-enqueteurs-dinterpol-ont-decouvert_610362.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-23T08:05:32+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le 17 décembre, le Bureau central national (Bcn) d'Interpol a été saisi d'une plainte formulée par M. Ba, agissant d'ordre et pour le compte de la société de location de véhicules « Sixt Rent Car », pour vol et détournement d'un véhicule de marque Audi Q8. Il ressort des faits que ledit véhicule…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "Malaga"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2025/09/agentes-pf-interpol-848x477-1-1200x630.jpg"
- },
- {
-  "id": "bc62c9552edf",
-  "titre": "Sénégal : Après le FMI, la Banque mondiale entre dans la danse des milliards",
-  "lien": "https://senego.com/senegal-apres-le-fmi-la-banque-mondiale-entre-dans-la-danse-des-milliards_2037771.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-23T08:04:33+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Sénégal bénéficie d’un nouvel appui financier de la Banque mondiale. Son Conseil d’administration a approuvé, ce mardi, un financement concessionnel de 400 millions de dollars, soit environ 245,1 milliards de FCFA, destiné à accompagner les priorités budgétaires du gouvernement. Cette décision…",
-  "categories": [
-   "Actualités",
-   "Économie",
-   "Sénégal",
-   "Banque mondiale",
-   "FMI"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/banque-mondial-et-diomaye.jpg?r=1"
- },
- {
-  "id": "59916e281483",
-  "titre": "Saraya : la gendarmerie saisit 1 325 kg de cyanure",
-  "lien": "http://www.ndarinfo.com/Saraya-la-gendarmerie-saisit-1-325-kg-de-cyanure_a47644.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-23T08:04:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La brigade de gendarmerie de Saraya a saisi 1 325 kilogrammes de cyanure et six motos dans la nuit du 19 au 20 décembre 2026, lor...",
-  "categories": [
-   "Faits divers"
-  ]
- },
- {
-  "id": "81d3f4687e0b",
-  "titre": "Sahel-UE : comment le Belge Maxime Prévot tente de relancer le dialogue avec l’AES",
-  "lien": "https://www.jeuneafrique.com/1873690/politique/sahel-ue-comment-le-belge-maxime-prevot-tente-de-relancer-le-dialogue-avec-laes/",
-  "source": "Jeune Afrique",
-  "site_source": "https://www.jeuneafrique.com",
-  "date": "2026-12-23T08:03:00+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À la veille du sommet de l’AES, qui s’ouvre ce 23 décembre à Ouagadougou, la Belgique a multiplié les échanges directs avec le Burkina Faso, le Niger et le Mali. Une offensive diplomatique conduite par le ministre belge des Affaires étrangères, qui a le don de fâcher Paris."
- },
- {
-  "id": "5228fc2b3efd",
-  "titre": "Accord avec le FMI : l’ANCP plaide pour une relance de l’économie réelle et la préservation du pouvoir d’achat",
-  "lien": "https://lesoleil.sn/actualites/economie/accord-avec-le-fmi-lancp-plaide-pour-une-relance-de-leconomie-reelle-et-la-preservation-du-pouvoir-dachat/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-23T08:02:36+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’Alliance nationale des cadres pour le progrès (ANCP) accueille favorablement l’approbation du nouveau programme économique et financier du Sénégal par le Conseil d’administration du Fonds monétaire international (FMI). Dans une déclaration rendue publique le 22 décembre, l’organisation appelle…",
-  "categories": [
-   "Économie"
-  ]
- },
- {
-  "id": "6736c14c79f8",
-  "titre": "Guy Marius Sagna sur le FMI : « C’est le seul point où je ne suis pas d’accord avec Sonko »",
-  "lien": "https://www.senenews.com/actualites/guy-marius-sagna-sur-le-fmi-cest-le-seul-point-ou-je-ne-suis-pas-daccord-avec-sonko_610358.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-23T08:01:49+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le député Guy Marius Sagna a réagi à la conférence de presse animée ce mardi par le président de l’Assemblée nationale, Ousmane Sonko. Dans une publication sur Facebook, le parlementaire de Pastef a salué la prise de parole du chef de l’institution parlementaire, qu’il qualifie d’« excellente…",
-  "categories": [
-   "Politique",
-   "Sénégal - Actualités",
-   "Guy Marius Sagna"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/ousmane-sonko-guy-marius-sagna-1200x630.jpg"
- },
- {
-  "id": "f8a1584d9034",
-  "titre": "Affaire des 200 millions : Ousmane Sonko ne dénonce pas un corrupteur, ce que dit vraiment la loi",
-  "lien": "https://www.senenews.com/actualites/affaire-des-200-millions-ousmane-sonko-ne-denonce-pas-un-corrupteur-ce-que-dit-vraiment-la-loi_610354.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-23T08:01:33+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En affirmant qu'une offre de 200 millions de francs CFA par mois lui a été faite à la Primature, le président de l'Assemblée nationale a ouvert un débat qui dépasse la polémique. La loi sénégalaise est sévère envers le corrupteur, même éconduit, et elle pose aussi la question du silence de celui…",
-  "categories": [
-   "Politique",
-   "Sénégal - Actualités",
-   "Ousmane Sonko"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/ousmane-sonko-e1797977437340-1200x630.jpg"
- },
- {
-  "id": "3c11b81dc004",
-  "titre": "Sonko et Pastef attaquent Diomaye…un ancien allié devenu la cible principale",
-  "lien": "https://www.xibaaru.sn/sonko-et-pastef-attaquent-diomaye-un-ancien-allie-devenu-la-cible-principale/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-12-23T08:00:19+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La rupture entre Bassirou Diomaye Faye et Ousmane Sonko prend une nouvelle dimension. Désormais, les attaques contre le chef de l’État ne viennent plus seulement de l’opposition traditionnelle. Elles sont portées avec…",
-  "categories": [
-   "Exclusivités"
-  ],
-  "image": "https://www.xibaaru.sn/wp-content/uploads/2024/11/PSX_20241113_000020.jpg"
- },
- {
-  "id": "307f5cbb0974",
-  "titre": "Banque Mondiale : Le Conseil d’administration décaisse un nouveau prêt pour le Sénégal",
-  "lien": "https://www.senenews.com/actualites/economie/banque-mondiale-le-conseil-dadministration-decaisse-un-nouveau-pret-pour-le-senegal_610356.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-23T07:58:06+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Conseil d'administration de la Banque mondiale a approuvé, ce mardi 22 décembre 2026, un financement de 400 millions de dollars (soit environ 245,1 milliards de Fcfa) en faveur du Sénégal. Il est destiné à soutenir les efforts du gouvernement en matière de réformes dans la gestion des finances…",
-  "categories": [
-   "Economie",
-   "Sénégal - Actualités",
-   "banque mondiale"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/banque-mondiale-1200x630.jpg"
- },
- {
-  "id": "ee6071b874f9",
-  "titre": "Revue de Presse en Français du Mercredi 23 Decembre 2026 avec Fabrice Nguema",
-  "lien": "https://www.seneweb.com/fr/news/Revue%20Presse/revue-de-presse-en-francais-du-mercredi-23-decembre-2026-avec-fabrice-nguema_n_999007208.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-23T07:57:39+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Revue de Presse en Français du Mercredi 23 Decembre 2026 avec Fabrice Nguema",
-  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2b7ef33d777_ouGju8P9ex.jpg"
- },
- {
-  "id": "013aebdbc3ba",
-  "titre": "Revue de Presse Wolof Zik FM : Mercredi 23 Decembre 2026 avec Mantoulaye Thioub Ndoye",
-  "lien": "https://www.seneweb.com/fr/news/Revue%20Presse/revue-de-presse-wolof-zik-fm-mercredi-23-decembre-2026-avec-mantoulaye-thioub-ndoye_n_999007207.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-23T07:56:44+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Revue de Presse Wolof Zik FM : Mercredi 23 Decembre 2026 avec Mantoulaye Thioub Ndoye",
-  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2b7ebbd6304_E62s5AFSuX.jpg"
- },
- {
-  "id": "73b74be5da82",
-  "titre": "Le Nigeria ferme ses frontières après un afflux d'Arabes Mahamid expulsés du Niger",
-  "lien": "https://www.bbc.com/afrique/articles/ckx22l1p0082o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Afrique",
-  "site_source": "https://www.bbc.com/afrique",
-  "date": "2026-12-23T07:56:18+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Nigeria est en pourparlers avec le Tchad concernant le possible déplacement de près de 13 000 migrants arabes, selon les autorités.",
-  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cff8/live/38e3c960-fea4-11f1-83aa-1be806eb3ef7.jpg"
- },
- {
-  "id": "2b3a153739cc",
-  "titre": "TotalEnergies, Adnoc, Oryx… La nouvelle bataille des stations-service africaines",
-  "lien": "https://www.jeuneafrique.com/1867827/economie-entreprises/totalenergies-adnoc-oryx-la-nouvelle-bataille-des-stations-service-africaines/",
-  "source": "Jeune Afrique",
-  "site_source": "https://www.jeuneafrique.com",
-  "date": "2026-12-23T07:55:00+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La cession des stations du suisse Oryx Energies profite à plusieurs indépendants africains, de la Côte d’Ivoire au Rwanda. Dans un marché secoué par les tensions internationales, ces entreprises gagnent du terrain sur les majors."
- },
- {
-  "id": "f6f67542f66b",
-  "titre": "Facilité élargie de crédit : Ce que contient l’accord entre le Sénégal et le FMI",
-  "lien": "https://www.senenews.com/actualites/economie/facilite-elargie-de-credit-ce-que-contient-laccord-entre-le-senegal-et-le-fmi_610355.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-23T07:52:39+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La nouvelle est tombée comme une bouée de sauvetage après plusieurs mois de tractations. Le conseil d'administration du Fonds monétaire international (Fmi) a approuvé, en faveur du Sénégal, un accord de 36 mois au titre de la Facilité élargie de crédit (Fec), d'un montant équivalent à environ 2…",
-  "categories": [
-   "Economie",
-   "Sénégal - Actualités",
-   "fmi"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/fmi-1-1200x630.jpg"
- },
- {
-  "id": "edf2dd91ecd8",
-  "titre": "Diama : un Brunch agricole à Pont Gendarme pour l'entrepreneuriat des jeunes",
-  "lien": "http://www.ndarinfo.com/Diama-un-Brunch-agricole-a-Pont-Gendarme-pour-l-entrepreneuriat-des-jeunes_a47640.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-23T07:52:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Des jeunes porteurs de projets et des étudiants ont participé lundi et mardi à Pont Gendarme, dans la commune de Diama, à un Brunc...",
-  "categories": [
-   "Actualité nationale"
-  ]
- },
- {
-  "id": "96a134395983",
-  "titre": "Mbour : Interpol retrouve un SUV loué en Espagne, son détenteur dit l'avoir acheté 55 000 euros",
-  "lien": "http://www.ndarinfo.com/Mbour-Interpol-retrouve-un-SUV-loue-en-Espagne-son-detenteur-dit-l-avoir-achete-55-000-euros_a47643.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-23T07:50:00+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Bureau central national d'Interpol a retrouvé à Mbour un SUV haut de gamme loué à Malaga, en Espagne, dont le châssis aurait ét...",
-  "categories": [
-   "Faits divers"
-  ]
- },
- {
-  "id": "f167a471e6fc",
-  "titre": "MMA : le fils d’un ancien lutteur face à un Anglais de 1m91",
-  "lien": "https://www.seneweb.com/fr/news/Sport/mma-le-fils-dun-ancien-lutteur-face-a-un-anglais-de-1m91_n_999007206.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-23T07:49:49+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Mouhamed Guèye, alias Black Tiger, disputera son quatrième combat professionnel en MMA le 8 janvier prochain, au Zénith de Paris, face à l’Anglais Danny Hartwell.",
-  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2b7d1d4f43e_4n0tTWWYit.jpg"
- },
- {
-  "id": "cf202f0f2b15",
-  "titre": "Le FMI prévoit un ralentissement de la croissance sénégalaise à 3,5 % en 2026 puis à 2,7 % en 2027",
-  "lien": "https://www.dakaractu.com/Le-FMI-prevoit-un-ralentissement-de-la-croissance-senegalaise-a-35-en-2026-puis-a-27-en-2027_a279562.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T07:46:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après une croissance de 6,5 % en 2025, le Sénégal devrait connaître deux années de ralentissement, selon les projections du Fonds monétaire international. L’économie hors pétrole et gaz suivrait pourtant le chemin inverse, avec une reprise progressive de l’industrie et des services. Au premier…",
-  "categories": [
-   "Télévision"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99143187-69399107.jpg?v=1798012020"
- },
- {
-  "id": "df3a63018d86",
-  "titre": "Son ex-chauffeur dénonce un licenciement politique : l'administratrice du Fongip saisit la justice",
-  "lien": "http://www.ndarinfo.com/Son-ex-chauffeur-denonce-un-licenciement-politique-l-administratrice-du-Fongip-saisit-la-justice_a47642.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-23T07:46:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'administratrice du Fongip, Ndèye Fatou Mbodji, a porté plainte pour diffamation et diffusion de fausses nouvelles contre son ancie...",
-  "categories": [
-   "Infos Flash"
-  ]
- },
- {
-  "id": "c5f3694e64d1",
-  "titre": "FSF : un excédent financier de 7,57 milliards de FCFA sur les campagnes de la CAN 2025 et du Mondial 2026",
-  "lien": "https://lesoleil.sn/actualites/sports/fsf-un-excedent-financier-de-757-milliards-de-fcfa-sur-les-campagnes-de-la-can-2025-et-du-mondial-2026/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-23T07:45:47+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Fédération sénégalaise de football (FSF) affiche un excédent financier cumulé de 7,57 milliards de francs CFA sur les campagnes de la Coupe d’Afrique des nations (CAN) 2025 et de la Coupe du monde 2026. Dans un communiqué publié mardi 23 décembre, à l’issue de la réunion de son Comité exécutif,…",
-  "categories": [
-   "Sports"
-  ]
- },
- {
-  "id": "224978e67c77",
-  "titre": "Revue de la presse SenePlus du mercredi 23 décembre 2026",
-  "lien": "https://www.seneplus.com/article/revue-de-la-presse-seneplus-du-mercredi-23-decembre-2026",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-23T07:45:06+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Revue de la presse SenePlus du mercredi 23 décembre 2026 Daouda Toumbou Wed, 12/23/2026 - 07:45"
- },
- {
-  "id": "657e92738a9f",
-  "titre": "Dieuppeul : Hamidou Diallo arrêté après des appels attribués à des djinns et la vente d’une voiture",
-  "lien": "https://senego.com/dieuppeul-hamidou-diallo-arrete-apres-des-appels-attribues-a-des-djinns-et-la-vente-dune-voiture_2037778.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-23T07:44:06+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À Dieuppeul, Hamidou Diallo a été interpellé après la plainte d’un chauffeur de 76 ans, qui affirme avoir vendu sa voiture sous l’influence d’appels attribués à des djinns.",
-  "categories": [
-   "Dakar",
-   "Faits Divers",
-   "Justice",
-   "Sénégal",
-   "Chanvre indien"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmp4istbe5t.jpg?r=1"
- },
- {
-  "id": "8c1acbec43a5",
-  "titre": "Le Sénégal prépare un tarif social de l’électricité et veut renégocier des contrats de la Senelec",
-  "lien": "https://www.dakaractu.com/Le-Senegal-prepare-un-tarif-social-de-l-electricite-et-veut-renegocier-des-contrats-de-la-Senelec_a279561.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T07:44:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Sénégal veut instaurer un tarif social pour les ménages les plus vulnérables et revoir certains contrats d’achat d’électricité de la Senelec. Les autorités exposent ces deux engagements dans le mémorandum transmis au Fonds monétaire international. L’annexe technique du rapport donne un ordre de…",
-  "categories": [
-   "Télévision"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99143181-69399061.jpg?v=1798011944"
- },
- {
-  "id": "6eb262450465",
-  "titre": "Un décret attendu fin décembre pour ajuster chaque mois les prix du super et du gasoil au Sénégal",
-  "lien": "https://www.dakaractu.com/Un-decret-attendu-fin-decembre-pour-ajuster-chaque-mois-les-prix-du-super-et-du-gasoil-au-Senegal_a279560.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T07:43:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le gouvernement sénégalais prévoit de revoir tous les mois les prix du super et du gasoil. Dans le programme conclu avec le FMI, il s’engage à adopter d’ici à fin décembre 2026 un décret précisant le mécanisme de réduction progressive des subventions. Après le relèvement des prix à la pompe du 15…",
-  "categories": [
-   "Actu"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99143142-69399050.jpg?v=1798011840"
- },
- {
-  "id": "fe77b0402011",
-  "titre": "Paris en ligne et mobile money pèsent sur les prévisions de recettes du plan de redressement",
-  "lien": "https://www.dakaractu.com/Paris-en-ligne-et-mobile-money-pesent-sur-les-previsions-de-recettes-du-plan-de-redressement_a279559.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T07:42:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le rendement attendu du Plan de redressement économique et social pour 2027 a été ramené de 303,4 à 170,9 milliards de FCFA. Dans son rapport sur le Sénégal, le FMI explique cette révision notamment par les difficultés de taxation des jeux en ligne et la modification du prélèvement sur le mobile…",
-  "categories": [
-   "Télévision"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99143140-69399013.jpg?v=1798011876"
- },
- {
-  "id": "796afd5cc53b",
-  "titre": "Les remboursements du Sénégal au FMI pourraient culminer à 470,8 millions de dollars en 2035",
-  "lien": "https://www.dakaractu.com/Les-remboursements-du-Senegal-au-FMI-pourraient-culminer-a-4708-millions-de-dollars-en-2035_a279558.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T07:41:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le calendrier prévisionnel du Fonds monétaire international situe en 2035 le pic des paiements du Sénégal à l’institution. Cette année-là, les remboursements et intérêts pourraient atteindre 470,8 millions de dollars, l’équivalent de 2,5 % des exportations de biens et de services. Les calculs…",
-  "categories": [
-   "Texto"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99143138-69399010.jpg?v=1798012110"
- },
- {
-  "id": "a8d285eaaa0c",
-  "titre": "Chine, France, Banque mondiale… À qui le Sénégal doit-il ses 49,6 milliards de dollars ?",
-  "lien": "https://www.dakaractu.com/Chine-France-Banque-mondiale-A-qui-le-Senegal-doit-il-ses-496-milliards-de-dollars_a279557.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T07:40:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À la fin de 2025, le secteur public sénégalais devait 49,61 milliards de dollars à ses créanciers intérieurs et extérieurs, selon l’inventaire publié dans le rapport du FMI. L’administration centrale concentrait 46,373 milliards de dollars de cet encours et les entreprises publiques 3,237…",
-  "categories": [
-   "Texto"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99143136-69399004.jpg?v=1798012099"
- },
- {
-  "id": "a297f4d15cfa",
-  "titre": "Le Sénégal défend une stratégie souveraine de traitement de la dette",
-  "lien": "http://fr.africanews.com/2026/12/23/le-senegal-defend-une-strategie-souveraine-de-traitement-de-la-dette/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-23T07:39:30+00:00",
-  "rubrique": "Économie",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au lendemain de l’approbation par le FMI d’un programme de financement de 2,1 milliards de dollars, le ministre des Finances Cheikh Diba a rejeté mardi 22 décembre à Dakar toute idée de mise sous tutelle, défendant un plan de restructuration conçu et piloté par les autorités sénégalaises."
- },
- {
-  "id": "39c8a0d26808",
-  "titre": "La presse dans une démocratie en marche (Par Wagane Faye)",
-  "lien": "https://kewoulo.info/la-presse-dans-une-democratie-en-marche-par-wagane-faye/",
-  "source": "Kewoulo",
-  "site_source": "https://www.kewoulo.info",
-  "date": "2026-12-23T07:39:27+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La presse dans une démocratie en marche (Par Wagane Faye)",
-  "categories": [
-   "A LA UNE",
-   "Enquête",
-   "Faits divers & Insolites",
-   "Société",
-   "démocratie"
-  ]
- },
- {
-  "id": "5b7038158dbe",
-  "titre": "Le Sénégal accepte un plafond de 644 millions de dollars sur une partie de ses nouveaux emprunts extérieurs en 2027",
-  "lien": "https://www.dakaractu.com/Le-Senegal-accepte-un-plafond-de-644-millions-de-dollars-sur-une-partie-de-ses-nouveaux-emprunts-exterieurs-en-2027_a279554.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T07:37:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le programme conclu avec le FMI encadre les nouveaux emprunts extérieurs de l’État et des entreprises publiques. Pour 2027, le tableau des critères retient une limite de 644 millions de dollars en valeur actualisée, avec plusieurs exceptions. Le plafond porte sur les financements nouvellement…",
-  "categories": [
-   "Texto"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99143128-69398944.jpg?v=1798012183"
- },
- {
-  "id": "125e21cd4f6c",
-  "titre": "Le FMI et la Banque mondiale jugent la dette sénégalaise insoutenable sans accord avec les créanciers",
-  "lien": "https://www.dakaractu.com/Le-FMI-et-la-Banque-mondiale-jugent-la-dette-senegalaise-insoutenable-sans-accord-avec-les-creanciers_a279556.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T07:37:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Même si Dakar tient ses engagements de réduction du déficit, le Sénégal ne pourra pas rétablir durablement sa capacité de remboursement sans un allégement de ses échéances. C’est le diagnostic de l’analyse conjointe du FMI et de la Banque mondiale, que les autorités sénégalaises disent partager.…",
-  "categories": [
-   "Télévision"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99143132-69398950.jpg?v=1798011519"
- },
- {
-  "id": "559d422d6c7c",
-  "titre": "GPS neutralisé, ré-immatriculation provisoire en France : comment des voitures louées en Espagne se retrouvent au Sénégal",
-  "lien": "https://www.seneweb.com/fr/news/Societe/gps-neutralise-re-immatriculation-provisoire-en-france-comment-des-voitures-louees-en-espagne-se-retrouvent-au-senegal_n_999007205.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-23T07:35:09+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un véhicule loué en Espagne a été retrouvé au Sénégal. Selon le mode opératoire décrit par Libération, celui-ci consiste à « prendre en location » le véhicule en Espagne, avant de le conduire en Franc…",
-  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2b79ad760a6_mm6TSD5tkG.jpg"
- },
- {
-  "id": "2b8539698a47",
-  "titre": "Sur le marché de l’UEMOA, le Sénégal emprunte à un an environ quatre points plus cher que la Côte d’Ivoire",
-  "lien": "https://www.dakaractu.com/Sur-le-marche-de-l-UEMOA-le-Senegal-emprunte-a-un-an-environ-quatre-points-plus-cher-que-la-Cote-d-Ivoire_a279552.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T07:34:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Début décembre 2026, l’écart de rendement entre les bons à un an du Sénégal et ceux de la Côte d’Ivoire atteignait 400 points de base, soit quatre points de pourcentage. Sur trois ans, l’écart avait doublé pour approcher les deux points, selon l’analyse du FMI et de la Banque mondiale. Le Trésor…",
-  "categories": [
-   "Actu"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99143024-69398928.jpg?v=1798012129"
- },
- {
-  "id": "e899a487f41a",
-  "titre": "En 2028, les échéances de la dette sénégalaise pourraient dépasser les recettes de l’État de 1 257 milliards de FCFA",
-  "lien": "https://www.dakaractu.com/En-2028-les-echeances-de-la-dette-senegalaise-pourraient-depasser-les-recettes-de-l-Etat-de-1-257-milliards-de-FCFA_a279553.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T07:34:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Sénégal devrait faire face à 6 933 milliards de FCFA de remboursements et d’intérêts en 2028, pour 5 676 milliards de recettes hors dons. Ces projections du FMI, établies avant tout accord d’allégement, illustrent l’ampleur des emprunts que le Trésor devra renouveler. Le service de la dette de…",
-  "categories": [
-   "Texto"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99143027-69398935.jpg?v=1798011348"
- },
- {
-  "id": "6249f83a6727",
-  "titre": "Le FMI craint que les tensions entre l’exécutif et la majorité de Pastef ne retardent les réformes",
-  "lien": "https://www.dakaractu.com/Le-FMI-craint-que-les-tensions-entre-l-executif-et-la-majorite-de-Pastef-ne-retardent-les-reformes_a279551.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T07:34:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Fonds monétaire international estime que les tensions entre le pouvoir exécutif et la majorité parlementaire de Pastef pourraient retarder le vote de plusieurs réformes. Dans une note du 18 décembre, ses services confirment toutefois que le budget 2027 adopté par décret respecte les paramètres…",
-  "categories": [
-   "Actu"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99143021-69398922.jpg?v=1798011324"
- },
- {
-  "id": "70ed2487218f",
-  "titre": "Grand-Yoff : un locataire saisit la police après l’effondrement d’un plafond",
-  "lien": "https://senego.com/grand-yoff-un-locataire-saisit-la-police-apres-leffondrement-dun-plafond_2037775.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-23T07:31:32+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après l’effondrement d’une dalle dans sa chambre aux Hlm Grand-Yoff, un locataire s’est présenté au commissariat. Deux de ses fils ont été légèrement blessés.",
-  "categories": [
-   "Dakar",
-   "Faits Divers",
-   "Sénégal",
-   "Société",
-   "Commissariat"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmpe128k95b.jpg?r=1"
- },
- {
-  "id": "8324125ce274",
-  "titre": "À Dakar, quatre artistes comoriens ont exposé « Les gestes qui demeurent »",
-  "lien": "https://senego.com/a-dakar-quatre-artistes-comoriens-ont-expose-les-gestes-qui-demeurent_2037773.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-23T07:31:27+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À la Librairie Plumes du Monde, quatre artistes comoriens ont présenté « Les gestes qui demeurent », une exposition consacrée aux patrimoines et à l’identité de l’archipel.",
-  "categories": [
-   "Afrique",
-   "Culture",
-   "Dakar",
-   "Comores",
-   "Dak’Art 2026"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmpdqox1bmb.jpg?r=1"
- },
- {
-  "id": "1c5e90760ac9",
-  "titre": "Un nouvel effondrement à Grand-Yoff après le drame des 8 morts du quartier Arafat",
-  "lien": "https://www.senenews.com/actualites/un-nouvel-effondrement-a-grand-yoff-apres-le-drame-des-8-morts-du-quartier-arafat_610353.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-23T07:28:27+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Alors que l'effondrement récent d'un immeuble a fait huit morts à Arafat, un nouveau drame a failli se produire. Le 20 décembre, à 19 heures, A. Camara s'est présenté spontanément au commissariat de Grand-Yoff, accompagné d'une partie des membres de sa famille. Il a déclaré que le même jour, aux…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "effondrement"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/08/cote-d-ivoire-l-effondrement-partiel-d-un-immeuble-r4-a-angre-fait-5-victim_gw5w6lkz7oi-1200x630.jpg"
- },
- {
-  "id": "3067d5f9d36c",
-  "titre": "Argentine : lourdes peines prononcées dans le cadre de la mort de Diego Maradona",
-  "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261223-argentine-lourdes-peines-prononc%C3%A9es-cadre-mort-diego-maradona",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-23T07:26:53+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Six professionnels de santé ont été condamnés à de la prison pour leur rôle dans la mort de Diego Maradona. Ses proches avaient fait état d'un équipement médical insuffisant et de mauvaises conditions d'hygiène.",
-  "categories": [
-   "Sports"
-  ],
-  "image": "https://s.france24.com/media/display/7558f6b6-fe6f-11f1-9f02-216aed18483f/w:1024/p:16x9/maradona-1.jpg"
- },
- {
-  "id": "e84eec00b60c",
-  "titre": "En Serbie, les étudiants choisissent le pro-européen Dejan Soskic comme premier ministre sur fond de soupçon de sabotage russe",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/23/en-serbie-les-etudiants-choisissent-le-pro-europeen-dejan-soskic-comme-premier-ministre-sur-fond-de-soupcons-de-sabotage-russe_6824847_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-23T07:26:35+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Vainqueur des législatives d’octobre, le mouvement étudiant a confié les rênes de l’exécutif au technocrate Dejan Soskic. Une nomination stratégique au moment où le pays, en pleine transition politique, enquête sur la catastrophe de l’usine d’armement de Baric, attribuée par le renseignement…",
-  "image": "https://img.lemde.fr/2026/10/28/351/0/6000/3000/644/322/60/0/91bcbfe_ftp-1-nlbbf594sfat-2026-10-28t084008z-1375652488-rc2kaoaeer2g-rtrmadp-3-serbia-election-candidates.JPG"
- },
- {
-  "id": "118b175bc9c4",
-  "titre": "Exposition « Les gestes qui demeurent » : Les empreintes comoriennes qui font identité",
-  "lien": "https://lesoleil.sn/actualites/arts-et-culture/exposition-les-gestes-qui-demeurent-les-empreintes-comoriennes-qui-font-identite/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-23T07:25:08+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "C’est à la Librairie Plumes du Monde, épicentre des mots et humanités de l’universel à Dakar, que les îles Comores ont hissé leur pavillon durant la 16e Biennale de l’Art africain contemporain, avec l’exposition collective « Les gestes qui demeurent » (du 11 au 19 décembre). À l’initiative de…",
-  "categories": [
-   "Arts et culture"
-  ]
- },
- {
-  "id": "f39ab6ac9db9",
-  "titre": "Ousmane Sonko s’en prend violemment au président Bassirou Diomaye Faye",
-  "lien": "https://www.senenews.com/actualites/ousmane-sonko-sen-prend-violemment-au-president-bassirou-diomaye-faye_610350.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-23T07:19:04+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Alors que le FMI a conclu un nouvel accord avec le Sénégal, le président de l'Assemblée nationale réclame la transparence et met en cause la responsabilité de l'institution financière internationale. Sans tarder ni crier gare. Au lendemain de l'approbation du programme entre le Sénégal et le FMI,…",
-  "categories": [
-   "Politique",
-   "Sénégal - Actualités",
-   "Ousmane Sonko"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/9a3beb47-2f1a-4e72-8f65-9428fec36c1c-1200x630.jpg"
  }
 ]
