@@ -1,5 +1,521 @@
 [
  {
+  "id": "f4ff6182d704",
+  "titre": "Zones militaires 5 et 6 : le CEMGA aux côtés des troupes à l’approche des fêtes",
+  "lien": "https://www.dakaractu.com/Zones-militaires-5-et-6-le-CEMGA-aux-cotes-des-troupes-a-l-approche-des-fetes_a279609.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-23T22:06:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l’approche de Noël et des fêtes de fin d’année, le vice-amiral d’escadre Oumar Wade, chef d’état-major général des Armées, a rendu visite aux militaires dans les zones militaires n° 5 et 6. La tournée a également été marquée par des actions sociales en faveur des populations. Selon la Direction…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99157118-69422034.jpg?v=1798059989"
+ },
+ {
+  "id": "4c9742369ccf",
+  "titre": "L'OFNAC s'autosaisit de deux dossiers, dont les déclarations d'Ousmane Sonko",
+  "lien": "http://www.ndarinfo.com/L-OFNAC-s-autosaisit-de-deux-dossiers-dont-les-declarations-d-Ousmane-Sonko_a47653.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-23T22:05:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Office national de lutte contre la corruption s'est autosaisi de deux dossiers, l'un sur l'offre d'argent qu'Ousmane Sonko di...",
+  "categories": [
+   "Actualité nationale"
+  ]
+ },
+ {
+  "id": "37b2f428eb15",
+  "titre": "Kolda : Un tapissier de 50 ans meurt après une chute dans un puits",
+  "lien": "https://www.seneweb.com/fr/news/Faits-Divers/kolda-un-tapissier-de-50-ans-meurt-apres-une-chute-dans-un-puits_n_999007294.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-23T22:02:42+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ce 23 décembre 2026 vers 10 h, le commissariat central de Kolda a été avisé de la chute accidentelle d'une personne dans un puits creusé à l'intérieur d'un magasin aménagé au rez-de-chaussée d'un bâti…",
+  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2c45096ce01_ebCw4TrljZ.jpg"
+ },
+ {
+  "id": "62b7586ee56a",
+  "titre": "FIDAK : la délégation de Fatick tombe à 15 exposants, contre 20 auparavant",
+  "lien": "https://senego.com/fidak-la-delegation-de-fatick-tombe-a-15-exposants-contre-20-auparavant_2038040.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T22:00:37+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À la Foire internationale de Dakar, la délégation de Fatick compte 15 exposants, contre 20 lors de l’édition précédente. Les vendeuses évoquent aussi une faible affluence.",
+  "categories": [
+   "Commerce",
+   "Économie",
+   "Fatick",
+   "Sénégal",
+   "exposants"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpxvng5shn.webp?r=1"
+ },
+ {
+  "id": "646119b6da07",
+  "titre": "Éthiopie : à Arba Minch, les hommes et les babouins peinent à cohabiter",
+  "lien": "http://fr.africanews.com/2026/12/23/ethiopie-a-arba-minch-les-hommes-et-les-babouins-peinent-a-cohabiter/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-23T21:58:49+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les conflits entre l’homme et la faune sont globalement en hausse dans toute l’Afrique."
+ },
+ {
+  "id": "e31142bc455b",
+  "titre": "Afrique du Sud: une fusillade près de Johannesburg fait neuf morts sur fond d'orpaillage illégal",
+  "lien": "https://www.rfi.fr/fr/afrique/20261223-afrique-du-sud-une-fusillade-pr%C3%A8s-de-johannesburg-fait-neuf-morts-sur-fond-d-orpaillage-ill%C3%A9gal",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-23T21:58:18+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Afrique du Sud, neuf personnes ont été retrouvées mortes mercredi 23 décembre 2026, matin, tuées par balle, à l’ouest de Johannesburg, dans une ancienne région minière confrontée à l’orpaillage illégal. Les autorités suspectent les individus d'être des mineurs illégaux, abattus par un groupe…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/36cdc8c8-ff0e-11f1-b90d-93f4f5b28d02/w:1024/p:16x9/AFP-20261223-E3AP8JA-v1-HighRes-SafricaUnrest.jpg"
+ },
+ {
+  "id": "60c3ea4facc5",
+  "titre": "Message de Noël : Mgr André Gueye appelle à l’espérance, à la solidarité et à l’apaisement",
+  "lien": "https://emedia.sn/message-de-noel-mgr-andre-gueye-appelle-a-lesperance-a-la-solidarite-et-a-lapaisement/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-23T21:58:04+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À la veille de la fête de Noël, Mgr André Gueye a délivré un message de paix, de solidarité et d’espérance à l’endroit des Sénégalais. En communion avec les évêques du Sénégal, le prélat a invité les populations à cultiver l’espoir malgré les difficultés économiques et sociales auxquelles elles…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "message de Noël",
+   "Monseigneur André Gueye"
+  ]
+ },
+ {
+  "id": "fa17e8f562f8",
+  "titre": "Révélation de Sonko sur une corruption présumée : Cheikhou Oumar Sy et Théodore Monteil demandent une enquête de l’OFNAC",
+  "lien": "https://www.dakaractu.com/Revelation-de-Sonko-sur-une-corruption-presumee-Cheikhou-Oumar-Sy-et-Theodore-Monteil-demandent-une-enquete-de-l-OFNAC_a279608.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-23T21:55:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les révélations d’Ousmane Sonko prennent un tour institutionnel. Les anciens députés Cheikhou Oumar Sy et Théodore Chérif Monteil ont saisi, ce mercredi, l’Office national de lutte contre la corruption (OFNAC) pour demander l’ouverture d’une enquête. En cause : les déclarations faites la veille par…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99157075-69421986.jpg?v=1798059298"
+ },
+ {
+  "id": "82ab0dfedcb1",
+  "titre": "Vol de câbles à Thiès : le procureur requiert cinq ans, dont deux ferme",
+  "lien": "https://senego.com/vol-de-cables-a-thies-le-procureur-requiert-cinq-ans-dont-deux-ferme_2038038.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T21:53:53+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Thiès, deux hommes jugés pour le vol de câbles et de tubes en cuivre sont visés par des réquisitions de cinq ans de prison, dont deux ferme, et d’une amende.",
+  "categories": [
+   "Faits Divers",
+   "Justice",
+   "Sénégal",
+   "chambre froide",
+   "Sao"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpz2qrly7j.jpg?r=1"
+ },
+ {
+  "id": "54e07e4d690a",
+  "titre": "Canada : Guy Marius Sagna salue le rapatriement d’un Sénégalais malade et l’intervention de Cheikh Niang",
+  "lien": "https://xalimasn.com/2026/12/23/canada-guy-marius-sagna-salue-le-rapatriement-dun-senegalais-malade-et-lintervention-de-cheikh-niang/",
+  "source": "Xalima (Diaspora)",
+  "site_source": "https://xalimasn.com/category/diaspora/",
+  "date": "2026-12-23T21:46:59+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": true,
+  "secondaire": false,
+  "extrait": "Un ressortissant sénégalais établi au Canada, confronté à des problèmes de santé et à des difficultés pour regagner son pays, a pu retrouver sa famille au Sénégal grâce à une intervention des autorités diplomatiques sénégalaises, selon Guy Marius Sagna. Dans une publication, le député indique avoir…",
+  "categories": [
+   "Diaspora"
+  ],
+  "image": "https://xalimasn.com/wp-content/uploads/2026/09/cheikh-niang.webp"
+ },
+ {
+  "id": "5b806c76534b",
+  "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
+  "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-23T21:44:19+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les autorités kényanes ont déclaré mercredi la fin de la première épidémie d'Ebola au Kenya, qui a fait deux morts dans ce pays d'Afrique de l'Est, 42 jours après la sortie de l'hôpital du dernier patient recensé.",
+  "categories": [
+   "Journal de l'Afrique"
+  ],
+  "image": "https://s.france24.com/media/display/8aede0a4-ff19-11f1-af05-b345180e84f4/w:1024/p:16x9/capture-2f314f74-1.png"
+ },
+ {
+  "id": "e3b5086d89ea",
+  "titre": "OFNAC : Deux enquêtes ouvertes après des révélations du président de l’Assemblée nationale et des irrégularités relevées par l’ITIE",
+  "lien": "https://www.seneweb.com/fr/news/Justice/ofnac-deux-enquetes-ouvertes-apres-des-revelations-du-president-de-lassemblee-nationale-et-des-irregularites-relevees-par-litie_n_999007293.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-23T21:43:53+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Office national de lutte contre la corruption (OFNAC) a annoncé l’ouverture de deux enquêtes par autosaisine.",
+  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2c4228b5b71_5b4AUDzmYi.jpg"
+ },
+ {
+  "id": "4eb173012280",
+  "titre": "Affaire de corruption présumée : L’Ofnac saisie après les déclarations d’Ousmane Sonko",
+  "lien": "https://www.rewmi.com/affaire-de-corruption-presumee-lofnac-saisie-apres-les-declarations-dousmane-sonko/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-23T21:42:09+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Quelqu’un est venu me trouver à deux reprises à la Primature et m’a proposé 200 millions par mois afin de faire adopter une loi à l’Assemblée nationale. Je le jure devant Dieu ». L’ancien Premier ministre, Ousmane Sonko pensait faire figure de probité en révélant, hier, une tentative présumée de…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "aa92de38afd5",
+  "titre": "L’OFNAC ouvre une enquête après les révélations d’Ousmane Sonko",
+  "lien": "https://www.seneplus.com/article/lofnac-ouvre-une-enquete-apres-les-revelations-dousmane-sonko",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-23T21:40:45+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’OFNAC ouvre une enquête après les révélations d’Ousmane Sonko Alioune Diatta Wed, 12/23/2026 - 21:40"
+ },
+ {
+  "id": "86be213a682a",
+  "titre": "Supercoupe d’Arabie saoudite 2026 : Sadio Mané buteur en finale et élu meilleur joueur",
+  "lien": "https://www.dakaractu.com/Supercoupe-d-Arabie-saoudite-2026-Sadio-Mane-buteur-en-finale-et-elu-meilleur-joueur_a279607.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-23T21:33:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Sadio Mané termine l’année 2026 avec un nouveau trophée. La Fédération sénégalaise de football (FSF) a annoncé que l’international sénégalais avait remporté la Supercoupe d’Arabie saoudite et décroché la distinction de meilleur joueur. Auteur d’un but lors de la finale, Sadio Mané a contribué au…",
+  "categories": [
+   "People & Sports"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99156789-69421506.jpg?v=1798059671"
+ },
+ {
+  "id": "88a8cacb54bf",
+  "titre": "TAWFÉEX place les arriérés des entreprises locales au cœur de ses priorités",
+  "lien": "https://senego.com/tawfeex-place-les-arrieres-des-entreprises-locales-au-coeur-de-ses-priorites_2038034.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T21:30:58+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après les décisions du FMI et de la Banque mondiale, TAWFÉEX met en avant le règlement des arriérés, la protection des ménages vulnérables et la formation des jeunes.",
+  "categories": [
+   "Communiqués",
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "Dette intérieure"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpiyw8jfp1.jpg?r=1"
+ },
+ {
+  "id": "925fa6811420",
+  "titre": "« 200 millions pour laisser passer une loi » : l’OFNAC ouvre une enquête après les révélations de Sonko",
+  "lien": "https://senego.com/200-millions-pour-laisser-passer-une-loi-lofnac-ouvre-une-enquete-apres-les-revelations-de-sonko_2038025.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T21:28:02+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’Office national de lutte contre la corruption (OFNAC) a annoncé l’ouverture d’une enquête après les révélations publiques d’Ousmane Sonko sur une tentative présumée de corruption dont il aurait été la cible lorsqu’il occupait les fonctions de Premier ministre. Dans un communiqué publié ce…",
+  "categories": [
+   "Justice",
+   "Vedette"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp5sfe8qei-1.jpg?r=1"
+ },
+ {
+  "id": "d126c4f7f2f2",
+  "titre": "OFNAC : deux enquêtes ouvertes après des révélations sur une offre d’argent et des anomalies dans le secteur extractif",
+  "lien": "https://lesoleil.sn/societe/ofnac-deux-enquetes-ouvertes-apres-des-revelations-sur-une-offre-dargent-et-des-anomalies-dans-le-secteur-extractif/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-23T21:26:28+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Office national de lutte contre la corruption (OFNAC) a ouvert deux enquêtes après s’être autosaisi de faits rapportés par le président de l’Assemblée nationale et d’écarts relevés dans le dernier rapport de l’Initiative pour la transparence dans les industries extractives (ITIE). Dans un…",
+  "categories": [
+   "Société"
+  ]
+ },
+ {
+  "id": "2bc11c399971",
+  "titre": "Assemblée nationale : la loi sur la base industrielle de défense adoptée à l'unanimité",
+  "lien": "http://www.ndarinfo.com/Assemblee-nationale-la-loi-sur-la-base-industrielle-de-defense-adoptee-a-l-unanimite_a47651.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-23T21:26:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Assemblée nationale a adopté à l'unanimité, mercredi 23 décembre 2026, le projet de loi d'orientation relatif à la Politiqu...",
+  "categories": [
+   "Infos Flash"
+  ]
+ },
+ {
+  "id": "91a53f6bf7cb",
+  "titre": "Guédiawaye : un livreur conduit au parquet pour présumés attouchements sexuels sur deux mineures de 4 et 8 ans",
+  "lien": "https://actusen.sn/guediawaye-un-livreur-conduit-au-parquet-pour-presumes-attouchements-sexuels-sur-deux-mineures-de-4-et-8-ans/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-23T21:25:43+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Sûreté urbaine du Commissariat central de Guédiawaye a procédé à la conduite au parquet d’un individu pour des faits présumés d’attouchements sexuels sur deux filles mineures à Guédiawaye. Le 8 décembre 2026, rappelle la police, une dame domiciliée à la Cité Fadia a déposé plainte pour…",
+  "categories": [
+   "A LA UNE",
+   "Actualité",
+   "News"
+  ]
+ },
+ {
+  "id": "f9848e0ff43f",
+  "titre": "L’OFNAC s’autosaisit finalement, les déclarations d’Ousmane Sonko sous enquête",
+  "lien": "https://www.senenews.com/actualites/lofnac-sautosaisit-finalement-les-declarations-dousmane-sonko-sous-enquete_610433.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-23T21:17:32+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Office national de lutte contre la corruption (Ofnac) passe à l'action. Dans un communiqué daté de ce 23 décembre 2026 et signé par son président, Moustapha Ka, l'institution annonce s'être autosaisie de deux dossiers, sur le fondement des articles 13 (point 8) et 31 de la loi n° 2025-12 du 3…",
+  "categories": [
+   "A-La-Une",
+   "Politique",
+   "Sénégal - Actualités",
+   "Ofnac"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/11/sonko10-1200x630.jpg"
+ },
+ {
+  "id": "2b71df55d857",
+  "titre": "Fiscalité 2027 au Sénégal : 77,2 milliards attendus, le pouvoir d’achat en jeu",
+  "lien": "https://senego.com/fiscalite-2027-au-senegal-772-milliards-attendus-le-pouvoir-dachat-en-jeu_2038024.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T21:16:53+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le programme économique avec le FMI prévoit 77,2 milliards de francs CFA de recettes fiscales supplémentaires en 2027. Téléphones et immobilier sont notamment concernés.",
+  "categories": [
+   "Économie",
+   "Politique",
+   "Sénégal",
+   "Fiscalité",
+   "Immobilier"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpwgdbfacs.jpg?r=1"
+ },
+ {
+  "id": "104abb11a94e",
+  "titre": "Après les propos de Sonko sur 200 millions, Niang interroge la saisine du procureur",
+  "lien": "https://senego.com/apres-les-propos-de-sonko-sur-200-millions-niang-interroge-la-saisine-du-procureur_2038022.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T21:16:46+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Moussa Niang, responsable de Geum Sa Bopp, soulève des questions sur l’allégation de corruption visant Ousmane Sonko et demande si le procureur a été saisi, comme l’imposerait l’article 32.",
+  "categories": [
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "Corruption",
+   "geum sa bopp"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpsilazeck.jpg?r=1"
+ },
+ {
+  "id": "601b96180168",
+  "titre": "Économie : les dix personnalités qui ont marqué l’année 2026",
+  "lien": "https://lesoleil.sn/actualites/economie/economie-les-dix-personnalites-qui-ont-marque-lannee-2026/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-23T21:15:18+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Chers internautes, Ce palmarès est un choix pleinement assumé par la rédaction du Soleil Digital. Dans la catégorie Économie, nous avons retenu dix personnalités qui, à nos yeux, ont particulièrement marqué l’année 2026. Ce classement est, bien entendu, subjectif. Certains partageront nos choix,…",
+  "categories": [
+   "Économie"
+  ],
+  "image": "https://lesoleil.sn/wp-content/uploads/2026/08/CHEIKH-DIBA-900x631.jpg.webp"
+ },
+ {
+  "id": "852180121a6e",
+  "titre": "Sénégal : la BAD approuve un financement de 300 millions d’euros pour l’énergie et l’agriculture",
+  "lien": "https://actusen.sn/senegal-la-bad-approuve-un-financement-de-300-millions-deuros-pour-lenergie-et-lagriculture/",
+  "source": "Actusen",
+  "site_source": "https://actusen.sn",
+  "date": "2026-12-23T21:10:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Groupe de la Banque africaine de développement (BAD) a approuvé, le 22 décembre 2026, un prêt de 300 millions d’euros en faveur du Sénégal pour soutenir les secteurs de l’énergie et de l’agriculture. Ce financement vise notamment à atténuer les effets des tensions sur les marchés internationaux…",
+  "categories": [
+   "Economie",
+   "News",
+   "UNE"
+  ]
+ },
+ {
+  "id": "725b2dd0aecc",
+  "titre": "À Bambilor, l’Amicale des gendarmes invoque le TF 20645/R dans sa réponse aux arbitres",
+  "lien": "https://senego.com/a-bambilor-lamicale-des-gendarmes-invoque-le-tf-20645-r-dans-sa-reponse-aux-arbitres_2038020.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T21:09:45+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’Amicale de la 28e Promotion de la Gendarmerie rejette les accusations d’occupation irrégulière à Gorom 2 et affirme détenir des documents fonciers.",
+  "categories": [
+   "Justice",
+   "Sénégal",
+   "Société",
+   "arbitres de football",
+   "Bambilor"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp3_ez77jg.jpg?r=1"
+ },
+ {
+  "id": "7642007529e4",
+  "titre": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-23T21:09:35+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Catherine Pollard a été nommée mercredi par l'Assemblée générale de l'ONU au poste de secrétaire générale par intérim, confirmant ainsi le choix du Conseil de sécurité, qui n'est pas parvenu à désigner de nouveau secrétaire général permanent. La diplomate guyanienne succédera du 1er janvier au 28…",
+  "categories": [
+   "Amériques"
+  ],
+  "image": "https://s.france24.com/media/display/a366445c-ff12-11f1-b883-93f4f5b28d02/w:1024/p:16x9/AFP-20261223-E3BY8GV-v1-MidRes-UnDiplomacyInterimSecretaryGeneral.jpg"
+ },
+ {
+  "id": "56f1a0460cdc",
+  "titre": "Tentative présumée de corruption : l’Ofnac s’autosaisit des révélations du président de l’Assemblée nationale",
+  "lien": "https://emedia.sn/tentative-presumee-de-corruption-lofnac-sautosaisit-des-revelations-du-president-de-lassemblee-nationale/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-23T21:08:49+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’affaire des révélations d’Ousmane Sonko sur une offre d’argent qu’il aurait reçue lorsqu’il était Premier ministre prend une nouvelle tournure. L’Office national de lutte contre la corruption (Ofnac) a annoncé, ce mercredi 23 décembre 2026, l’ouverture d’une enquête par autosaisine à la suite des…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Ofnac",
+   "Ousmane Sonko"
+  ]
+ },
+ {
+  "id": "38070186d080",
+  "titre": "Présumés attouchements sexuels sur deux mineures de 4 et 8 ans : un individu conduit au parquet par la Sûreté urbaine de Guédiawaye",
+  "lien": "https://senego.com/presumes-attouchements-sexuels-sur-deux-mineures-de-4-et-8-ans-un-individu-conduit-au-parquet-par-la-surete-urbaine-de-guediawaye_2038013.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T21:06:42+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La Sûreté urbaine du Commissariat central de Guédiawaye a procédé à la conduite au parquet d’un individu pour des faits présumés d’attouchements sexuels sur deux filles mineures à Guédiawaye. Selon la police, le 8 décembre 2026, une dame domiciliée à la Cité Fadia a déposé plainte pour…",
+  "categories": [
+   "Actualités",
+   "Justice",
+   "Police",
+   "Attouchements",
+   "guédiawaye"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/942334066_1223973930571971_3732345613853401115_n.jpg?r=1"
+ },
+ {
   "id": "b9472665899d",
   "titre": "Litige foncier à Bambilor : l'Amicale de la 28e promotion de la Gendarmerie nationale exerce son droit de réponse",
   "lien": "https://www.pressafrik.com/Litige-foncier-a-Bambilor-l-Amicale-de-la-28e-promotion-de-la-Gendarmerie-nationale-exerce-son-droit-de-reponse_a316601.html",
