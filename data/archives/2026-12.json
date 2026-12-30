@@ -1,5 +1,688 @@
 [
  {
+  "id": "8d6abed73f70",
+  "titre": "Santé, éducation, bien-être des tout-petits : Thiès veut faire de la petite enfance une priorité",
+  "lien": "https://www.seneweb.com/fr/news/Education/sante-education-bien-etre-des-tout-petits-thies-veut-faire-de-la-petite-enfance-une-priorite_n_999007232.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-23T12:06:06+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des tout-petits en tee-shirts blancs, accompagnés de leurs parents et enseignants, appelant, à la faveur d'une randonnée pédestre, sur le thème : « La petite enfance notre priorité, mobilisons-nous po…",
+  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2bb936a3cda_AEftWfPw9H.jpg"
+ },
+ {
+  "id": "5a89d9f3995e",
+  "titre": "Ebola : le Kenya déclare la fin de la première épidémie du virus sur son sol",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/23/ebola-le-kenya-declare-la-fin-de-la-premiere-epidemie-du-virus-sur-son-sol_6824870_3210.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-23T12:05:36+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au total, neuf cas ont été confirmés dans le pays, après le retour au pays d’un Kényan qui vivait en RDC, et deux d’entre eux sont morts. Les autorités assurent maintenir une « surveillance renforcée », soulignant que « de nouveaux cas pourraient encore être importés ».",
+  "image": "https://img.lemde.fr/2026/12/23/0/0/5500/2750/644/322/60/0/0845ead_ftp-1-d7eamzhyxqoy-2026-12-23t091417z-253141562-rc2jdpal3bdt-rtrmadp-3-health-ebola-kenya.JPG"
+ },
+ {
+  "id": "a2f38418fd8e",
+  "titre": "Sénégal : l'accord avec le FMI salué par le président Faye, critiqué par l'opposant Sonko",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-salu%C3%A9-par-le-pr%C3%A9sident-faye-critiqu%C3%A9-par-l-opposant-sonko",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2026-12-23T12:05:26+00:00",
+  "rubrique": "Politique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le chef de l'État sénégalais Bassirou Diomaye Faye a salué mardi 22 décembre l'approbation finale la veille par le Fonds monétaire international (FMI) d'une aide de 2 milliards de dollars à son pays. Une décision vivement critiquée par son ex-allié et chef de la majorité parlementaire, Ousmane…",
+  "image": "https://s.france24.com/media/display/4380251c-fec2-11f1-8a6e-b345180e84f4/w:1024/p:16x9/FR-20261222-214658-214910-CS.jpg"
+ },
+ {
+  "id": "1bfe190ea932",
+  "titre": "Violences basées sur le genre : « Un campus où l’on a peur ne peut pas être un campus où l’on réussit », l’alerte lancée à l’UCAD",
+  "lien": "https://www.dakaractu.com/Violences-basees-sur-le-genre-Un-campus-ou-l-on-a-peur-ne-peut-pas-etre-un-campus-ou-l-on-reussit--l-alerte-lancee-a-l_a279588.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-23T12:04:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l’occasion de la campagne des 16 jours d’activisme contre les violences basées sur le genre, des acteurs de la société civile et du ministère de la Famille ont tiré la sonnette d’alarme sur les violences subies par les étudiantes dans les universités sénégalaises. Harcèlement sexuel, chantage en…",
+  "categories": [
+   "Télévision"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99148804-69408749.jpg?v=1798027623"
+ },
+ {
+  "id": "64d4cf57c800",
+  "titre": "Enlèvements, détentions arbitraires, tortures: une plainte déposée en Belgique cible Félix Tshisekedi et son frère",
+  "lien": "https://www.rfi.fr/fr/afrique/20261223-enl%C3%A8vements-d%C3%A9tentions-arbitraires-tortures-une-plainte-d%C3%A9pos%C3%A9e-en-belgique-cible-f%C3%A9lix-tshisekedi-et-son-fr%C3%A8re",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-23T12:03:22+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une plainte a été déposée en Belgique contre le président de la RDC, Félix Tshisekedi, et son frère, Jacques Tshisekedi. 30 plaignants au total dénoncent des faits de torture, d'enlèvement et de détention arbitraire, qui seraient survenus dans des locaux secrets de la présidence congolaise. Ce…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/db1aff76-f802-11f1-abae-39a63247833c/w:1024/p:16x9/RDC-FELIX-TSHISEKEDI-PRESIDENT.jpg"
+ },
+ {
+  "id": "b23b0ef95572",
+  "titre": "Mbour : 91 kg de chanvre indien saisis, une personne interpellée",
+  "lien": "https://www.dakaractu.com/Mbour-91-kg-de-chanvre-indien-saisis-une-personne-interpellee_a279586.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-23T12:03:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Gendarmerie nationale annonce la saisie de 91 kg de chanvre indien et l’interpellation d’une personne dans le cadre d’une opération menée par la compagnie de Mbour dans la nuit du 20 au 21 décembre 2026. Une enquête est en cours. Dans un communiqué, la Gendarmerie nationale indique que plusieurs…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99148781-69408664.jpg?v=1798027469"
+ },
+ {
+  "id": "d6801b043f31",
+  "titre": "Touba : un incendie dans un magasin de produits divers maîtrisé par les sapeurs-pompiers",
+  "lien": "https://senego.com/touba-un-incendie-dans-un-magasin-de-produits-divers-maitrise-par-les-sapeurs-pompiers_2037869.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T12:02:11+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un incendie s’est déclaré dans la nuit du mardi au mercredi dans un magasin de produits divers situé au rez-de-chaussée d’un immeuble R+3, au quartier 28 de Touba. Le feu a été maîtrisé par les éléments de la 23e compagnie d’incendie et de secours de la ville, a appris l’APS auprès de son…",
+  "categories": [
+   "Actualités",
+   "Drame",
+   "Faits Divers",
+   "incendie",
+   "sapeurs-pompiers"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/images-7.jpg?r=1"
+ },
+ {
+  "id": "38ac358d3e80",
+  "titre": "Justice : désengorgement des prisons, 418 recrutements annoncés et digitalisation, le ministère dresse le bilan de 2026",
+  "lien": "https://www.dakaractu.com/Justice-desengorgement-des-prisons-418-recrutements-annonces-et-digitalisation-le-ministere-dresse-le-bilan-de-2026_a279584.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-23T12:02:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministère de la Justice a présenté, ce mercredi 23 décembre, les principaux chantiers engagés en 2026. Réforme de la détention provisoire, amélioration des conditions carcérales, renforcement des effectifs, digitalisation des procédures et construction d’infrastructures figurent parmi les…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99148756-69408655.jpg?v=1798027521"
+ },
+ {
+  "id": "1e6e99916b80",
+  "titre": "Éditorial l FMI-Sénégal : les clés d’un nouveau départ",
+  "lien": "https://lesoleil.sn/le-decodeur/editorial/editorial-l-fmi-senegal-les-cles-dun-nouveau-depart/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-23T12:01:38+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les nuages qui s’étaient amoncelés sur les finances publiques sénégalaises commencent à se dissiper. Après des mois de turbulences, de doutes et de négociations sous haute tension, Dakar retrouve une éclaircie sur le front financier international. Le nouvel accord conclu avec le Fonds monétaire…",
+  "categories": [
+   "Editorial"
+  ]
+ },
+ {
+  "id": "20502e2a2250",
+  "titre": "Justice : Mansour Faye obtient un non-lieu définitif dans l’affaire des fonds Force Covid-19",
+  "lien": "https://www.dakaractu.com/Justice-Mansour-Faye-obtient-un-non-lieu-definitif-dans-l-affaire-des-fonds-Force-Covid-19_a279587.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-23T12:01:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ancien ministre et maire de Saint-Louis, Amadou Mansour Faye, a bénéficié d’une ordonnance de non-lieu rendue le mardi 22 décembre 2026 par la commission d’instruction de la Haute Cour de justice. Ce non-lieu est total et définitif et met un terme aux poursuites engagées contre lui. Pour rappel,…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99148799-69408678.jpg?v=1798027511"
+ },
+ {
+  "id": "733ba8ed940f",
+  "titre": "Touba : les pompiers maîtrisent un incendie dans un magasin du quartier 28",
+  "lien": "https://senego.com/touba-les-pompiers-maitrisent-un-incendie-dans-un-magasin-du-quartier-28_2037872.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T12:00:34+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un feu dans un magasin de produits divers, au rez-de-chaussée d’un bâtiment R+3 du quartier 28 à Touba, a été contenu par les sapeurs-pompiers.",
+  "categories": [
+   "Faits Divers",
+   "Sénégal",
+   "Société",
+   "Incendié",
+   "quartier 28"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp5y66x4l3.avif?r=1"
+ },
+ {
+  "id": "bdafd2663dca",
+  "titre": "Accord avec le FMI : l’AFP appelle à transformer l’avancée financière en progrès économique et social",
+  "lien": "https://www.xibaaru.sn/accord-avec-le-fmi-lafp-appelle-a-transformer-lavancee-financiere-en-progres-economique-et-social/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2026-12-23T12:00:26+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’Alliance nationale des cadres pour le progrès (ANCP), structure affiliée à l’Alliance des forces de progrès (AFP), a réagi favorablement à l’approbation du nouveau programme économique et financier du Sénégal par le…",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2025/04/FB_IMG_1745690167269.jpg"
+ },
+ {
+  "id": "721734c02771",
+  "titre": "Ziguinchor : Plus de 4 milliards de FCFA de crédits reportés, un responsable de Pastef interpelle la municipalité",
+  "lien": "https://www.seneweb.com/fr/news/Politique/ziguinchor-plus-de-4-milliards-de-fcfa-de-credits-reportes-un-responsable-de-pastef-interpelle-la-municipalite_n_999007231.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-23T11:56:08+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le report de plus de 4 milliards de FCFA par la commune de Ziguinchor suscite des interrogations jusque dans les rangs de Pastef.",
+  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2bb6e14afb3_qX0kFe9OnW.jpg"
+ },
+ {
+  "id": "0b10ff2b9aec",
+  "titre": "OMVS : la Guinée prend les commandes de la Conférence des chefs d’État et de gouvernement",
+  "lien": "https://emedia.sn/omvs-la-guinee-prend-les-commandes-de-la-conference-des-chefs-detat-et-de-gouvernement/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-23T11:56:01+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président guinéen, Mamadi Doumbouya, assure désormais la présidence en exercice de la Conférence des chefs d’État et de gouvernement de l’Organisation pour la mise en valeur du fleuve Sénégal (OMVS). Sa désignation est intervenue à l’issue de la 20ᵉ session ordinaire de cette instance, tenue ce…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "OMVS"
+  ]
+ },
+ {
+  "id": "482965e367f0",
+  "titre": "« Nous sommes dans la République, pas dans le nguur » : Sonko tend la main à Diomaye",
+  "lien": "https://senego.com/nous-sommes-dans-la-republique-pas-dans-le-nguur-sonko-tend-la-main-a-diomaye_2037865.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T11:56:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Malgré ces critiques sur l’accord du FMI avec le Sénégal, le président de l’Assemblée nationale, Ousmane Sonko, affirme maintenir sa disponibilité à discuter avec le gouvernement et à rechercher des compromis dans l’intérêt du Sénégal, et non dans une perspective électorale liée à 2029. « « Nous…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Sénégal",
+   "Dialogue",
+   "diomaye"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/sonko-diomaye.jpg?r=1"
+ },
+ {
+  "id": "38267cfaab92",
+  "titre": "Code de la publicité : Bacary Sarr dévoile sa vision pour réformer le secteur",
+  "lien": "https://kewoulo.info/code-de-la-publicite-bacary-sarr-devoile-sa-vision-pour-reformer-le-secteur/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-23T11:54:28+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le projet de loi n° 22/2026 portant Code de la publicité a été rejeté en commission à l’Assemblée nationale. Le ministre de la Communication et des Relations avec…",
+  "categories": [
+   "Featured",
+   "POLITIQUE",
+   "Bacary",
+   "Code",
+   "dévoile"
+  ]
+ },
+ {
+  "id": "713561a89a7d",
+  "titre": "Clint Eastwood, l’hommage du monde du cinéma à l’un des siens",
+  "lien": "https://www.leral.net/Clint-Eastwood-l-hommage-du-monde-du-cinema-a-l-un-des-siens_a414065.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-23T11:50:00+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Acteur, réalisateur, producteur : à Hollywood, Clint Eastwood aura porté toutes les casquettes. Il laisse des scènes de film...",
+  "categories": [
+   "International"
+  ]
+ },
+ {
+  "id": "c1566fc3a45c",
+  "titre": "Kenya: hommage rendu aux militants des droits humains victimes de répression sur le continent africain",
+  "lien": "https://www.rfi.fr/fr/afrique/20261223-kenya-hommage-rendu-aux-militants-des-droits-humains-victimes-de-r%C3%A9pression-sur-le-continent-africain",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-23T11:48:58+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que les fêtes de fin d’année sont pour beaucoup synonymes de réunions de famille, au Kenya, plusieurs militants des droits humains tiennent à le rappeler : ils seront nombreux sur le continent à être loin de leurs proches, car placés en détention arbitraire, portés disparus ou contraints à…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/49e507c6-a542-11f1-a0bb-005056bf30b7/w:1024/p:16x9/2026-08-28T100803Z-80180031-RC2K7NAM9VG6-RTRMADP-3-KENYA-PROTEST.jpg"
+ },
+ {
+  "id": "e0cfc2f69916",
+  "titre": "Mouhamadou Moustapha Seck mise sur les cités religieuses et cinq foyers pilotes",
+  "lien": "https://senego.com/mouhamadou-moustapha-seck-mise-sur-les-cites-religieuses-et-cinq-foyers-pilotes_2037867.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T11:47:57+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Mouhamadou Moustapha Seck voit dans le tourisme religieux un levier à développer au Sénégal. Le programme prévoit cinq foyers pilotes et des financements sur trois ans.",
+  "categories": [
+   "Économie",
+   "Religion",
+   "Sénégal",
+   "FMI",
+   "Mouhamadou Moustapha Seck"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpj7b607a2.jpg?r=1"
+ },
+ {
+  "id": "671826b0a8de",
+  "titre": "Diplomatie :Le Président de la République Diomaye Faye à Abidjan pour une visite de travail",
+  "lien": "https://www.seneweb.com/fr/news/Diplomatie/diplomatie-le-president-de-la-republique-diomaye-faye-a-abidjan-pour-une-visite-de-travail_n_999007230.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-23T11:40:53+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Chef de l’Etat, Bassirou Diomaye Faye, s’est rendu ce mercredi matin à Abidjan, en Côte d’Ivoire, dans le cadre d’une visite de travail.",
+  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2bb368b502f_rVh2PjFeSZ.jpg"
+ },
+ {
+  "id": "352d694cfe13",
+  "titre": "Code de la publicité : ce que le ministre Bacary Sarr voulait changer dans le secteur",
+  "lien": "https://www.seneweb.com/fr/news/Politique/code-de-la-publicite-ce-que-le-ministre-bacary-sarr-voulait-changer-dans-le-secteur_n_999007229.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-23T11:36:54+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le projet de loi n° 22/2026 portant Code de la publicité a été rejeté en commission à l’Assemblée nationale.",
+  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2bb2a309db5_L7419AiFSH.jpg"
+ },
+ {
+  "id": "2d6b879cfeb8",
+  "titre": "Cheikh Diba avertit : l’exécution de l’accord avec le FMI sera décisive",
+  "lien": "https://senego.com/cheikh-diba-avertit-lexecution-de-laccord-avec-le-fmi-sera-decisive_2037852.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T11:36:06+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après l’approbation du programme du FMI, Cheikh Diba annonce 2,1 milliards de dollars sur 36 mois et souligne que l’exécution des engagements sera déterminante.",
+  "categories": [
+   "Économie",
+   "Finance",
+   "Sénégal",
+   "Cheikh Diba",
+   "Dette publique"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpquqc9mrf.jpg?r=1"
+ },
+ {
+  "id": "9587f774e647",
+  "titre": "Législatives au Cameroun: des victoires pour l'opposition au Conseil constitutionnel, malgré le rejet de la liste Kamto",
+  "lien": "https://www.rfi.fr/fr/afrique/20261223-l%C3%A9gislatives-au-cameroun-des-victoires-pour-l-opposition-au-conseil-constitutionnel-malgr%C3%A9-le-rejet-de-la-liste-kamto",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-23T11:36:02+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Conseil constitutionnel a clos ses travaux mardi 22 décembre, et a rendu au total 124 décisions. La plus marquante aura été le rejet de la liste de Maurice Kamto. Mais on peut aussi signaler, dans l'ensemble, plusieurs victoires de partis de l'opposition dont les listes étaient attaquées par le…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/31dbfc26-feb5-11f1-8867-b345180e84f4/w:1024/p:16x9/AFP-20251027-AA-27102025-2490197-v1-MidRes-CameroonConstitutionalCouncilBiyaWin.jpg"
+ },
+ {
+  "id": "284fdf1dd644",
+  "titre": "L’ingratitude a-t-elle un visage ?",
+  "lien": "https://www.seneplus.com/article/lingratitude-t-elle-un-visage",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-23T11:35:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’ingratitude a-t-elle un visage ? Daouda Toumbou Wed, 12/23/2026 - 11:35"
+ },
+ {
+  "id": "0ff0bd4906b1",
+  "titre": "Résilience climatique : 3 407 hectares restaurés et plus de 1 200 arbres fruitiers plantés dans huit communes",
+  "lien": "https://www.pressafrik.com/Resilience-climatique-3-407-hectares-restaures-et-plus-de-1-200-arbres-fruitiers-plantes-dans-huit-communes_a316565.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-23T11:34:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le projet de mise à l’échelle des Villages intelligents face au climat (VIC), déployé dans hui... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99147923-69407217.jpg?v=1798026617"
+ },
+ {
+  "id": "e5e2ccf5e813",
+  "titre": "En vacances au Sénégal, l’émigré Mbaye Babacar Seck tombe à cause de son ex-épouse",
+  "lien": "https://www.senenews.com/actualites/en-vacances-au-senegal-lemigre-mbaye-babacar-seck-tombe-a-cause-de-son-ex-epouse_610363.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-23T11:33:32+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En vacances au Sénégal, Mbaye Babacar Seck, 28 ans, établi en Espagne, a été arrêté par la Dsc puis déféré au parquet ce mardi pour menaces de mort, diffusion de données à caractère personnel, injures non publiques et atteinte à l'honneur via un moyen de communication numérique. À l'origine de…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "Mbaye Babacar Seck"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/menottes-1-1200x630.jpg"
+ },
+ {
+  "id": "ba4289e2f905",
+  "titre": "Italie : décès d’une Sénégalaise de 45 ans suite à un malaise à son domicile",
+  "lien": "https://www.senenews.com/actualites/italie-une-senegalaise-de-45-ans-decede-brutalement-dans-son-domicile_610396.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-23T11:31:45+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une ressortissante d'origine sénégalaise, naturalisée italienne et âgée de 45 ans, est décédée lundi peu après midi à son domicile de Casalmaggiore, dans la province de Crémone, en Lombardie (Italie). Selon le média local BresciaToday, la mère de famille a été victime d'un malaise soudain avant de…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "sénégalaise"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/131850485-rome-italy-september-29-2019-view-of-a-italian-ambulance-driving-through-the-streets-of-rome-in-the-1200x630.jpg"
+ },
+ {
+  "id": "15cf8f91dfaf",
+  "titre": "FSF : 1,5 MILLIARDS POUR LES CLUBS, ACTU DES LIONS, LAMB : BIENTÔT DES IMPÔTS SUR LES COMBATS !",
+  "lien": "https://wiwsport.com/2026/12/23/fsf-15-milliards-pour-les-clubs-actu-des-lions-lamb-bientot-des-impots-sur-les-combats/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-23T11:30:31+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - Bienvenue dans votre rendez-vous sportif ! Aujourd’hui, on parle argent, football, mercato et lutte sénégalaise. La FSF sort le chéquier pour les clubs, plusieurs Lions sont au centre de l’actualité et l’arène pourrait bientôt passer à la caisse ! Allez, c’est parti ! wiwsport.com…",
+  "categories": [
+   "Revue d'actu"
+  ]
+ },
+ {
+  "id": "b2fac94e79ed",
+  "titre": "Cinéma : Le Mali va ériger un monument en hommage au célèbre réalisateur Souleymane Cissé",
+  "lien": "https://www.seneweb.com/fr/news/Culture/cinema-le-mali-va-eriger-un-monument-en-hommage-au-celebre-realisateur-souleymane-cisse_n_999007228.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-23T11:29:40+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "C’est un monstre sacré du cinéma africain que le Mali s’apprête à honorer. Souleymane Cissé, célèbre réalisateur malien, aura droit à son monument dans le district de Bamako, au rond-point de Sotuba.",
+  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2bb0e7d6fab_JAD748jPhR.jpg"
+ },
+ {
+  "id": "dbe320deaf9f",
+  "titre": "Dem Dikk recrute 638 agents, dont 300 receveurs et 269 conducteurs",
+  "lien": "https://senego.com/dem-dikk-recrute-638-agents-dont-300-receveurs-et-269-conducteurs_2037850.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T11:28:57+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Dem Dikk lance le recrutement de 638 agents, principalement des receveurs, des conducteurs et des techniciens en mécanique automobile. Plusieurs profils spécialisés sont aussi recherchés.",
+  "categories": [
+   "Dakar Dem Dikk",
+   "Économie",
+   "Sénégal",
+   "conducteurs",
+   "dakar dem dikk"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpe4ffx2qu.jpg?r=1"
+ },
+ {
+  "id": "5a4a46462dce",
+  "titre": "Code la publicité : De 150 à 95 articles, les députés s’interrogent sur les modifications du texte",
+  "lien": "https://www.seneweb.com/fr/news/M%C3%A9dias/code-la-publicite-de-150-a-95-articles-les-deputes-sinterrogent-sur-les-modifications-du-texte_n_999007227.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-23T11:27:59+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le projet de loi n° 22/2026 portant Code de la publicité est actuellement en examen en plénière à l’Assemblée.",
+  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2bb04c7f761_YHAwPMXrxi.jpeg"
+ },
+ {
+  "id": "9d71dae22d99",
+  "titre": "Le FMI propose, Diomaye négocie, Sonko menace de bloquer la caisse",
+  "lien": "https://senego.com/le-fmi-propose-diomaye-negocie-sonko-menace-de-bloquer-la-caisse_2037839.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T11:26:24+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Sur le dossier de la dette publique, Ousmane Sonko, président de l’Assemblée nationale, a réitéré, face à la presse mardi, son opposition à la restructuration engagée par le gouvernement dans le cadre de ses discussions avec le Fonds monétaire international (FMI). Et, pour les conditionnalités du…",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Sénégal",
+   "diomaye",
+   "FMI"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/diomaye-sonko.jpg?r=1"
+ },
+ {
+  "id": "ade24e51198c",
+  "titre": "Dépigmentation et Code de la publicité : Bacary Sarr renvoie les risques de cancers de la peau et autres affections dermatologiques au ministère de la Santé",
+  "lien": "https://www.seneweb.com/fr/news/Societe/depigmentation-et-code-de-la-publicite-bacary-sarr-renvoie-les-risques-de-cancers-de-la-peau-et-autres-affections-dermatologiques-au-ministere-de-la-sante_n_999007226.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-23T11:24:29+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les risques sanitaires liés à l'utilisation des produits dépigmentants ont été soulevés par des députés lors des travaux de l'Intercommission constituée par la Commission de la Culture et de la Commun…",
+  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2baf9ed7e9e_nDclb1uAY1.jpeg"
+ },
+ {
+  "id": "5c2b0f504373",
+  "titre": "Réhabilitation des sites miniers : le ministère des Mines et la CDC signent une convention pour la «gestion des garanties financières»",
+  "lien": "https://www.pressafrik.com/Rehabilitation-des-sites-miniers-le-ministere-des-Mines-et-la-CDC-signent-une-convention-pour-la-gestion-des-garanties_a316564.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-23T11:24:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Sénégal, le ministère des Mines et de la Géologie et la Caisse des Dépôts et Consignations (CDC... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99147799-69407050.jpg?v=1798025077"
+ },
+ {
+  "id": "2dbcfe48ad1d",
+  "titre": "Comment monétiser les groupes Facebook, WhatsApp, Telegram, X et Discord avec le Programme d’Affiliation Temu",
+  "lien": "https://senego.com/comment-monetiser-les-groupes-facebook-whatsapp-telegram-x-et-discord-avec-le-programme-daffiliation-temu_2037844.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T11:23:19+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Si vous gérez ou participez activement à des communautés en ligne, vous disposez peut-être déjà de la structure idéale pour développer votre activité grâce au Programme d’Affiliation Temu. La promotion au sein de groupes fonctionne différemment du marketing sur les réseaux sociaux à grande échelle.…",
+  "categories": [
+   "High Tech"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/affiliation-temu-groupes-en-ligne.jpg?r=1"
+ },
+ {
+  "id": "8897847cb349",
+  "titre": "Au Soudan du Sud, 115 personnes tuées après un vol de bétail",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/23/au-soudan-du-sud-115-personnes-tuees-apres-un-vol-de-betail_6824866_3210.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-23T11:22:59+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "De nombreux conflits politiques et ethniques divisent le plus jeune pays du monde, indépendant de son voisin du nord depuis 2011.",
+  "image": "https://img.lemde.fr/2026/12/09/789/0/6500/3250/644/322/60/0/299a40e_ftp-1-u0qqkcxqlww4-2026-12-09t151140z-936131092-rc2m3pa7qb2r-rtrmadp-3-southsudan-hunger.JPG"
+ },
+ {
+  "id": "f72d23e17beb",
+  "titre": "46e Edition de la solidarité du Daara Koki : 4 908 talibés, 14 millions FCFA de nourriture par mois, les coulisses d’un géant de l’éducation coranique",
+  "lien": "https://www.dakaractu.com/46e-Edition-de-la-solidarite-du-Daara-Koki-4-908-talibes-14-millions-FCFA-de-nourriture-par-mois-les-coulisses-d-un_a279583.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-23T11:21:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Depuis 1939, le Daara de Koki perpétue une tradition éducative fondée sur le savoir religieux, la discipline et la solidarité. Fondée par Cheikh Ahmed Sakhir Lo, l’institution accueille aujourd’hui 4 908 talibés, dont 483 filles, issus de plusieurs pays africains. Sous la direction d’El Hadji…",
+  "categories": [
+   "Télévision"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99147797-69407058.jpg?v=1798025188"
+ },
+ {
+  "id": "5e62c14de859",
+  "titre": "46e Edition de la solidarité du Daara Koki : 4 908 talibés dont 7 nationalités, les coulisses d’un géant de l’éducation coranique",
+  "lien": "https://www.dakaractu.com/46e-Edition-de-la-solidarite-du-Daara-Koki-4-908-talibes-dont-7-nationalites-les-coulisses-d-un-geant-de-l-education_a279583.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-23T11:21:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Depuis 1939, le Daara de Koki perpétue une tradition éducative fondée sur le savoir religieux, la discipline et la solidarité. Fondée par Cheikh Ahmed Sakhir Lo, l’institution accueille aujourd’hui 4 908 talibés, dont 483 filles, issus de plusieurs pays africains. Sous la direction d’El Hadji…",
+  "categories": [
+   "Télévision"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99147797-69407058.jpg?v=1798025188"
+ },
+ {
+  "id": "79b71e202c4c",
+  "titre": "Mansour Faye bénéficie d’un non-lieu définitif de la Haute Cour de justice",
+  "lien": "https://senego.com/mansour-faye-beneficie-dun-non-lieu-definitif-de-la-haute-cour-de-justice_2037841.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-23T11:15:58+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La commission d’instruction de la Haute Cour de justice a prononcé un non-lieu définitif pour Amadou Mansour Faye, poursuivi dans le dossier des fonds Force Covid-19.",
+  "categories": [
+   "Justice",
+   "Politique",
+   "Sénégal",
+   "Amadou Mansour Faye",
+   "commande de riz"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpesbjn183.jpg?r=1"
+ },
+ {
+  "id": "34aad4d00344",
+  "titre": "[Contribution] Un cartable dans l’océan",
+  "lien": "https://lesoleil.sn/opinions/contribution/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2026-12-23T11:10:45+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Il y a un peu plus d’un mois, une pirogue échouée était retrouvée à Yenne. Investiguant minutieusement le périmètre, les gendarmes avaient retrouvé plusieurs effets personnels permettant de remonter une chaine d’identification et de causalité. Parmi ceux-ci se trouvait le document d’inscription…",
+  "categories": [
+   "Opinions"
+  ]
+ },
+ {
   "id": "fea97e2abcc7",
   "titre": "Accord entre le Sénégal et le Fmi :Ousmane Sonko s’interroge sur les conditionnalités du programme",
   "lien": "https://lesoleil.sn/actualites/politique/accord-entre-le-senegal-et-le-fmi-ousmane-sonko-sinterroge-sur-les-conditionnalites-du-programme/",
