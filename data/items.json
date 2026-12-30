@@ -1,5 +1,573 @@
 [
  {
+  "id": "e91c0b836b97",
+  "titre": "Mines : après la recapitalisation, le défi gabonais du français Eramet",
+  "lien": "https://www.jeuneafrique.com/1873999/economie-entreprises/mines-apres-la-recapitalisation-le-defi-gabonais-du-francais-eramet/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-30T17:00:00+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Repris en main par l’État français, Eramet cherche à assainir ses finances. Un tournant stratégique qui s’accompagne d’intenses négociations au Gabon autour de la transformation locale du manganèse."
+ },
+ {
+  "id": "92e7529cfd74",
+  "titre": "Tentative de coup d’État au Bénin : vague d’arrestations, Pascal Tigri toujours recherché",
+  "lien": "https://www.jeuneafrique.com/1874642/politique/tentative-de-coup-detat-au-benin-vague-darrestations-pascal-tigri-toujours-recherche/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-30T16:18:04+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un an après le putsch manqué contre Patrice Talon, la justice béninoise a annoncé l’interpellation de seize personnes, un coup de filet rendu possible par une « coopération internationale exemplaire ». Pascal Tigri, « cerveau » présumé, reste en fuite."
+ },
+ {
+  "id": "94fdb6e73adf",
+  "titre": "Sommés de quitter le Niger avant le 31 décembre, des dizaines de milliers d’Arabes mahamid fuient vers le Tchad et le Nigeria",
+  "lien": "https://www.lemonde.fr/afrique/article/2026/12/30/sommes-de-quitter-le-niger-avant-le-31-decembre-des-dizaines-de-milliers-d-arabes-mahamid-fuient-vers-le-tchad-et-le-nigeria_6826611_3212.html",
+  "source": "Le Monde Afrique",
+  "site_source": "https://www.lemonde.fr/afrique/",
+  "date": "2026-12-30T16:00:14+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Installés au Niger depuis les années 1970, les Arabes nomades mahamid y sont aujourd’hui considérés comme des ressortissants tchadiens indésirables. Expulsés en grand nombre avec, pour certains, leurs papiers confisqués, ils risquent de devenir des apatrides.",
+  "image": "https://img.lemde.fr/2026/12/26/400/0/4800/2400/644/322/60/0/67fe6ae_ftp-1-klvqg0s49y9j-afp-e3eq9k7.jpg"
+ },
+ {
+  "id": "128255d9cdc6",
+  "titre": "France : Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-france-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-30T15:59:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Joseph Menconi, figure du grand banditisme corse, a été abattu mardi au volant de sa voiture à Cannes dans un règlement de comptes qui a également fait un blessé, a-t-on appris auprès du procureur de Grasse, Eric Camous.",
+  "image": "https://s.france24.com/media/display/4a918c66-0466-11f2-9503-dda51d11c6f2/w:1024/p:16x9/FR-20261230-161029-161225-CS.jpg"
+ },
+ {
+  "id": "87e5d712cd46",
+  "titre": "Brésil : le gardien de Santos Diógenes retrouvé mort après un accident de bateau",
+  "lien": "https://www.leral.net/Bresil-le-gardien-de-Santos-Diogenes-retrouve-mort-apres-un-accident-de-bateau_a414328.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-30T15:56:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le jeune portier brésilien Diógenes Vinícius da Silva, âgé de 25 ans, a été retrouvé sans vie après avoir disparu à la suit...",
+  "categories": [
+   "Sport"
+  ]
+ },
+ {
+  "id": "19a5332925a0",
+  "titre": "Frappes sur Cuba : Donald Trump peut-il appliquer la même recette qu'au Venezuela ?",
+  "lien": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappe-cuba-trump-peut-appliquer-m%C3%AAme-recette-venezuela",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-30T15:55:21+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après avoir imposé une transition politique au Venezuela dans la foulée de l'enlèvement de Nicolas Maduro, les États-Unis pourront-ils faire de même à Cuba après les frappes sur la Havane ? Pour les experts interrogés par France 24, si les similitudes sont flagrantes, le résultat risque d'être…",
+  "categories": [
+   "Amériques"
+  ],
+  "image": "https://s.france24.com/media/display/8088e21c-045a-11f2-a03b-c96e65c7c051/w:1024/p:16x9/AFP-20261228-E3J48GR-v1-HighRes-776612799.jpg"
+ },
+ {
+  "id": "00a83ccd3026",
+  "titre": "Une année de création et de deuil pour le Sénégal",
+  "lien": "https://www.seneplus.com/article/une-annee-de-creation-et-de-deuil-pour-le-senegal",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-30T15:55:15+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une année de création et de deuil pour le Sénégal Farid Akele Wed, 12/30/2026 - 15:55"
+ },
+ {
+  "id": "7d634ead22ad",
+  "titre": "Sénégal : Diomaye accorde une grâce présidentielle de fin d’année à 1.042 détenus, selon Me Moussa Sarr",
+  "lien": "https://www.pressafrik.com/Senegal-Diomaye-accorde-une-grace-presidentielle-de-fin-d-annee-a-1-042-detenus-selon-Me-Moussa-Sarr_a316939.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-30T15:55:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En cette fin d’année 2026, le chef d’Etat sénégalais, Diomaye Faye, a accordé une grâc... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99212083-69473538.jpg?v=1798646250"
+ },
+ {
+  "id": "d101360ec870",
+  "titre": "À quatre jours du choc, Sa Thiès s’exprime devant les journalistes, ce mercredi",
+  "lien": "https://www.senenews.com/actualites/sport/lamb-sport/a-quatre-jours-du-choc-sa-thies-sexprime-devant-les-journalistes-ce-mercredi_610979.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T15:54:41+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le compte à rebours est lancé. À quatre jours de l'événement le plus attendu de la saison, le Roi des Arènes s'apprête à prendre la parole. Ce mercredi 30 décembre 2026, le terrain Golf de Guédiawaye sera l'épicentre de l'actualité du lamb. Sa Thiès y tiendra son ultime point de presse avant son…",
+  "categories": [
+   "Lamb",
+   "Sénégal - Actualités",
+   "sa thies"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/sa-thies-1200x630.jpg"
+ },
+ {
+  "id": "79bf81484626",
+  "titre": "Sénégal : une vague de fraîcheur et des pluies inhabituelles attendues dès le 2 janvier",
+  "lien": "https://www.leral.net/Senegal-une-vague-de-fraicheur-et-des-pluies-inhabituelles-attendues-des-le-2-janvier_a414327.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-30T15:53:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’Anacim prévoit un épisode de baisse des températures accompagné de précipitations fines dans plusieurs régions du pays du 2 a...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "cb64e9b741e7",
+  "titre": "Le projet de 2024 survivra-t-il au divorce Sonko-Diomaye ?",
+  "lien": "https://www.seneplus.com/article/le-projet-de-2024-survivra-t-il-au-divorce-sonko-diomaye",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-30T15:51:04+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le projet de 2024 survivra-t-il au divorce Sonko-Diomaye ? Farid Akele Wed, 12/30/2026 - 15:51"
+ },
+ {
+  "id": "f1d99a3a3ca4",
+  "titre": "Affaire Dr Mbacké Dia : la section SAMES d’Abass Ndao exprime sa colère",
+  "lien": "https://www.seneweb.com/fr/news/Sante/affaire-dr-mbacke-dia-la-section-sames-dabass-ndao-exprime-sa-colere_n_999007824.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-30T15:50:34+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’interpellation du Dr Mbacké Dia suscite une réaction au sein de la communauté médicale.",
+  "image": "https://image.seneweb.com/content/news/2026-53-30//thumb_1260x800_6b35284a5aadd_n8uDEJOqYB.jpg"
+ },
+ {
+  "id": "da46e442fcd7",
+  "titre": "Ndondol : un incendie détruit les provisions d’une famille et blesse gravement une femme de 60 ans",
+  "lien": "https://www.leral.net/Ndondol-un-incendie-detruit-les-provisions-d-une-famille-et-blesse-gravement-une-femme-de-60-ans_a414326.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-30T15:49:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un violent sinistre survenu à Ngassa Ngouye a ravagé une partie d’une habitation et causé d’importantes pertes matérielles. Un...",
+  "categories": [
+   "Fait divers"
+  ]
+ },
+ {
+  "id": "4a7a9cde22db",
+  "titre": "La copilote rescapée du crash d'avion au Nigéria décède à l'hôpital",
+  "lien": "https://www.bbc.com/afrique/articles/ckq6674mle89o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-30T15:42:50+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les cinq membres d'équipage sont désormais décédés – les enquêteurs tentent de déterminer la cause de l'accident.",
+  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/927c/live/5a0121d0-0438-11f2-867a-3f6d23f2a099.jpg"
+ },
+ {
+  "id": "e0a7243d2064",
+  "titre": "Réforme judiciaire : L’Assemblée adopte à l’unanimité le projet de loi modifiant le Code de procédure pénale",
+  "lien": "https://senego.com/reforme-judiciaire-lassemblee-adopte-a-lunanimite-le-projet-de-loi-modifiant-le-code-de-procedure-penale_2040563.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-30T15:41:48+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’Assemblée nationale a adopté mercredi à l’unanimité le projet de loi portant modification du Code de procédure pénale, défendu par le ministre de la Justice, Garde des Sceaux, Me Moussa Sarr, qui a répondu sans détour aux questions des députés.. À l’issue du vote, le président de séance, El…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "Vedette",
+   "adoption unanimité"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/me-moussa-sarr-123.jpg?r=1"
+ },
+ {
+  "id": "3a82173bcc88",
+  "titre": "Titi annonce « Buleen Falé », dévoilé mercredi 30 décembre à 18h",
+  "lien": "https://senego.com/titi-annonce-buleen-fale-devoile-mercredi-30-decembre-a-18h_2040566.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-30T15:41:38+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Face aux rumeurs et aux commentaires, Titi choisit la musique. Son nouveau titre, « Buleen Falé », est annoncé pour mercredi 30 décembre à 18h.",
+  "categories": [
+   "Culture",
+   "People",
+   "Sénégal",
+   "Buleen Falé",
+   "Musique sénégalaise"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp1wnweasf.jpg?r=1"
+ },
+ {
+  "id": "c661b57295b0",
+  "titre": "Dernière minute : Après deux heures d’audition à l’OFNAC, Ousmane Sonko rentre chez lui",
+  "lien": "https://www.senenews.com/actualites/derniere-minute-apres-deux-heures-daudition-a-lofnac-ousmane-sonko-rentre-chez-lui_610977.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-30T15:39:38+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de l’Assemblée nationale, Ousmane Sonko, a été convoqué ce jeudi par l’Office national de lutte contre la fraude et la corruption (Ofnac). Cette audition s’inscrit dans le cadre d’une enquête portant sur une proposition présumée de 200 millions de francs CFA par mois qui lui aurait été…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Politique"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/gemini_generated_image_b52bc3421161043f-1200x630.jpg"
+ },
+ {
+  "id": "7859840a1b96",
+  "titre": "​Pupilles de la Nation : l’allocation mensuelle passe à 75 000 FCFA et la prise en charge prolongée à 21 ans",
+  "lien": "https://www.pressafrik.com/​Pupilles-de-la-Nation-l-allocation-mensuelle-passe-a-75-000-FCFA-et-la-prise-en-charge-prolongee-a-21-ans_a316937.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-30T15:38:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les Pupilles de la Nation vont bénéficier d'une allocation mensuelle plus élevée et d'une prise e... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99211954-69473441.jpg?v=1798645278"
+ },
+ {
+  "id": "acd903170b8b",
+  "titre": "Réforme du Code de procédure pénale : le parlement adopte à l’unanimité le projet de loi refondant le PJF",
+  "lien": "https://www.pressafrik.com/Reforme-du-Code-de-procedure-penale-le-parlement-adopte-a-l-unanimite-le-projet-de-loi-refondant-le-PJF_a316936.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-30T15:37:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Réunis en séance plénière ce mercredi 30 décembre 2026 sous la présidence d’El Hadji Malick Ndiaye... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99211936-69473371.jpg?v=1798645053"
+ },
+ {
+  "id": "f11ac97b7733",
+  "titre": "Des chercheurs d'Oxford créent un outil d'IA pour prédire le risque d'infarctus des années avant",
+  "lien": "https://fr.euronews.com/2026/12/30/des-chercheurs-doxford-creent-un-outil-dia-pour-predire-le-risque-dinfarctus-des-annees-av",
+  "source": "Euronews",
+  "site_source": "https://fr.euronews.com",
+  "date": "2026-12-30T15:34:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cette technologie permet de détecter les signes avant-coureurs de maladies cardiovasculaires sur des examens cardiaques courants, sans injection de produit de contraste ni irradiation supplémentaire."
+ },
+ {
+  "id": "04131e04cc9e",
+  "titre": "Combat royal : « Je n'ai rien laissé au hasard », prévient Siteu",
+  "lien": "https://www.seneweb.com/fr/news/Sport/combat-royal-je-nai-rien-laisse-au-hasard-previent-siteu_n_999007823.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-30T15:32:20+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À quelques jours de son combat royal contre Sa Thiès, prévu ce dimanche 3 janvier, l’Empereur des arènes, Siteu, affiche une confiance totale en sa préparation.",
+  "image": "https://image.seneweb.com/content/news/2026-53-30//thumb_1260x800_6b3524046c4c8_pzmB98XLlp.jpg"
+ },
+ {
+  "id": "b1312d2fbe34",
+  "titre": "Données inclusives : Le Sénégal veut enfin rendre visibles ceux que les statistiques oublient",
+  "lien": "https://senego.com/donnees-inclusives-le-senegal-veut-enfin-rendre-visibles-ceux-que-les-statistiques-oublient_2040540.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-30T15:29:45+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Conseil des organisations non gouvernementales d’appui au développement (CONGAD), avec le soutien de Sightsavers et du Global Partnership for Sustainable Development Data, organise, les 30 et 31 décembre 2026, un atelier consacré à l’élaboration du deuxième Plan d’actions pays de mise en œuvre…",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "2e plan d'ction",
+   "Congad"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/seck-ndong1.jpg?r=1"
+ },
+ {
+  "id": "7c242c12b182",
+  "titre": "« Le PJF n’a failli à aucune de ses missions » : Me Moussa Sarr défend la réforme, adoptée à l’unanimité",
+  "lien": "https://www.pressafrik.com/Le-PJF-n-a-failli-a-aucune-de-ses-missions-Me-Moussa-Sarr-defend-la-reforme-adoptee-a-l-unanimite_a316934.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-30T15:28:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Interpellé à l’Assemblée nationale lors de l’examen du projet d... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99211918-69473341.jpg?v=1798644980"
+ },
+ {
+  "id": "5f8a6b945a9f",
+  "titre": "Me Moussa Sarr : «Il n’y a pas de justice à deux vitesses au Sénégal (…) Cela n’existe plus»",
+  "lien": "https://www.pressafrik.com/Me-Moussa-Sarr-Il-n-y-a-pas-de-justice-a-deux-vitesses-au-Senegal-Cela-n-existe-plus_a316933.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-30T15:26:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le garde des Sceaux, ministre de la Justice, Me Moussa Sarr, a assuré ce mercredi qu’« il n’y a pa... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99211841-69473301.jpg?v=1798644390"
+ },
+ {
+  "id": "d33297c470f7",
+  "titre": "Burkina Faso : fermeture de plusieurs grandes surfaces pour non-respect de la réglementation commerciale",
+  "lien": "https://www.rewmi.com/burkina-faso-fermeture-de-plusieurs-grandes-surfaces-pour-non-respect-de-la-reglementation-commerciale/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-30T15:23:55+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Brigade mobile de contrôle économique et de répression des fraudes (BMCRF) a procédé à la fermeture et à la mise sous scellés de plusieurs grandes surfaces et magasins à l’issue d’une vaste opération de contrôle menée dans le secteur de la distribution. Selon la réglementation en vigueur,…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "819847763377",
+  "titre": "Israël : le nouveau gouvernement prend ses distances avec l'extrême droite européenne",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-isra%C3%ABl-le-nouveau-gouvernement-prend-ses-distances-avec-l-extr%C3%AAme-droite-europ%C3%A9enne",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-30T15:23:36+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "C'est un changement de cap dans la diplomatie israélienne, qui pourrait fragiliser les liens entre Israël et l'extrême droite européenne. Le nouveau ministre des Affaires étrangères, Yair Lapid, vient d'adresser une lettre à l'ensemble des ambassades israéliennes pour encadrer leurs relations avec…",
+  "image": "https://s.france24.com/media/display/11a9e89a-0460-11f2-b8a8-595a5dbdf734/w:1024/p:16x9/FR-20261230-150530-151047-CS.jpg"
+ },
+ {
+  "id": "0ab59b8f2392",
+  "titre": "Dior Guèye alerte sur de nouveaux départs clandestins liés à la pêche à Bargny",
+  "lien": "https://senego.com/dior-gueye-alerte-sur-de-nouveaux-departs-clandestins-lies-a-la-peche-a-bargny_2040561.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-30T15:22:31+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Bargny, Dior Guèye met en garde contre de nouveaux départs clandestins et pointe les difficultés de la pêche, les bas salaires et les charges familiales.",
+  "categories": [
+   "Économie",
+   "Sénégal",
+   "Société",
+   "Bargny",
+   "Dior Guèye"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpuf6465vr.jpg?r=1"
+ },
+ {
+  "id": "46ddf4a83ee5",
+  "titre": "Les images d’armement cubain diffusées par l’administration Trump sont-elles la preuve d’une menace réelle pour les Etats-Unis ?",
+  "lien": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/30/les-images-d-armement-cubain-brandies-par-l-administration-trump-sont-elles-la-preuve-d-une-menace-reelle-pour-les-etats-unis_6826607_6717263.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-30T15:22:03+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Depuis les attaques des Etats-Unis à Cuba, le 28 décembre, Donald Trump et l’ambassadeur américain aux Nations Unies montrent des photos décrites comme « des missiles » et « des drones sous-marins ». Nous avons analysé ces photos avec un spécialiste de l’armement.",
+  "image": "https://img.lemde.fr/2026/12/29/449/0/5383/2691/644/322/60/0/2b9167c_ftp-1-ktsk2fh64vqg-afp-e3lh4vb.jpg"
+ },
+ {
+  "id": "805df2c5fc2d",
+  "titre": "​Sangalkam: le dossier des 142 hectares de Khallou Dioula, après 17 ans d'attente, se dirige vers un dénouement",
+  "lien": "https://www.pressafrik.com/​Sangalkam-le-dossier-des-142-hectares-de-Khallou-Dioula-apres-17-ans-d-attente-se-dirige-vers-un-denouement_a316935.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-30T15:22:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après plus de 17 ans d’attente, le lotissement des 142 hectares de Khallou Dioula, dans la commun... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99211923-69473348.jpg?v=1798644983"
+ },
+ {
+  "id": "b6dd97ee2d5b",
+  "titre": "Ndondol : un violent incendie ravage un domicile, une sexagénaire grièvement blessée",
+  "lien": "https://www.seneweb.com/fr/news/Societe/ndondol-un-violent-incendie-ravage-un-domicile-une-sexagenaire-grievement-blessee_n_999007822.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-30T15:19:26+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un violent incendie s’est déclaré dans la nuit du mardi 29 décembre au mercredi 30 décembre vers 2 heures du matin à Ngassa Ngouye, dans la commune de Ndondol...",
+  "image": "https://image.seneweb.com/content/news/2026-53-30//thumb_1260x800_6b3520fd02638_YqrAPILzZv.png"
+ },
+ {
+  "id": "64dbcfe054f3",
+  "titre": "Lutte contre la corruption : Amadou Ba interroge le PJF sur le cas Mimi Touré et met en cause l’OFNAC",
+  "lien": "https://www.rewmi.com/lutte-contre-la-corruption-amadou-ba-interroge-le-pjf-sur-le-cas-mimi-toure-et-met-en-cause-lofnac/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-30T15:17:49+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Lors de la séance plénière sur la modification du Code de procédure pénale et la réorganisation du Pool judiciaire financier (PJF) ce mercredi 30 décembre 2026, le député de Pastef, Amadou Ba, a interpellé le ministre de la Justice sur le traitement du dossier de l’ancienne présidente du Conseil…",
+  "categories": [
+   "Actualité",
+   "UNE"
+  ]
+ },
+ {
+  "id": "6aca77d84df8",
+  "titre": "L'idée radicale selon laquelle la température détermine le moment où nous dormons",
+  "lien": "https://www.bbc.com/afrique/articles/c6q8nkxd8xy2o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-30T15:17:10+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Certains scientifiques estiment que la température pourrait jouer un rôle tout aussi crucial que la lumière dans le réglage des horloges circadiennes de l'organisme.",
+  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b97f/live/79ad4f40-c3c9-11f1-bc2e-018d645d8d21.png"
+ },
+ {
+  "id": "286297e09721",
+  "titre": "Réorganisation du Pool judiciaire financier: Abdoulaye Tall défend le transfert des dossiers de trafic de migrants vers les juridictions de droit commun",
+  "lien": "https://www.rewmi.com/reorganisation-du-pool-judiciaire-financier-abdoulaye-tall-defend-le-transfert-des-dossiers-de-trafic-de-migrants-vers-les-juridictions-de-droit-commun/",
+  "source": "Rewmi",
+  "site_source": "https://www.rewmi.com",
+  "date": "2026-12-30T15:14:01+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Lors de la séance plénière de ce mercredi 30 décembre 2026, consacrée à la modification du Code de procédure pénale, le président de la Commission des lois, Abdoulaye Tall, a salué le transfert de certaines affaires relevant jusque-là du Pool judiciaire vers les juridictions de droit commun. Selon…",
+  "categories": [
+   "Actualité",
+   "GRANDE UNE"
+  ]
+ },
+ {
+  "id": "249285088367",
+  "titre": "Brésil : Diógenes, le gardien de Santos porté disparu en mer, a été retrouvé mort",
+  "lien": "https://senego.com/bresil-diogenes-le-gardien-de-santos-porte-disparu-en-mer-a-ete-retrouve-mort_2040550.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-30T15:11:55+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le football brésilien est en deuil. Le gardien de but de Santos, Diogene Vinicius, âgé de 25 ans, est décédé dans un accident de bateau survenu mardi à Buzios, une station balnéaire située près de Rio de Janeiro. Porté disparu après le drame, son corps a été retrouvé mercredi matin par les…",
+  "categories": [
+   "Actualités",
+   "Football",
+   "Sports",
+   "Brésil",
+   "Diógenes"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/hawy3nbwwaayayk.jpg?r=1"
+ },
+ {
+  "id": "0ac06dad5df0",
+  "titre": "​Lutte contre les inondations : Cheikh Tidiane Dièye mise sur une approche intégrée",
+  "lien": "https://www.pressafrik.com/​Lutte-contre-les-inondations-Cheikh-Tidiane-Dieye-mise-sur-une-approche-integree_a316932.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-30T15:07:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le comité de pilotage de la deuxième phase du Projet de gestion des eaux pluviales et d’adaptatio... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99211765-69473232.jpg?v=1798644062"
+ },
+ {
   "id": "433719a35572",
   "titre": "Les images satellites des dégâts causés par les frappes américaines à Cuba",
   "lien": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/30/les-images-satellites-des-degats-causes-par-les-frappes-americaines-a-cuba_6826604_6717263.html",
@@ -65,6 +633,23 @@
    "People & Sports"
   ],
   "image": "https://www.dakaractu.com/photo/art/default/99209599-69470373.jpg?v=1798631024"
+ },
+ {
+  "id": "0a537c9f1451",
+  "titre": "​Rentrée scolaire du 2 janvier: les syndicats d’enseignants menacent de durcir le mouvement de contestation",
+  "lien": "https://www.pressafrik.com/​Rentree-scolaire-du-2-janvier-les-syndicats-d-enseignants-menacent-de-durcir-le-mouvement-de-contestation_a316931.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-30T14:53:00+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La rentrée scolaire prévue le 2 janvier 2027 s’annonce tendue. Les syndicats d’enseignants, qu... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99211523-69472889.jpg?v=1798642850"
  },
  {
   "id": "964997d146be",
@@ -263,6 +848,19 @@
   "extrait": ""
  },
  {
+  "id": "553905b3d35a",
+  "titre": "Soudan : al-Burhan promet de vaincre prochainement les FSR au Kordofan, au Darfour et dans l'est",
+  "lien": "https://www.aa.com.tr/fr/politique/soudan-al-burhan-promet-de-vaincre-prochainement-les-fsr-au-kordofan-au-darfour-et-dans-lest/4175980",
+  "source": "Anadolu Afrique",
+  "site_source": "https://www.aa.com.tr/fr/afrique",
+  "date": "2026-12-30T14:37:16+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les propos du chef de l'armée interviennent sur fond de tensions croissantes avec l'Éthiopie, accusée de soutenir militairement le groupe paramilitaire"
+ },
+ {
   "id": "bcdbd7e172fa",
   "titre": "Amende de 3,8 milliards infligée par l’ARTP : Les travailleurs de Sonatel interpellent les autorités",
   "lien": "https://www.seneweb.com/fr/news/Societe/amende-de-38-milliards-infligee-par-lartp-les-travailleurs-de-sonatel-interpellent-les-autorites_n_999007820.html",
@@ -454,20 +1052,6 @@
   "image": "https://image.seneweb.com/content/news/2026-53-30//thumb_1260x800_6b35128e81f90_TcuyACB3RX.jpg"
  },
  {
-  "id": "f48ad7f22671",
-  "titre": "Réorganisation du Pool judiciaire financier: Abdoulaye Tall défend le transfert des dossiers de trafic de migrants vers les juridictions de droit commun",
-  "lien": "https://www.seneweb.com/fr/news/Politique/reorganisation-du-pool-judiciaire-financier-abdoulaye-tall-defend-le-transfert-des-dossiers-de-trafic-de-migrants-vers-les-juridictions-de-droit-commun_n_999007818.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-30T14:15:57+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Lors de la séance plénière de ce mercredi 30 décembre 2026, consacrée à la modification du Code de procédure pénale, le président de la Commission des...",
-  "image": "https://image.seneweb.com/content/news/2026-53-30//thumb_1260x800_6b3512f2c70e8_tbA0DBPCHV.jpg"
- },
- {
   "id": "5f8e2df0f58e",
   "titre": "La Russie affirme avoir échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
   "lien": "https://www.france24.com/fr/europe/20261230-russie-dit-avoir-%C3%A9chang%C3%A9-ukraine-350-prisonniers-guerre-chaque-camp",
@@ -603,6 +1187,22 @@
    "Meeting"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/tmpfsgpumf4.jpg?r=1"
+ },
+ {
+  "id": "d792a046b198",
+  "titre": "Ousmane Sonko se rend à l'OFNAC, huit jours après l'affaire des 200 millions par mois",
+  "lien": "http://www.ndarinfo.com/Ousmane-Sonko-se-rend-a-l-OFNAC-huit-jours-apres-l-affaire-des-200-millions-par-mois_a47712.html",
+  "source": "Ndarinfo (Saint-Louis)",
+  "site_source": "https://www.ndarinfo.com",
+  "date": "2026-12-30T14:06:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le président de l'Assemblée nationale, Ousmane Sonko, s'est présenté mercredi à l'OFNAC pour s'entretenir avec la direction de...",
+  "categories": [
+   "Les Dépêches"
+  ]
  },
  {
   "id": "98172a15466f",
@@ -743,6 +1343,22 @@
   "secondaire": false,
   "extrait": "Le président de la République du Congo, Denis Sassou Nguesso, a accordé une grâce présidentielle à Jean-Marie Michel Mokoko et à André Okombi Salissa.",
   "image": "https://image.seneweb.com/content/news/2026-53-30//thumb_1260x800_6b350f39bbdac_e6nPbvCcJL.jpeg"
+ },
+ {
+  "id": "ec909471ba3b",
+  "titre": "OFNAC : Ousmane Sonko entendu après ses révélations sur une tentative de corruption à 200 millions FCFA",
+  "lien": "https://www.leral.net/OFNAC-Ousmane-Sonko-entendu-apres-ses-revelations-sur-une-tentative-de-corruption-a-200-millions-FCFA_a414325.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-30T14:02:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Huit jours après avoir dénoncé une présumée offre financière destinée à influencer l’adoption d’une loi, le président d...",
+  "categories": [
+   "Actualités"
+  ]
  },
  {
   "id": "ea92f78004ba",
@@ -1583,20 +2199,6 @@
   "image": "https://senego.com/wp-content/uploads/2026/12/tmpx2kwq6r5.jpg?r=1"
  },
  {
-  "id": "79717950486f",
-  "titre": "Lutte contre la corruption : Amadou Ba interroge le PJF sur le cas Mimi Touré et met en cause l’OFNAC",
-  "lien": "https://www.seneweb.com/fr/news/Politique/lutte-contre-la-corruption-amadou-ba-interroge-le-pjf-sur-le-cas-mimi-toure-et-met-en-cause-lofnac_n_999007813.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-30T12:56:04+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Lors de la séance plénière sur la modification du Code de procédure pénale et la réorganisation du Pool judiciaire financier (PJF) ce mercredi 30 décembre 2026, le député de Pastef, Amadou Ba, a inter…",
-  "image": "https://image.seneweb.com/content/news/2026-53-30//thumb_1260x800_6b34ff64422bc_dbivVGn1VX.jpg"
- },
- {
   "id": "b1ced378d695",
   "titre": "​Ghana : 12 milliards de dollars d’or artisanal exportés en 2026, mais des rivières à nettoyer d’urgence, selon l’UNU",
   "lien": "https://www.pressafrik.com/​Ghana-12-milliards-de-dollars-d-or-artisanal-exportes-en-2026-mais-des-rivieres-a-nettoyer-d-urgence-selon-l-UNU_a316925.html",
@@ -2120,20 +2722,6 @@
    "Artp"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/d7907e6a-6bc1-4c7c-9243-e7db0cdd1add.jpg?r=1"
- },
- {
-  "id": "4ed2d49968ef",
-  "titre": "Burkina Faso : fermeture de plusieurs grandes surfaces pour non-respect de la réglementation commerciale",
-  "lien": "https://www.seneweb.com/fr/news/Afrique/burkina-faso-fermeture-de-plusieurs-grandes-surfaces-pour-non-respect-de-la-reglementation-commerciale_n_999007806.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-30T12:13:12+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Brigade mobile de contrôle économique et de répression des fraudes (BMCRF) a procédé à la fermeture et à la mise sous scellés de plusieurs grandes surfaces et magasins à l’issue d’une vaste opérati…",
-  "image": "https://image.seneweb.com/content/news/2026-53-30//thumb_1260x800_6b34f557cf383_4SGbhgo9n8.jpg"
  },
  {
   "id": "be7a5ace0b39",
@@ -70979,801 +71567,5 @@
   "secondaire": false,
   "extrait": "Le dernier cessez-le-feu remonte à avril 2025. Celui-ci permettra aux communautés chrétiennes de célébrer noël.",
   "image": "https://img.lemde.fr/2026/12/23/838/0/7090/3545/644/322/60/0/7fee9a9_upload-1-g4jyfil3dkz2-afp-20260327-a4yu9up-v1-highres-myanmarmilitaryparadeholiday.jpg"
- },
- {
-  "id": "e88b956e8548",
-  "titre": "La BAD prête 196,7 milliards au Sénégal pour amortir les chocs sur l’énergie et l’agriculture",
-  "lien": "https://senego.com/la-bad-prete-1967-milliards-au-senegal-pour-amortir-les-chocs-sur-lenergie-et-lagriculture_2037932.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-23T16:05:22+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La BAD accorde au Sénégal 196,7 milliards de francs CFA pour atténuer les chocs liés à la crise au Moyen-Orient sur l’énergie et l’agriculture.",
-  "categories": [
-   "Agriculture",
-   "Économie",
-   "Énergie",
-   "Sénégal",
-   "Bad"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmp8fz70tcw.avif?r=1"
- },
- {
-  "id": "00c10b68445f",
-  "titre": "Accord avec le FMI : l’APR salue le financement et exige la publication des conditionnalités et du rapport Forvis Mazars",
-  "lien": "https://www.dakaractu.com/Accord-avec-le-FMI-l-APR-salue-le-financement-et-exige-la-publication-des-conditionnalites-et-du-rapport-Forvis-Mazars_a279599.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T16:05:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’Alliance pour la République (APR) se félicite du nouvel accord de financement conclu entre le Sénégal et le Fonds monétaire international. Dans un communiqué daté du 22 décembre 2026, le parti demande toutefois une transparence complète sur les engagements souscrits, le traitement de la dette et…",
-  "categories": [
-   "Texto"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99151706-69413232.jpg?v=1798037970"
- },
- {
-  "id": "8a26374677e6",
-  "titre": "3e Sommet de l'AES au Burkina : Le message du capitaine Traoré aux Occidentaux",
-  "lien": "https://www.seneweb.com/fr/news/Afrique/3e-sommet-de-laes-au-burkina-le-message-du-capitaine-traore-aux-occidentaux_n_999007248.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-23T16:03:23+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le 3e Sommet des Chefs d’Etat de la Confédération des Etats du Sahel (AES) s’est ouvert ce mercredi 23 décembre 2026 au Palais des Sports Ouaga 2000 de...",
-  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2bf0caf133d_0wsLyNN6Jb.jpg"
- },
- {
-  "id": "068acfc4b692",
-  "titre": "Pérou : au moins 34 morts dans une nouvelle coulée de boue dans les Andes",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-p%C3%A9rou-au-moins-34-morts-dans-une-nouvelle-coul%C3%A9e-de-boue-dans-les-andes",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-23T16:03:06+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "El ​Niño a encore frappé au Pérou. Au moins 34 personnes sont mortes et plus d'une centaine ont été blessées dans une nouvelle coulée de boue qui a enseveli plusieurs véhicules circulant sur une route des Andes, dans le sud-est du Pérou",
-  "image": "https://s.france24.com/media/display/db456ee6-fee7-11f1-bd4f-93f4f5b28d02/w:1024/p:16x9/FR-20261223-160707-160834-CS.jpg"
- },
- {
-  "id": "e689a34887f3",
-  "titre": "SAINT-LOUIS / non-lieu pour Mansour Faye : « Je pardonne, mais je n’oublie pas… »",
-  "lien": "https://www.dakaractu.com/SAINT-LOUIS-non-lieu-pour-Mansour-Faye-Je-pardonne-mais-je-n-oublie-pas_a279603.html",
-  "source": "Dakaractu",
-  "site_source": "https://www.dakaractu.com",
-  "date": "2026-12-23T16:03:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le premier magistrat de la ville tricentenaire, Mouhamadou Mansour Faye, a réagi à la suite du non-lieu rendu par la commission d’instruction de la Haute Cour de justice ce mercredi. L’ancien ministre du Développement communautaire salue la décision et dit ne pas être surpris. « J’ai toujours clamé…",
-  "categories": [
-   "Texto"
-  ],
-  "image": "https://www.dakaractu.com/photo/art/default/99153413-69416395.jpg?v=1798041952"
- },
- {
-  "id": "920b1e206a37",
-  "titre": "Mozambique : la sécheresse d’El Niño menace les récoltes",
-  "lien": "http://fr.africanews.com/2026/12/23/mozambique-la-secheresse-del-nino-menace-les-recoltes/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-23T16:01:07+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dans le sud du Mozambique, les agriculteurs font face à une sécheresse persistante qui fragilise les cultures et menace les moyens de subsistance de milliers de familles. Dans le district de Guija,"
- },
- {
-  "id": "369573537125",
-  "titre": "FMI : Adja Fatou Binetou Pouye salue le programme et répond à Ousmane Sonko",
-  "lien": "https://www.senenews.com/actualites/fmi-adja-fatou-binetou-pouye-salue-le-programme-et-repond-a-ousmane-sonko_610417.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-23T16:00:39+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Adja Fatou Binetou Pouye, membre fondatrice de Kiiraay – Les Patriotes Républicains et responsable politique à Touba, se félicite de l'approbation définitive, le lundi 21 décembre 2026 à Washington, du nouveau programme accordé au Sénégal par le Fonds monétaire international (FMI). Elle évalue ce…",
-  "categories": [
-   "Politique",
-   "Sénégal - Actualités",
-   "Adja Fatou Binetou Pouye"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/thumb_1260x800_6b2be7986f4f7_uzgenbpcvb-1200x630.jpg"
- },
- {
-  "id": "54b4ec6c3add",
-  "titre": "Côte d’Ivoire : Diomaye reçu par Ouattara pour des échanges sur les enjeux régionaux",
-  "lien": "https://www.xibaaru.sn/cote-divoire-diomaye-recu-par-ouattara-pour-des-echanges-sur-les-enjeux-regionaux/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-12-23T16:00:26+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le président de la République du Sénégal et président en exercice de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO), Bassirou Diomaye Faye, a été reçu ce mercredi en Côte…",
-  "categories": [
-   "Politique"
-  ],
-  "image": "https://www.xibaaru.sn/wp-content/uploads/2026/12/Diomaye-Ouattara-1200x675.jpg"
- },
- {
-  "id": "142c9ab07f41",
-  "titre": "« Les Etats-Unis et la Chine ne sont pas aussi puissants qu’ils en ont l’air, et les puissances moyennes, comme le Canada, ne sont pas aussi désarmées qu’elles le paraissent »",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-ne-sont-pas-aussi-puissants-qu-ils-en-ont-l-air-et-les-puissances-moyennes-comme-le-canada-ne-sont-pas-aussi-desarmees-qu-elles-le-paraissent_6824893_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-23T16:00:22+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Sir Robin Niblett, membre émérite du think tank londonien Chatham House, explique, dans un entretien au « Monde », que plusieurs pays ont la capacité d’influencer l’ordre international dans un environnement incertain.",
-  "image": "https://img.lemde.fr/2026/12/23/37/0/3500/1750/644/322/60/0/73054c3_upload-1-mlbpmlmnzoep-2015-01-24t120000z-1607025859-lr2eb1o19y4io-rtrmadp-3-davos-meeting.JPG"
- },
- {
-  "id": "db3471b782be",
-  "titre": "Présidentielle 2027 : Le premier tour avancé au 11 avril, le second tour au 25 avril",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-2027-le-premier-tour-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-23T16:00:14+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L'Elysée a annoncé mercredi 23 décembre que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai. Pour en parler Bruno Cautres, enseignant à…",
-  "image": "https://s.france24.com/media/display/6635f854-fee8-11f1-a9ff-c96e65c7c051/w:1024/p:16x9/FR-20261223-163055-163658-CS.jpg"
- },
- {
-  "id": "b7ccdd0f6286",
-  "titre": "En Israël, le ministre de la défense, Avigdor Lieberman, maintient le cap militaire de Benyamin Nétanyahou",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/23/en-israel-le-ministre-de-la-defense-avigdor-lieberman-maintient-le-cap-militaire-de-benyamin-netanyahou_6824892_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-23T16:00:10+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le nouveau responsable entend renforcer les capacités d’une armée éprouvée par trois années de guerre sur plusieurs fronts. La conscription des ultraorthodoxes, devenue un impératif militaire, pourrait toutefois fragiliser la nouvelle coalition.",
-  "image": "https://img.lemde.fr/2026/12/20/0/0/6559/3279/644/322/60/0/d4eae24_ftp-1-l3dyjebn5jpn-2026-12-20t082237z-1649081372-rc2kbpayclod-rtrmadp-3-israel-eisenkot-cabinet.JPG"
- },
- {
-  "id": "2c5242831ac1",
-  "titre": "Tivaouane Peulh : la gendarmerie saisit douze kilogrammes de chanvre indien",
-  "lien": "http://www.ndarinfo.com/Tivaouane-Peulh-la-gendarmerie-saisit-douze-kilogrammes-de-chanvre-indien_a47649.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-23T15:59:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La gendarmerie nationale a démantelé un réseau présumé de trafic de chanvre indien à Tivaouane Peulh, saisi douze kilogrammes d...",
-  "categories": [
-   "Faits divers"
-  ]
- },
- {
-  "id": "7544cdd95c49",
-  "titre": "Le Kenya déclare la fin de l’épidémie d’Ebola après 42 jours sans nouveau cas",
-  "lien": "https://www.aa.com.tr/fr/sante/le-kenya-d%C3%A9clare-la-fin-de-l-%C3%A9pid%C3%A9mie-d-ebola-apr%C3%A8s-42-jours-sans-nouveau-cas/4168956",
-  "source": "Anadolu Afrique",
-  "site_source": "https://www.aa.com.tr/fr/afrique",
-  "date": "2026-12-23T15:57:07+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le pays a recensé neuf cas, dont deux décès, depuis la détection du premier cas en octobre, tandis que l’épidémie se poursuit en République démocratique du Congo"
- },
- {
-  "id": "2f51dce67332",
-  "titre": "AES : à Ouagadougou, l'heure du bilan et des résultats",
-  "lien": "https://www.pressafrik.com/AES-a-Ouagadougou-l-heure-du-bilan-et-des-resultats_a316579.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-23T15:56:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les présidents du Burkina Faso, du Mali et du Niger sont réunis ce mercredi 23 décembre 2026... www.pressafrik.com",
-  "categories": [
-   "Afrique"
-  ]
- },
- {
-  "id": "935819a3932a",
-  "titre": "La Russie pilonne l'Ukraine juste avant la trêve de Noël",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-la-russie-pilonne-l-ukraine-juste-avant-la-tr%C3%AAve-de-no%C3%ABl",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-23T15:55:46+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Russie a ​poursuivi mercredi 23 décembre ses tirs de missiles et de drones contre l’Ukraine après une nuit d’intenses bombardements, faisant au moins 19 morts et des dizaines de ​blessés, quelques heures seulement avant l’entrée en vigueur programmée d’une trêve de Noël. L'analyse de notre…",
-  "image": "https://s.france24.com/media/display/9107e85e-fee7-11f1-bd58-216aed18483f/w:1024/p:16x9/FR-20261223-160307-160618-CS.jpg"
- },
- {
-  "id": "db1b50a70197",
-  "titre": "Finances publiques : La BAD aussi annonce un appui budgétaire de 300 millions d’euros au Sénégal",
-  "lien": "https://www.seneweb.com/fr/news/Economie/finances-publiques-la-bad-aussi-annonce-un-appui-budgetaire-de-300-millions-deuros-au-senegal_n_999007247.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-23T15:53:44+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les bonnes nouvelles s'enchaînent pour les autorités sénégalaises. Après le Fmi et la Banque mondiale, c'est au tour de la Banque africaine de Développement (BAD) d'annonce un nouvel...",
-  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2beefa86535_7VyGq930oL.jpg"
- },
- {
-  "id": "c7f357300c7b",
-  "titre": "Kiev : des Ukrainiens se réfugient dans le métro à quelques heures de la trêve de Noël",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-kiev-des-ukrainiens-se-r%C3%A9fugient-dans-le-m%C3%A9tro-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-23T15:52:12+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Russie a tiré plusieurs vagues de missiles sur l'Ukraine au cours de la nuit et dans la journée de mercredi 23 décembre, faisant au moins six morts à Kiev et y provoquant des coupures de courant, à quelques heures de l'entrée en vigueur d'un cessez-le-feu à l'occasion de Noël. \"Vous voyez bien…",
-  "image": "https://s.france24.com/media/display/0e7c1784-fee7-11f1-ac55-216aed18483f/w:1024/p:16x9/FR-20261223-160119-160306-CS.jpg"
- },
- {
-  "id": "ff7a5bc9dd6f",
-  "titre": "Coopération : Diomaye et Ouattara discutent du renforcement des relations entre le Sénégal et la Côte d’Ivoire",
-  "lien": "https://emedia.sn/cooperation-diomaye-et-ouattara-discutent-du-renforcement-des-relations-entre-le-senegal-et-la-cote-divoire/",
-  "source": "Emedia",
-  "site_source": "https://emedia.sn",
-  "date": "2026-12-23T15:52:09+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président de la République du Sénégal, Bassirou Diomaye Faye, s’est entretenu, ce mercredi, avec son homologue ivoirien, Alassane Ouattara. Les deux chefs d’État ont notamment abordé les perspectives de renforcement des relations bilatérales entre Dakar et Abidjan. Au cours de cette rencontre,…",
-  "categories": [
-   "A L'INSTANT",
-   "ACTUALITÉS",
-   "UNE",
-   "Diomaye",
-   "Ouattara"
-  ]
- },
- {
-  "id": "b7c3a934bcbe",
-  "titre": "​ARTICLE 32, ALINÉA 2 DU CODE DE PROCÉDURE PÉNALE : OUSMANE SONKO DOIT DES EXPLICATIONS À LA JUSTICE !",
-  "lien": "https://www.pressafrik.com/​ARTICLE-32-ALINEA-2-DU-CODE-DE-PROCEDURE-PENALE-OUSMANE-SONKO-DOIT-DES-EXPLICATIONS-A-LA-JUSTICE-_a316578.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-23T15:49:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Je voudrais rappeler les dispositions de l'article 32, alinéa 2, de notre Code de procédure pénale... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99153234-69415977.jpg?v=1798041104"
- },
- {
-  "id": "b21f883bb087",
-  "titre": "Dette publique : Cheikh Diba défend la stratégie de traitement du Sénégal et promet de préserver les investissements",
-  "lien": "https://kewoulo.info/dette-publique-cheikh-diba-defend-la-strategie-de-traitement-du-senegal-et-promet-de-preserver-les-investissements/",
-  "source": "Kewoulo",
-  "site_source": "https://www.kewoulo.info",
-  "date": "2026-12-23T15:47:06+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Face à une dette publique estimée à près de 110 % du PIB, le gouvernement sénégalais assume son choix d’engager un processus de traitement de la dette. Lors…",
-  "categories": [
-   "A LA UNE",
-   "Featured",
-   "International",
-   "POLITIQUE",
-   "Société"
-  ]
- },
- {
-  "id": "5bae3741b75f",
-  "titre": "Louga : un responsable de la banque COOPEC poursuivi pour le détournement présumé de plus de 68 millions FCFA",
-  "lien": "https://www.seneweb.com/fr/news/Actualites/louga-un-responsable-de-la-banque-coopec-poursuivi-pour-le-detournement-presume-de-plus-de-68-millions-fcfa_n_999007246.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-23T15:43:04+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le responsable des opérations de la banque COOPEC à Louga, A. Diouf, a comparu devant le tribunal des flagrants délits de Thiès pour abus de confiance portant sur une somme de 68 550 000 FCFA.",
-  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2bec07e91c2_jWDUF1WSTz.jpg"
- },
- {
-  "id": "dceb70164e82",
-  "titre": "Sénégal : la BAD accorde 300 millions d’euros pour soutenir l’énergie et l’agriculture",
-  "lien": "https://emedia.sn/senegal-la-bad-accorde-300-millions-deuros-pour-soutenir-lenergie-et-lagriculture/",
-  "source": "Emedia",
-  "site_source": "https://emedia.sn",
-  "date": "2026-12-23T15:40:51+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Sénégal bénéficie d’un prêt de 300 millions d’euros du Groupe de la Banque africaine de développement (BAD) pour soutenir les secteurs de l’énergie et de l’agriculture. Approuvé le 22 décembre 2026, ce financement vise à atténuer les conséquences de la crise au Moyen-Orient sur les prix de…",
-  "categories": [
-   "A L'INSTANT",
-   "ACTUALITÉS",
-   "UNE",
-   "BAD"
-  ]
- },
- {
-  "id": "98a1ec2cbf4f",
-  "titre": "​Corruption présumée: Samba Ndong (APR) demande au procureur d’ouvrir une information judiciaire contre Sonko",
-  "lien": "https://www.pressafrik.com/​Corruption-presumee-Samba-Ndong-APR-demande-au-procureur-d-ouvrir-une-information-judiciaire-contre-Sonko_a316577.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-23T15:40:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le coordonnateur de l’APR Biscuiterie (Dakar), Samba Ndong, a adressé une lettre ouverte a... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99152643-69414796.jpg?v=1798040511"
- },
- {
-  "id": "4a0510acaeca",
-  "titre": "Sénégal : la BAD accorde 300 millions d'euros, les prix des carburants indexés en 2027",
-  "lien": "http://www.ndarinfo.com/Senegal-la-BAD-accorde-300-millions-d-euros-les-prix-des-carburants-indexes-en-2027_a47648.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-23T15:40:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Groupe de la Banque africaine de développement a accordé le 22 décembre 2026 au Sénégal un appui budgétaire de 300 million...",
-  "categories": [
-   "Actualité nationale"
-  ]
- },
- {
-  "id": "097962bf4ce7",
-  "titre": "Nécrologie : La gendarmerie et le monde littéraire en deuil, Jean Dib Ndiaye (photo)",
-  "lien": "https://www.senenews.com/actualites/necrologie-la-gendarmerie-et-le-monde-litteraire-en-deuil-jean-dib-ndiaye-photo_610415.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-23T15:34:40+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le monde littéraire et la commune de Nguéniène sont en deuil. Jean Dib Ndiaye, ancien commandant de brigade de gendarmerie à Dialocoto et écrivain, est décédé ce mardi 22 décembre 2026. Originaire de Fadial, il laisse derrière lui le souvenir d'un homme de devoir, de culture et de partage.…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "Jean Dib Ndiaye"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2023/05/necrologie-1200x630.jpg"
- },
- {
-  "id": "c619af8fa8a9",
-  "titre": "Le nord-ouest des États-Unis sous la neige",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-le-nord-ouest-des-%C3%A9tats-unis-sous-la-neige",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-23T15:33:36+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Depuis plusieurs jours, le nord-ouest des États-Unis est frappé par d'importantes chutes de neige. Embouteillages, vols annulés, circulation difficile : voici en images les conséquences de cet événement, à quelques jours de Noël.",
-  "image": "https://s.france24.com/media/display/03a6ccca-fee5-11f1-845f-dda51d11c6f2/w:1024/p:16x9/Minia-neige.png"
- },
- {
-  "id": "0a888564a34d",
-  "titre": "Sénégal-FMI : après deux ans de suspension, un nouveau programme de 1 223 milliards FCFA approuvé",
-  "lien": "https://kewoulo.info/senegal-fmi-apres-deux-ans-de-suspension-un-nouveau-programme-de-1-223-milliards-fcfa-approuve/",
-  "source": "Kewoulo",
-  "site_source": "https://www.kewoulo.info",
-  "date": "2026-12-23T15:30:58+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Le Conseil d’administration du Fonds monétaire international (FMI) a approuvé, le 21 décembre 2026, un nouveau programme économique et financier en faveur du Sénégal. Une décision annoncée par…",
-  "categories": [
-   "A LA UNE",
-   "Featured",
-   "International",
-   "POLITIQUE",
-   "Société"
-  ]
- },
- {
-  "id": "48b591fe40ca",
-  "titre": "Mark Carney : 2026, l’année de la consécration internationale pour le premier ministre canadien",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/23/mark-carney-2026-l-annee-de-la-consecration-internationale-pour-le-premier-ministre-canadien_6824890_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-23T15:30:06+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Propulsé sur le devant de la scène internationale par son discours à Davos, en Suisse, en janvier, le dirigeant s’est posé en figure de la résistance face à Donald Trump et à ses ambitions hégémoniques. Mais au Canada, sa lune de miel semble sur le point de s’achever.",
-  "image": "https://img.lemde.fr/2026/12/23/0/0/5500/2750/644/322/60/0/f42e7b9_upload-1-4mkcjsll68tw-2026-09-17t121239z-585874887-rc2xknalk1g9-rtrmadp-3-eu-canada.JPG"
- },
- {
-  "id": "3f218aa21b57",
-  "titre": "Édouard Mendy et Sadio Mané titulaires pour la finale de la Supercoupe saoudienne",
-  "lien": "https://senego.com/edouard-mendy-et-sadio-mane-titulaires-pour-la-finale-de-la-supercoupe-saoudienne_2037925.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-23T15:30:03+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Édouard Mendy et Sadio Mané sont titulaires pour la finale de la Supercoupe saoudienne entre Al-Ahli et Al-Nassr, prévue ce mercredi à 16 heures GMT.",
-  "categories": [
-   "Football",
-   "Sports",
-   "Al Ahli",
-   "al nassr",
-   "Edouard Mendy"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmpxp1bz4le.webp?r=1"
- },
- {
-  "id": "1f6d3916490f",
-  "titre": "Fête de Noël 2026 : au marché HLM de Dakar, certains commerçants résistent malgré une vente au ralenti",
-  "lien": "https://www.pressafrik.com/Fete-de-Noel-2026-au-marche-HLM-de-Dakar-certains-commercants-resistent-malgre-une-vente-au-ralenti_a316576.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-23T15:25:00+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "A Dakar, ce mercredi 23 décembre, aux environs de 11 heures, au marché HLM, les étals sont ouverts... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99151928-69413537.jpg?v=1798039580"
- },
- {
-  "id": "c97175074b28",
-  "titre": "La Finlande a abattu un engin volant dans le centre du pays",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/23/la-finlande-a-abattu-un-engin-volant-dans-le-centre-du-pays_6824889_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-23T15:24:42+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au cours des dernières semaines, de multiples incidents se sont produits en mer Baltique non loin du pays nordique, qui se méfie de la menace russe.",
-  "image": "https://img.lemde.fr/2026/12/23/218/0/2599/1299/644/322/60/0/652231a_ftp-1-ewvwlyzjfnc6-2026-12-23t151603z-329326728-rc2qdpaymp01-rtrmadp-3-finland-security-drone.JPG"
- },
- {
-  "id": "ff3c720f19a9",
-  "titre": "Keur Massar : trois individus en garde à vue et 12 kg de chanvre indien saisis",
-  "lien": "https://senego.com/keur-massar-trois-individus-en-garde-a-vue-et-12-kg-de-chanvre-indien-saisis_2037923.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-23T15:23:54+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La Brigade de Recherches de Keur Massar a placé trois personnes en garde à vue après la saisie de 12 kg de chanvre indien, dont 164 cornets.",
-  "categories": [
-   "Faits Divers",
-   "Justice",
-   "Sénégal",
-   "Chanvre indien",
-   "gendarmerie"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmpy6vb_stg.jpg?r=1"
- },
- {
-  "id": "2dd1e53c66ae",
-  "titre": "Arabie saoudite : Edouard Mendy et Sadio Mané titulaires pour la finale de la Supercoupe entre Al-Ahli et Al-Nassr",
-  "lien": "https://wiwsport.com/2026/12/23/arabie-saoudite-edouard-mendy-et-sadio-mane-titulaires-pour-la-finale-de-la-supercoupe-entre-al-ahli-et-al-nassr/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-12-23T15:23:39+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Forfait lors de la demi-finale contre Al-Qadsiah et incertain pour la finale de Supercoupe d’Arabie saoudite, Edouard Mendy tiendra bel et bien sa place contre Al-Nassr ce mercredi (16h00 GMT). Sadio Mané est aussi titulaire. Comme lors de la précédente édition, la finale de la…",
-  "categories": [
-   "Gaindés Football"
-  ]
- },
- {
-  "id": "570b262f798b",
-  "titre": "Affaire des 200 millions F: Madiambal Diagne voit dans les révélations de Sonko une confirmation de ses accusations",
-  "lien": "https://www.pressafrik.com/Affaire-des-200-millions-F-Madiambal-Diagne-voit-dans-les-revelations-de-Sonko-une-confirmation-de-ses-accusations_a316575.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-23T15:21:00+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le journaliste en exil, Madiambal Diagne, a vivement réagi aux révélations de l’ancien Premie... www.pressafrik.com",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99151901-69413478.jpg?v=1798039473"
- },
- {
-  "id": "f95bba77c785",
-  "titre": "Salamat : un homme assassiné sur le chemin de son champ, un suspect arrêté",
-  "lien": "https://www.pressafrik.com/Salamat-un-homme-assassine-sur-le-chemin-de-son-champ-un-suspect-arrete_a316574.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-23T15:16:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Un homme âgé d’une cinquantaine d’années, originaire du villag... www.pressafrik.com",
-  "categories": [
-   "Afrique"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99151822-69413405.jpg?v=1798039514"
- },
- {
-  "id": "4c0c70065f50",
-  "titre": "PROGRAMME FMI – Bourses de sécurité familiale, investissement, salaires, emplois, réforme des subventions… : Cheikh Diba rejette l’idée d’une politique d’austérité",
-  "lien": "https://lequotidien.sn/programme-fmi-bourses-de-securite-familiale-investissement-salaires-emplois-reforme-des-subventions-cheikh-diba-rejette-lidee-dune-politique-dausterite/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-12-23T15:12:29+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Face à la presse, le ministre de l’Économie, des Finances et du Plan, Cheikh Diba, a tenu à rassurer les Sénégalais après la conclusion...",
-  "categories": [
-   "Actualités",
-   "accord avec le Fmi",
-   "Cheikh Diba",
-   "Conseil d’administration du Fmi",
-   "Fmi"
-  ]
- },
- {
-  "id": "ea637d41f11b",
-  "titre": "CRITIQUE – Vingt-cinq ans après la mort du président-poète : Senghor ou le procès sans dossier",
-  "lien": "https://lequotidien.sn/critique-vingt-cinq-ans-apres-la-mort-du-president-poete-senghor-ou-le-proces-sans-dossier/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-12-23T15:12:21+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Vingt-cinq ans après sa disparition, le 20 décembre 2001, Léopold Sédar Senghor est plus souvent insulté que lu dans son propre pays. Le livre...",
-  "categories": [
-   "Culture",
-   "hommage à Léopold Sédar Senghor",
-   "Léopold Sédar Senghor"
-  ]
- },
- {
-  "id": "4da5cb644382",
-  "titre": "Désaccords",
-  "lien": "https://lequotidien.sn/desaccords/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-12-23T15:12:13+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au Sénégal, on a décidé de faire comme les pays arabes : n’être d’accord que sur nos désaccords. Alors qu’une bonne partie de la...",
-  "categories": [
-   "La tasse au quotidien"
-  ]
- },
- {
-  "id": "a70e04c51ad5",
-  "titre": "APPUI – Pour soutenir la relance et l’emploi au Sénégal : La Banque mondiale débloque 245,1 milliards F Cfa",
-  "lien": "https://lequotidien.sn/appui-pour-soutenir-la-relance-et-lemploi-au-senegal-la-banque-mondiale-debloque-2451-milliards-f-cfa/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-12-23T15:11:53+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au lendemain du feu vert du Fmi, le Conseil d’administration de la Banque mondiale a approuvé, ce mardi 22 décembre 2026, un appui budgétaire...",
-  "categories": [
-   "Economie",
-   "accord avec le Fmi",
-   "Banque Mondiale",
-   "Bassirou Diomaye Faye",
-   "Cheikh Diba"
-  ]
- },
- {
-  "id": "04d1bf13b201",
-  "titre": "Nouveau financement du Fmi : Omar Dramé exige des retombées sociales",
-  "lien": "https://lequotidien.sn/nouveau-financement-du-fmi-omar-drame-exige-des-retombees-sociales/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-12-23T15:11:47+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Après l’approbation du nouveau programme économique et financier du Sénégal par le Conseil d’administration du Fmi, le coordonnateur du Ciaas et secrétaire général du...",
-  "categories": [
-   "Economie",
-   "accord avec le Fmi",
-   "Ciaas",
-   "Conseil d’administration du Fmi",
-   "Fmi"
-  ]
- },
- {
-  "id": "5fed0449bc7b",
-  "titre": "Souleymane Guèye, délégué général du Frapp : «Les victimes des anciens plans du Fmi attendent leur compensation depuis 28 ans»",
-  "lien": "https://lequotidien.sn/souleymane-gueye-delegue-general-du-frapp-les-victimes-des-anciens-plans-du-fmi-attendent-leur-compensation-depuis-28-ans/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-12-23T15:11:34+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Alors que Dakar et Washington se félicitent de l’approbation du programme de deux milliards de dollars, Souleymane Guèye, délégué général du Frapp, livre une...",
-  "categories": [
-   "Actualités",
-   "accord avec le Fmi",
-   "Conseil d’administration du Fmi",
-   "Fmi",
-   "Frapp"
-  ]
- },
- {
-  "id": "2d07843065ef",
-  "titre": "Accord de plus 1 200 milliards de F Cfa : Le ballon d’oxygène du Fmi",
-  "lien": "https://lequotidien.sn/accord-de-plus-1-200-milliards-de-f-cfa-le-ballon-doxygene-du-fmi/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-12-23T15:11:29+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Approuvé le 21 décembre 2026 à Washington, le nouveau programme de 36 mois au titre de la facilité élargie de crédit (Fec) débloque immédiatement...",
-  "categories": [
-   "Actualités",
-   "accord avec le Fmi",
-   "Conseil d’administration du Fmi",
-   "Fmi",
-   "Relations Sénégal-Fmi"
-  ]
- },
- {
-  "id": "beda2b44aded",
-  "titre": "Nécrologie : L’ancien commandant de brigade et écrivain Jean Dib Ndiaye n’est plus",
-  "lien": "https://www.seneweb.com/fr/news/Necrologie/necrologie-lancien-commandant-de-brigade-et-ecrivain-jean-dib-ndiaye-nest-plus_n_999007244.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-23T15:11:23+00:00",
-  "rubrique": "Culture",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le monde littéraire et la commune de Nguéniène sont en deuil. Jean Dib Ndiaye, ancien commandant de brigade de gendarmerie à Dialocoto et écrivain...",
-  "image": "https://image.seneweb.com/content/news/2026-52-23//thumb_1260x800_6b2be49ad1fcf_ZhumpR51R2.png"
- },
- {
-  "id": "c90b4cbd5aff",
-  "titre": "Accord Sénégal-Fmi : Mme Adja Fatou Binetou Pouye salue une « victoire diplomatique »",
-  "lien": "https://lequotidien.sn/accord-senegal-fmi-mme-adja-fatou-binetou-pouye-salue-une-victoire-diplomatique/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-12-23T15:09:27+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "À la suite de l’approbation d’un nouveau programme de financement de 2 milliards de dollars par le Fmi, la membre fondatrice de Kiiraay –...",
-  "categories": [
-   "Economie",
-   "accord avec le Fmi",
-   "Conseil d’administration du Fmi",
-   "Fmi",
-   "Mme Adja Fatou Binetou Pouye"
-  ]
- },
- {
-  "id": "630c69b14ab9",
-  "titre": "Idrissa Seck sur le programme du Fmi «Une étape importante dans le rétablissement de la confiance»",
-  "lien": "https://lequotidien.sn/idrissa-seck-sur-le-programme-du-fmi-une-etape-importante-dans-le-retablissement-de-la-confiance/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-12-23T15:08:55+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président du parti Rewmi, Idrissa Seck, a réagi positivement à l’approbation par le Conseil d’administration du Fonds monétaire international (Fmi) du nouveau programme...",
-  "categories": [
-   "Actualités",
-   "accord avec le Fmi",
-   "Conseil d’administration du Fmi",
-   "Fmi",
-   "Idrissa Seck"
-  ]
- },
- {
-  "id": "598e650efb2e",
-  "titre": "Ousmane Sonko alerte sur l’accord du Fmi : «Ce qu’ils vont vous donner d’une main en bourses familiales, ils vont le récupérer dix fois plus en impôts et en suppression de subventions »",
-  "lien": "https://lequotidien.sn/ousmane-sonko-alerte-sur-laccord-du-fmi-ce-quils-vont-vous-donner-dune-main-en-bourses-familiales-ils-vont-le-recuperer-dix-fois-plus-en-impots-et-en-suppression-de/",
-  "source": "Le Quotidien",
-  "site_source": "https://lequotidien.sn",
-  "date": "2026-12-23T15:08:48+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Par Justin GOMIS – Le président de l’Assemblée nationale, Ousmane Sonko, a vivement réagi à la suite de la communication gouvernementale consacrée au nouveau programme...",
-  "categories": [
-   "Actualités",
-   "accord avec le Fmi",
-   "Conseil d’administration du Fmi",
-   "Fmi",
-   "Ousmane Sonko"
-  ]
- },
- {
-  "id": "bb825b337c96",
-  "titre": "🔴 Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril",
-  "lien": "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-23T15:07:53+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "",
-  "image": "https://s.france24.com/media/display/9033b2ee-fee4-11f1-af93-dda51d11c6f2/w:1024/p:16x9/AFP-20260322-A49D6ZM-v1-HighRes-FranceVoteMunicipal2026.jpg"
  }
 ]
