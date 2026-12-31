@@ -1,5 +1,636 @@
 [
  {
+  "id": "187099c61c89",
+  "titre": "Mercato : Anderlecht pourrait se séparer d’Ilay Camara cet hiver",
+  "lien": "https://wiwsport.com/2026/12/24/mercato-anderlecht-pourrait-se-separer-dilay-camara-cet-hiver/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-24T12:06:39+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - L’avenir d’Ilay Camara à Anderlecht pourrait s’écrire loin de Bruxelles. Alors qu’il n’a plus joué depuis le 21 mai dernier, le latéral sénégalais fait partie des joueurs qui pourraient quitter le club belge lors du mercato hivernal, selon Voetbalbelgie.be. Comme nous l’évoquions…",
+  "categories": [
+   "Football",
+   "Mercato"
+  ]
+ },
+ {
+  "id": "fd3c8a7a7f63",
+  "titre": "Littérature : Avec « La Légende d’Atina », Fatou Ouleye Sambou offre une héroïne africaine à une nouvelle génération",
+  "lien": "https://www.dakaractu.com/Litterature-Avec-La-Legende-d-Atina--Fatou-Ouleye-Sambou-offre-une-heroine-africaine-a-une-nouvelle-generation_a279630.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2026-12-24T12:03:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À l’heure où TikTok et Netflix se disputent l’attention des enfants, l’écrivaine sénégalaise Fatou Ouleye Sambou fait le pari de réinventer le livre. Avec « La Légende d’Atina », publié aux éditions Nuit & Jour, la journaliste et experte en communication entend bousculer les codes d’une littérature…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99161065-69426080.jpg?v=1798110128"
+ },
+ {
+  "id": "38bb3dadb2da",
+  "titre": "Real Madrid : le coup de fil à 5 heures du matin de José Mourinho qui a fait oublier le PSG à Yan Diomande",
+  "lien": "https://www.seneweb.com/fr/news/Sport/real-madrid-le-coup-de-fil-a-5-heures-du-matin-de-jose-mourinho-qui-a-fait-oublier-le-psg-a-yan-diomande_n_999007332.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-24T12:02:40+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "José Mourinho n’a ménagé aucun effort pour convaincre Yan Diomande de rejoindre le Real Madrid. D’après les informations du quotidien espagnol Marca, l’ailier ivoirien était pourtant tout proche de s’engager avec...",
+  "image": "https://image.seneweb.com/content/news/2026-52-24//thumb_1260x800_6b2d09e009003_TPk3p1aiBv.jpg"
+ },
+ {
+  "id": "639ae19f6f1f",
+  "titre": "Programme du FMI : L’Association Professionnelle des Banques et Établissements Financiers du Sénégal se prononce",
+  "lien": "https://www.seneweb.com/fr/news/Economie/programme-du-fmi-lassociation-professionnelle-des-banques-et-etablissements-financiers-du-senegal-se-prononce_n_999007331.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-24T12:00:19+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Association professionnelle des banques et établissements financiers du Sénégal (APBEF-SN) salue l’approbation du nouveau programme économique et financier du Sénégal par le...",
+  "image": "https://image.seneweb.com/content/news/2026-52-24//thumb_1260x800_6b2d095321c30_4w0wUXtrDq.jpg"
+ },
+ {
+  "id": "11f641454e60",
+  "titre": "Affaire Modou Ba Gawlo : Ndiaga Seck visé par une demande d’extraction de la prison de Louga",
+  "lien": "https://www.leral.net/Affaire-Modou-Ba-Gawlo-Ndiaga-Seck-vise-par-une-demande-d-extraction-de-la-prison-de-Louga_a414111.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-24T11:59:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Alors qu’il attend le verdict de son procès prévu le 27 janvier prochain, Ndiaga Seck pourrait être entendu dans une autr...",
+  "categories": [
+   "Fait divers"
+  ]
+ },
+ {
+  "id": "208cc27bc2ad",
+  "titre": "Biennale de Dakar : Makosi, Dia et Diallo exposent les gestes de soin des femmes",
+  "lien": "https://senego.com/biennale-de-dakar-makosi-dia-et-diallo-exposent-les-gestes-de-soin-des-femmes_2038226.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-24T11:58:45+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Dakar, trois photographes ont présenté des œuvres sur les gestes de soin des femmes, l’économie quotidienne et la violence domestique liée à la chaleur.",
+  "categories": [
+   "Culture",
+   "Dakar",
+   "Femme",
+   "Amina Jules Dia",
+   "Cheikh Oumar Diallo"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpttfljlfc.webp?r=1"
+ },
+ {
+  "id": "4bff19d5a4c3",
+  "titre": "La Légende d’Atina : Le nouveau roman de Fatou Ouleye Sambou relie mémoire culturelle, jeux et citoyenneté",
+  "lien": "https://senego.com/la-legende-datina-le-nouveau-roman-de-fatou-ouleye-sambou-relie-memoire-culturelle-jeux-et-citoyennete_2038220.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-24T11:55:58+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Cinq ans après la publication de son premier roman intitulé La Pomme d’Adam, la journaliste, experte en communication et écrivaine Fatou Ouleye Sambou vient de mettre sur le marché un nouveau roman intitulé La Légende d’Atina. Ce roman jeunesse inspiré du conte africain est publié aux éditions…",
+  "categories": [
+   "Actualités",
+   "Loisirs",
+   "Médias",
+   "Fatou Ouleye Sambou",
+   "La Légende d’Atina"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/1026c5a9-4b10-408d-871d-3e72bd676588.jpg?r=1"
+ },
+ {
+  "id": "cb7003ddf05d",
+  "titre": "Autonomisation économique des femmes : les députés adoptent à l’unanimité le projet de loi d’orientation",
+  "lien": "https://www.pressafrik.com/Autonomisation-economique-des-femmes-les-deputes-adoptent-a-l-unanimite-le-projet-de-loi-d-orientation_a316633.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-24T11:55:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "La Commission de la Santé... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99161409-69426499.jpg?v=1798113828"
+ },
+ {
+  "id": "5a8c6291719b",
+  "titre": "Sonacos : Modou Diagne Fada conteste les griefs de la Cour des comptes et défend son bilan",
+  "lien": "https://www.leral.net/Sonacos-Modou-Diagne-Fada-conteste-les-griefs-de-la-Cour-des-comptes-et-defend-son-bilan_a414110.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2026-12-24T11:54:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Visé par des observations de la Chambre de discipline financière de la Cour des comptes, l’ancien directeur général de l...",
+  "categories": [
+   "Actualités"
+  ]
+ },
+ {
+  "id": "7039746ad8b1",
+  "titre": "Cancer du sein : Non, les boules dans l’aisselle ne sont pas toujours le signe d’une tumeur",
+  "lien": "https://www.senenews.com/actualites/cancer-du-sein-non-les-boules-dans-laisselle-ne-sont-pas-toujours-le-signe-dune-tumeur_610488.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-24T11:52:21+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "C'est une phrase que l'on entend encore trop souvent dans les salles d'attente ou sur les groupes de discussion en ligne : « Le cancer du sein, ça se manifeste par des boules dans l'aisselle. » Une affirmation largement relayée, mais qui mérite d'être nuancée. Car si les ganglions lymphatiques de…",
+  "categories": [
+   "Santé",
+   "Sénégal - Actualités",
+   "Société",
+   "boules dans l'aisselle"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/ganglion-aisselle-main-10542717-1200x630.jpg"
+ },
+ {
+  "id": "e1a04e250e95",
+  "titre": "Ziar de Ouakam 2026 : Sonko magnifie l’héritage de Cheikh Oumar Foutiyou Tall",
+  "lien": "https://senego.com/ziar-de-ouakam-2026-sonko-magnifie-lheritage-de-cheikh-oumar-foutiyou-tall_2038219.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-24T11:49:26+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le président de l’Assemblée nationale, Ousmane Sonko, a participé mercredi à la Ziar de Ouakam 2026. Accompagné du vice-président de l’Assemblée nationale, El Malick Ndiaye, et d’Ayib Daffé, président du groupe parlementaire Pastef, il a rendu un vibrant hommage à la vie et à l’œuvre de Cheikh…",
+  "categories": [
+   "Actualités",
+   "Religion",
+   "Sénégal",
+   "Thierno Cheikh Bachir TallSonko",
+   "Ziar Ouakam"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/ziare-ouakam-sonko-thierno-bachir-tall.jpg?r=1"
+ },
+ {
+  "id": "ed9e3ac60e02",
+  "titre": "Qui est Catherine Pollard, nommée à la tête de l'ONU par intérim ?",
+  "lien": "https://www.bbc.com/afrique/articles/cqm22zd1xyp8o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2026-12-24T11:49:18+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Por primera vez una mujer es nombrada secretaria general (si bien interina) de Naciones Unidas, mientras sigue el pulso por elegir un sucesor pleno de António Guterres.",
+  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7100/live/b3007d10-ff7b-11f1-8061-f1fe7bbd3e63.jpg"
+ },
+ {
+  "id": "fe73807283af",
+  "titre": "​ZLECAf : jusqu’à 50 % de valeur ajoutée locale pour un accès préférentiel des zones économiques spéciales",
+  "lien": "https://www.pressafrik.com/​ZLECAf-jusqu-a-50-de-valeur-ajoutee-locale-pour-un-acces-preferentiel-des-zones-economiques-speciales_a316632.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-24T11:48:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans son rapport de septembre 2026 sur les zones économique... www.pressafrik.com",
+  "categories": [
+   "Economie"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99161350-69426445.jpg?v=1798113012"
+ },
+ {
+  "id": "ece82ec9112b",
+  "titre": "Détention de Moussa Kaka au Niger: «Après quatre mois, on ne sait rien sur son état de santé»",
+  "lien": "https://www.rfi.fr/fr/afrique/20261224-d%C3%A9tentiond%C3%A9tention-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-24T11:41:31+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au jeudi 24 décembre, cela fait 115 jours que notre confrère Moussa Kaka est détenu au secret au Niger. Le journaliste a été interpellé le soir du 31 août 2026 à Niamey. Il y a un peu plus de deux mois, le ministre nigérien de la Justice Alio Daouda avait affirmé que Moussa Kaka était « en vie » et…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/ba6d4a5e-ecae-11f1-8963-f9cf020caef6/w:1024/p:16x9/AFP-20081007-Par2201425-v1001-HighRes-NigerFranceCourtMediaMoussaKaka.jpg"
+ },
+ {
+  "id": "0a874a2a2e1d",
+  "titre": "Casamance : le CEMGA au chevet des troupes à l’approche des fêtes de fin d’année",
+  "lien": "https://emedia.sn/casamance-le-cemga-au-chevet-des-troupes-a-lapproche-des-fetes-de-fin-dannee/",
+  "source": "Emedia",
+  "site_source": "https://emedia.sn",
+  "date": "2026-12-24T11:40:23+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À la veille de Noël et des fêtes de fin d’année, le vice-amiral d’escadre Oumar Wade, chef d’état-major général des armées (CEMGA), a effectué une tournée de deux jours dans les zones militaires n° 5 et 6, couvrant les régions de Ziguinchor, Kolda et Sédhiou. Une visite destinée à témoigner du…",
+  "categories": [
+   "A L'INSTANT",
+   "ACTUALITÉS",
+   "UNE",
+   "Casamance",
+   "CEMGA"
+  ]
+ },
+ {
+  "id": "433be79f92d4",
+  "titre": "Double décoration pour Angélique Kidjo au Bénin",
+  "lien": "https://www.seneweb.com/fr/news/Musique/double-decoration-pour-angelique-kidjo-au-benin_n_999007330.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-24T11:40:04+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En déplacement au Bénin dans le cadre du \"Festival Weloveya\", la célèbre chanteuse béninoise Angélique Kidjo a été élevée à la dignité de Grand officier de l’ordre national du Bénin.",
+  "image": "https://image.seneweb.com/content/news/2026-52-24//thumb_1260x800_6b2d0494925fa_s5d8oIgsws.jpg"
+ },
+ {
+  "id": "1740b5890682",
+  "titre": "Fiscalité numérique : un projet de réforme transmis au Parlement",
+  "lien": "https://senego.com/fiscalite-numerique-un-projet-de-reforme-transmis-au-parlement_2038218.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-24T11:39:44+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Transmis au Parlement, le projet de réforme du Code général des impôts prévoit d’élargir l’assiette fiscale et de digitaliser plusieurs démarches des contribuables.",
+  "categories": [
+   "Administration",
+   "Économie",
+   "Sénégal",
+   "Amadou Abdoulaye Badiane",
+   "Code général des impôts"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "1461d2d17417",
+  "titre": "Mariage des enfants : Entre silence des communautés et impuissance des institutions 3/3",
+  "lien": "https://www.seneweb.com/fr/news/Dossier/mariage-des-enfants-entre-silence-des-communautes-et-impuissance-des-institutions-33_n_999007329.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-24T11:38:05+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après avoir mis en lumière les facteurs qui favorisent la persistance des mariages d’enfants et les insuffisances du dispositif de protection, ce dernier volet s’intéresse aux réponses annoncées par...",
+  "image": "https://image.seneweb.com/content/news/2026-52-24//thumb_1260x800_6b2d041d4fe68_igwKl1dYs8.jpg"
+ },
+ {
+  "id": "542d547057e7",
+  "titre": "Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
+  "lien": "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2026-12-24T11:37:53+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un attentat-suicide jeudi pendant des funérailles dans la province de Khyber Pakhtunkhwa, dans le nord-ouest du Pakistan, a fait au moins 27 morts et 37 blessés, a annoncé à l'AFP un porte-parole du gouvernement provincial.",
+  "categories": [
+   "Asie-Pacifique"
+  ],
+  "image": "https://s.france24.com/media/display/748570a0-ff8e-11f1-a4dd-b345180e84f4/w:1024/p:16x9/c58fe6f658eab3aae0cdcfc3f1c3de294aa787e7.jpg"
+ },
+ {
+  "id": "4fc4fa21161b",
+  "titre": "Excellence scolaire à Ziguinchor : l’IEF voit plus loin que le CFEE et le BFEM",
+  "lien": "https://kewoulo.info/excellence-scolaire-a-ziguinchor-lief-voit-plus-loin-que-le-cfee-et-le-bfem/",
+  "source": "Kewoulo",
+  "site_source": "https://www.kewoulo.info",
+  "date": "2026-12-24T11:34:52+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Excellence scolaire à Ziguinchor : l’IEF voit plus loin que le CFEE et le BFEM",
+  "categories": [
+   "A LA UNE",
+   "Education",
+   "Featured",
+   "Société",
+   "BFEM"
+  ]
+ },
+ {
+  "id": "3caa2095f2b8",
+  "titre": "FSF : les présidents de Ligues non membres exclus des réunions ordinaires du COMEX",
+  "lien": "https://senego.com/fsf-les-presidents-de-ligues-non-membres-exclus-des-reunions-ordinaires-du-comex_2038217.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-24T11:33:02+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après le retrait annoncé par Mamadou Niang Mbaye, la FSF précise que les présidents de Ligues non membres du COMEX ne participent qu’aux sessions élargies.",
+  "categories": [
+   "Dakar",
+   "Football",
+   "Sénégal",
+   "Comex",
+   "Fsf"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmp4h81wkjk.webp?r=1"
+ },
+ {
+  "id": "93c4495cdae5",
+  "titre": "Grande mosquée de Ndièye : le sous-préfet de Pambal lève la suspension",
+  "lien": "https://senego.com/grande-mosquee-de-ndieye-le-sous-prefet-de-pambal-leve-la-suspension_2038215.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-24T11:32:57+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le sous-préfet de Pambal a levé la suspension de la grande mosquée de Ndièye après des concertations. Les mosquées du village peuvent accueillir les fidèles.",
+  "categories": [
+   "Religion",
+   "Sénégal",
+   "Société",
+   "Abdoulaye Sow",
+   "liberté de culte"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "fb0ff3b4e6e3",
+  "titre": "Officiel : L’Instructeur en sûreté de l’aviation civile, Papa Lamine Diop, nommé",
+  "lien": "https://www.senenews.com/actualites/officiel-linstructeur-en-surete-de-laviation-civile-papa-lamine-diop-nomme_610484.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-24T11:30:10+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Papa Lamine Diop est le nouveau secrétaire général de la société AIBD SA. Instructeur en sûreté de l'aviation civile, il hérite d'un poste stratégique au sein de l'entreprise liée à l'Aéroport international Blaise Diagne de Diass. Avec cette nomination, la société confie son secrétariat général à…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "aibd",
+   "Papa Lamine Diop"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/12/gemini_generated_image_319d5ab60ec6d025-1200x630.jpg"
+ },
+ {
+  "id": "32d0db2ac44f",
+  "titre": "Guédiawaye : un livreur de 19 ans placé en garde à vue pour attouchements sexuels présumés sur deux sœurs de 4 et 8 ans",
+  "lien": "https://www.pressafrik.com/Guediawaye-un-livreur-de-19-ans-place-en-garde-a-vue-pour-attouchements-sexuels-presumes-sur-deux-soeurs-de-4-et-8-ans_a316631.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-24T11:30:00+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À la Cité Fadia, dans la banlieue dakaroise, C. Sène a saisi le commissariat de Guédiawaye aprè... www.pressafrik.com",
+  "categories": [
+   "Société"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99161195-69426281.jpg?v=1798111856"
+ },
+ {
+  "id": "263f91048773",
+  "titre": "« Il profitait des absences de leur tante » : une adolescente de 15 ans dénonce ses bourreaux",
+  "lien": "https://www.senenews.com/actualites/il-profitait-des-absences-de-leur-tante-une-adolescente-de-15-ans-denonce-ses-bourreaux_610487.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2026-12-24T11:27:14+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "C'est une affaire sordide qui secoue le commissariat central de Guédiawaye. Une adolescente de 15 ans, élève de son état, aurait été violée à plusieurs reprises par deux hommes différents, dans le quartier où elle vivait avec sa tante. Les faits, révélés par les confidences de la jeune victime, ont…",
+  "categories": [
+   "Sénégal - Actualités",
+   "Société",
+   "adolescente de 15 ans"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2022/03/viol-fillette-mineure-e1735213424274-1200x630.jpg"
+ },
+ {
+  "id": "815afc59940e",
+  "titre": "En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA",
+  "lien": "https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2026-12-24T11:26:45+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Après plusieurs mois de débats, et le succès d’un titre chanté par un personnage créé par l’IA, la Corée du Sud va passer le cap à partir du 4 janvier.",
+  "image": "https://img.lemde.fr/2026/12/12/181/0/4264/2132/644/322/60/0/b1acf8e_ftp-1-qr3bh7ummo3m-5a921ef50acd4be09a16545b538902bb-0-8da0d6458f514fa2b0e78d9c6b6ec517.jpg"
+ },
+ {
+  "id": "f3a9d838dd1c",
+  "titre": "La chambre de commerce de Dakar vote un budget 2027 en hausse de 96,28 millions FCFA",
+  "lien": "https://senego.com/la-chambre-de-commerce-de-dakar-vote-un-budget-2027-en-hausse-de-9628-millions-fcfa_2038214.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-24T11:25:43+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "La CCIAD a adopté son budget 2027 à 2 253 653 382 FCFA. Abdoulaye Sow évoque la digitalisation des services et plusieurs investissements prévus.",
+  "categories": [
+   "Dakar",
+   "Économie",
+   "Sénégal",
+   "Abdoulaye Sow",
+   "budget 2027"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmptxmj1434.jpg?r=1"
+ },
+ {
+  "id": "c4856249931d",
+  "titre": "Affaire « Modou Ba Gawlo & Cie » - Ndiaga Seck visé par une demande d’extraction de la Brigade de recherches de Keur Massar",
+  "lien": "https://www.igfm.sn/affaire-modou-ba-gawlo-cie-ndiaga-seck-vise-par-une-demande-d-extraction-de-la-brigade-de-recherches-de-keur-massar",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-24T11:25:42+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "a1c5ebaf5224",
+  "titre": "COMEX : Mise au point de la Fédération après la sortie de Mamadou Niang Mbaye",
+  "lien": "https://wiwsport.com/2026/12/24/comex-mise-au-point-de-la-federation-apres-la-sortie-de-mamadou-niang-mbaye/",
+  "source": "Wiwsport",
+  "site_source": "https://www.wiwsport.com",
+  "date": "2026-12-24T11:25:01+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "( wiwsport ) - La Fédération sénégalaise de football (FSF) a réagi à la polémique née de la réunion de son Comité exécutif (COMEX), tenue le mardi 22 décembre 2026. Dans un communiqué, l’instance fédérale précise que cette session était exclusivement réservée aux membres du COMEX et explique…",
+  "categories": [
+   "Ligue Pro"
+  ]
+ },
+ {
+  "id": "87308c62cb97",
+  "titre": "Ziguinchor : l’IEF veut en finir avec une vision restrictive de l’excellence scolaire.",
+  "lien": "https://www.seneweb.com/fr/news/Education/ziguinchor-lief-veut-en-finir-avec-une-vision-restrictive-de-lexcellence-scolaire_n_999007328.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-24T11:22:14+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’excellence scolaire ne saurait se résumer aux seuls résultats du CFEE et du BFEM. C’est le message que l’Inspection de l’éducation et de la formation (IEF) de Ziguinchor entend faire passer à...",
+  "image": "https://image.seneweb.com/content/news/2026-52-24//thumb_1260x800_6b2d0066895b7_uCel5a7NeJ.jpg"
+ },
+ {
+  "id": "1ee97acf7029",
+  "titre": "Après le FMI, la BM- La BAD annonce un appui budgétaire de 300 millions d’euros au Sénégal",
+  "lien": "https://www.igfm.sn/apres-le-fmi-la-bm-la-bad-annonce-un-appui-budgetaire-de-300-millions-d-euros-au-senegal",
+  "source": "L'Observateur (iGFM)",
+  "site_source": "https://www.igfm.sn",
+  "date": "2026-12-24T11:21:45+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": ""
+ },
+ {
+  "id": "a62df940a508",
+  "titre": "À Goma, le village du Père Noël apporte un peu de magie aux enfants malgré la guerre",
+  "lien": "http://fr.africanews.com/2026/12/24/a-goma-le-village-du-pere-noel-apporte-un-peu-de-magie-aux-enfants-malgre-la-guerre/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-24T11:20:58+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À Goma, dans l’est de la République démocratique du Congo, la magie de Noël tente de faire oublier, le temps d’une fête, les réalités de la guerre. Les 23 et 24 décembre, un village du Père Noël a accueilli des enfants autour d’activités ludiques et éducatives."
+ },
+ {
+  "id": "40193d4eff12",
+  "titre": "À Téhéran, Noël rassemble musulmans et chrétiens autour de nouvelles traditions",
+  "lien": "http://fr.africanews.com/2026/12/24/a-teheran-noel-rassemble-musulmans-et-chretiens-autour-de-nouvelles-traditions/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2026-12-24T11:16:14+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les achats de Noël battent leur plein à Téhéran, où chrétiens et musulmans achètent sapins, décorations et figurines du Père Noël. Cette demande illustre l'attrait croissant des traditions de Noël au-delà des communautés chrétiennes d'Iran."
+ },
+ {
+  "id": "bdf3775b967b",
+  "titre": "Afrique du Sud : six morts et onze blessés après un coup de foudre sur un terrain de football",
+  "lien": "https://www.pressafrik.com/Afrique-du-Sud-six-morts-et-onze-blesses-apres-un-coup-de-foudre-sur-un-terrain-de-football_a316629.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-24T11:14:00+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Selon plusieurs médias locaux, la foudre a tué six personnes et en a blessé 11 autres mercredi 2... www.pressafrik.com",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99161140-69426183.jpg?v=1798110988"
+ },
+ {
+  "id": "8bf745d7a3e4",
+  "titre": "Cheikh Mbacké Gadiaga : le délibéré fixé, verdict attendu le 27 janvier 2027",
+  "lien": "https://senego.com/cheikh-mbacke-gadiaga-le-delibere-fixe-verdict-attendu-le-27-janvier-2027_2038212.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2026-12-24T11:12:55+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Au tribunal correctionnel de Dakar, l’affaire Cheikh Mbacké Gadiaga a été mise en délibéré. Le jugement est attendu le 27 janvier 2027.",
+  "categories": [
+   "Dakar",
+   "Justice",
+   "Sénégal",
+   "Abdou Aziz Guèye",
+   "cheikh mbacké gadiaga"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/12/tmpt_2c02bj.jpg?r=1"
+ },
+ {
+  "id": "902d7bd4619a",
+  "titre": "Protection sociale : le Sénégal veut intégrer les travailleurs de l’informel",
+  "lien": "https://www.pressafrik.com/Protection-sociale-le-Senegal-veut-integrer-les-travailleurs-de-l-informel_a316628.html",
+  "source": "PressAfrik",
+  "site_source": "https://www.pressafrik.com",
+  "date": "2026-12-24T11:11:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Sénégal ambitionne d’élargir progressivement la couverture sociale aux travailleurs d... www.pressafrik.com",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.pressafrik.com/photo/art/default/99161133-69426163.jpg?v=1798110934"
+ },
+ {
+  "id": "950b4530650a",
+  "titre": "Sénégal : une enquête anti-corruption ouverte après des propos de Sonko",
+  "lien": "https://www.jeuneafrique.com/1874072/politique/senegal-une-enquete-anti-corruption-ouverte-apres-des-propos-de-sonko/",
+  "source": "Jeune Afrique",
+  "site_source": "https://www.jeuneafrique.com",
+  "date": "2026-12-24T11:09:21+00:00",
+  "rubrique": "Politique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’office sénégalais de lutte contre la corruption (Ofnac) a annoncé l’ouverture d’une enquête après que l’opposant et président de l’Assemblée nationale Ousmane Sonko a affirmé avoir fait l’objet d’une offre d’argent lorsqu’il était Premier ministre."
+ },
+ {
   "id": "d7eb8d7d6b2d",
   "titre": "Protection sociale : Plan Sésame, crédit renouvelable… les pistes du gouvernement pour mieux accompagner les populations vulnérables",
   "lien": "https://www.seneweb.com/fr/news/Actualites/protection-sociale-plan-sesame-credit-renouvelable-les-pistes-du-gouvernement-pour-mieux-accompagner-les-populations-vulnerables_n_999007327.html",
