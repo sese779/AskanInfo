@@ -1,5 +1,128 @@
 [
  {
+  "id": "cf5a9486d494",
+  "titre": "À la Une: la planète fête une nouvelle année pleine d’incertitudes",
+  "lien": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20270101-%C3%A0-la-une-la-plan%C3%A8te-f%C3%AAte-une-nouvelle-ann%C3%A9e-pleine-d-incertitudes",
+  "source": "RFI Monde",
+  "site_source": "https://www.rfi.fr/fr/monde/",
+  "date": "2027-01-01T09:04:19+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "",
+  "categories": [
+   "Revue de presse internationale"
+  ],
+  "image": "https://s.rfi.fr/media/display/fe3ff0aa-05be-11f2-a953-dda51d11c6f2/w:1024/p:16x9/AP27001208138907.jpg"
+ },
+ {
+  "id": "90a038199f4b",
+  "titre": "Bonne nouvelle pour les travailleurs : en Côte d’Ivoire, le SMIG grimpe à 82 500 FCFA !",
+  "lien": "https://www.seneweb.com/fr/news/Afrique/bonne-nouvelle-pour-les-travailleurs-en-cote-divoire-le-smig-grimpe-a-82-500-fcfa_n_999007944.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2027-01-01T09:02:04+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Salaire minimum interprofessionnel garanti (SMIG) en Côte d’Ivoire passe de 75 000 à 82 500 FCFA.",
+  "image": "https://image.seneweb.com/content/news/2027-53-01//thumb_1260x800_6b376b8bcca41_bF5DvZztK4.jpg"
+ },
+ {
+  "id": "a81266e39c77",
+  "titre": "Des foules remplissent Times Square à New York pour le ball drop de 2027",
+  "lien": "https://fr.euronews.com/video/2027/01/01/des-foules-remplissent-times-square-a-new-york-pour-le-ball-drop-de-2027",
+  "source": "Euronews",
+  "site_source": "https://fr.euronews.com",
+  "date": "2027-01-01T09:01:15+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Times Square à New York a accueilli 2027 avec la célèbre boule descendante, des concerts de Train et Carly Rae Jepsen, et une sécurité renforcée face à la guerre en Iran."
+ },
+ {
+  "id": "0504806d6d6b",
+  "titre": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant »",
+  "lien": "https://www.lemonde.fr/international/article/2027/01/01/ces-civils-lituaniens-qui-se-preparent-a-la-guerre-les-armes-a-la-main-je-n-ai-plus-peur-notre-unite-agit-comme-un-aimant_6827291_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2027-01-01T09:00:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "« Les Baltes dans le viseur de Moscou » (3/3). Fondée en 1919, l’Union des tireurs de Lituanie compte de plus en plus de membres depuis l’invasion de l’Ukraine par la Russie, en 2022. Un phénomène comparable s’est produit dans les deux autres Etats baltes, où existent des organisations similaires.",
+  "image": "https://img.lemde.fr/2026/12/29/934/0/6000/3000/644/322/60/0/6dcf8f1_upload-1-fyalcvsact0m-mykolas-juodele-01.jpg"
+ },
+ {
+  "id": "079a767a7b32",
+  "titre": "Entreprises et agriculture : qui bénéficiera en priorité des 740 milliards de FCFA ?",
+  "lien": "https://www.senenews.com/actualites/economie/creances-ceux-qui-seront-payes-en-premier-avec-les-740-milliards-de-fcfa-decaisses_611121.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2027-01-01T08:59:40+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans son adresse, le chef de l’État a identifié plusieurs catégories de bénéficiaires et de secteurs concernés, avec un objectif affiché : réinjecter des liquidités dans l’économie et favoriser la reprise des activités. Article SeneNews Premium — contenu intégral réservé aux abonnés. S'abonner",
+  "categories": [
+   "Economie",
+   "Articles Premium",
+   "740 milliards"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2026/06/736e4856-dd72-4881-8405-77c21268bfe0-1200x630.jpg"
+ },
+ {
+  "id": "122b999a117f",
+  "titre": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
+  "lien": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2027-01-01T08:58:32+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Raul Castro, qui a quitté la présidence en 2018, reste influent dans une île que sa famille a dirigée pendant près de six décennies.",
+  "image": "https://img.lemde.fr/2026/12/30/239/0/5798/2899/644/322/60/0/cd69c86_ftp-1-zss5axj4gmvi-2026-12-30t165309z-1265412028-rc2y8ea0mdmv-rtrmadp-3-cuba-crisis-people.JPG"
+ },
+ {
+  "id": "78307beea152",
+  "titre": "Migration : HSF applaudiit la parole présidentielle !",
+  "lien": "https://www.seneweb.com/fr/news/Societe/migration-hsf-applaudiit-la-parole-presidentielle_n_999007943.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2027-01-01T08:57:43+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Horizon Sans Frontières (HSF) salue l’adresse à la Nation du président de la République, Bassirou Diomaye Faye, notamment l’attention accordée aux...",
+  "image": "https://image.seneweb.com/content/news/2027-53-01//thumb_1260x800_6b376a8768f0c_oQwF4Irsoo.jpg"
+ },
+ {
+  "id": "582dbfc95761",
+  "titre": "TER : Ce qui peut changer pour votre ticket à partir de ce vendredi 1er janvier 2027",
+  "lien": "https://www.senenews.com/actualites/economie/transport-2/ter-ce-qui-peut-changer-pour-votre-ticket-a-partir-de-ce-vendredi-1er-janvier-2027_611120.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2027-01-01T08:57:06+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "C’est un changement majeur dans la gestion des transports ferroviaires au Sénégal. Depuis ce vendredi 1er janvier 2027, l’État sénégalais reprend officiellement l’exploitation et la maintenance du Train express régional (TER) de Dakar. La Société nationale de gestion du patrimoine du TER (SENTER)…",
+  "categories": [
+   "Transport",
+   "TER"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2022/04/402c761_205860528-000-9v723p-1200x630.jpg"
+ },
+ {
   "id": "9dc533c18218",
   "titre": "Dissolution de l’Assemblée : Le président Bassirou Diomaye Faye déroule son plan",
   "lien": "https://www.senenews.com/premium/dissolution-de-lassemblee-le-president-bassirou-diomaye-faye-deroule-son-plan_611119.html",
@@ -72759,52 +72882,5 @@
    "Ousmane Sonko"
   ],
   "image": "https://senego.com/wp-content/uploads/2026/12/tmplk4v4rmo.jpg?r=1"
- },
- {
-  "id": "60d536d18a0a",
-  "titre": "Libye : le chef de l'armée de l'Est Saddam Haftar assiste à des exercices militaires",
-  "lien": "http://fr.africanews.com/2026/12/24/libye-le-chef-de-larmee-de-lest-saddam-haftar-assiste-a-des-exercices-militaires/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-25T09:06:36+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Saddam Haftar franchit une nouvelle étape dans son ascension politique et militaire en Libye. Le fils du maréchal Khalifa Haftar a été nommé commandant en chef de l’Armée nationale libyenne (ANL), qui contrôle l’est du pays."
- },
- {
-  "id": "854e84b09d45",
-  "titre": "Le Soleil endeuillé: Décès du journaliste Elimane Fall",
-  "lien": "https://lesoleil.sn/actualites/le-soleil-endeuille-deces-du-journaliste-elimane-fall/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-25T09:04:57+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Kaolack s’est réveillée, ce vendredi 25 décembre, avec une bien triste nouvelle. Le journaliste Elimane Fall a tiré sa révérence. L’ancien chef du bureau régional du quotidien national Le Soleil s’est éteint dans la nuit du 24 au 25 décembre, des suites d’une longue maladie. Malade depuis plusieurs…",
-  "categories": [
-   "Actualités",
-   "Régions"
-  ]
- },
- {
-  "id": "c91aa3a36d62",
-  "titre": "Cambriolage à Nord Foire : deux suspects arrêtés par la police, trois complices recherchés",
-  "lien": "https://www.leral.net/Cambriolage-a-Nord-Foire-deux-suspects-arretes-par-la-police-trois-complices-recherches_a414133.html",
-  "source": "Leral",
-  "site_source": "https://www.leral.net",
-  "date": "2026-12-25T09:03:00+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "",
-  "categories": [
-   "Fait divers"
-  ],
-  "image": "https://www.leral.net/photo/art/default/99167965-69431862.jpg?v=1798192930"
  }
 ]
