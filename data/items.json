@@ -1,5 +1,77 @@
 [
  {
+  "id": "aeea3aaf3e07",
+  "titre": "Nouvel An 2027 : Sonko place la paix et le vivre-ensemble au cœur de ses vœux",
+  "lien": "https://www.xibaaru.sn/nouvel-an-2027-sonko-place-la-paix-et-le-vivre-ensemble-au-coeur-de-ses-voeux/",
+  "source": "Xibaaru",
+  "site_source": "https://www.xibaaru.sn",
+  "date": "2027-01-01T00:43:30+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À l’occasion du passage à l’année 2027, le président de l’Assemblée nationale et président de PASTEF, Ousmane Sonko, a adressé un message de vœux aux Sénégalais, à la diaspora ainsi qu’aux peuples…",
+  "categories": [
+   "Politique"
+  ],
+  "image": "https://www.xibaaru.sn/wp-content/uploads/2026/05/FB_IMG_1779800895468.jpg"
+ },
+ {
+  "id": "9c1a89110333",
+  "titre": "RDC : après 123 morts, le gouvernement prépare une deuxième aide aux sinistrés",
+  "lien": "https://senego.com/rdc-apres-123-morts-le-gouvernement-prepare-une-deuxieme-aide-aux-sinistres_2041138.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2027-01-01T00:38:25+00:00",
+  "rubrique": "Afrique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le bilan des inondations à Kinshasa atteint 123 morts et huit disparus. Le gouvernement prépare une nouvelle phase d’aide et cherche à réinstaller les familles loin des zones dangereuses.",
+  "categories": [
+   "Afrique",
+   "Drame",
+   "Société",
+   "Inondations",
+   "Judith Suminwa"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2027/01/tmpbe18a7uy.jpg?r=1"
+ },
+ {
+  "id": "c0482bd7abfb",
+  "titre": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher",
+  "lien": "https://www.rfi.fr/fr/afrique/20270101-soudan-des-soldats-ukrainiens-auraient-pr%C3%AAt%C3%A9-main-forte-aux-fsr-lors-de-la-chute-d-el-fasher",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2027-01-01T00:22:40+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une enquête du quotidien américain The Wall Street Journal, publiée mercredi 30 décembre 2026, révèle la présence d'une mission secrète des forces spéciales ukrainiennes au Darfour, dans l'ouest du Soudan. Ces soldats, issus de la Direction du renseignement militaire ukrainien (HUR), auraient prêté…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/95be4f7a-3749-11f1-8beb-005056a97e36/w:1024/p:16x9/000-824J3ZR-1.jpg"
+ },
+ {
+  "id": "cf59d2d89e6e",
+  "titre": "RDC: nouveau bilan des inondations, le gouvernement prépare une deuxième phase d’assistance",
+  "lien": "https://www.rfi.fr/fr/afrique/20261231-rdc-nouveau-bilan-des-inondations-le-gouvernement-pr%C3%A9pare-une-deuxi%C3%A8me-phase-d-assistance",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-31T23:59:21+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "À Kinshasa, capitale de la République démocratique du Congo (RDC), les inondations continuent de semer la mort et de laisser des familles dans l’angoisse. Le bilan s’alourdit : 123 morts, huit disparus. Face à cette tragédie, le gouvernement promet d’intensifier les recherches, l’assistance aux…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/ce1f19b2-00b1-11f2-927d-b345180e84f4/w:1024/p:16x9/AP26359547811939.jpg"
+ },
+ {
   "id": "3cfe02aefb83",
   "titre": "Wujj Yi revient avec l’épisode 11 de sa première saison",
   "lien": "https://senego.com/wujj-yi-revient-avec-lepisode-11-de-sa-premiere-saison_2041136.html",
@@ -96,6 +168,40 @@
   ]
  },
  {
+  "id": "be42c16a8628",
+  "titre": "Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
+  "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-31T23:27:47+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les 300 premiers soldats ivoiriens sont arrivés en Haïti pour renforcer la Force de répression des gangs. Cette mission multinationale autorisée par le Conseil de sécurité de l'ONU en Haïti. En tout, ce sont 700 militaires ivoiriens qui doivent être déployés sur l'île pour cette première mission…",
+  "categories": [
+   "Amériques"
+  ],
+  "image": "https://s.rfi.fr/media/display/ac7b2846-031d-11f2-8e40-93f4f5b28d02/w:1024/p:16x9/AFP-20251017-796H69E-v1-MidRes-IcoastBurkinaUnrest.jpg"
+ },
+ {
+  "id": "055df50d47d0",
+  "titre": "Produits africains et fêtes de fin d'année: les dattes du Maghreb s'adaptent pour s'exporter toute l'année [5/5]",
+  "lien": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261231-produits-africains-et-f%C3%AAtes-de-fin-d-ann%C3%A9e-les-dattes-du-maghreb-s-adaptent-pour-s-exporter-toute-l-ann%C3%A9e-5-5",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-31T23:23:43+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Rondes, sucrées, séchées ou fourrées à la pâte d'amande, il y a des dattes pour tous les goûts. Longtemps associées à la consommation pendant le Ramadan, les dattes d'Afrique du Nord ont désormais trouvé leur place sur les tables des fêtes de fin d'année.",
+  "categories": [
+   "Afrique économie"
+  ],
+  "image": "https://s.rfi.fr/media/display/4c7f00e4-15f3-11ea-ade7-005056a99247/w:1024/p:16x9/bionoor_dattes_images_001_0.jpg"
+ },
+ {
   "id": "a5dd7bdae5f5",
   "titre": "CEDEAO : Diomaye Faye annonce les priorités du Sénégal à la tête de l’organisation",
   "lien": "https://senego.com/cedeao-diomaye-faye-annonce-les-priorites-du-senegal-a-la-tete-de-lorganisation_2041126.html",
@@ -133,6 +239,23 @@
    "Burkina Faso",
    "Message à la nation du capitaine Ibrahim"
   ]
+ },
+ {
+  "id": "95395f1b72e2",
+  "titre": "En Afrique, les investisseurs chinois à l'offensive de la filière avicole",
+  "lien": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261231-en-afrique-les-investisseurs-chinois-%C3%A0-l-offensive-de-la-fili%C3%A8re-avicole",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-31T23:18:52+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Gabon, les importations de poulets de chair doivent être interdites à partir du 1ᵉʳ janvier. Un défi pour un pays qui importe encore l'essentiel de sa consommation, et une aubaine pour les investisseurs chinois, qui multiplient les projets dans le secteur avicole au Gabon comme ailleurs sur le…",
+  "categories": [
+   "Chronique des matières premières"
+  ],
+  "image": "https://s.rfi.fr/media/display/b81b8df8-2f7d-11ed-8070-005056bfb2b6/w:1024/p:16x9/poulet.jpg"
  },
  {
   "id": "1331cd34a8fc",
@@ -178,6 +301,23 @@
   "secondaire": false,
   "extrait": "À l’occasion de la nouvelle année, le président de l’Assemblée nationale et président de PASTEF, Ousmane Sonko, a adressé ses vœux aux Sénégalais ainsi qu’aux peuples d’Afrique et du monde.",
   "image": "https://image.seneweb.com/content/news/2026-53-31//thumb_1260x800_6b36e16ea0fc6_hSHDqcZ6Ls.jpg"
+ },
+ {
+  "id": "f15a8e2404cc",
+  "titre": "Cameroun: à Yaoundé, le commerce de viande de pangolin persiste malgré l'interdiction",
+  "lien": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261231-cameroun-%C3%A0-yaound%C3%A9-le-commerce-de-viande-de-pangolin-persiste-malgr%C3%A9-l-interdiction",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-31T23:07:49+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Cameroun, le pangolin est intégralement protégé. Pourtant, à Yaoundé, sa viande continue de se vendre sur les marchés et dans les restaurants. Malgré les campagnes de sensibilisation lancées depuis 2022 pour faire évoluer les habitudes alimentaires, le commerce persiste. Entre mai et novembre…",
+  "categories": [
+   "Reportage Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/4cb99830-0560-11f2-b288-59ec80bf33d0/w:1024/p:16x9/IMG-6759.jpeg"
  },
  {
   "id": "265f32a7e2cf",
@@ -72527,110 +72667,5 @@
   "secondaire": false,
   "extrait": "À 20 ans, Tidiam Gomis s’affirme progressivement au RB Leipzig avec 4 buts et 5 passes décisives cette saison.",
   "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2dc86c42ec4_XjyYPnp7ch.webp"
- },
- {
-  "id": "74ac934fe989",
-  "titre": "Louga : le camp pénal de Nguidilé mise sur le travail et la réinsertion des détenus",
-  "lien": "https://www.seneweb.com/fr/news/Societe/louga-le-camp-penal-de-nguidile-mise-sur-le-travail-et-la-reinsertion-des-detenus_n_999007378.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-25T01:01:38+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Ndiambour accueille un nouveau chantier dans le cadre du programme de modernisation des infrastructures judiciaires et pénitentiaires.",
-  "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2dc071b3c64_NAhKEMKSyk.jpeg"
- },
- {
-  "id": "994f3188f2f3",
-  "titre": "Boxe : Cédric Doumbé inflige à Jake Paul une défaite par KO",
-  "lien": "https://www.seneweb.com/fr/news/Sport/boxe-cedric-doumbe-inflige-a-jake-paul-une-defaite-par-ko_n_999007377.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-25T00:54:13+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Français Cédric Doumbé, spécialiste du MMA reconverti à la boxe pour l'occasion, a battu l'influenceur américain Jake Paul par KO à la 6e reprise d'un combat des lourds-légers sans enjeu, mais très…",
-  "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2dbeb4c7a26_Npj6UnFwJS.jpeg"
- },
- {
-  "id": "ab3a4f8ed3e0",
-  "titre": "Bénin: rachat de l'opérateur Celtiis, «une opération gagnant-gagnant» pour Maroc Telecom et l'État",
-  "lien": "https://www.rfi.fr/fr/afrique/20261225-b%C3%A9nin-rachat-de-l-op%C3%A9rateur-celtiis-une-op%C3%A9ration-gagnant-gagnant-pour-maroc-telecom-et-l-%C3%A9tat",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-25T00:35:06+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’acquisition de l’opérateur public béninois Celtiis par Moov Africa, filiale de Maroc Telecom, marque une nouvelle étape dans la consolidation du secteur des télécoms en Afrique. Pour l’État béninois, l’opération permet de valoriser les infrastructures publiques et de s’associer à un groupe…",
-  "categories": [
-   "Afrique"
-  ],
-  "image": "https://s.rfi.fr/media/display/f717f274-fffa-11f1-8491-dda51d11c6f2/w:1024/p:16x9/AFP-20251022-ONLY-0356262-v1-HighRes-MoroccoCasablancaMarocTelecomStore.jpg"
- },
- {
-  "id": "98fb7ec118b8",
-  "titre": "Une grande Dame à la tête de l’ONU",
-  "lien": "https://www.seneplus.com/article/une-grande-dame-la-tete-de-lonu",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-25T00:34:37+00:00",
-  "rubrique": "Monde",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Une grande Dame à la tête de l’ONU Farid Akele Fri, 12/25/2026 - 00:34"
- },
- {
-  "id": "227de854ee70",
-  "titre": "Mauritanie: le porte-parole du gouvernement dément l'existence de bases militaires étrangères dans le pays",
-  "lien": "https://www.rfi.fr/fr/afrique/20261225-mauritanie-le-porte-parole-du-gouvernement-d%C3%A9ment-l-existence-de-bases-militaires-%C3%A9trang%C3%A8res-dans-le-pays",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-25T00:20:23+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "En Mauritanie, le porte-parole du gouvernement, Mohamed Ould Babana, a démenti ce mercredi 23 décembre 2026 l'existence de toute base militaire étrangère sur le territoire. Une déclaration qui intervient après l'annonce par l'Union européenne, le 15 décembre, d'une initiative de sécurité et de…",
-  "categories": [
-   "Afrique"
-  ],
-  "image": "https://s.rfi.fr/media/display/1b2438c8-2778-11f1-ad28-005056a90284/w:1024/p:16x9/MAURITANIE.jpg"
- },
- {
-  "id": "5f2a3f9eec5d",
-  "titre": "Sénégal: Ousmane Sonko réagit à l’ouverture de l'enquête anti-corruption à son encontre",
-  "lien": "https://www.rfi.fr/fr/afrique/20261225-s%C3%A9n%C3%A9gal-ousmane-sonko-r%C3%A9agit-%C3%A0-l-ouverture-de-l-enqu%C3%AAte-anti-corruption-%C3%A0-son-encontre",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-25T00:15:51+00:00",
-  "rubrique": "Politique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Au Sénégal, Ousmane Sonko dit avoir livré à l'Office national anticorruption le nom de celui qui lui aurait proposé de l'argent – qu'il aurait refusé – pour faire passer des lois quand il était Premier ministre. L'actuel président de l'Assemblée nationale affirme avoir écrit à l'Ofnac, qui venait…",
-  "categories": [
-   "Afrique"
-  ],
-  "image": "https://s.rfi.fr/media/display/18db69a8-ad04-11f1-a4cf-005056a90284/w:1024/p:16x9/2026-09-08T134354Z-508552860-RC2XENAYJJNE-RTRMADP-3-SENEGAL-DEBT.jpg"
- },
- {
-  "id": "e62a9f30c0ce",
-  "titre": "Abass Ndao, Guy Marius Sagna interpelle le gouvernement sur la nomination du nouveau directeur",
-  "lien": "https://www.seneplus.com/article/abass-ndao-guy-marius-sagna-interpelle-le-gouvernement-sur-la-nomination-du-nouveau",
-  "source": "SenePlus",
-  "site_source": "https://www.seneplus.com",
-  "date": "2026-12-25T00:13:44+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Abass Ndao, Guy Marius Sagna interpelle le gouvernement sur la nomination du nouveau directeur Alioune Diatta Fri, 12/25/2026 - 00:13"
  }
 ]

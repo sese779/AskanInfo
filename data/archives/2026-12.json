@@ -1,5 +1,110 @@
 [
  {
+  "id": "74ac934fe989",
+  "titre": "Louga : le camp pénal de Nguidilé mise sur le travail et la réinsertion des détenus",
+  "lien": "https://www.seneweb.com/fr/news/Societe/louga-le-camp-penal-de-nguidile-mise-sur-le-travail-et-la-reinsertion-des-detenus_n_999007378.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-25T01:01:38+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Ndiambour accueille un nouveau chantier dans le cadre du programme de modernisation des infrastructures judiciaires et pénitentiaires.",
+  "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2dc071b3c64_NAhKEMKSyk.jpeg"
+ },
+ {
+  "id": "994f3188f2f3",
+  "titre": "Boxe : Cédric Doumbé inflige à Jake Paul une défaite par KO",
+  "lien": "https://www.seneweb.com/fr/news/Sport/boxe-cedric-doumbe-inflige-a-jake-paul-une-defaite-par-ko_n_999007377.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2026-12-25T00:54:13+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Français Cédric Doumbé, spécialiste du MMA reconverti à la boxe pour l'occasion, a battu l'influenceur américain Jake Paul par KO à la 6e reprise d'un combat des lourds-légers sans enjeu, mais très…",
+  "image": "https://image.seneweb.com/content/news/2026-52-25//thumb_1260x800_6b2dbeb4c7a26_Npj6UnFwJS.jpeg"
+ },
+ {
+  "id": "ab3a4f8ed3e0",
+  "titre": "Bénin: rachat de l'opérateur Celtiis, «une opération gagnant-gagnant» pour Maroc Telecom et l'État",
+  "lien": "https://www.rfi.fr/fr/afrique/20261225-b%C3%A9nin-rachat-de-l-op%C3%A9rateur-celtiis-une-op%C3%A9ration-gagnant-gagnant-pour-maroc-telecom-et-l-%C3%A9tat",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-25T00:35:06+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’acquisition de l’opérateur public béninois Celtiis par Moov Africa, filiale de Maroc Telecom, marque une nouvelle étape dans la consolidation du secteur des télécoms en Afrique. Pour l’État béninois, l’opération permet de valoriser les infrastructures publiques et de s’associer à un groupe…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/f717f274-fffa-11f1-8491-dda51d11c6f2/w:1024/p:16x9/AFP-20251022-ONLY-0356262-v1-HighRes-MoroccoCasablancaMarocTelecomStore.jpg"
+ },
+ {
+  "id": "98fb7ec118b8",
+  "titre": "Une grande Dame à la tête de l’ONU",
+  "lien": "https://www.seneplus.com/article/une-grande-dame-la-tete-de-lonu",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-25T00:34:37+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Une grande Dame à la tête de l’ONU Farid Akele Fri, 12/25/2026 - 00:34"
+ },
+ {
+  "id": "227de854ee70",
+  "titre": "Mauritanie: le porte-parole du gouvernement dément l'existence de bases militaires étrangères dans le pays",
+  "lien": "https://www.rfi.fr/fr/afrique/20261225-mauritanie-le-porte-parole-du-gouvernement-d%C3%A9ment-l-existence-de-bases-militaires-%C3%A9trang%C3%A8res-dans-le-pays",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-25T00:20:23+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En Mauritanie, le porte-parole du gouvernement, Mohamed Ould Babana, a démenti ce mercredi 23 décembre 2026 l'existence de toute base militaire étrangère sur le territoire. Une déclaration qui intervient après l'annonce par l'Union européenne, le 15 décembre, d'une initiative de sécurité et de…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/1b2438c8-2778-11f1-ad28-005056a90284/w:1024/p:16x9/MAURITANIE.jpg"
+ },
+ {
+  "id": "5f2a3f9eec5d",
+  "titre": "Sénégal: Ousmane Sonko réagit à l’ouverture de l'enquête anti-corruption à son encontre",
+  "lien": "https://www.rfi.fr/fr/afrique/20261225-s%C3%A9n%C3%A9gal-ousmane-sonko-r%C3%A9agit-%C3%A0-l-ouverture-de-l-enqu%C3%AAte-anti-corruption-%C3%A0-son-encontre",
+  "source": "RFI Afrique",
+  "site_source": "https://www.rfi.fr/fr/afrique/",
+  "date": "2026-12-25T00:15:51+00:00",
+  "rubrique": "Politique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au Sénégal, Ousmane Sonko dit avoir livré à l'Office national anticorruption le nom de celui qui lui aurait proposé de l'argent – qu'il aurait refusé – pour faire passer des lois quand il était Premier ministre. L'actuel président de l'Assemblée nationale affirme avoir écrit à l'Ofnac, qui venait…",
+  "categories": [
+   "Afrique"
+  ],
+  "image": "https://s.rfi.fr/media/display/18db69a8-ad04-11f1-a4cf-005056a90284/w:1024/p:16x9/2026-09-08T134354Z-508552860-RC2XENAYJJNE-RTRMADP-3-SENEGAL-DEBT.jpg"
+ },
+ {
+  "id": "e62a9f30c0ce",
+  "titre": "Abass Ndao, Guy Marius Sagna interpelle le gouvernement sur la nomination du nouveau directeur",
+  "lien": "https://www.seneplus.com/article/abass-ndao-guy-marius-sagna-interpelle-le-gouvernement-sur-la-nomination-du-nouveau",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2026-12-25T00:13:44+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Abass Ndao, Guy Marius Sagna interpelle le gouvernement sur la nomination du nouveau directeur Alioune Diatta Fri, 12/25/2026 - 00:13"
+ },
+ {
   "id": "850a0393ca59",
   "titre": "Thiès – Inauguration du monument de la Téranga : « Nous avons le plus beau monument du Sénégal », affirme le maire Babacar Diop",
   "lien": "https://www.dakaractu.com/Thies-Inauguration-du-monument-de-la-Teranga-Nous-avons-le-plus-beau-monument-du-Senegal--affirme-le-maire-Babacar-Diop_a279657.html",
