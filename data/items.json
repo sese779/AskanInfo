@@ -1,5 +1,78 @@
 [
  {
+  "id": "04d64c70fb00",
+  "titre": "Oumar Pène : de son rêve de football à ses premiers pas dans la musique",
+  "lien": "https://senego.com/oumar-pene-de-son-reve-de-football-a-ses-premiers-pas-dans-la-musique_2041356.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2027-01-01T17:59:35+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Né à Dakar en 1955, Oumar Pène rêve d’abord de football. À 13 ans, il quitte le foyer paternel avant que Baïla Diagne et Adama Faye ne l’accompagnent vers le chant.",
+  "categories": [
+   "Culture",
+   "People",
+   "Sénégal",
+   "Adama Faye",
+   "Baïla Diagne"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2027/01/tmp720a6k2w.webp?r=1"
+ },
+ {
+  "id": "594bfe075364",
+  "titre": "Cheikh Ahmed Tidiane Thiam salue la franchise de Diomaye Faye, mais attend des résultats",
+  "lien": "https://senego.com/cheikh-ahmed-tidiane-thiam-salue-la-franchise-de-diomaye-faye-mais-attend-des-resultats_2041354.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2027-01-01T17:59:31+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après le discours à la Nation du 31 décembre, Cheikh Ahmed Tidiane Thiam salue la franchise de Bassirou Diomaye Faye, mais attend des résultats concrets.",
+  "categories": [
+   "Actualités",
+   "Politique",
+   "Sénégal",
+   "Bassirou diomaye Faye",
+   "Cheikh Ahmed Tidiane Thiam"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
+ },
+ {
+  "id": "9a3cf0c343ad",
+  "titre": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
+  "source": "France 24 Afrique",
+  "site_source": "https://www.france24.com/fr/afrique/",
+  "date": "2027-01-01T17:58:07+00:00",
+  "rubrique": "Politique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "🇸🇳 Bassirou Diomaye Faye espère une année 2027 \"moins rude\" pour le Sénégal. Après une année de tensions autour de la dette, le président salue l’obtention d’un prêt du FMI. Selon lui, cet accord lève l’incertitude sur les finances du pays.",
+  "image": "https://s.france24.com/media/display/e33e2658-060b-11f2-a8d5-b345180e84f4/w:1024/p:16x9/Couv-SENEGAL-Discours-Diomaye.jpg"
+ },
+ {
+  "id": "2910ad65f413",
+  "titre": "Métiers de la création audiovisuelle : «Bakel Arts et Cultures» forme 30 jeunes",
+  "lien": "https://lesoleil.sn/actualites/metiers-de-la-creation-audiovisuelle-bakel-arts-et-cultures-forme-30-jeunes/",
+  "source": "Le Soleil",
+  "site_source": "https://lesoleil.sn",
+  "date": "2027-01-01T17:53:24+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Association Bakel Arts & Cultures a organisé, mercredi 30 décembre 2026, une cérémonie de restitution de son programme « Académie Créative 2026 », marquée par la remise d’attestations à 30 bénéficiaires. La formation, qui a duré 6 jours, a porté sur trois domaines complémentaires : la…",
+  "categories": [
+   "Actualités",
+   "Arts et culture"
+  ]
+ },
+ {
   "id": "c9619b668cd0",
   "titre": "Lobboudou en deuil : El Malick Ndiaye transmet les condoléances d’Ousmane Sonko",
   "lien": "https://senego.com/lobboudou-en-deuil-el-malick-ndiaye-transmet-les-condoleances-dousmane-sonko_2041337.html",
@@ -520,6 +593,23 @@
   "image": "https://img.lemde.fr/2026/12/28/458/0/5500/2750/644/322/60/0/73339e0_ftp-1-fov33padxtsb-2026-12-28t155502z-955804671-rc23hpaz5k3e-rtrmadp-3-usa-trump.JPG"
  },
  {
+  "id": "ea9c008a5e48",
+  "titre": "Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus",
+  "lien": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2027-01-01T16:36:14+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les recherches continuent pour retrouver d'éventuels survivants dans le Cachemire indien, où des chutes de neige historiques ont provoqué des avalanches faisant au moins 72 morts, alors que dix personnes sont toujours portées disparus selon les autorités.",
+  "categories": [
+   "Asie-Pacifique"
+  ],
+  "image": "https://s.france24.com/media/display/75dc1912-0601-11f2-9326-dda51d11c6f2/w:1024/p:16x9/a2fca05e48b68d1100fc0da39db821a5e1b0e6d4.jpg"
+ },
+ {
   "id": "ae7a5c261bef",
   "titre": "La SEN’EAU annonce des perturbations dans la distribution d’eau à Dakar, ce samedi",
   "lien": "https://www.senenews.com/actualites/la-seneau-annonce-des-perturbations-dans-la-distribution-deau-a-dakar-ce-samedi_611173.html",
@@ -537,6 +627,20 @@
    "eau"
   ],
   "image": "https://www.senenews.com/wp-content/uploads/2024/05/eau-robinet-coupure-seneau-1200x630.jpg"
+ },
+ {
+  "id": "f34e573bda0b",
+  "titre": "UE : entrée en vigueur de l'interdiction d'importer du GNL russe",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2027-01-01T16:28:20+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'Union européenne a cessé depuis vendredi de se fournir en gaz naturel liquéfié (GNL) auprès de la Russie, une mesure visant à priver le Kremlin d'une manne financière majeure dans sa guerre contre l'Ukraine.",
+  "image": "https://s.france24.com/media/display/76286c78-0600-11f2-a587-c96e65c7c051/w:1024/p:16x9/2026-12-18T162030Z-469277933-RC2ONFA8QS27-RTRMADP-3-AUTOS-EU-BRITAIN-TRADE.jpg"
  },
  {
   "id": "f56ffb442cbe",
@@ -72812,78 +72916,5 @@
    "Politique"
   ],
   "image": "https://www.xibaaru.sn/wp-content/uploads/2026/03/FDR.jpg"
- },
- {
-  "id": "1bd7c29fda6b",
-  "titre": "Noël à Kolda : entre ferveur religieuse et appel au sursaut citoyen",
-  "lien": "https://lesoleil.sn/actualites/societe-fait-divers/religion/noel-a-kolda-entre-ferveur-religieuse-et-appel-au-sursaut-citoyen/",
-  "source": "Le Soleil",
-  "site_source": "https://lesoleil.sn",
-  "date": "2026-12-25T17:59:36+00:00",
-  "rubrique": "Société",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Dans la ferveur de la Nativité, les fidèles catholiques de Kolda ont célébré Noël sous le signe de la paix et de l’espérance. À l’issue de la messe du jour, le curé de la paroisse cathédrale, l’abbé Bernard Demba Boiro, a salué l’homélie du nouvel évêque du diocèse, Mgr Joseph Francis Janvier…",
-  "categories": [
-   "Religion"
-  ]
- },
- {
-  "id": "7764aee62798",
-  "titre": "Dissolution de l’Assemblée : L’annonce du ministre Serigne Gueye Diop qui en dit long !",
-  "lien": "https://www.senenews.com/actualites/dissolution-de-lassemblee-lannonce-du-ministre-serigne-gueye-diop-qui-en-dit-long_610595.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-25T17:59:21+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le ministre de l’Industrie et du Commerce, Serigne Guèye Diop, maintient sa position en faveur d’une dissolution de l’Assemblée nationale. Invité de Dakaractu, le responsable de KIIRAAY a réaffirmé que sa formation politique était disposée à participer à de nouvelles élections, dans un contexte de…",
-  "categories": [
-   "Politique",
-   "Sénégal - Actualités",
-   "Serigne gueye diop"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/serigne-gueye-diop-1200x630.jpg"
- },
- {
-  "id": "c14a37e72c0e",
-  "titre": "La Gendarmerie nationale lance le concours d’entrée à l’École des sous-officiers",
-  "lien": "https://www.senenews.com/actualites/la-gendarmerie-nationale-lance-le-concours-dentree-a-lecole-des-sous-officiers_610594.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-25T17:57:31+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les candidats désireux d’intégrer l’École des sous-officiers de la gendarmerie nationale (ESOGN) sont appelés à respecter une procédure de recrutement organisée en plusieurs étapes. La Division Admission Mobilisation rappelle que les inscriptions s’effectuent exclusivement sur la plateforme…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "gendarmerie"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2024/09/gendarmerie-1200x630.jpg"
- },
- {
-  "id": "bfb4823aff77",
-  "titre": "« Je salue la mémoire d’un guide religieux » : hommage du président Bassirou Diomaye Faye à Cheikh Ilwoly Ndiaye",
-  "lien": "https://www.senenews.com/actualites/deces-de-cheikh-ilwoly-ndiaye-lhommage-touchant-du-president-bassirou-diomaye-faye_610592.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-25T17:54:15+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président de la République, Bassirou Diomaye Faye, a réagi au rappel à Dieu de Cheikh Ilwoly Ndiaye, également connu sous le nom de Cheikhna Cheikh Ahmadou Ndiaye, Khalife général de Louboudou. Dans un message publié sur ses réseaux sociaux, le chef de l’État a exprimé sa tristesse à la suite de…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "Bassirou Diomaye Faye"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/diomaye-priere-1200x630.jpg"
  }
 ]
