@@ -1,5 +1,342 @@
 [
  {
+  "id": "8e9f31a6f3ba",
+  "titre": "Baye Niass, un guide sénégalais célébré au Nigeria",
+  "lien": "https://www.seneplus.com/article/baye-niass-un-guide-senegalais-celebre-au-nigeria",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2027-01-02T14:03:37+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Baye Niass, un guide sénégalais célébré au Nigeria Farid Akele Sat, 01/02/2027 - 14:03"
+ },
+ {
+  "id": "f0c8a1405af6",
+  "titre": "Industrie : la production se redresse en octobre, mais les prix à la sortie des usines baissent en novembre",
+  "lien": "https://www.dakaractu.com/Industrie-la-production-se-redresse-en-octobre-mais-les-prix-a-la-sortie-des-usines-baissent-en-novembre_a280041.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2027-01-02T14:00:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'industrie sénégalaise affiche une progression mensuelle de sa production de 2,7 % en octobre 2026. Les prix à la production, en revanche, se replient de 2 % en novembre. L'ANSD relève des évolutions contrastées entre la fabrication, l'extraction et les services d'énergie. La production…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99234533-69498416.jpg?v=1798891184"
+ },
+ {
+  "id": "e5383692b375",
+  "titre": "Le fanal, la vitrine des arts et de la culture à Saint-Louis",
+  "lien": "https://www.seneplus.com/article/le-fanal-la-vitrine-des-arts-et-de-la-culture-saint-louis",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2027-01-02T13:57:48+00:00",
+  "rubrique": "Culture",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le fanal, la vitrine des arts et de la culture à Saint-Louis Farid Akele Sat, 01/02/2027 - 13:57"
+ },
+ {
+  "id": "01b30ea3802a",
+  "titre": "Iran : un général des Gardiens tué dans des frappes américano-israéliennes, selon la télévision d'État",
+  "lien": "https://www.seneweb.com/fr/news/International/iran-un-general-des-gardiens-tue-dans-des-frappes-americano-israeliennes-selon-la-television-detat_n_999008030.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2027-01-02T13:57:32+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Des frappes israélo-américaines ont tué un général des Gardiens de la révolution...",
+  "image": "https://image.seneweb.com/content/news/2027-53-02//thumb_1260x800_6b39024cb1ba7_01BvvY8Au8.jpg"
+ },
+ {
+  "id": "8ef3257bd5cc",
+  "titre": "Frappes israélo-américaines en Iran : \"C'est toujours Trump qui dicte l'agenda à Israël\"",
+  "lien": "https://www.france24.com/fr/moyen-orient/20270102-frappes-isra%C3%ABl-%C3%A9tats-unis-iran-trump-dicte-agenda",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2027-01-02T13:42:23+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les États-Unis et Israël ont conjointement lancé, samedi, une nouvelle offensive d’envergure contre l’Iran, visant notamment des sites nucléaires et militaires. Une reprise des hostilités qui était prévisible et qui fait craindre un embrasement de tout le Moyen-Orient. Entretien avec Adel Bakawan,…",
+  "categories": [
+   "Moyen-Orient"
+  ],
+  "image": "https://s.france24.com/media/display/16514dc4-06a5-11f2-a8b3-dda51d11c6f2/w:1024/p:16x9/2026-12-23T144048Z-1321530922-RC2ORNA1D43X-RTRMADP-3-IRAN-CRISIS-YEARENDER.jpg"
+ },
+ {
+  "id": "5cf11f486ef3",
+  "titre": "Venezuela : un an après la chute de Maduro, l’espoir d’un nouveau départ",
+  "lien": "http://fr.africanews.com/2027/01/02/venezuela-un-an-apres-la-chute-de-maduro-lespoir-dun-nouveau-depart/",
+  "source": "Africanews",
+  "site_source": "https://fr.africanews.com",
+  "date": "2027-01-02T13:41:12+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un an après l’opération militaire américaine du 3 janvier 2026 qui a conduit à la capture de Nicolás Maduro, le Venezuela connaît d’importants changements politiques et économiques."
+ },
+ {
+  "id": "36e12afe6b21",
+  "titre": "Tensions au Moyen-Orient : L’OCI condamne les attaques américano-israéliennes contre l’Iran",
+  "lien": "https://www.seneweb.com/fr/news/International/tensions-au-moyen-orient-loci-condamne-les-attaques-americano-israeliennes-contre-liran_n_999008029.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2027-01-02T13:38:36+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Ismail Ould Cheikh Ahmed a condamné les nouvelles opérations militaires menées par les États-Unis et Israël contre l’Iran",
+  "image": "https://image.seneweb.com/content/news/2027-53-02//thumb_1260x800_6b38fddc2c372_jYpkpnt7g1.jpg"
+ },
+ {
+  "id": "e170511caf3a",
+  "titre": "Les frappes israélo-américaines en Iran visent les plus hauts responsables du régime",
+  "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-en-iran-visent-les-plus-hauts-responsables-du-r%C3%A9gime",
+  "source": "France 24 Monde",
+  "site_source": "https://www.france24.com/fr/",
+  "date": "2027-01-02T13:37:38+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "En visant des infrastructures stratégiques et de hauts responsables iraniens, les États-Unis et Israël semblent chercher à affaiblir le régime de Téhéran. Le commandant des Gardiens de la révolution, Ahmad Vahidi, a démenti samedi les informations faisant état de la mort du guide suprême Mojtaba…",
+  "image": "https://s.france24.com/media/display/c18eb816-06af-11f2-bddd-c96e65c7c051/w:1024/p:16x9/FR-20270102-140533-140848-CS.jpg"
+ },
+ {
+  "id": "8468cebd356c",
+  "titre": "L'entraîneur de l'OL Carlos Vicens pense que Moussa Niakhaté va rester jusqu'à la fin de saison",
+  "lien": "https://www.lequipe.fr/Football/Actualites/L-entraineur-de-l-ol-carlos-vicens-pense-que-moussa-niakhate-va-rester-jusqu-a-la-fin-de-saison/1754275#at_medium=RSS_feeds",
+  "source": "L'Équipe",
+  "site_source": "https://www.lequipe.fr",
+  "date": "2027-01-02T13:36:59+00:00",
+  "rubrique": "Sport",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Alors que la presse portugaise a récemment évoqué un intérêt du Sporting Portugal de Paulo Fonseca pour le défenseur Moussa Niakhaté, l'entraîneur de l'OL Carlos Vicens s'est dit confiant dans la fait que le Sénégalais reste cet hiver dans le Rhône.",
+  "categories": [
+   "Foot, Ligue 1, OL"
+  ],
+  "image": "https://medias.lequipe.fr/img-photo-jpg/moussa-niakhate-restera-ou-ne-restera-t-il-pas-a-l-ol-a-martin-l-equipe/1500000002694168/0:0,2000:1333-828-552-75/00990.jpg"
+ },
+ {
+  "id": "9f59f784087c",
+  "titre": "L'Iran affirme que les frappes américano-israéliennes ont touché une usine automobile, faisant 27 morts",
+  "lien": "https://www.seneweb.com/fr/news/International/liran-affirme-que-les-frappes-americano-israeliennes-ont-touche-une-usine-automobile-faisant-27-morts_n_999008028.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2027-01-02T13:33:12+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les frappes américano-israéliennes menées samedi en Iran ont touché une usine automobile, faisant au moins 27 morts parmi les ouvriers et...",
+  "image": "https://image.seneweb.com/content/news/2027-53-02//thumb_1260x800_6b38fc9825801_IxaixDMER1.jpg"
+ },
+ {
+  "id": "b5df7d19cd87",
+  "titre": "La science de l'alimentation et de l'humeur : ce que nous mangeons peut-il nous rendre plus heureux ?",
+  "lien": "https://www.bbc.com/afrique/articles/c5gmm8xxd8zmo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Afrique",
+  "site_source": "https://www.bbc.com/afrique",
+  "date": "2027-01-02T13:32:57+00:00",
+  "rubrique": "Afrique",
+  "zone": "Afrique",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Il existe un lien profond entre notre esprit et notre intestin – alors, une alimentation adaptée pourrait-elle améliorer notre santé mentale ?",
+  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82f0/live/cd032b00-0448-11f2-b462-6bbda1ac84cb.jpg"
+ },
+ {
+  "id": "bf9424c9a3d5",
+  "titre": "Dakar-Ziguinchor : l’Aline Sitoé Diatta reprend quatre jours plus tôt",
+  "lien": "https://senego.com/dakar-ziguinchor-laline-sitoe-diatta-reprend-quatre-jours-plus-tot_2041599.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2027-01-02T13:32:09+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "L’Aline Sitoé Diatta a repris ses rotations entre Dakar et Ziguinchor le 1er janvier, quatre jours avant la date initialement annoncée par le COSAMA.",
+  "categories": [
+   "Actualités",
+   "Sénégal",
+   "Société",
+   "AGUENE",
+   "Aline sitoe diatta"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2027/01/tmpc9n4co2w.jpg?r=1"
+ },
+ {
+  "id": "0d91fb34583c",
+  "titre": "Dr Boubacar Sy, DG marché central de poisson : « Un de nos défis prioritaires, c'est de participer à l'atteinte de la souveraineté alimentaire »",
+  "lien": "https://www.seneweb.com/fr/news/Societe/dr-boubacar-sy-dg-marche-central-de-poisson-un-de-nos-defis-prioritaires-cest-de-participer-a-latteinte-de-la-souverainete-alimentaire_n_999008027.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2027-01-02T13:27:39+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Dans le cadre d'une visite à la 34ᵉ Foire internationale de Dakar (FIDAK), le Directeur général du Marché central au poisson de Pikine, Dr Boubacar Sy, a réaffirmé l’ambition de sa structure",
+  "image": "https://image.seneweb.com/content/news/2027-53-02//thumb_1260x800_6b38fb4abc478_zdYJl00Yw2.jpg"
+ },
+ {
+  "id": "efcf79f04500",
+  "titre": "Émigration clandestine : « Un enfant n’est ni un investissement, ni un billet de loterie », alerte Dr Madieumbe Sène",
+  "lien": "https://senego.com/emigration-clandestine-un-enfant-nest-ni-un-investissement-ni-un-billet-de-loterie-alerte-dr-madieumbe-sene_2041592.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2027-01-02T13:22:33+00:00",
+  "rubrique": "Diaspora",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Face aux drames de l’émigration clandestine enregistrés à Bargny, Lompoul, Ngor, Yoff, Yenne et Dionewar, Dr Madieumbe Sène interpelle les parents qui exposent leurs enfants aux dangers des traversées maritimes. Dans cette tribune, l’expert en politiques éducatives et spécialiste des droits humains…",
+  "categories": [
+   "Contribution",
+   "Société"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2027/01/images-15.jpg?r=1"
+ },
+ {
+  "id": "b8b1fcbf11f0",
+  "titre": "EN DIRECT, Iran : Téhéran recense près de 100 morts dans les bombardements américains et israéliens ; Donald Trump va s’exprimer depuis Mar-a-Lago",
+  "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-teheran-recense-pres-de-100-morts-apres-les-bombardements-americains-et-israeliens-incertitude-autour-du-sort-du-guide-supreme-iranien-mojtaba-khamenei_6827344_3210.html",
+  "source": "Le Monde International",
+  "site_source": "https://www.lemonde.fr/international/",
+  "date": "2027-01-02T13:22:06+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le ministère de la santé iranien a fait état de 97 morts et 389 blessés dans les bombardements israélo-américains. Le président des Etats-Unis, Donald Trump, doit s’exprimer à 15 heures au cours d’une conférence de presse. Suivez les derniers développements.",
+  "image": "https://img.lemde.fr/2027/01/02/274/0/4600/2300/644/322/60/0/4f38a69_ftp-1-suphz6s2qh6g-afp-e3tw6wf.jpg"
+ },
+ {
+  "id": "b7b90152097c",
+  "titre": "Liaison maritime Dakar–Ziguinchor : Aline Sitoé Diatta reprend ses rotations avec quatre jours d’avance",
+  "lien": "https://www.seneweb.com/fr/news/Transport/liaison-maritime-dakar-ziguinchor-aline-sitoe-diatta-reprend-ses-rotations-avec-quatre-jours-davance_n_999008026.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2027-01-02T13:22:00+00:00",
+  "rubrique": "Actualité",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Initialement annoncée pour le 5 janvier prochain, la reprise des rotations du navire Aline Sitoé Diatta est finalement effective depuis le vendredi 1er janvier",
+  "image": "https://image.seneweb.com/content/news/2027-53-02//thumb_1260x800_6b38f9f7daf4d_M7uUZPpPWT.jpg"
+ },
+ {
+  "id": "6a99ea053c1f",
+  "titre": "Affaire Aboubacry Sokomo : Pourquoi l’APR de Macky Sall s’emporte contre la 7TV de Maïmouna Ndour Faye",
+  "lien": "https://www.senenews.com/actualites/affaire-aboubacry-sokomo-pourquoi-lapr-de-macky-sall-semporte-contre-la-7tv-de-maimouna-ndour-faye_611222.html",
+  "source": "Senenews",
+  "site_source": "https://www.senenews.com",
+  "date": "2027-01-02T13:21:25+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Un débat télévisé manqué tourne à la polémique politique. L'Alliance pour la République (APR) proteste contre la mise à l'écart d'Aboubacry Sokomo, coordonnateur adjoint du Réseau des universitaires républicains (RUR), d'une émission prévue le vendredi 1er janvier sur la 7TV. Dans une déclaration…",
+  "categories": [
+   "Politique",
+   "Sénégal - Actualités",
+   "7tv",
+   "apr"
+  ],
+  "image": "https://www.senenews.com/wp-content/uploads/2027/01/7-1200x630.jpg"
+ },
+ {
+  "id": "29b1884c9c26",
+  "titre": "Cuba, quand la jeunesse devient une force d’émancipation par l’éducation",
+  "lien": "https://www.seneplus.com/article/cuba-quand-la-jeunesse-devient-une-force-demancipation-par-leducation",
+  "source": "SenePlus",
+  "site_source": "https://www.seneplus.com",
+  "date": "2027-01-02T13:19:50+00:00",
+  "rubrique": "Société",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Cuba, quand la jeunesse devient une force d’émancipation par l’éducation Paap Seen Sat, 01/02/2027 - 13:19"
+ },
+ {
+  "id": "c32a3d874f90",
+  "titre": "Téra meeting à Thiès : Une mobilisation impressionnante avant l’arrivée d’Ousmane Sonko",
+  "lien": "https://www.seneweb.com/fr/news/Politique/tera-meeting-a-thies-une-mobilisation-impressionnante-avant-larrivee-dousmane-sonko_n_999008025.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2027-01-02T13:18:23+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le Téra meeting de Pastef à Thiès s’annonce comme un grand rassemblement politique",
+  "image": "https://image.seneweb.com/content/news/2027-53-02//thumb_1260x800_6b38f91e73ee7_PuwRSxs5Zw.jpg"
+ },
+ {
+  "id": "887f119d74df",
+  "titre": "Polémique à la 7TV : l’APR dénonce l’exclusion d’Aboubacry Sokomo et exige des excuses publiques",
+  "lien": "https://www.seneweb.com/fr/news/M%C3%A9dias/polemique-a-la-7tv-lapr-denonce-lexclusion-daboubacry-sokomo-et-exige-des-excuses-publiques_n_999008024.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2027-01-02T13:14:58+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L’Alliance pour la République (APR) dénonce l’exclusion d’Aboubacry Sokomo, coordonnateur adjoint du Réseau des universitaires républicains (RUR), d’un débat télévisé qui...",
+  "image": "https://image.seneweb.com/content/news/2027-53-02//thumb_1260x800_6b38f8524e47c_0ptj2C9UgI.jpg"
+ },
+ {
+  "id": "8b09741f518e",
+  "titre": "Sénégal : 23 804 nouvelles immatriculations au NINEA en trois mois, +17,8 % sur un an",
+  "lien": "https://senego.com/le-registre-ninea-compte-23-804-inscriptions-178-sur-un-an-dont-517-a-dakar_2041594.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2027-01-02T13:14:49+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Le Sénégal a enregistré 23 804 immatriculations au NINEA au troisième trimestre 2026. Les entreprises individuelles dominent, tandis que Dakar concentre 51,7 % du total.",
+  "categories": [
+   "Dakar",
+   "Économie",
+   "Sénégal",
+   "Ansd",
+   "entrepreneuriat"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2027/01/tmpu1kjkr8p.jpg?r=1"
+ },
+ {
+  "id": "b3700fe884ba",
+  "titre": "Bahreïn : l'ambassade américaine touchée par une frappe (témoins à l'AFP)",
+  "lien": "https://www.seneweb.com/fr/news/International/bahrein-lambassade-americaine-touchee-par-une-frappe-temoins-a-lafp_n_999008023.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2027-01-02T13:05:43+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "L'ambassade des États-Unis à Bahreïn a été touchée samedi matin par une frappe, ont rapporté des témoins à l'AFP, faisant état de vitres brisées et...",
+  "image": "https://image.seneweb.com/content/news/2027-53-02//thumb_1260x800_6b38f626d5a9d_6ugfDY44xL.jpg"
+ },
+ {
   "id": "fc3449c1533c",
   "titre": "Liaison maritime Dakar–Ziguinchor- Reprise anticipée des rotations du navire Aline Sitoé Diatta",
   "lien": "https://www.igfm.sn/liaison-maritime-dakar-ziguinchor-reprise-anticipee-des-rotations-du-navire-aline-sitoe-diatta",
@@ -61,6 +398,23 @@
   "extrait": "Kelly Greico, chercheuse spécialisée dans les affaires militaires et les drones au centre de recherche Stimson, a estimé, auprès de l'agence Associated Press, que Washington possède près de 10 bombes de ce type."
  },
  {
+  "id": "f733b10ac527",
+  "titre": "Commerce extérieur : les prix des importations rebondissent de 2,6 % en octobre 2026, ceux des exportations reculent",
+  "lien": "https://www.dakaractu.com/Commerce-exterieur-les-prix-des-importations-rebondissent-de-26-en-octobre-2026-ceux-des-exportations-reculent_a280051.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2027-01-02T12:57:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les prix unitaires des marchandises importées par le Sénégal ont progressé de 2,6 % entre septembre et octobre 2026, tandis que ceux des produits exportés ont diminué de 1,8 %, selon l’ANSD. Sur les dix premiers mois de l’année, la tendance reste toutefois plus favorable aux prix à l’exportation.…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99234958-69498835.jpg?v=1798894676"
+ },
+ {
   "id": "54f1c635cd7b",
   "titre": "Abdourahmane (oncle de Siteu) : “Siteu va tout faire pour remporter la couronne et le rendre à Yékini (…) Je suis convaincu qu’il va battre Sa Thiès”",
   "lien": "https://wiwsport.com/2027/01/02/abdourahmane-oncle-de-siteu-siteu-va-tout-faire-pour-remporter-la-couronne-et-le-rendre-a-yekini-je-suis-convaincu-quil-va-battre-sa-thies/",
@@ -93,6 +447,40 @@
   "image": "https://image.seneweb.com/content/news/2027-53-02//thumb_1260x800_6b38f403794d5_ziq4KkWmx7.jpg"
  },
  {
+  "id": "85ebd0627d0a",
+  "titre": "Entrepreneuriat : 23 804 nouvelles immatriculations au NINEA, Dakar concentre plus de la moitié des enregistrements",
+  "lien": "https://www.dakaractu.com/Entrepreneuriat-23-804-nouvelles-immatriculations-au-NINEA-Dakar-concentre-plus-de-la-moitie-des-enregistrements_a280050.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2027-01-02T12:56:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Au troisième trimestre 2026, le Répertoire national des entreprises et associations recense 23 804 nouvelles immatriculations, soit 17,8 % de plus qu’un an auparavant. Les entreprises individuelles dominent les enregistrements et Dakar concentre 51,7 % du total. Les immatriculations au Numéro…",
+  "categories": [
+   "Télévision"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99234955-69498828.jpg?v=1798894626"
+ },
+ {
+  "id": "8def7eb23478",
+  "titre": "Pêche : la valeur ajoutée chute de 10,5 % au deuxième trimestre 2026, malgré le redressement de l’agriculture et de l’élevage",
+  "lien": "https://www.dakaractu.com/Peche-la-valeur-ajoutee-chute-de-105-au-deuxieme-trimestre-2026-malgre-le-redressement-de-l-agriculture-et-de-l_a280049.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2027-01-02T12:55:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le secteur de la pêche a connu un net recul entre avril et juin 2026. D’après la dernière note de conjoncture de l’ANSD, sa valeur ajoutée a diminué de 10,5 % par rapport au trimestre précédent, alors que l’agriculture et l’élevage ont progressé. Dans sa Note sur les évolutions économiques récentes…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99234952-69498826.jpg?v=1798894576"
+ },
+ {
   "id": "976b5e985f30",
   "titre": "Frappes américaines et israéliennes contre l’Iran : la Chine condamne une nouvelle offensive et appelle à l’arrêt des opérations militaires",
   "lien": "https://www.seneweb.com/fr/news/International/frappes-americaines-et-israeliennes-contre-liran-la-chine-condamne-une-nouvelle-offensive-et-appelle-a-larret-des-operations-militaires_n_999008021.html",
@@ -105,6 +493,23 @@
   "secondaire": false,
   "extrait": "La Chine a condamné les nouvelles frappes militaires menées par les États-Unis et Israël contre l’Iran, ce samedi 2 janvier",
   "image": "https://image.seneweb.com/content/news/2027-53-02//thumb_1260x800_6b38f36f2d79c_uNI2rbPJby.jpg"
+ },
+ {
+  "id": "77be748df7a5",
+  "titre": "Matériaux de construction : le ciment et les peintures repartent à la hausse en novembre, le sable et le fer reculent",
+  "lien": "https://www.dakaractu.com/Materiaux-de-construction-le-ciment-et-les-peintures-repartent-a-la-hausse-en-novembre-le-sable-et-le-fer-reculent_a280048.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2027-01-02T12:54:00+00:00",
+  "rubrique": "Économie",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Les prix des matériaux destinés à la construction de logements ont augmenté de 0,2 % en novembre 2026 après leur repli du mois précédent, selon l’ANSD. Sur un an, ils progressent de 0,7 %, avec des évolutions très contrastées selon les fournitures. Le dernier indice des prix des matériaux de…",
+  "categories": [
+   "Télévision"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99234930-69498807.jpg?v=1798894496"
  },
  {
   "id": "691f3e55258a",
@@ -668,6 +1073,19 @@
   "diaspora": false,
   "secondaire": false,
   "extrait": "Emirates, Qatar Airways, Etihad Airways, British Airways et Lufthansa comptent parmi les compagnies qui annulent des vols après les frappes américano-israéliennes contre l'Iran. Voici ce que les passagers concernés doivent savoir."
+ },
+ {
+  "id": "2406704f6bc9",
+  "titre": "Fermetures d'espaces aériens au Moyen-Orient et annulations massives de vols",
+  "lien": "https://fr.euronews.com/2027/01/02/fermetures-despaces-aeriens-au-moyen-orient-et-annulations-massives-de-vols",
+  "source": "Euronews",
+  "site_source": "https://fr.euronews.com",
+  "date": "2027-01-02T12:00:04+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Emirates, Qatar Airways, Etihad Airways, British Airways et Lufthansa comptent parmi les compagnies qui annulent des vols après les frappes américano-israéliennes sur l’Iran. Voici ce que les passagers concernés doivent savoir."
  },
  {
   "id": "0538dd10eb1f",
@@ -73068,296 +73486,5 @@
   "secondaire": false,
   "extrait": "Serge Daniel, notre correspondant à Dakar, décrypte la situation.",
   "image": "https://s.france24.com/media/display/e13d8ade-0132-11f2-8cfa-b345180e84f4/w:1024/p:16x9/FR-20261226-140120-140305-CS.jpg"
- },
- {
-  "id": "91bebb8c2540",
-  "titre": "RDC : l'épidémie d'Ebola franchit un nouveau seuil, plus de 7000 morts",
-  "lien": "http://fr.africanews.com/2026/12/26/rdc-lepidemie-debola-franchit-un-nouveau-seuil-plus-de-7000-morts/",
-  "source": "Africanews",
-  "site_source": "https://fr.africanews.com",
-  "date": "2026-12-26T14:04:59+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Selon les derniers chiffres officiels publiés samedi, le bilan s’élève désormais à 7 021 décès, pour près de 14 000 cas confirmés dans huit provinces du pays"
- },
- {
-  "id": "c6b1e6306e3c",
-  "titre": "Abass Ndao : Guy Marius Sagna soulève des interrogations sur le nouveau directeur",
-  "lien": "https://www.xibaaru.sn/abass-ndao-guy-marius-sagna-souleve-des-interrogations-sur-le-nouveau-directeur/",
-  "source": "Xibaaru",
-  "site_source": "https://www.xibaaru.sn",
-  "date": "2026-12-26T14:00:34+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "La passation de service à la tête du Centre hospitalier national Abass Ndao (CHAN), initialement prévue ce 26 décembre 2026, a été reportée. Ce contretemps intervient dans un contexte marqué par des…",
-  "categories": [
-   "Société"
-  ],
-  "image": "https://www.xibaaru.sn/wp-content/uploads/2022/11/Screenshot_20221115-191919.jpg"
- },
- {
-  "id": "6f4fb3781e1c",
-  "titre": "« Tout l’amour que portent nos cœurs », une série Netflix prise en otage des tensions entre l’Inde et le Pakistan",
-  "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/tout-l-amour-que-portent-nos-c-urs-une-serie-netflix-prise-en-otage-des-tensions-entre-l-inde-et-le-pakistan_6825502_4500055.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-26T14:00:10+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Très attendue par le public, la première série pakistanaise produite par la plateforme américaine a été interdite de diffusion en Inde dès sa sortie, début décembre. Dernière victime collatérale du conflit entre les deux pays.",
-  "image": "https://img.lemde.fr/2026/12/21/47/0/1500/750/644/322/60/0/c15715f_ftp-1-ljavpjnjocxs-456574-3562466.jpg"
- },
- {
-  "id": "974b25e89e75",
-  "titre": "Au Liban, le Hezbollah reprend sa mobilisation et bloque les accès à l’aéroport de Beyrouth après la trêve de Noël",
-  "lien": "https://www.lemonde.fr/international/article/2026/12/26/au-liban-le-hezbollah-reprend-sa-mobilisation-et-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-la-treve-de-noel_6825501_3210.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-26T13:50:14+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les manifestations avaient débuté début décembre, après la décision du gouvernement de porter devant la plus haute juridiction pénale d’exception du pays l’affaire de la saisie d’une demi-tonne d’explosifs du mouvement chiite.",
-  "image": "https://img.lemde.fr/2026/12/26/472/0/5670/2835/644/322/60/0/947f6fd_ftp-1-tndzr9wmh7ol-2026-12-26t133352z-1578801601-rc2nfpaaq9ax-rtrmadp-3-lebanon-security-hezbollah.JPG"
- },
- {
-  "id": "9327a388adfd",
-  "titre": "Apport de la diaspora à l'économie du Mali: Ces chiffres colossaux évoqués par le ministre Ag Attaher",
-  "lien": "https://www.seneweb.com/fr/news/Afrique/apport-de-la-diaspora-a-leconomie-du-mali-ces-chiffres-colossaux-evoques-par-le-ministre-ag-attaher_n_999007473.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-26T13:47:15+00:00",
-  "rubrique": "Diaspora",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Ministère des maliens établis à l’Extérieur, en collaboration avec la Radio Klédu, a organisé le 24 décembre dernier, la Nuit des Migrants à Bamako",
-  "image": "https://image.seneweb.com/content/news/2026-52-26//thumb_1260x800_6b2fc5632ad2d_ITuyBOg03Z.jpg"
- },
- {
-  "id": "02b632c24583",
-  "titre": "Cameroun : le tarif du Hadj 2027 fixé à 3 467 800 FCFA, en hausse de 6,29 %",
-  "lien": "https://www.pressafrik.com/Cameroun-le-tarif-du-Hadj-2027-fixe-a-3-467-800-FCFA-en-hausse-de-629_a316723.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-26T13:47:00+00:00",
-  "rubrique": "Afrique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le ministre camerounais de l’Administration territoriale et président de la Commission nationale d... www.pressafrik.com",
-  "categories": [
-   "Afrique"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99174540-69436989.jpg?v=1798292888"
- },
- {
-  "id": "121ecbb77c04",
-  "titre": "Sahara occidental: avec le départ de la Mission onusienne, le déminage du territoire mis à mal",
-  "lien": "https://www.rfi.fr/fr/afrique/20261226-sahara-occidental-avec-le-d%C3%A9part-de-la-mission-onusienne-le-d%C3%A9minage-du-territoire-mis-%C3%A0-mal",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-26T13:46:53+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "La Mission onusienne Minurso s’apprête à quitter définitivement le Sahara occidental, après la fin de son mandat, faute de renouvellement par le Conseil de sécurité. Après 50 ans de conflit, le territoire contesté par le Maroc et par les indépendantistes du Front Polisario est l’un des plus minés…",
-  "categories": [
-   "Afrique"
-  ],
-  "image": "https://s.rfi.fr/media/display/8bcfe0a6-0132-11f2-896a-93f4f5b28d02/w:1024/p:16x9/Mohammed-Miri-pr%C3%A9sident-de-lassociation-marocaine-des-victimes-de-mines-et-des-personnes-aux-besoins-sp%C3%A9ciaux-de-Laayoune-brandit-lun-des-d%C3%A9pliants-qu-il-distribue-dans-les-%C3%A9coles.jpeg"
- },
- {
-  "id": "acefc5bdfa0b",
-  "titre": "Cadres patriotes républicains : Serigne Ndiaye élu à l’unanimité à la tête de la Commission infrastructures et transports",
-  "lien": "https://www.seneweb.com/fr/news/Politique/cadres-patriotes-republicains-serigne-ndiaye-elu-a-lunanimite-a-la-tete-de-la-commission-infrastructures-et-transports_n_999007472.html",
-  "source": "Seneweb",
-  "site_source": "https://www.seneweb.com",
-  "date": "2026-12-26T13:41:18+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les Cadres patriotes républicains (CPR) ont porté à l’unanimité Serigne Ndiaye, directeur général du Programme de modernisation des villes (Promovilles)...",
-  "image": "https://image.seneweb.com/content/news/2026-52-26//thumb_1260x800_6b2fc3fe1e8c8_SseFKmahtH.jpg"
- },
- {
-  "id": "28f8f0221a65",
-  "titre": "Soudan : Emmanuel Macron échange avec le Premier ministre éthiopien sur les tensions régionales",
-  "lien": "https://www.aa.com.tr/fr/afrique/soudan-emmanuel-macron-%C3%A9change-avec-le-premier-ministre-%C3%A9thiopien-sur-les-tensions-r%C3%A9gionales/4171826",
-  "source": "Anadolu Afrique",
-  "site_source": "https://www.aa.com.tr/fr/afrique",
-  "date": "2026-12-26T13:35:25+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le président français a échangé avec le Premier ministre éthiopien Abiy Ahmed sur la situation au Soudan, appelant à la cessation des combats et à l’arrêt des soutiens extérieurs aux « belligérants »"
- },
- {
-  "id": "fd88f1ea24f4",
-  "titre": "« Problème mécanique » : le COSAMA annule la traversée de l’Aline Sitoé Diatta avec 445 passagers à bord",
-  "lien": "https://www.senenews.com/actualites/annulation-de-la-traversee-de-laline-sitoe-diatta-le-cosama-donne-sa-version-des-faits_610658.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-26T13:31:00+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le Consortium sénégalais d'activités maritimes (COSAMA) apporte des précisions sur les circonstances ayant conduit à l'annulation de la traversée Dakar-Ziguinchor du navire Aline Sitoé Diatta, alors que 445 passagers avaient déjà embarqué. S'exprimant au nom du COSAMA, Moustapha Sow explique qu'un…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "ALINE SITOÉ DIATTA",
-   "Cosama"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/aline-sitoe-diatta-1200x630.jpg"
- },
- {
-  "id": "2cd76d303ae5",
-  "titre": "Cuba : un navire militaire américain a été aperçu au large de l’île",
-  "lien": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
-  "source": "Le Monde International",
-  "site_source": "https://www.lemonde.fr/international/",
-  "date": "2026-12-26T13:29:38+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours.",
-  "image": "https://asset.lemde.fr/medias/img/social-network/default.png"
- },
- {
-  "id": "cd7899d19b72",
-  "titre": "Vie chère : Le collectif « 30 Jours pour le Juste Prix » dénonce le silence des autorités",
-  "lien": "https://www.senenews.com/actualites/vie-chere-le-collectif-30-jours-pour-le-juste-prix-denonce-le-silence-des-autorites_610654.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-26T13:29:18+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Près de quatre mois après leur première marche à Dakar, Bathie Drizzy et ses camarades disent attendre toujours une réponse. Ils ont réaffirmé leurs préoccupations ce samedi, lors d'une conférence de presse. Le collectif affirme avoir saisi les plus hautes autorités. « Nous avons rédigé un…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "30 jours pour le juste prix"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/vie-chere-1200x630.jpg"
- },
- {
-  "id": "8a272bfb4662",
-  "titre": "Premier League (Boxing Day) : porté par un but de Nicolas Jackson, Aston Villa mène 2-0 face à Leeds à la pause",
-  "lien": "https://www.pressafrik.com/Premier-League-Boxing-Day-porte-par-un-but-de-Nicolas-Jackson-Aston-Villa-mene-2-0-face-a-Leeds-a-la-pause_a316722.html",
-  "source": "PressAfrik",
-  "site_source": "https://www.pressafrik.com",
-  "date": "2026-12-26T13:23:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’international sénégalais Nicolas Jackson a rapidement montré la voie à Aston Villa ce samedi 2... www.pressafrik.com",
-  "categories": [
-   "Sport"
-  ],
-  "image": "https://www.pressafrik.com/photo/art/default/99174426-69436877.jpg?v=1798291624"
- },
- {
-  "id": "ef7ba3ae82dc",
-  "titre": "Hamo 6 : altercation violente entre deux charretiers, deux interpellations effectuées",
-  "lien": "https://www.senenews.com/actualites/hamo-6-une-altercation-entre-charretiers-vire-au-vinaigre_610657.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-26T13:20:04+00:00",
-  "rubrique": "Faits divers",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Une altercation entre deux charretiers a dégénéré en affrontement physique au quartier Hamo 6. Les faits se sont déroulés le mercredi 23 décembre 2026, vers 20 heures, rapporte la police. Alertés, les policiers du poste de Wakhinane Nimzatt sont intervenus et ont interpellé A. Touré, 18 ans, et O.…",
-  "categories": [
-   "Sénégal - Actualités",
-   "Société",
-   "Hamo 6"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/11/foule-massive-autour-dun-vehicule-de-police-1200x630.jpg"
- },
- {
-  "id": "d0eb0762010b",
-  "titre": "Après deux défaites, Tapha Tine mise sur ses entraînements avant Général Malika",
-  "lien": "https://senego.com/apres-deux-defaites-tapha-tine-mise-sur-ses-entrainements-avant-general-malika_2038959.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-26T13:14:50+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "À l’Arène nationale, Tapha Tine a évoqué sa préparation pour affronter Général Malika le 2 mai et affirmé qu’il se concentrait sur ses entraînements.",
-  "categories": [
-   "Lutte sénégalaise",
-   "Sénégal",
-   "Sports",
-   "Arène nationale",
-   "général malika"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmp6m8mk1sb.webp?r=1"
- },
- {
-  "id": "8acdca20a061",
-  "titre": "Tapha Tine prêt à marquer son retour contre Général Malika : « Je fais focus sur mes entraînements et prêt à écarter quiconque se présentera sur mon chemin »",
-  "lien": "https://wiwsport.com/2026/12/26/tapha-tine-pret-a-marquer-son-retour-contre-general-malika-je-fais-focus-sur-mes-entrainements-et-pret-a-ecarter-quiconque-se-presentera-sur-mon-chemin/",
-  "source": "Wiwsport",
-  "site_source": "https://www.wiwsport.com",
-  "date": "2026-12-26T13:11:32+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "( wiwsport ) - Après deux défaites consécutives (Balla Gaye et Franc), Tapha Tine s’apprête à affronter Général Malika le 2 mai prochain pour tenter de retrouver sa place dans le cercle des ténors. Le Géant du Baol s’est prononcé sur ce nouveau duel entre la jeunesse et l’expérience. À l’occasion…",
-  "categories": [
-   "Lamb"
-  ]
- },
- {
-  "id": "837280c9cb18",
-  "titre": "« Taxer plus sans investir assez » : Pape Malick Ndour alerte sur les effets du programme avec le FMI",
-  "lien": "https://senego.com/taxer-plus-sans-investir-assez-pape-malick-ndour-alerte-sur-les-effets-du-programme-avec-le-fmi_2038955.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-26T13:10:45+00:00",
-  "rubrique": "Économie",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "L’ancien ministre Pape Malick Ndour apporte sa lecture du nouvel accord entre le Sénégal et le Fonds monétaire international (FMI). Dans une publication intitulée « Débat d’idées », il met en garde contre les attentes suscitées par ce programme, estimant que sa signature ne garantit pas, à elle…",
-  "categories": [
-   "Économie",
-   "Finance"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2025/10/pape-malick-ndour.png?r=1"
- },
- {
-  "id": "4f6741dfdba8",
-  "titre": "La grotte où serait né Jésus fait l'objet d'une rénovation pour la première fois en 600 ans",
-  "lien": "https://www.bbc.com/afrique/articles/cj755l5g40y3o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Afrique",
-  "site_source": "https://www.bbc.com/afrique",
-  "date": "2026-12-26T13:07:14+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Les travaux de restauration de l'un des sites les plus sacrés de la chrétienté devraient être achevés d'ici mi-2027.",
-  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ebad/live/4563d2a0-0045-11f2-857b-116d6e26972c.jpg"
  }
 ]
