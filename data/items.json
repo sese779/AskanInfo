@@ -1,5 +1,32 @@
 [
  {
+  "id": "30fcee62d31a",
+  "titre": "Décès d'António Damásio : le scientifique qui a montré les limites du « Je pense, donc je suis »",
+  "lien": "https://fr.euronews.com/2027/01/02/deces-dantonio-damasio-le-scientifique-qui-a-montre-les-limites-du-je-pense-donc-je-suis",
+  "source": "Euronews",
+  "site_source": "https://fr.euronews.com",
+  "date": "2027-01-02T08:53:58+00:00",
+  "rubrique": "Monde",
+  "zone": "Monde",
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Le neuroscientifique portugais installé aux États-Unis, António Damásio, est mort jeudi, veille du Nouvel An. Il fut l'un des scientifiques les plus cités au monde dans le domaine des neurosciences. Il avait 82 ans."
+ },
+ {
+  "id": "6110ba3fab1b",
+  "titre": "Revue de Presse en Français du Samedi 02 Janvier 2027 avec Fabrice Nguema",
+  "lien": "https://www.seneweb.com/fr/news/Revue%20Presse/revue-de-presse-en-francais-du-samedi-02-janvier-2027-avec-fabrice-nguema_n_999008004.html",
+  "source": "Seneweb",
+  "site_source": "https://www.seneweb.com",
+  "date": "2027-01-02T08:51:40+00:00",
+  "rubrique": "Monde",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Revue de Presse en Français du Samedi 02 Janvier 2027 avec Fabrice Nguema",
+  "image": "https://image.seneweb.com/content/news/2027-53-02//thumb_1260x800_6b38ba9bc12c2_OuT0z32JB9.jpg"
+ },
+ {
   "id": "032ea15cebbe",
   "titre": "Moyen Orient : Israël, l’Arabie saoudite, Bahreïn, Oman et Dubaï touchés par la riposte iranienne aux bombardements israélo-américains",
   "lien": "https://senego.com/moyen-orient-israel-larabie-saoudite-bahrein-oman-et-dubai-touches-par-la-riposte-iranienne-aux-bombardements-israelo-americains_2041502.html",
@@ -72975,92 +73002,5 @@
   "secondaire": false,
   "extrait": "Alors que de nombreux leaders de l’opposition sénégalaise affichent publiquement leur volonté de faire bloc face au pouvoir, le projet d’une coalition unique se heurte à de sérieux obstacles.",
   "image": "https://image.seneweb.com/content/news/2026-52-26//thumb_1260x800_6b2f81931e7e0_Q871LmatpR.jpg"
- },
- {
-  "id": "4678ec44445a",
-  "titre": "Guerre en Ukraine : reprise des bombardements russes dès la fin de la trêve",
-  "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-reprise-des-bombardements-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve",
-  "source": "France 24 Monde",
-  "site_source": "https://www.france24.com/fr/",
-  "date": "2026-12-26T08:56:29+00:00",
-  "rubrique": "Monde",
-  "zone": "Monde",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Emmanuelle Chaze est en direct de Kharkiv, Ukraine.",
-  "image": "https://s.france24.com/media/display/646d9694-0109-11f2-b91e-b345180e84f4/w:1024/p:16x9/FR-20261226-080104-080315-CS.jpg"
- },
- {
-  "id": "bad23b4131eb",
-  "titre": "À la Une: les inondations endeuillent Kinshasa, le pouvoir face aux détentions clandestines",
-  "lien": "https://www.rfi.fr/fr/podcasts/la-une-de-la-presse-cette-semaine-%C3%A0-kinshasa/20261226-%C3%A0-la-une-les-inondations-endeuillent-kinshasa-le-pouvoir-face-aux-d%C3%A9tentions-clandestines",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-26T08:56:19+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "",
-  "categories": [
-   "La Une de la presse cette semaine à Kins"
-  ],
-  "image": "https://s.rfi.fr/media/display/234a10f8-bfaf-11f0-8cae-005056bfb2b6/w:1024/p:16x9/Plan-de-travail-1-copie.png"
- },
- {
-  "id": "e58cde715a91",
-  "titre": "Coupe du Sénégal juniors : six matchs au stade Mawade Wade les 26 et 27 décembre",
-  "lien": "http://www.ndarinfo.com/Coupe-du-Senegal-juniors-six-matchs-au-stade-Mawade-Wade-les-26-et-27-decembre_a47674.html",
-  "source": "Ndarinfo (Saint-Louis)",
-  "site_source": "https://www.ndarinfo.com",
-  "date": "2026-12-26T08:56:00+00:00",
-  "rubrique": "Sport",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Le stade Mawade Wade de Saint-Louis accueille, samedi 26 et dimanche 27 décembre 2026, six matchs du premier tour préliminaire de l...",
-  "categories": [
-   "Actualité nationale"
-  ]
- },
- {
-  "id": "9a00ee11f09b",
-  "titre": "Des bus de Dakar Dem Dikk prennent le relais vers Ziguinchor après l’annulation",
-  "lien": "https://senego.com/des-bus-de-dakar-dem-dikk-prennent-le-relais-vers-ziguinchor-apres-lannulation_2038873.html",
-  "source": "Senego",
-  "site_source": "https://senego.com",
-  "date": "2026-12-26T08:55:07+00:00",
-  "rubrique": "Actualité",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": true,
-  "extrait": "Après l’annulation du voyage de l’Aline Sitoé Diatta, des bus de Dakar Dem Dikk ont pris en charge les passagers. Leurs bagages lourds sont restés au port.",
-  "categories": [
-   "Dakar",
-   "Dakar Dem Dikk",
-   "Sénégal",
-   "Société",
-   "Aline sitoe diatta"
-  ],
-  "image": "https://senego.com/wp-content/uploads/2026/12/tmpkfa4zmvj.jpg?r=1"
- },
- {
-  "id": "6cc4d6843d24",
-  "titre": "Pastef : La nouvelle nomination de Mame Diarra Fam fait polémique",
-  "lien": "https://www.senenews.com/actualites/pastef-la-nouvelle-nomination-de-mame-diarra-fam-fait-polemique_610632.html",
-  "source": "Senenews",
-  "site_source": "https://www.senenews.com",
-  "date": "2026-12-26T08:55:06+00:00",
-  "rubrique": "Politique",
-  "zone": null,
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "L’arrivée de Mame Diarra Fam dans le dispositif de Pastef à Guinaw Rails Nord passe mal. La désignation de l’ancienne députée libérale comme deuxième coordonnatrice adjointe, à titre honorifique, provoque l’indignation de plusieurs militants et soulève une question sur la cohérence du parti. Un…",
-  "categories": [
-   "Politique",
-   "Sénégal - Actualités",
-   "Mame Diarra Fam"
-  ],
-  "image": "https://www.senenews.com/wp-content/uploads/2026/12/mame-diarra-fam-ousmane-sonk-1200x630.jpg"
  }
 ]
