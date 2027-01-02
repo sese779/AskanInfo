@@ -1,5 +1,22 @@
 [
  {
+  "id": "09514482f390",
+  "titre": "Discours de fin d’année : Cheikh Ahmed Tidiane Thiam salue le haut sens de la responsabilité du Chef de l’État",
+  "lien": "https://www.dakaractu.com/Discours-de-fin-d-annee-Cheikh-Ahmed-Tidiane-Thiam-salue-le-haut-sens-de-la-responsabilite-du-Chef-de-l-Etat_a280014.html",
+  "source": "Dakaractu",
+  "site_source": "https://www.dakaractu.com",
+  "date": "2027-01-02T04:58:00+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": false,
+  "extrait": "Pour Cheikh Ahmed Tidiane Thiam, responsable de Kiiraay à Pikine, l’adresse à la Nation du président de la République, Bassirou Diomaye Faye, a été marquée par un discours de transparence à l’égard du peuple sénégalais, son seul mandant. « L’espoir est permis avec ce discours d’honnêteté du chef de…",
+  "categories": [
+   "Texto"
+  ],
+  "image": "https://www.dakaractu.com/photo/art/default/99231915-69495644.jpg?v=1798858664"
+ },
+ {
   "id": "356c1ede3e2a",
   "titre": "Frappes contre l’Iran : des explosions entendues à Dubaï et à Bagdad, la Jordanie en alerte",
   "lien": "https://www.dakaractu.com/Frappes-contre-l-Iran-des-explosions-entendues-a-Dubai-et-a-Bagdad-la-Jordanie-en-alerte_a280013.html",
@@ -99,6 +116,27 @@
   "categories": [
    "Télévision"
   ]
+ },
+ {
+  "id": "51eac13e2190",
+  "titre": "Fall Mao critique la sonorisation du meeting de Pastef près d’un cimetière à Thiès",
+  "lien": "https://senego.com/fall-mao-critique-la-sonorisation-du-meeting-de-pastef-pres-dun-cimetiere-a-thies_2041477.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2027-01-02T02:37:53+00:00",
+  "rubrique": "Politique",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "À Thiès, Abdoulaye Fall « Mao » critique le choix du terrain du meeting de Pastef, estimant que les tambours et la musique risquent de déranger les défunts.",
+  "categories": [
+   "Politique",
+   "Sénégal",
+   "Société",
+   "Abdoulaye Fall Mao",
+   "cimetière"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2026/05/senego-image-placeholder.jpg?r=1"
  },
  {
   "id": "e6eeeeec31ce",
@@ -201,6 +239,75 @@
    "Télévision"
   ],
   "image": "https://www.dakaractu.com/photo/art/default/99231014-69495278.jpg?v=1798846275"
+ },
+ {
+  "id": "56c7dbb82a53",
+  "titre": "Ndiaga Seck rejoint Rebeuss après son nouveau mandat de dépôt, selon Seneweb",
+  "lien": "https://senego.com/ndiaga-seck-rejoint-rebeuss-apres-son-nouveau-mandat-de-depot-selon-seneweb_2041476.html",
+  "source": "Senego",
+  "site_source": "https://senego.com",
+  "date": "2027-01-02T02:09:26+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Après son nouveau mandat de dépôt à Pikine-Guédiawaye, Ndiaga Seck a rejoint la prison de Rebeuss. Il doit ensuite être transféré à Louga avant le délibéré.",
+  "categories": [
+   "Faits Divers",
+   "Justice",
+   "Sénégal",
+   "Louga",
+   "Ndiaga Seck"
+  ],
+  "image": "https://senego.com/wp-content/uploads/2027/01/tmpz047o9kn.jpg?r=1"
+ },
+ {
+  "id": "c23fda33dbaf",
+  "titre": "Bargny : un agent de police blessé après avoir été percuté par une moto Jakarta",
+  "lien": "https://www.leral.net/Bargny-un-agent-de-police-blesse-apres-avoir-ete-percute-par-une-moto-Jakarta_a414501.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2027-01-02T02:08:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Un policier en service au point de circulation « stade » a été victime d’un accident impliquant une moto. Il souffre notammen...",
+  "categories": [
+   "Fait divers"
+  ]
+ },
+ {
+  "id": "652bb1704ae8",
+  "titre": "Ziguinchor : un jeune Sierra-Léonais interpellé avec 16 képas de kush à Lyndiane",
+  "lien": "https://www.leral.net/Ziguinchor-un-jeune-Sierra-Leonais-interpelle-avec-16-kepas-de-kush-a-Lyndiane_a414500.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2027-01-02T02:06:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une opération de la brigade de recherches du commissariat central a conduit à l’arrestation d’un ressortissant sierra-léonais...",
+  "categories": [
+   "Fait divers"
+  ]
+ },
+ {
+  "id": "74f5010ff6f2",
+  "titre": "Sédhiou : une octogénaire retrouvée sans vie chez elle, une enquête ouverte",
+  "lien": "https://www.leral.net/Sedhiou-une-octogenaire-retrouvee-sans-vie-chez-elle-une-enquete-ouverte_a414499.html",
+  "source": "Leral",
+  "site_source": "https://www.leral.net",
+  "date": "2027-01-02T02:04:00+00:00",
+  "rubrique": "Faits divers",
+  "zone": null,
+  "diaspora": false,
+  "secondaire": true,
+  "extrait": "Une découverte tragique a marqué le premier jour de l’année dans le quartier Julescounda. Le décès de cette femme âgée de 85 an...",
+  "categories": [
+   "Fait divers"
+  ]
  },
  {
   "id": "f857317481d5",
@@ -72763,22 +72870,5 @@
   "secondaire": false,
   "extrait": "En septembre 1950, la police française a lancé plusieurs centaines d’arrestations visant principalement des républicains espagnols d’obédience communiste. Soupçonnés d’agir pour le compte de l’URSS, nombre de ces anciens combattants, installés légalement en France, ont été conduits contre leur gré…",
   "image": "https://img.lemde.fr/2026/12/21/33/0/3024/1512/644/322/60/0/6cd7fd6_upload-1-rgtddsvhkfoj-img-2082.jpeg"
- },
- {
-  "id": "99fe2176d8f3",
-  "titre": "Aux Comores, la menace d'une année blanche plane toujours sur l'université publique",
-  "lien": "https://www.rfi.fr/fr/afrique/20261226-aux-comores-la-menace-d-une-ann%C3%A9e-blanche-plane-toujours-sur-l-universit%C3%A9-publique",
-  "source": "RFI Afrique",
-  "site_source": "https://www.rfi.fr/fr/afrique/",
-  "date": "2026-12-26T02:08:07+00:00",
-  "rubrique": "Afrique",
-  "zone": "Afrique",
-  "diaspora": false,
-  "secondaire": false,
-  "extrait": "Aux Comores, la menace d’une année blanche plane toujours sur l’université publique. Malgré les initiatives visant à sortir de la crise, les étudiants maintiennent leur mot d’ordre. Ils contestent la hausse des frais d’inscription, passés de 40 000 à 75 000 francs comoriens. Les enseignants, eux,…",
-  "categories": [
-   "Afrique"
-  ],
-  "image": "https://s.rfi.fr/media/display/7cf0e7e6-7ccd-11f0-8d48-005056bfb2b6/w:1024/p:16x9/A-l-Universit-des-Comores-site-Ifere-le-9-aout-dernier-lors-de-la-4-me-dition-du-salon-de-l-tudiant-comorien-Moroni.jpg"
  }
 ]
